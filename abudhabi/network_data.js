@@ -1052,7 +1052,7 @@ const PEOPLE = [
     ["fab","Board Member","board","v"],
     ]},
   {id:"futoon_hamdan_al", n:"Futoon Hamdan Al Mazrouei", t:2, p:58, s:"finance", roles:[
-    ["fab","Group Head, Personal & Wealth Banking","executive","v"],
+    ["fab","Deputy Group CEO and CEO, Domestic Banking","executive","v"],
     ["wio","Board Member","board","v"],
     ["adnic","Board Member","board","ns"],
     ["lst_apex","Vice Chairman","board","v"],

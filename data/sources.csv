@@ -9,7 +9,7 @@ gulfnews,media,uae,Gulf News,https://gulfnews.com/rss,https://gulfnews.com/busin
 khaleejtimes,media,uae,Khaleej Times,https://www.khaleejtimes.com/rss,https://www.khaleejtimes.com/business,,active,2026-09-13,
 wam,media,uae,WAM,,https://wam.ae/en,12,paused,2026-10-10,"NOT enabled - spot-checked 2026-10-10 via CI workflow_dispatch (run 38076287860): HTTP fetch succeeds (no HTTPError, unlike arabnews/arabianbusiness) but the HTML anchor-heuristic parses 0 headlines from https://wam.ae/en -- likely JS-rendered listing, not an IP block. Needs a real RSS endpoint or a different listing-page URL before enabling."
 arabnews,media,saudi,Arab News,https://www.arabnews.com/rss.xml|https://www.arabnews.com/taxonomy/term/1/feed,https://www.arabnews.com/economy,24,active,2026-09-13,Cloudflare-walled on CI
-argaam,media,saudi,Argaam,https://www.argaam.com/en/rss,https://www.argaam.com/en,,active,2026-09-13,
+argaam,media,saudi,Argaam,https://www.argaam.com/en/rss,https://www.argaam.com/en,,active,2026-09-13,New regression noted 2026-11-29 (9 consecutive fails over 4.5 days per growth report) -- URL looks correct, recheck in a few days before trying a URL change
 aleqt,media,saudi,Al Eqtisadiah,,https://www.aleqt.com/,24,active,2026-09-13,
 spa,media,saudi,SPA,,https://www.spa.gov.sa/en,12,paused,2026-10-10,"NOT enabled - spot-checked 2026-10-10 via CI workflow_dispatch (run 38076287860): same as WAM, HTTP fetch succeeds but 0 headlines parsed from https://www.spa.gov.sa/en. Needs a real RSS endpoint or different listing-page URL before enabling."
 gulftimes,media,qatar,Gulf Times,https://www.gulf-times.com/rss,https://www.gulf-times.com/business,,active,2026-09-13,
