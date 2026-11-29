@@ -1,0 +1,5 @@
+# UAE President attends Adnoc's 55th Eid Al Etihad celebration in Abu Dhabi
+source: Khaleej Times
+url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazhQaFh1Q0o0ZTZRT19NdTR6Ymp4QjFXeGVWZTNPNlQ2VE80eDN4SWtjOFV5ekFXYk9pLVNsSUd5Z1hNeDByR3pBT1FsSTJKdGdqcjZMaUtfVWVBZFU3TmhpU3dwVXJWU0JCYW1vRnhfYUg5dDItNXFZUk1TZmdhc0NUNWllTHI50gGQAUFVX3lxTE95OV9KdDJRYXVlSFBwUUJDNkh0NWcyYVBYb1I3MUZQZW5YWnAtM2NiWF9hSUpfT1h6RFk5aG9WZEZoOHR3M2ZQbnpCOGJUT3FRNF8yNVNHblZ1TkE4T0JTUzdqeGhEVTRxeU1BbEJkN0FOOEpFdTR3VDlWNEZXcDdNNXF3Z012eHQ3Wi1xWTc3QQ?oc=5
+
+UAE President attends Adnoc's 55th Eid Al Etihad celebration in Abu Dhabi    Khaleej Times

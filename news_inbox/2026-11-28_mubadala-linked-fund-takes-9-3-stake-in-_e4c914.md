@@ -1,0 +1,5 @@
+# Mubadala-linked fund takes 9.3% stake in Brazil's Kepler Weber, launches partial tender offer
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZEs3N1FKQXZGMEFpVV9DSjh0Q3hvdlEyVkJLTVpDaTdFajNtS2gyNkxZd1RUNzRSTmdibGRhaFFoOGc1b2M3QUg2MWNrdERZd2U2NzNiT2ItekE0Tk04eG9FR1hxYm1pT3BQS1kydmpMLUtfYnFqSXdXeDRZZnBzbnZsemlPbThoTlFiU0xSNzBTUmQtOTFqSjFRazNleDMzb1JJMV9iZkNuM0UtRDl6dVB1bkF3amZNcEJDc2RXdFpIWV9DeG1RX0NYc0FzSS1JU0ZRVFpRQ1FoaEhtMjRkcTYxbUZvMFBFeE9kdlFKTWJLMlU?oc=5
+
+Mubadala-linked fund takes 9.3% stake in Brazil's Kepler Weber, launches partial tender offer    TradingView

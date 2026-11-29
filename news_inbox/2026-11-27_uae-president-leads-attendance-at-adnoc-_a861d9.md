@@ -1,0 +1,5 @@
+# UAE President leads attendance at Adnoc’s Eid Al Etihad celebration
+source: thenationalnews.com
+url: https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWROTExXc0ZOMHZDZ05oWXE2MFZ5TDJvSU5lMUNVY0tHSEpkTlNfUm0wd3J4c2VJWjQwVzVsdVdTR0ZQWVNZZVA1WDlkV1F4Vk9JQnFmbUVSRDBldDZXdUFRZXoxZ3Z4UWV3WXRZV2FqYkRibFV2TU5mSEJpcTk4T0prMTJrb0VUODRIWl9IX2hjcnV5TDdPUVZHZWFieHpYTkNhd1pBdEotNTZ3QWpCemNLc0M?oc=5
+
+UAE President leads attendance at Adnoc’s Eid Al Etihad celebration    thenationalnews.com
