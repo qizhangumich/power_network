@@ -1,0 +1,5 @@
+# Etihad Guest Members Now Have Access To Awards On Maldivian Flights
+source: LoyaltyLobby
+url: https://news.google.com/rss/articles/CBMipwFBVV95cUxPTml4NnZFVnN5U0s0SGp0RlpYVXZTVi1MUUtnZ2FOTFI3ZmJWVlhNcEFyRDhibXNOWmJJU25US3NYYVI2SUUzUEU0cEZpM0Zpa2VKOS01SXo5YU81RkwwV1FvOVZVWWdqR2Y0NFU4YlZVZklCOWNzNWgtSUh3N1dPZTRHQmc3TEozblh4RlRmUTI2dDFvOUJ5YnNMOTV5QkNNZFQwNm5kNA?oc=5
+
+Etihad Guest Members Now Have Access To Awards On Maldivian Flights    LoyaltyLobby

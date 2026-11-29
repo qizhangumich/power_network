@@ -1,0 +1,5 @@
+# Etihad’s award-winning business class from $8421 on the Sydney–Abu Dhabi route reviewed
+source: The Australian
+url: https://news.google.com/rss/articles/CBMijgJBVV95cUxQSmIwV3lrT01LR3QwQlVOZzdYOVhyQ2h4LVN3dmd5UzdmOUxoWHJKSUdGdExVQ3liYlRsMWhibU15bkJOLXFBLXNwaXR5dWxMVlh2NzhXS1E2bUxpa3l1YnZQZ05VTnRnVG5qV3pEWTUwdjd1RV9GRkdwT3ktc0w4OTVsUjdaWV9POC1RVGY1aXFvc3hFN2pSb2MtYndyVlRfVjNqUDM0R3R2Q2NhenM3R3lsS0Z0R1F0cmNZQlQwRUVvT2tWakk0T3dHVXBpbG1YVGt3Y1l4VmNJaFo4dnRTZ0JZczA2Nk5WZHRCLVJHTU9Ebm1tNUZGVFhyeko2eG5WVjg1VkdjODlCbS03Nmc?oc=5
+
+Etihad’s award-winning business class from $8421 on the Sydney–Abu Dhabi route reviewed    The Australian

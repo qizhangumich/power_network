@@ -1,0 +1,5 @@
+# Saudi flight suspensions: Some airlines extend cancellations, others resume select routes
+source: Khaleej Times
+url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUjFERG9vOTZZc2tjSjVWa0RTTmdXbHhfdGdnUW1TV09MZkM0SDdLOHZBdnh6Q1Nqbkh3MFRUTzd5bmNkeld0UjRTM2RPRkM3ZFN5QnFmY2dLNjAxcGl6ZUxhVnlvUTktMjFVbWdUZUwySlRoMzk0WlhoT3VlM21hYjNDY3QtVW9uT0g4MzUtdi13NXJ5TjQyT1VQdFlkdW1CQV96ckdzdEhBMHpFVGVZa0FIUVc4ODhBOVVockszYkY1bjQ?oc=5
+
+Saudi flight suspensions: Some airlines extend cancellations, others resume select routes    Khaleej Times
