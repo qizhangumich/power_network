@@ -607,6 +607,7 @@ const INSTITUTIONS = [
   {id:"al_arabiya", n:"Al Arabiya Network", s:"comm", t:2, p:64, short:"Al Arabiya"},
   {id:"misk_foundation", n:"Misk Foundation", s:"education", t:2, p:60, short:"Misk Foundation"},
   {id:"taif_university", n:"Taif University", s:"education", t:2, p:56, short:"Taif University"},
+  {id:"ar_razi", n:"Saudi Methanol Company (Ar-Razi)", s:"materials", t:3, p:54, short:"Ar-Razi"},
 ];
 
 const PEOPLE = [
@@ -4805,6 +4806,7 @@ const OWNERSHIP = [
   ["psau","moe_sa","operates under","v"],
   ["al_arabiya","mbcgroup","owned by","v"],
   ["taif_university","moe_sa","operates under","v"],
+  ["ar_razi","sabic","JV (SABIC / Mitsubishi Gas Chemical)","ns"],
 ];
 
 const FAMILY = [
@@ -4985,4 +4987,5 @@ const AKA = {
   al_arabiya:["Al Arabiya TV"],
   misk_foundation:["MiSK","Mohammed bin Salman Foundation"],
   taif_university:["TU"],
+  ar_razi:["Al-Razi"],
 };

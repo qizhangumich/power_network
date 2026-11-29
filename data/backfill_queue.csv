@@ -4,6 +4,7 @@ bahrain,defence_affairs,Ministry of Defence Affairs,gov,66,1,done
 bahrain,national_guard,National Guard,gov,66,1,done
 qatar,sjc,Supreme Judiciary Council,gov,66,1,skip
 bahrain,judicial_council,Supreme Judicial Council,gov,64,1,done
+bahrain,gic,Gulf Investment Corporation (GIC),finance,64,0,pending
 qatar,eni,Eni,energy,64,0,skip
 saudi,psmmc,Prince Sultan Military Medical City,health,64,0,pending
 saudi,al_arabiya,Al Arabiya Network,comm,64,0,pending
@@ -11,6 +12,7 @@ abudhabi,omv,OMV,energy,62,0,pending
 abudhabi,moelis,Moelis & Company,finance,62,0,pending
 abudhabi,globalfoundries,GlobalFoundries,tech,62,0,pending
 bahrain,min_social_dev,Ministry of Social Development,gov,62,1,done
+bahrain,nbr,National Bureau for Revenue,gov,62,0,pending
 kuwait,part_kuwait,Public Authority for Roads and Transportation (abolished Dec 2025 — departments transferred to Ministry of Public Works & Ministry of Interior per Amiri Decree),industry,62,0,skip
 qatar,psa_qatar,Planning and Statistics Authority,gov,62,0,skip
 qatar,qe_renewables,QatarEnergy Renewable Solutions,energy,62,0,skip
@@ -24,6 +26,8 @@ abudhabi,louis_dreyfus,Louis Dreyfus Company,consumer_stap,60,0,pending
 abudhabi,fortress,Fortress Investment Group,finance,60,0,pending
 abudhabi,bayanat_ai,Bayanat AI,tech,60,1,pending
 bahrain,public_prosecution,Public Prosecution,gov,60,1,done
+bahrain,diyar_al_muharraq,Diyar Al Muharraq W.L.L.,realestate,60,0,pending
+bahrain,foulath,Foulath Holding B.S.C.(c),materials,60,0,pending
 dubai,aither,Aither,tech,60,0,pending
 qatar,sinopec,Sinopec,energy,60,0,pending
 qatar,ras_laffan_petrochem,Ras Laffan Petrochemicals Company,materials,60,1,skip
@@ -47,6 +51,7 @@ dubai,dubai_properties,Dubai Properties Group,realestate,58,1,pending
 dubai,arabtec,Arabtec Holding,industry,58,0,pending
 dubai,arab_media,Arab Media Group,comm,58,1,pending
 dubai,dip,DIP Holding,realestate,58,0,pending
+dubai,emaar_misr,Emaar Misr for Development S.A.E.,realestate,58,0,pending
 kuwait,farwaniya_hosp,Farwaniya Hospital,health,58,1,pending
 kuwait,dhaman,Health Assurance Hospitals Company (Dhaman),health,58,0,pending
 northern,uaq_ded,Umm Al Quwain Department of Economic Development,gov,58,1,pending
@@ -112,6 +117,8 @@ abudhabi,e_enterprise,e& enterprise,tech,56,1,pending
 abudhabi,halcon,Halcon,industry,56,1,pending
 abudhabi,image_nation_ad,Image Nation Abu Dhabi,comm,56,1,pending
 bahrain,synergy_shared_svcs,Synergy Shared Services Company W.L.L.,industry,56,1,pending
+bahrain,takaful_intl,Takaful International Company B.S.C.,finance,56,0,pending
+bahrain,bahrain_steel,Bahrain Steel,materials,56,0,pending
 dubai,al_nabooda,Khalifa Juma Al Nabooda Group,conglomerate,56,1,pending
 dubai,level_shoes,Level Shoes,consumer_disc,56,1,pending
 dubai,syncreon,Syncreon International Group,industry,56,0,pending
@@ -191,6 +198,8 @@ abudhabi,mannesmann_energy,Mannesmann Energy LLC,energy,54,1,pending
 bahrain,gulf_handling,Gulf Handling Company,industry,54,0,pending
 bahrain,aleastur,"Aleastur (Asturiana de Aleaciones, S.A.)",materials,54,1,pending
 bahrain,insead,INSEAD,education,54,0,pending
+bahrain,blboc,Bahrain Lube Base Oil Company,energy,54,0,pending
+bahrain,sulb,United Steel Company (SULB),materials,54,0,pending
 dubai,dubai_asset_mgmt,Dubai Holding Asset Management,realestate,54,1,pending
 dubai,dh_entertainment,Dubai Holding Entertainment,consumer_disc,54,1,pending
 dubai,mobh,Mohammad Omar Bin Haider Holding Group,conglomerate,54,1,pending
@@ -210,6 +219,7 @@ dubai,bits_pilani_dubai,BITS Pilani Dubai Campus,education,54,1,pending
 dubai,rit_dubai,Rochester Institute of Technology Dubai,education,54,1,pending
 dubai,b_huth,Dubai Public Policy Research Centre,gov,54,0,pending
 dubai,beyond_developments,BEYOND Developments,realestate,54,0,pending
+dubai,p_o_maritime,P&O Maritime Logistics,industry,54,0,pending
 kuwait,al_sagar,Al Sagar Group,conglomerate,54,1,pending
 kuwait,enertech,EnerTech Holding Company,energy,54,1,pending
 kuwait,insead,INSEAD,education,54,0,pending
@@ -277,6 +287,7 @@ saudi,kingdom_hospital,Kingdom Hospital,health,54,0,pending
 saudi,mayar_foods,Mayar Foods Company,consumer_stap,54,0,pending
 saudi,bahamdan,Bahamdan Group,conglomerate,54,0,pending
 saudi,andalusia_hosp,Andalusia Hospitals Group,health,54,1,pending
+saudi,ar_razi,Saudi Methanol Company (Ar-Razi),materials,54,0,pending
 qatar,qsalt,Qatar Salt Products Company,materials,53,0,pending
 saudi,united_sugar,United Sugar Company,consumer_stap,53,0,pending
 saudi,advanced_metals,Advanced Metals Company,materials,53,0,pending
@@ -294,6 +305,8 @@ bahrain,balexco,Bahrain Aluminium Extrusion Co.,materials,52,1,pending
 bahrain,al_jishi,Al-Jishi Corporation,health,52,1,pending
 bahrain,hala_bahrain,Hala Bahrain,consumer_disc,52,0,pending
 bahrain,invita,Invita W.L.L.,industry,52,0,pending
+bahrain,vcbank,Venture Capital Bank B.S.C.(c),finance,52,0,pending
+bahrain,usco,United Stainless Steel Company (USCO),materials,52,0,pending
 dubai,desc,Dubai Electronic Security Center,gov,52,1,pending
 dubai,gdrfa_dubai,General Directorate of Residency and Foreigners Affairs Dubai,gov,52,1,pending
 dubai,index,INDEX Holding,conglomerate,52,1,pending

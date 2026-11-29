@@ -226,6 +226,16 @@ const INSTITUTIONS = [
   {id:"public_prosecution", n:"Public Prosecution", s:"gov", t:2, p:60, short:"Public Prosecution"},
   {id:"national_guard", n:"National Guard", s:"gov", t:1, p:66, short:"National Guard"},
   {id:"nihr", n:"National Institution for Human Rights", s:"gov", t:2, p:56, short:"NIHR"},
+  {id:"gic", n:"Gulf Investment Corporation (GIC)", s:"finance", t:2, p:64, short:"GIC"},
+  {id:"nbr", n:"National Bureau for Revenue", s:"gov", t:2, p:62, short:"NBR"},
+  {id:"vcbank", n:"Venture Capital Bank B.S.C.(c)", s:"finance", t:3, p:52, short:"VCBank"},
+  {id:"diyar_al_muharraq", n:"Diyar Al Muharraq W.L.L.", s:"realestate", t:2, p:60, short:"Diyar Al Muharraq"},
+  {id:"takaful_intl", n:"Takaful International Company B.S.C.", s:"finance", t:2, p:56, short:"Takaful Intl"},
+  {id:"blboc", n:"Bahrain Lube Base Oil Company", s:"energy", t:3, p:54, short:"BLBOC"},
+  {id:"foulath", n:"Foulath Holding B.S.C.(c)", s:"materials", t:2, p:60, short:"Foulath Holding"},
+  {id:"bahrain_steel", n:"Bahrain Steel", s:"materials", t:3, p:56, short:"Bahrain Steel"},
+  {id:"sulb", n:"United Steel Company (SULB)", s:"materials", t:3, p:54, short:"SULB"},
+  {id:"usco", n:"United Stainless Steel Company (USCO)", s:"materials", t:3, p:52, short:"USCO"},
 ];
 
 const PEOPLE = [
@@ -4010,6 +4020,14 @@ const OWNERSHIP = [
   ["kfh_bahrain","lst_kfh","wholly owned subsidiary of","v"],
   ["invita","lst_silah","acquired by (subsidiary of)","v"],
   ["abc_islamic_bank","abc","wholly owned subsidiary of","v"],
+  ["gic","mumtalakat","portfolio company (1/6 government stake)","v"],
+  ["nbr","mofin_bh","subordinate agency","v"],
+  ["takaful_intl","lst_bkic","subsidiary (88.12% owned)","v"],
+  ["blboc","bapco","subsidiary","v"],
+  ["foulath","gic","subsidiary (50% owned)","ns"],
+  ["bahrain_steel","foulath","wholly-owned subsidiary","ns"],
+  ["sulb","foulath","JV (51% Foulath / 49% Yamato Kogyo)","ns"],
+  ["usco","foulath","wholly-owned subsidiary","ns"],
 ];
 
 const FAMILY = [
@@ -4102,4 +4120,8 @@ const AKA = {
   min_social_dev:["MSD"],
   judicial_council:["SJC"],
   national_guard:["Bahrain National Guard"],
+  nbr:["National Bureau for Taxation"],
+  vcbank:["c"],
+  takaful_intl:["TAKAFUL"],
+  foulath:["Foulath","c"],
 };

@@ -291,6 +291,8 @@ const INSTITUTIONS = [
   {id:"zand_bank", n:"Zand Bank", s:"finance", t:2, p:58, short:"Zand Bank"},
   {id:"beyond_developments", n:"BEYOND Developments", s:"realestate", t:3, p:54, short:"BEYOND Developments"},
   {id:"trudoc", n:"TruDoc Healthcare", s:"health", t:3, p:52, short:"TruDoc"},
+  {id:"p_o_maritime", n:"P&O Maritime Logistics", s:"industry", t:3, p:54, short:"P&O Maritime Log."},
+  {id:"emaar_misr", n:"Emaar Misr for Development S.A.E.", s:"realestate", t:2, p:58, short:"Emaar Misr"},
 ];
 
 const PEOPLE = [
@@ -3488,6 +3490,8 @@ const OWNERSHIP = [
   ["al_ghurair_dev","alghurair","real estate development arm/subsidiary of Al Ghurair Group","v"],
   ["dip","dubaiinv","subsidiary (listed; parent retains ~80% stake post-IPO)","v"],
   ["beyond_developments","omniyat","subsidiary of","ns"],
+  ["p_o_maritime","dpworld","subsidiary","ns"],
+  ["emaar_misr","emaar","majority-owned subsidiary (~84%)","ns"],
 ];
 
 const FAMILY = [
@@ -3617,4 +3621,5 @@ const AKA = {
   dip:["DIP","Dubai Investments Park"],
   zand_bank:["Zand"],
   trudoc:["TruDoc 24x7"],
+  p_o_maritime:["P&O Maritime"],
 };
