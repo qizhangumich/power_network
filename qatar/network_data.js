@@ -316,6 +316,7 @@ const PEOPLE = [
     ["qm","Chairperson","board","v"]],
     note:"The Emir's sister; one of the most influential figures in the global art market."},
   {id:"hind", n:"H.E. Sheikha Hind bint Hamad Al Thani", t:0, p:84, s:"education", roles:[
+    ["qrdi_council","Vice Chairperson, QRDI Council","board","v"],
     ["hbku","Chairperson, Board of Trustees","board","v"],
     ["qf","Vice Chairperson & CEO","executive","v"],
     ["qoc","Vice President","board","v"]]},
@@ -382,6 +383,7 @@ const PEOPLE = [
     ["qnb","Chairman","board","v"],
     ["qia","Member of the Board","board","v"]]},
   {id:"attiyah", n:"H.E. Khalid bin Mohamed Al Attiyah", t:1, p:82, s:"gov", roles:[
+    ["qrdi_council","Chairperson, QRDI Council","board","v"],
     ["barzan","Chairman (–Nov 2024)","board","ns","former:until Nov 2024"],
     ["cabinet","Deputy Prime Minister (–Nov 2024)","political","v","former:until Nov 2024"],
     ["mod_q","Minister of State for Defence Affairs (–Nov 2024)","political","ns","former:until Nov 2024"]],
@@ -2194,6 +2196,7 @@ const PEOPLE = [
   {id:"issa_bin_rashid", n:"Issa bin Rashid Al-Suwaidi", t:2, p:46, s:"gov", roles:[
     ["gac_qatar","Head of Customs Procedures Unit","executive","v"]]},
   {id:"akber_ahmed_khan", n:"Akber Ahmed Khan", t:2, p:46, s:"finance", roles:[
+    ["alrayan_investment","Chief Investment Officer","executive","ns"],
     ["alrayan_investment","Acting Chief Executive Officer (–Nov 2026)","executive","v","former:until Nov 2026"]]},
   {id:"bryan_crawford", n:"Bryan Crawford", t:2, p:60, s:"finance", roles:[
     ["alrayan_investment","Chief Executive Officer","executive","ns"]]},
@@ -2623,7 +2626,7 @@ const PEOPLE = [
   {id:"saud_al_attiyah", n:"Saud Al Attiyah", t:2, p:58, s:"finance", roles:[
     ["x2_ventures","Founder of X2 Ventures","executive","v"]]},
   {id:"maha_mohamad_al", n:"Maha Mohamad Al Sulaiti", t:2, p:60, s:"finance", roles:[
-    ["qnbfs","Chief Executive Officer","executive","ns"]]},
+    ["qnbfs","Chief Executive Officer","executive","v"]]},
   {id:"faisal_abdul_wahed", n:"Faisal Abdul Wahed Al Hammadi", t:2, p:62, s:"consumer_stap", roles:[
     ["lst_wdam","Chairman of the Board","board","v"]]},
   {id:"farhood_hadi_rashid", n:"Farhood Hadi Rashid Al Hajri", t:2, p:60, s:"consumer_stap", roles:[
@@ -2635,7 +2638,7 @@ const PEOPLE = [
   {id:"yousuf_ebrahim_al", n:"Yousuf Ebrahim Al-Mahmoud", t:2, p:52, s:"consumer_stap", roles:[
     ["lst_wdam","Independent Board Member","board","v"]]},
   {id:"mehmet_murat_nursel", n:"Mehmet Murat Nursel", t:2, p:58, s:"industry", roles:[
-    ["qas","Senior Vice President - Ground Handling","executive","ns"]]},
+    ["qas","Senior Vice President - Ground Handling","executive","v"]]},
   {id:"joseph_l_hooley", n:"Joseph L. Hooley", t:2, p:52, s:"energy", roles:[
     ["exxonmobil","Lead Director","board","v"]]},
   {id:"andrew_mackenzie", n:"Andrew Mackenzie", t:2, p:62, s:"energy", roles:[

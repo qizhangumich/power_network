@@ -256,7 +256,7 @@ const INSTITUTIONS = [
   {id:"khaleej_times", n:"Khaleej Times", s:"comm", t:2, p:60, short:"Khaleej Times"},
   {id:"aue", n:"American University in the Emirates", s:"education", t:3, p:54, short:"AUE"},
   {id:"denizbank", n:"DenizBank A.Ş.", s:"finance", t:2, p:62, short:"DenizBank"},
-  {id:"tanfeeth", n:"Tanfeeth", s:"industry", t:3, p:54, short:"Tanfeeth"},
+  {id:"tanfeeth", n:"Emirates NBD Global Services (formerly Tanfeeth)", s:"industry", t:3, p:54, short:"ENBD Global Svcs"},
   {id:"ellington_props", n:"Ellington Properties", s:"realestate", t:3, p:54, short:"Ellington Props"},
   {id:"dubai_taxi", n:"Dubai Taxi Company P.J.S.C.", s:"industry", t:2, p:60, short:"Dubai Taxi"},
   {id:"dubai_refreshment", n:"Dubai Refreshment P.J.S.C.", s:"consumer_stap", t:3, p:54, short:"Dubai Refreshment"},
@@ -324,7 +324,7 @@ const PEOPLE = [
     ["emirates_catering","Chairman, Board of Directors","board","v"],
     ["transguard","Chairman","board","v"],
     ["mbru","Chancellor and Chairman of the Board of Trustees","board","v"],
-    ["meraas","Chairman - Dubai Holding (parent of Meraas)","board","ns"],
+    ["meraas","Chairman - Dubai Holding (parent of Meraas)","board","v"],
     ["dubai_duty_free","Chairman","board","v"],
     ["dae","Chairman","board","v"],
     ["dubai_south","Chairman, Dubai Aviation City Corporation","board","v"],
@@ -518,6 +518,7 @@ const PEOPLE = [
     ["jumaalmajid","Vice Chairman","board","v"],
     ["enbd","Board Member","board","v"]]},
   {id:"shayne_nelson", n:"Shayne Nelson", t:2, p:58, s:"finance", roles:[
+    ["tanfeeth","Board Member (also Group CEO","executive","ns"],
     ["denizbank","Vice Chairman of the Board of Directors","board","v"],
     ["emirates_islamic","Director","board","v"],
     ["enbd","Group Chief Executive Officer","executive","v"]]},
@@ -530,6 +531,7 @@ const PEOPLE = [
   {id:"marwan_hadi", n:"Marwan Hadi", t:2, p:58, s:"finance", roles:[
     ["enbd","Group Head Retail Banking & Wealth Management","executive","v"]]},
   {id:"eman_abdulrazzaq", n:"Eman Abdulrazzaq", t:2, p:58, s:"finance", roles:[
+    ["tanfeeth","Group Chief Operating Officer overseeing Global Operations (incl. Tanfeeth/Emirates NBD Global Services)","executive","ns"],
     ["dubai_refreshment","Board Member","board","v"],
     ["denizbank","Member of the Board of Directors","board","v"],
     ["enbd","Group COO & Chief Human Resources Officer","executive","v"],
@@ -1774,6 +1776,7 @@ const PEOPLE = [
   {id:"abdullah_ahmed_mohammed", n:"Abdullah Ahmed Mohammed Saleh Al Shehi", t:2, p:60, s:"gov", roles:[
     ["dld","Chief Executive Officer, Real Estate Regulatory Agency (RERA)","executive","v"]]},
   {id:"hind_obaid_al", n:"Hind Obaid Al Marri", t:2, p:60, s:"gov", roles:[
+    ["mbr_housing","Board Member","board","v"],
     ["dld","Chief Executive Officer, Dubai Real Estate Institute","executive","ns"]]},
   {id:"mahmoud_alburai", n:"Mahmoud AlBurai", t:2, p:58, s:"gov", roles:[
     ["sobha_realty","Independent Director","board","v"],
@@ -3278,6 +3281,44 @@ const PEOPLE = [
     ["tiger","Chief Executive Officer (Tiger Properties","executive","ns"]]},
   {id:"tarek_turk", n:"Tarek Turk", t:2, p:60, s:"health", roles:[
     ["trudoc","Chief Executive Officer","executive","ns"]]},
+  {id:"faraj_ali_bin", n:"Faraj Ali Bin Hamoodah", t:2, p:62, s:"consumer_stap", roles:[
+    ["nfpc","Chairman","board","ns"]]},
+  {id:"mohammed_abdullah_al", n:"Mohammed Abdullah Al Tawhidi", t:2, p:62, s:"gov", roles:[
+    ["mbr_housing","Vice Chairman of the Board","board","v"]]},
+  {id:"nasser_abdullah_bin", n:"Nasser Abdullah bin Kharbash", t:2, p:52, s:"gov", roles:[
+    ["mbr_housing","Board Member","board","v"]]},
+  {id:"ali_mohammed_al", n:"Ali Mohammed Al Mutawa", t:2, p:52, s:"gov", roles:[
+    ["mbr_housing","Board Member","board","v"]]},
+  {id:"hamdan_khalifa_al", n:"Hamdan Khalifa Al Shaer", t:2, p:52, s:"gov", roles:[
+    ["mbr_housing","Board Member","board","v"]]},
+  {id:"jumaa_saeed_khalaf", n:"Jumaa Saeed Khalaf Al Ghaith", t:2, p:52, s:"gov", roles:[
+    ["mbr_housing","Board Member","board","v"]]},
+  {id:"abdulaziz_mohammed_bin", n:"Abdulaziz Mohammed bin Shafar Al Marri", t:2, p:52, s:"gov", roles:[
+    ["mbr_housing","Board Member","board","v"]]},
+  {id:"mohammed_hassan_al", n:"Mohammed Hassan Al Shehhi", t:2, p:60, s:"gov", roles:[
+    ["mbr_housing","Chief Executive Officer","executive","v"]]},
+  {id:"noura_mohammed_bakheet", n:"Noura Mohammed Bakheet Al Madawi Al Rumaithi", t:2, p:60, s:"gov", roles:[
+    ["mbr_housing","Assistant CEO of Housing Sector","executive","v"]]},
+  {id:"tasneem_jamil", n:"Tasneem Jamil", t:2, p:60, s:"health", roles:[
+    ["prime_healthcare","Deputy Managing Director and Director Medical Affairs","executive","v"]]},
+  {id:"singaram_annamalai", n:"Singaram Annamalai", t:2, p:58, s:"health", roles:[
+    ["prime_healthcare","Chief Financial Officer","executive","v"]]},
+  {id:"mohammed_faiz", n:"Mohammed Faiz", t:2, p:58, s:"health", roles:[
+    ["prime_healthcare","Director of Operations","executive","v"]]},
+  {id:"ssi_quadrie", n:"SSI Quadrie", t:2, p:58, s:"health", roles:[
+    ["prime_healthcare","Director of Revenue Management and Business Development","executive","v"]]},
+  {id:"ahmed_salah", n:"Ahmed Salah", t:2, p:58, s:"health", roles:[
+    ["prime_healthcare","Director of Corporate Medical Services and PRIME Digital","executive","v"]]},
+  {id:"antony_thomas", n:"Antony Thomas", t:2, p:58, s:"health", roles:[
+    ["prime_healthcare","Director of Diagnostic Division","executive","v"]]},
+  {id:"jyothish_george", n:"Jyothish George", t:2, p:58, s:"health", roles:[
+    ["prime_healthcare","Director of Home Care Services","executive","v"]]},
+  {id:"shatrujeet_kumar_rai", n:"Shatrujeet Kumar Rai", t:2, p:58, s:"health", roles:[
+    ["prime_healthcare","Hospital Director - Prime Hospital","executive","v"]]},
+  {id:"mohamed_rafique", n:"Mohamed Rafique", t:2, p:58, s:"health", roles:[
+    ["prime_healthcare","Medical Director - Prime Hospital","executive","v"]]},
+  {id:"adel_al_sisi", n:"Adel Al Sisi", t:2, p:58, s:"health", roles:[
+    ["prime_healthcare","Chief Medical Officer - Prime Hospital","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -3459,6 +3500,7 @@ const FAMILY = [
 
 const AKA = {
   driven_properties:["Forbes Global Properties"],
+  tanfeeth:["Tanfeeth"],
   lst_etihadenergy:["Gulf Navigation Holding", "GULFNAV"],
   lst_gfh:["GFH Bank"],
   dxbairports:["Dubai Airport"],

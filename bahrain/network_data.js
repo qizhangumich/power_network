@@ -267,8 +267,8 @@ const PEOPLE = [
     ["benefit","Board Member","board","v"],
     ["bic","CEO","executive","v"]]},
   {id:"fawzi_kanoo", n:"Fawzi Ahmed Kanoo", t:2, p:60, s:"conglomerate", roles:[
-    ["kanoo_logistics","Chairman, YBA Kanoo Group","board","ns"],
-    ["kanoo_shipping","Chairman, YBA Kanoo Group","board","ns"],
+    ["kanoo_logistics","Chairman, YBA Kanoo Group","board","v"],
+    ["kanoo_shipping","Chairman, YBA Kanoo Group","board","v"],
     ["lst_ghg","Chairman of the Board of Directors","board","v"],
     ["kanoo","Chairman","board","v"]]},
   {id:"kvalseth", n:"Andrew Kvålseth", t:2, p:68, s:"comm", roles:[

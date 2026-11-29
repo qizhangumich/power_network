@@ -2246,6 +2246,10 @@ const PEOPLE = [
     ["natl_vet_vaccines","Chairman","board","ns"]]},
   {id:"nasser_bin_hamoud", n:"Nasser bin Hamoud Al Mabsali", t:2, p:58, s:"industry", roles:[
     ["sur_industrial_city","Director General","executive","ns"]]},
+  {id:"nasr_bin_khamis_b", n:"Nasr bin Khamis bin Mohammed Al Sawai", t:2, p:58, s:"gov", roles:[
+    ["public_prosecution","Attorney General","executive","v"]]},
+  {id:"ali_bin_khalfan", n:"Ali bin Khalfan Al Jabri", t:2, p:58, s:"comm", roles:[
+    ["moinfo_oman","Undersecretary of the Ministry of Information","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

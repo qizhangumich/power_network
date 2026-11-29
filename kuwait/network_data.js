@@ -2448,6 +2448,8 @@ const PEOPLE = [
     ["lst_kmefic","Manager - Compliance Division","executive","v"]]},
   {id:"tariq_mansour_al", n:"Tariq Mansour Al-Mutairi", t:2, p:60, s:"finance", roles:[
     ["lst_kmefic","Deputy Chief Executive Officer - Customer Services","executive","v"]]},
+  {id:"sulaiman_al_suwailem", n:"Sulaiman Al-Suwailem", t:2, p:58, s:"gov", roles:[
+    ["min_awqaf_affairs","Acting Undersecretary of the Ministry of Awqaf and Islamic Affairs","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

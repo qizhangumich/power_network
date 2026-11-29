@@ -659,7 +659,7 @@ const PEOPLE = [
     ["aramco","President & CEO","executive","v"]]},
   {id:"jadaan", n:"Mohammed Al-Jadaan", t:1, p:86, s:"finance", roles:[
     ["awqaf_authority","Chairman of the Board of Directors (Minister of Finance)","board","v"],
-    ["ncp","Chairman of the Board","board","ns"],
+    ["ncp","Chairman of the Board","board","v"],
     ["rcrc","Board Member (Minister of Finance)","board","v"],
     ["gosi","Minister of Finance / Chairman of the Board","board","v"],
     ["zatca","Chairman of the Board","board","v"],
@@ -674,6 +674,7 @@ const PEOPLE = [
     ["misa","Minister of Investment","political","v"]],
     note:"Appointed 12 Feb 2026, succeeding Khalid Al-Falih; ex-PIF Investment Strategy head."},
   {id:"alswaha", n:"Abdullah Alswaha", t:1, p:78, s:"tech", roles:[
+    ["ssa","Chairman of the Board","board","v"],
     ["cst","Minister of Communications and Information Technology / Chairman of the Board","board","v"],
     ["savvy_games","Non-Executive Board Member","board","v"],
     ["kaust","Board Member; Minister of Communications and Information Technology","board","v"],
@@ -3965,6 +3966,7 @@ const PEOPLE = [
   {id:"abdulla_al_moaibed", n:"Abdulla Al-Moaibed", t:2, p:62, s:"materials", roles:[
     ["lst_1210","Chairman","board","ns"]]},
   {id:"tariq_ali_al", n:"Tariq Ali Al-Tamimi", t:2, p:62, s:"materials", roles:[
+    ["tamimi","Chairman","board","ns"],
     ["lst_1210","Vice Chairman","board","ns"]]},
   {id:"ala_al_shaikh", n:"Ala Al-Shaikh", t:2, p:60, s:"materials", roles:[
     ["lst_1210","Chief Executive Officer","executive","ns"]]},
@@ -4334,6 +4336,37 @@ const PEOPLE = [
     ["psau","President","executive","v"]]},
   {id:"hazem_zagzoug", n:"Hazem Zagzoug", t:2, p:62, s:"health", roles:[
     ["andalusia_hosp","Group CEO & Vice Chairman","executive","ns"]]},
+  {id:"yousef_bin_abdo", n:"Yousef bin Abdo Asiri", t:2, p:58, s:"education", roles:[
+    ["taif_university","President","executive","v"]]},
+  {id:"abdulrahman_al_asmari", n:"Abdulrahman Al-Asmari", t:2, p:58, s:"education", roles:[
+    ["taif_university","Vice President for Academic Affairs and Development","executive","ns"]]},
+  {id:"khaled_al_swat", n:"Khaled Al-Swat", t:2, p:58, s:"education", roles:[
+    ["taif_university","Vice President for Postgraduate Studies and Scientific Research","executive","v"]]},
+  {id:"haifa_bint_abdullah", n:"Haifa bint Abdullah Al-Nafaie", t:2, p:58, s:"education", roles:[
+    ["taif_university","Vice President for Female Student Affairs","executive","v"]]},
+  {id:"wael_al_sanea", n:"Wael Al-Sanea", t:2, p:58, s:"education", roles:[
+    ["taif_university","Dean of the Deanship of Scientific Research","executive","v"]]},
+  {id:"hesham_alhumyani", n:"Hesham Alhumyani", t:2, p:58, s:"education", roles:[
+    ["taif_university","Dean of the College of Computing and Information Technology","executive","v"]]},
+  {id:"yusuf_althobaiti", n:"Yusuf Althobaiti", t:2, p:58, s:"education", roles:[
+    ["taif_university","Dean of the College of Pharmacy","executive","v"]]},
+  {id:"maha_alzaidi", n:"Maha Alzaidi", t:2, p:58, s:"education", roles:[
+    ["taif_university","Vice Dean of the College of Education for Preparation and Training","executive","v"]]},
+  {id:"mohammed_al_tamimi", n:"Mohammed Al-Tamimi", t:2, p:62, s:"gov", roles:[
+    ["ssa","Vice Chairman of the Board","board","v"],
+    ["ssa","Acting Chief Executive Officer","executive","ns"]]},
+  {id:"bobby_rajendran", n:"Bobby Rajendran", t:2, p:60, s:"conglomerate", roles:[
+    ["tamimi","Chief Executive Officer, Tamimi Markets","executive","ns"]]},
+  {id:"ahmed_bin_rabih", n:"Ahmed bin Rabih Al-Sharif", t:2, p:62, s:"gov", roles:[
+    ["makkah_chamber","First Vice Chairman","board","ns"]]},
+  {id:"abdullah_bin_omar", n:"Abdullah bin Omar Qadi", t:2, p:62, s:"gov", roles:[
+    ["makkah_chamber","Second Vice Chairman","board","ns"]]},
+  {id:"saleh_bin_mohammed_b", n:"Saleh bin Mohammed bin Laden", t:2, p:52, s:"gov", roles:[
+    ["makkah_chamber","Board Member","board","ns"]]},
+  {id:"abdulqader_bin_abdulrahman", n:"Abdulqader bin Abdulrahman Faqih", t:2, p:52, s:"gov", roles:[
+    ["makkah_chamber","Board Member","board","ns"]]},
+  {id:"muath_bin_majdi", n:"Muath bin Majdi Hariri", t:2, p:52, s:"gov", roles:[
+    ["makkah_chamber","Board Member","board","ns"]]},
 ];
 
 const OWNERSHIP = [
