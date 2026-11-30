@@ -4368,6 +4368,10 @@ const PEOPLE = [
     ["makkah_chamber","Board Member","board","ns"]]},
   {id:"muath_bin_majdi", n:"Muath bin Majdi Hariri", t:2, p:52, s:"gov", roles:[
     ["makkah_chamber","Board Member","board","ns"]]},
+  {id:"mamdouh_al_muhaini", n:"Mamdouh Al-Muhaini", t:2, p:46, s:"comm", roles:[
+    ["al_arabiya","General Manager","executive","ns"]]},
+  {id:"zaid_bin_kami", n:"Zaid bin Kami", t:2, p:46, s:"comm", roles:[
+    ["al_arabiya","Deputy General Manager","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

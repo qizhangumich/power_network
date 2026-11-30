@@ -2698,6 +2698,32 @@ const PEOPLE = [
     ["hec_paris_qatar","Dean","executive","ns"]]},
   {id:"nitham_hindi", n:"Nitham Hindi", t:2, p:58, s:"education", roles:[
     ["lusail_university","President","executive","v"]]},
+  {id:"amir_berbic", n:"Amir Berbic", t:2, p:58, s:"education", roles:[
+    ["vcuarts_qatar","Dean of VCUarts Qatar","executive","v"]]},
+  {id:"gina_giambattista", n:"Gina Giambattista", t:2, p:58, s:"education", roles:[
+    ["vcuarts_qatar","Associate Dean for Administration, VCUarts Qatar","executive","v"]]},
+  {id:"joshua_kobb", n:"Joshua Kobb", t:2, p:58, s:"education", roles:[
+    ["hec_paris_qatar","Executive Director, Partnerships & Growth, HEC Paris in Qatar","executive","v"]]},
+  {id:"khaled_harras", n:"Khaled Harras", t:2, p:58, s:"education", roles:[
+    ["cmu_qatar","Senior Associate Dean for Faculty, Carnegie Mellon University in Qatar","executive","v"]]},
+  {id:"dudley_reynolds", n:"Dudley Reynolds", t:2, p:58, s:"education", roles:[
+    ["cmu_qatar","Senior Associate Dean for Education, Carnegie Mellon University in Qatar","executive","v"]]},
+  {id:"jennifer_bruder", n:"Jennifer Bruder", t:2, p:58, s:"education", roles:[
+    ["cmu_qatar","Associate Dean for Research, Carnegie Mellon University in Qatar","executive","v"]]},
+  {id:"kira_dreher", n:"Kira Dreher", t:2, p:58, s:"education", roles:[
+    ["cmu_qatar","Associate Dean for Community Excellence, Carnegie Mellon University in Qatar","executive","v"]]},
+  {id:"fadhel_annan", n:"Fadhel Annan", t:2, p:58, s:"education", roles:[
+    ["cmu_qatar","Associate Dean for Government and Corporate Affairs, Carnegie Mellon University in Qatar","executive","v"]]},
+  {id:"dalia_atef_rehal", n:"Dalia Atef Rehal", t:2, p:58, s:"education", roles:[
+    ["cmu_qatar","Associate Dean for Student Affairs, Carnegie Mellon University in Qatar","executive","v"]]},
+  {id:"adam_fadlalla", n:"Adam Fadlalla", t:2, p:58, s:"education", roles:[
+    ["lusail_university","Provost of Lusail University","executive","v"]]},
+  {id:"fatma_almesleh", n:"Fatma Almesleh", t:2, p:58, s:"education", roles:[
+    ["lusail_university","Vice President, Student Affairs, Lusail University","executive","v"]]},
+  {id:"rashid_saeed", n:"Rashid Saeed", t:2, p:58, s:"education", roles:[
+    ["lusail_university","Vice President, Scientific Research and Innovation, Lusail University","executive","v"]]},
+  {id:"sharifa_noaman_al", n:"Sharifa Noaman Al Emadi", t:2, p:58, s:"gov", roles:[
+    ["difi","Executive Director of Doha International Family Institute","executive","v"]]},
 ];
 
 const OWNERSHIP = [

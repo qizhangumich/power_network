@@ -823,6 +823,7 @@ const PEOPLE = [
   {id:"waleed_mishari_al", n:"Waleed Mishari Al-Hamad", t:2, p:52, s:"finance", roles:[
     ["lst_boubyan","Director - Non-Executive","board","v"]]},
   {id:"fahad_ahmad_al", n:"Fahad Ahmad Al-Fouzan", t:2, p:52, s:"finance", roles:[
+    ["boubyan_takaful","Vice Chairman - Boubyan Takaful (Kuwait)","board","v"],
     ["lst_boubyan","Director - Non-Executive","board","v"]]},
   {id:"waleed_khalid_al", n:"Waleed Khalid Al-Yaqout", t:2, p:52, s:"finance", roles:[
     ["lst_boubyan","Director - Non-Executive","board","v"]]},
@@ -1218,10 +1219,12 @@ const PEOPLE = [
   {id:"areej_yousef_al", n:"Areej Yousef Al-Bahr", t:2, p:52, s:"energy", roles:[
     ["q8","Board Member","board","v"]]},
   {id:"shafi_taleb_al", n:"Shafi Taleb Al-Ajmi", t:2, p:60, s:"energy", roles:[
+    ["q8oils","President & CEO of Kuwait Petroleum International (KPI)","executive","v"],
     ["q8","Chief Executive Officer","executive","v"]]},
   {id:"waleed_al_ben", n:"Waleed Al Ben Ali", t:2, p:58, s:"energy", roles:[
     ["q8","Executive Vice President - Planning & Finance","executive","v"]]},
   {id:"imad_a_al", n:"Imad A. Al-Hadlaq", t:2, p:58, s:"energy", roles:[
+    ["q8oils","Executive Vice President of Manufacturing at KPI","executive","v"],
     ["q8","Executive Vice President - Manufacturing","executive","v"]]},
   {id:"nadia_bader_al", n:"Nadia Bader Al-Hajji", t:2, p:60, s:"materials", roles:[
     ["equate","Board Chairperson","board","v"],
@@ -2450,6 +2453,18 @@ const PEOPLE = [
     ["lst_kmefic","Deputy Chief Executive Officer - Customer Services","executive","v"]]},
   {id:"sulaiman_al_suwailem", n:"Sulaiman Al-Suwailem", t:2, p:58, s:"gov", roles:[
     ["min_awqaf_affairs","Acting Undersecretary of the Ministry of Awqaf and Islamic Affairs","executive","ns"]]},
+  {id:"waleed_al_mukhzaizim", n:"Waleed Al-Mukhzaizim", t:2, p:58, s:"materials", roles:[
+    ["q8oils","Executive Vice President of Kuwait Petroleum International (KPI)","executive","v"]]},
+  {id:"ebrahim_al_khuzam", n:"Ebrahim Al Khuzam", t:2, p:60, s:"finance", roles:[
+    ["boubyan_takaful","Chief Executive Officer","executive","v"]]},
+  {id:"thamer_arab", n:"Thamer Arab", t:2, p:60, s:"health", roles:[
+    ["dhaman","CEO","executive","ns"]]},
+  {id:"faten_al_mailam", n:"Faten Al-Mailam", t:2, p:46, s:"health", roles:[
+    ["hadi_clinic","Deputy General Manager","executive","ns"]]},
+  {id:"abdul_wahid_baluch", n:"Abdul Wahid Baluch", t:2, p:58, s:"health", roles:[
+    ["hadi_clinic","Medical Director","executive","ns"]]},
+  {id:"bashar_abdullah", n:"Bashar Abdullah", t:2, p:58, s:"gov", roles:[
+    ["public_auth_sport","Acting Director General","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

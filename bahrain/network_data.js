@@ -3894,6 +3894,10 @@ const PEOPLE = [
     ["abc_islamic_bank","Director","board","v"]]},
   {id:"sergio_martinez", n:"Sergio Martinez", t:2, p:60, s:"materials", roles:[
     ["aleastur","Chief Executive Officer, ALEASTUR Group","executive","v"]]},
+  {id:"ibrahim_a_al", n:"Ibrahim A. Al-Qadhi", t:2, p:60, s:"finance", roles:[
+    ["gic","Chief Executive Officer","executive","v"]]},
+  {id:"rana_ibrahim_faqihi", n:"Rana Ibrahim Faqihi", t:2, p:60, s:"gov", roles:[
+    ["nbr","Chief Executive","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

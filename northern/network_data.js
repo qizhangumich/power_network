@@ -952,8 +952,9 @@ const PEOPLE = [
   {id:"marwan_bin_jassim", n:"Marwan bin Jassim Al Sarkal", t:2, p:62, s:"sovereign", roles:[
     ["shurooq","Executive Chairman","board","v"]]},
   {id:"yousif_ahmed_almutawa", n:"Yousif Ahmed AlMutawa", t:2, p:58, s:"sovereign", roles:[
-    ["sharjah_sust_city","Chief Executive Officer","executive","v"],
-    ["shurooq","Chief Real Estate Officer","executive","ns"]]},
+    ["sharjah_sust_city","Chief Executive Officer (–Jul 2025)","executive","v","former:until Jul 2025"],
+    ["shurooq","Chief Real Estate Officer","executive","v"]],
+    note:"Moved from Sharjah Sustainable City CEO to Shurooq Chief Real Estate Officer per Shurooq's own 10 Jul 2025 announcement (meconstructionnews.com/albawaba.com/Gulf Today coverage); no successor CEO found for Sharjah Sustainable City yet."},
   {id:"al_shamsi", n:"Al Shamsi", t:2, p:58, s:"sovereign", roles:[
     ["shurooq","Senior Director of Marketing","executive","ns"]]},
   {id:"khawla_al_hashimi", n:"Khawla Al Hashimi", t:2, p:58, s:"sovereign", roles:[
@@ -1071,6 +1072,7 @@ const PEOPLE = [
   {id:"dalya_al_muthanna", n:"Dalya Al Muthanna", t:2, p:52, s:"education", roles:[
     ["ajman_university","Board of Trustees Member","board","v"]]},
   {id:"rashed_abdulrahman_sultan", n:"Rashed Abdulrahman Sultan Bin Jebran Alsuwaidi", t:2, p:52, s:"education", roles:[
+    ["ajman_hr_dept","Director-General, Human Resources Department, Government of Ajman","executive","v"],
     ["ajman_university","Board of Trustees Member","board","v"]]},
   {id:"essam_al_tamimi", n:"Essam Al Tamimi", t:2, p:52, s:"education", roles:[
     ["ajman_university","Board of Trustees Member","board","v"]]},
@@ -1812,6 +1814,14 @@ const PEOPLE = [
     ["saqr_hospital","Director","executive","v"]]},
   {id:"afraa_salem_al", n:"Afraa Salem Al-Dous", t:2, p:58, s:"health", roles:[
     ["kuwait_hospital_shj","Director","executive","v"]]},
+  {id:"saif_mohamed_alsuwaidi", n:"Saif Mohamed AlSuwaidi", t:2, p:58, s:"gov", roles:[
+    ["spc_free_zone","Director of SPC Free Zone","executive","v"]]},
+  {id:"mohammed_abdulla_al_b", n:"Mohammed Abdulla Al Salami", t:2, p:62, s:"industry", roles:[
+    ["fujairah_airport","Chairman, Fujairah Department of Civil Aviation","board","v"]]},
+  {id:"ismail_mohammed_al", n:"Ismail Mohammed Al Balushi", t:2, p:58, s:"industry", roles:[
+    ["fujairah_airport","Director General of Fujairah International Airport","executive","ns"]]},
+  {id:"nawar_al_qassimi", n:"Nawar Al Qassimi", t:2, p:58, s:"gov", roles:[
+    ["sharjah_art_fdn","Vice President of Sharjah Art Foundation","executive","v"]]},
 ];
 
 const OWNERSHIP = [

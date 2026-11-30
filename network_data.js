@@ -356,6 +356,7 @@ const INSTITUTIONS = [
   {id:"ad_national_takaful", n:"Abu Dhabi National Takaful Company PSC", s:"finance", t:3, p:55, short:"AD National Takaful"},
   {id:"national_investor_pr", n:"The National Investor Pr.J.S.C.", s:"finance", t:3, p:52, short:"The National Investor"},
   {id:"apollo_global_mgmt", n:"Apollo Global Management, Inc.", s:"finance", t:3, p:64, short:"Apollo Global Mgmt"},
+  {id:"orion_ad", n:"Orion Abu Dhabi", s:"materials", t:2, p:58, short:"Orion AD"},
 ];
 
 const PEOPLE = [
@@ -5258,6 +5259,33 @@ const PEOPLE = [
   {id:"mohammad_mustafa_saeed", n:"Mohammad Mustafa Saeed", t:2, p:60, s:"health", roles:[
     ["rafed","Chief Executive Officer","executive","ns"],
     ]},
+  {id:"abdulla_gharib_alqemzi", n:"Abdulla Gharib Alqemzi", t:2, p:58, s:"gov", roles:[
+    ["scad","Director General","executive","v"],
+    ]},
+  {id:"mubarak_mattar_al", n:"Mubarak Mattar Al Humairi", t:2, p:62, s:"consumer_stap", roles:[
+    ["al_ain_farms","Chairman of the Board","board","v"],
+    ]},
+  {id:"adel_abdulla_alhosani", n:"Adel Abdulla Alhosani", t:2, p:62, s:"consumer_stap", roles:[
+    ["al_ain_farms","Vice-Chairman of the Board","board","v"],
+    ]},
+  {id:"shabib_hamad_sultan", n:"Shabib Hamad Sultan Al Darmaki", t:2, p:52, s:"consumer_stap", roles:[
+    ["al_ain_farms","Board Member","board","v"],
+    ]},
+  {id:"mohammed_hassan_al", n:"Mohammed Hassan Al Hamdi", t:2, p:52, s:"consumer_stap", roles:[
+    ["al_ain_farms","Board Member","board","v"],
+    ]},
+  {id:"sultan_saeed_saleh", n:"Sultan Saeed Saleh Al Jaberi", t:2, p:52, s:"consumer_stap", roles:[
+    ["al_ain_farms","Board Member","board","v"],
+    ]},
+  {id:"elham_abdulghafour_mohamed", n:"Elham Abdulghafour Mohamed Al Qasim", t:2, p:52, s:"consumer_stap", roles:[
+    ["al_ain_farms","Board Member","board","v"],
+    ]},
+  {id:"mohamed_loey_abdelfattah", n:"Mohamed Loey Abdelfattah", t:2, p:52, s:"consumer_stap", roles:[
+    ["al_ain_farms","Board Member","board","v"],
+    ]},
+  {id:"hassan_safi", n:"Hassan Safi", t:2, p:60, s:"consumer_stap", roles:[
+    ["al_ain_farms","Group CEO","executive","ns"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -5559,6 +5587,7 @@ const OWNERSHIP = [
   ["adnh_catering","adnh","subsidiary","v"],
   ["mubadala_capital","apollo_global_mgmt","~10% minority stake acquired Nov 2026","ns"],
   ["lst_adaviation","adq","additional 12.17% stake via ADQ Aviation and Aerospace Services, from Mamoura Diversified Global Holding, Nov 2026","ns"],
+  ["orion_ad","adq","joint venture","v"],
 ];
 
 const FAMILY = [

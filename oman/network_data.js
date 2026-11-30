@@ -311,6 +311,7 @@ const PEOPLE = [
     ["oq_rpi","Chairman of the Board of Directors","board","v"],
     ["oq","Group Chief Executive Officer","executive","v"]]},
   {id:"alkindi_asyad", n:"Dr. Ahmed Al Bulushi", t:2, p:58, s:"industry", roles:[
+    ["hafeet_rail","Board Member","board","v"],
     ["asyad_drydock","Chief Executive Officer of Asyad Drydock and Infrastructure Services","executive","v"],
     ["asyad","Group CEO (acting)","executive","v","former:until Sep 2026"]],
     note:"ASYAD Group's own executive-team page (asyad.om/who-we-are/executive-team) names Abdulrahman Salim Al Hatmi as Group CEO (non-acting, in the role continuously since 2016); no official source found confirming this person ever held an acting Group CEO role. Marked former pending a corrected source for this person's actual ASYAD role."},
