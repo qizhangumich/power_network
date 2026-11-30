@@ -1,0 +1,5 @@
+# Aldar generates over $245.23mln in sales at launch of The Canopies Sanctuary
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxObm5qbEFfdlZvTDZTRzUwNmJYVDNRcnZnTFhmSHJXMDREai1yOXE2akRTQXp3NUoyZGdlNWhsdlJ0Qzk5VzZQeTh5TnU1S1llVENCUEdjeGRhcTR0VG1zNEhwUktTRWhGVXpDVWJUTnNUbk1sdE50VG0yd1VFVTFjZ3BxQW92cG5JbDFqQ1Vza2JfMEd2R0NQQ3JTVVpoRUxkbFNIUjFuaGhYVHdISTd0V3lZTFJBNDRIZlNZcmF5eWRZSXU1dlNoVDFBQ19UNUhX?oc=5
+
+Aldar generates over $245.23mln in sales at launch of The Canopies Sanctuary    Zawya

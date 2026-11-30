@@ -1,0 +1,5 @@
+# Sheikh Khaled approves housing benefits package worth Dhs6.13b for UAE citizens
+source: Gulf Today
+url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWdDSmNiR2pucVRacG9LM2ExXzh2RWg2X1JfbGRWWUlpd2tPMWlfTkpNY2xGRmhJVTFJbElXR1VXQXV4bGh3U20xLTRLcjBkNzRsN3gtNW5hcFlXYW44QkdpUlE4TnpScExFZ2NrRnJ0XzU1amV0Q3gwclA5aU1ZejlfN0VkWlR5d0NoTGRsWHAwVFBZS09wcGNidGV5QzF0blUxWmhsUm1YM2dhZk5tSFRTekp0OGxJTzAw?oc=5
+
+Sheikh Khaled approves housing benefits package worth Dhs6.13b for UAE citizens    Gulf Today

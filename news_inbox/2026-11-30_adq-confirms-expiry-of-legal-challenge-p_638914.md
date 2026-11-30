@@ -1,0 +1,5 @@
+# ADQ Confirms Expiry of Legal Challenge Period For Acquisition Of AD Ports Group
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi4wFBVV95cUxOblNzOVp3dnBnMkNzTW1vNEh2bjl1MW91aE9DWkl3dUc4N1pTaXlnUlNXTUs2eFBRV0EzbGpEOFctQ3FzeUNZMUEyRjZ1MVlYYnZGTk01a3lyVWZXaXMyWVU5S2p0S2xZc3Q3bkRMWTdaRnF4U2RGUjRheFYxZk5BZXZ1VnF4NE1WcE5GZGhtdVZ2dzJlT3NPNWdxdkJlM3VqUXpZWDdyM0tfQXZxYXlOM1BhdVJrSW91dTM4Q2xWRmY5WVlhUkRxQmZMWmV2anF5Q25YQUpTbDhpanBFVENtejc5Zw?oc=5
+
+ADQ Confirms Expiry of Legal Challenge Period For Acquisition Of AD Ports Group    TradingView
