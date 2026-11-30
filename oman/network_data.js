@@ -1188,6 +1188,7 @@ const PEOPLE = [
   {id:"hilal_bin_ali", n:"Hilal bin Ali Al Hinai", t:2, p:52, s:"gov", roles:[
     ["state_council","Vice President of the State Council","board","ns"]]},
   {id:"said_hamdoon_al", n:"Said Hamdoon Al Harthy", t:2, p:58, s:"tech", roles:[
+    ["imco","Board of Directors Chairman","board","ns"],
     ["mtcit_om","Undersecretary for Ports and Maritime Affairs","executive","ns"]]},
   {id:"nasser_bin_rashid", n:"Nasser bin Rashid bin Abdullah Al-Maawali", t:2, p:62, s:"gov", roles:[
     ["ministry_of_economy","Undersecretary of the Ministry of Economy","executive","v"],
@@ -2251,6 +2252,16 @@ const PEOPLE = [
     ["public_prosecution","Attorney General","executive","v"]]},
   {id:"ali_bin_khalfan", n:"Ali bin Khalfan Al Jabri", t:2, p:58, s:"comm", roles:[
     ["moinfo_oman","Undersecretary of the Ministry of Information","executive","ns"]]},
+  {id:"sayyid_firas_bin", n:"Sayyid Firas bin Fatik Al Said", t:2, p:62, s:"education", roles:[
+    ["gulf_college","Board of Trustees Chairman","board","v"]]},
+  {id:"amer_al_habsi", n:"Amer al Habsi", t:2, p:58, s:"education", roles:[
+    ["imco","Assistant Dean for Academic Affairs","executive","v"]]},
+  {id:"abdelghani_benayoune", n:"Abdelghani Benayoune", t:2, p:58, s:"education", roles:[
+    ["imco","Assistant Dean for Graduate Studies and Research","executive","ns"]]},
+  {id:"harib_bin_hamad", n:"Harib bin Hamad al Kitani", t:2, p:62, s:"education", roles:[
+    ["imco","Board of Trustees Chairman","board","ns"]]},
+  {id:"ali_salim_al", n:"Ali Salim Al Mashani", t:2, p:58, s:"industry", roles:[
+    ["al_wadi_al","Director General","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

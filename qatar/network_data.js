@@ -414,6 +414,7 @@ const PEOPLE = [
     ["qfz","Chairman (until Apr 2025)","government","v","former:until Apr 2025"]],
     note:"Former QIA CEO. QFZ's board was fully reconstituted by Amiri Decision No. 13/2025 (Apr 2025) with Sheikh Faisal bin Thani bin Faisal Al-Thani as the new Chairperson."},
   {id:"sowaidi", n:"Mohammed Saif Al Sowaidi", t:1, p:86, s:"sovereign", roles:[
+    ["qnb","Board Member (QIA-appointed)","board","ns"],
     ["qfcra","Board Member","board","v"],
     ["qse","Vice Chairman","board","v"],
     ["qia","Chief Executive Officer","executive","v"],
@@ -562,6 +563,7 @@ const PEOPLE = [
   {id:"maitha_mubarak_rashid", n:"Maitha Mubarak Rashid Al Jabr Al-Naemi", t:2, p:52, s:"finance", roles:[
     ["qib","Independent Board Member","board","v"]]},
   {id:"abdulaziz_mohammed_al", n:"Abdulaziz Mohammed Al-Mannai", t:2, p:62, s:"materials", roles:[
+    ["qnb","Independent Board Member","board","ns"],
     ["muntajat","Vice Chairman of the Board","board","v"],
     ["north_oil","Chairman","board","v"],
     ["qelng","Executive Vice President, Human Capital","executive","v"],
@@ -809,6 +811,7 @@ const PEOPLE = [
   {id:"h_e_sheikh_b_b", n:"H.E. Sheikh Abdulrahman bin Saud Al Thani", t:2, p:52, s:"industry", roles:[
     ["milaha","Board Member","board","v"]]},
   {id:"h_e_sheikh_b_b_b", n:"H.E. Sheikh Suhaim bin Khaled bin Hamad Al-Thani", t:2, p:52, s:"industry", roles:[
+    ["qnb","Board Member (private sector)","board","ns"],
     ["qewc","Board Member","board","v"],
     ["milaha","Board Member","board","v"]]},
   {id:"h_e_sheikh_b_b_b_b", n:"H.E. Sheikh Hamad bin Mohammed Khalid Al-Thani", t:2, p:52, s:"industry", roles:[
@@ -2272,6 +2275,7 @@ const PEOPLE = [
   {id:"obaid_abdulla_al", n:"Obaid Abdulla Al Dhaheri", t:2, p:60, s:"energy", roles:[
     ["dolphin_energy","Chief Executive Officer","executive","v"]]},
   {id:"fahad_buzwair", n:"Fahad Buzwair", t:2, p:62, s:"materials", roles:[
+    ["qnb","Board Member (private sector)","board","ns"],
     ["buzwair","Chairman of Buzwair Holding","board","v"]]},
   {id:"frank_brunsdon", n:"Frank Brunsdon", t:2, p:58, s:"materials", roles:[
     ["buzwair","General Manager of Buzwair Industrial Gases Factories","executive","v"]]},
@@ -2724,6 +2728,8 @@ const PEOPLE = [
     ["lusail_university","Vice President, Scientific Research and Innovation, Lusail University","executive","v"]]},
   {id:"sharifa_noaman_al", n:"Sharifa Noaman Al Emadi", t:2, p:58, s:"gov", roles:[
     ["difi","Executive Director of Doha International Family Institute","executive","v"]]},
+  {id:"hemyan_mansour_rashid", n:"Hemyan Mansour Rashid Al Khater", t:2, p:52, s:"finance", roles:[
+    ["qnb","Independent Board Member","board","ns"]]},
 ];
 
 const OWNERSHIP = [

@@ -2465,6 +2465,16 @@ const PEOPLE = [
     ["hadi_clinic","Medical Director","executive","ns"]]},
   {id:"bashar_abdullah", n:"Bashar Abdullah", t:2, p:58, s:"gov", roles:[
     ["public_auth_sport","Acting Director General","executive","ns"]]},
+  {id:"abdul_aziz_al_b", n:"Abdul Aziz Al-Yaqout", t:2, p:62, s:"conglomerate", roles:[
+    ["al_yaqout","Group Vice Chairman","board","v"]]},
+  {id:"shahid_khan", n:"Shahid Khan", t:2, p:60, s:"conglomerate", roles:[
+    ["al_yaqout","Group CEO","executive","v"]]},
+  {id:"mohib_ali", n:"Mohib Ali", t:2, p:58, s:"conglomerate", roles:[
+    ["al_yaqout","Group CFO","executive","v"]]},
+  {id:"sheikh_joaan_bin", n:"Sheikh Joaan bin Hamad Al Thani", t:2, p:58, s:"gov", roles:[
+    ["oca","President","executive","v"]]},
+  {id:"walid_abdul_latif", n:"Walid Abdul Latif Al-Nusif", t:2, p:58, s:"comm", roles:[
+    ["al_qabas","Editor-in-Chief","executive","v"]]},
 ];
 
 const OWNERSHIP = [

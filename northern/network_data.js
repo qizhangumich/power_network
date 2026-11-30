@@ -231,6 +231,19 @@ const INSTITUTIONS = [
   {id:"rak_transport_auth", n:"Ras Al Khaimah Transport Authority", s:"gov", t:2, p:58, short:"RAK Transport Auth."},
   {id:"ajman_hr_dept", n:"Ajman Human Resources Department", s:"gov", t:3, p:52, short:"Ajman HR Dept"},
   {id:"shj_family_council", n:"Sharjah Family and Community Council", s:"gov", t:2, p:58, short:"Shj Family Council"},
+  {id:"sharjah_asset_mgmt", n:"Sharjah Asset Management", s:"sovereign", t:1, p:64, short:"Sharjah Asset Mgmt"},
+  {id:"rak_inv_dev", n:"Ras Al Khaimah Investment and Development Office", s:"sovereign", t:1, p:66, short:"RAK Inv & Dev Office"},
+  {id:"evoteq", n:"EVOTEQ", s:"tech", t:2, p:58, short:"EVOTEQ"},
+  {id:"momentum_logistics", n:"Momentum Logistics", s:"industry", t:2, p:56, short:"Momentum Logistics"},
+  {id:"bpgic_fujairah", n:"Brooge Petroleum and Gas Investment Company", s:"energy", t:2, p:60, short:"BPGIC Fujairah"},
+  {id:"expo_centre_sharjah", n:"Expo Centre Sharjah", s:"consumer_disc", t:3, p:54, short:"Expo Centre Sharjah"},
+  {id:"alef", n:"Alef Group", s:"realestate", t:2, p:58, short:"Alef Group"},
+  {id:"kalimat", n:"Kalimat Group", s:"comm", t:3, p:52, short:"Kalimat Group"},
+  {id:"rak_academy", n:"RAK Academy", s:"education", t:3, p:52, short:"RAK Academy"},
+  {id:"cim_steel_industry", n:"CIM Steel Industry LLC", s:"materials", t:3, p:53, short:"CIM Steel Industry"},
+  {id:"green_petrochem", n:"Green Petrochem Industry FZC", s:"energy", t:3, p:52, short:"Green Petrochem"},
+  {id:"beam_education", n:"Bukhatir Education Advancement and Management International", s:"education", t:3, p:53, short:"BEAM Education"},
+  {id:"conmix", n:"Conmix Ltd", s:"materials", t:3, p:54, short:"Conmix"},
 ];
 
 const PEOPLE = [
@@ -1945,6 +1958,13 @@ const OWNERSHIP = [
   ["univ_of_bolton","rakez","licensed by (Academic Zone, RAKEZ)","v"],
   ["fuj_media_office","fujgov","established by Emiri Decree No. 10/2014 (Ruler of Fujairah)","v"],
   ["rak_media_office","rakgov","established under Law No. 5/2018 (Ruler of RAK)","v"],
+  ["sharjah_asset_mgmt","shjgov","government investment arm","v"],
+  ["rak_inv_dev","rakgov","government investment arm","v"],
+  ["evoteq","beeah","subsidiary","v"],
+  ["momentum_logistics","gulftainer","subsidiary","v"],
+  ["expo_centre_sharjah","scci","subsidiary","v"],
+  ["beam_education","bukhatir","subsidiary","v"],
+  ["conmix","bukhatir","subsidiary","v"],
 ];
 
 const FAMILY = [
@@ -2095,4 +2115,10 @@ const AKA = {
   rak_media_office:["RAKGMO"],
   rak_transport_auth:["RAKTA"],
   shj_family_council:["Supreme Council for Family Affairs","SCFA"],
+  sharjah_asset_mgmt:["SAM"],
+  rak_inv_dev:["IDO"],
+  bpgic_fujairah:["Brooge Petroleum and Gas Investment Company FZE","Brooge Energy"],
+  expo_centre_sharjah:["Sharjah Expo Centre"],
+  rak_academy:["Ras Al Khaimah Academy"],
+  beam_education:["BEAM"],
 };

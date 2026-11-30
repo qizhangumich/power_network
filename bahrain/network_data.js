@@ -3898,6 +3898,8 @@ const PEOPLE = [
     ["gic","Chief Executive Officer","executive","v"]]},
   {id:"rana_ibrahim_faqihi", n:"Rana Ibrahim Faqihi", t:2, p:60, s:"gov", roles:[
     ["nbr","Chief Executive","executive","ns"]]},
+  {id:"khalid_rowais", n:"Khalid Rowais", t:2, p:52, s:"materials", roles:[
+    ["alba","Independent Board Member","board","v"]]},
 ];
 
 const OWNERSHIP = [
