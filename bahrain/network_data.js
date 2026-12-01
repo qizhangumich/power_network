@@ -639,6 +639,7 @@ const PEOPLE = [
   {id:"amer_karkar", n:"Amer Karkar", t:2, p:52, s:"finance", roles:[
     ["abc","Director, Non-Executive Director, Non Independent","board","v"]]},
   {id:"manaf_alhajeri", n:"Manaf Alhajeri", t:2, p:52, s:"finance", roles:[
+    ["gic","Board Member (Kuwait)","board","v"],
     ["abc","Director, Non-Executive Director, Independent","board","v"]]},
   {id:"abdelkhalig_shaib", n:"Abdelkhalig Shaib", t:2, p:58, s:"finance", roles:[
     ["abc","Group Chief Legal & Corporate Affairs Officer","executive","v"]]},
@@ -988,6 +989,7 @@ const PEOPLE = [
   {id:"ameen_murad_ali", n:"Ameen Murad Ali Murad", t:2, p:52, s:"finance", roles:[
     ["lst_bcfc","Director","board","v"]]},
   {id:"yahya_ebrahim_nooruddin", n:"Yahya Ebrahim Nooruddin", t:2, p:58, s:"finance", roles:[
+    ["takaful_intl","Director","board","v"],
     ["lst_bcfc","Director - TISCO","executive","v"]]},
   {id:"mohamed_jehad_bukamal", n:"Mohamed Jehad Bukamal", t:2, p:60, s:"finance", roles:[
     ["lst_bcfc","Deputy CEO","executive","v"]]},
@@ -1452,8 +1454,11 @@ const PEOPLE = [
   {id:"faris_al_kooheji", n:"Faris Al Kooheji", t:2, p:52, s:"finance", roles:[
     ["lst_esterad","Director","board","v"]]},
   {id:"mazen_ibrahim_abdulkarim", n:"Mazen Ibrahim Abdulkarim", t:2, p:52, s:"finance", roles:[
+    ["gic","Board Member (Bahrain)","board","v"],
     ["lst_esterad","Director","board","v"]]},
   {id:"ahmed_abdulrahman", n:"Ahmed Abdulrahman", t:2, p:60, s:"finance", roles:[
+    ["vcbank","Acting Chief Executive Officer","executive","v"],
+    ["vcbank","Vice Chairman of the Board","board","v"],
     ["lst_esterad","Chief Executive Officer","executive","v"]]},
   {id:"nasir_maqsood", n:"Nasir Maqsood", t:2, p:58, s:"finance", roles:[
     ["lst_esterad","Chief Financial Officer","executive","v"]]},
@@ -3313,6 +3318,7 @@ const PEOPLE = [
   {id:"abdulla_khalil_buhejji", n:"Abdulla Khalil Buhejji", t:2, p:58, s:"comm", roles:[
     ["bahrain_news_agency","Director-General (appointed by Royal Decree, rank of Assistant Undersecretary)","executive","v"]]},
   {id:"abdulhakeem_yaqoob_alkhayyat", n:"Abdulhakeem Yaqoob Alkhayyat", t:2, p:60, s:"finance", roles:[
+    ["diyar_al_muharraq","Chairman of the Board","board","v"],
     ["lst_kfh","Managing Director & Chief Executive Officer, KFH-Bahrain","executive","v"]]},
   {id:"hamad_abdulmohsen_almarzouq", n:"Hamad Abdulmohsen Almarzouq", t:2, p:62, s:"finance", roles:[
     ["kfh_bahrain","Chairman","board","v"],
@@ -3356,6 +3362,7 @@ const PEOPLE = [
   {id:"owais_ahmad", n:"Owais Ahmad", t:2, p:58, s:"energy", roles:[
     ["bahrain_lng","Chief Financial Officer","executive","v"]]},
   {id:"abdulla_sultan", n:"Abdulla Sultan", t:2, p:52, s:"education", roles:[
+    ["takaful_intl","Director","board","v"],
     ["bibf","Board Member","board","v"]]},
   {id:"michel_sawaya", n:"Michel Sawaya", t:2, p:52, s:"education", roles:[
     ["bibf","Board Member","board","v"]]},
@@ -3900,6 +3907,71 @@ const PEOPLE = [
     ["nbr","Chief Executive","executive","ns"]]},
   {id:"khalid_rowais", n:"Khalid Rowais", t:2, p:52, s:"materials", roles:[
     ["alba","Independent Board Member","board","v"]]},
+  {id:"abdulsalam_al_murshidi", n:"Abdulsalam Al-Murshidi", t:2, p:62, s:"finance", roles:[
+    ["gic","Chairman of the Board","board","v"]]},
+  {id:"fahad_faisal_al", n:"Fahad Faisal Al-Thani", t:2, p:62, s:"finance", roles:[
+    ["gic","Deputy Chairman of the Board","board","v"]]},
+  {id:"hussain_ali_al", n:"Hussain Ali Al-Abdullah", t:2, p:52, s:"finance", roles:[
+    ["gic","Board Member / Minister of State (Qatar)","board","v"]]},
+  {id:"thuraiya_ahmed_suwaidan", n:"Thuraiya Ahmed Suwaidan Al-Balushi", t:2, p:52, s:"finance", roles:[
+    ["gic","Board Member (Oman)","board","v"]]},
+  {id:"bader_fawaz_al", n:"Bader Fawaz Al-Qattan", t:2, p:62, s:"finance", roles:[
+    ["gic","Board Member, Chairman of Audit Committee (Kuwait)","board","v"]]},
+  {id:"saeed_rashid_al", n:"Saeed Rashid Al-Yateem", t:2, p:62, s:"finance", roles:[
+    ["gic","Board Member, Chairman of Risk Management Committee (UAE)","board","v"]]},
+  {id:"younis_haji_al", n:"Younis Haji Al-Khoori", t:2, p:52, s:"finance", roles:[
+    ["gic","Board Member (UAE)","board","v"]]},
+  {id:"rana_ebrahim_faqeehi", n:"Rana Ebrahim Faqeehi", t:2, p:60, s:"gov", roles:[
+    ["nbr","Chief Executive","executive","ns"]]},
+  {id:"ahmed_al_ammadi", n:"Ahmed Al Ammadi", t:2, p:60, s:"realestate", roles:[
+    ["diyar_al_muharraq","Chief Executive Officer","executive","v"]]},
+  {id:"juhaina_al_rumaihi", n:"Juhaina Al Rumaihi", t:2, p:46, s:"realestate", roles:[
+    ["diyar_al_muharraq","Head of Human Resources and Administration","executive","v"]]},
+  {id:"layth_al_fayez", n:"Layth Al Fayez", t:2, p:58, s:"realestate", roles:[
+    ["diyar_al_muharraq","General Counsel & Board Secretary","executive","v"]]},
+  {id:"fajer_al_hashimi", n:"Fajer Al Hashimi", t:2, p:58, s:"realestate", roles:[
+    ["diyar_al_muharraq","Senior Development Manager, Projects & Development","executive","v"]]},
+  {id:"mohamed_al_mahmood", n:"Mohamed Al Mahmood", t:2, p:46, s:"realestate", roles:[
+    ["diyar_al_muharraq","Head of Sales","executive","v"]]},
+  {id:"meshary_al_judaimi", n:"Meshary Al-Judaimi", t:2, p:62, s:"materials", roles:[
+    ["foulath","Chairman of the Board","board","ns"],
+    ["bahrain_steel","Chairman of the Board","board","ns"]]},
+  {id:"dilip_george", n:"Dilip George", t:2, p:60, s:"materials", roles:[
+    ["foulath","Group Chief Executive Officer","executive","ns"]]},
+  {id:"ebrahim_mohamed_sharif", n:"Ebrahim Mohamed Sharif Alrayes", t:2, p:62, s:"finance", roles:[
+    ["takaful_intl","Chairman","board","v"]]},
+  {id:"abdulrahman_abdulla_mohammed", n:"AbdulRahman Abdulla Mohammed", t:2, p:52, s:"finance", roles:[
+    ["takaful_intl","Director","board","v"]]},
+  {id:"khaled_saud_al_b", n:"Khaled Saud Al Hasan", t:2, p:52, s:"finance", roles:[
+    ["takaful_intl","Director","board","v"]]},
+  {id:"ahmed_abdulrahman_bucheeri", n:"Ahmed AbdulRahman Bucheeri", t:2, p:52, s:"finance", roles:[
+    ["takaful_intl","Director","board","v"]]},
+  {id:"osama_kamel_kishk", n:"Osama Kamel Kishk", t:2, p:52, s:"finance", roles:[
+    ["takaful_intl","Director","board","v"]]},
+  {id:"osama_t_albaharna", n:"Osama T. Albaharna", t:2, p:52, s:"finance", roles:[
+    ["takaful_intl","Director","board","v"]]},
+  {id:"rashed_ali_abdulrahim", n:"Rashed Ali Abdulrahim", t:2, p:52, s:"finance", roles:[
+    ["takaful_intl","Director","board","v"]]},
+  {id:"fatema_taqi_al", n:"Fatema Taqi Al Saffar", t:2, p:52, s:"finance", roles:[
+    ["takaful_intl","Director","board","v"]]},
+  {id:"ali_hasan_fardan", n:"Ali Hasan Fardan", t:2, p:52, s:"finance", roles:[
+    ["takaful_intl","Director","board","v"]]},
+  {id:"essam_al_ansari", n:"Essam Al Ansari", t:2, p:60, s:"finance", roles:[
+    ["takaful_intl","Chief Executive Officer","executive","v"]]},
+  {id:"a_aziz_al", n:"A. Aziz Al Othman", t:2, p:60, s:"finance", roles:[
+    ["takaful_intl","Deputy Chief Executive Officer","executive","v"]]},
+  {id:"sheikh_khaled_salem", n:"Sheikh Khaled Salem Al Sabah", t:2, p:62, s:"materials", roles:[
+    ["usco","Chairman","board","ns"]]},
+  {id:"bashar_al_mutawa", n:"Bashar Al Mutawa", t:2, p:62, s:"finance", roles:[
+    ["vcbank","Chairman of the Board","board","v"]]},
+  {id:"fajer_al_pachachi", n:"Fajer Al Pachachi", t:2, p:58, s:"finance", roles:[
+    ["vcbank","Chief Operating Officer","executive","v"]]},
+  {id:"abesh_chatterjee", n:"Abesh Chatterjee", t:2, p:58, s:"finance", roles:[
+    ["vcbank","Chief Risk Officer","executive","v"]]},
+  {id:"hana_al_murran", n:"Hana Al Murran", t:2, p:46, s:"finance", roles:[
+    ["vcbank","Head of Compliance and MLRO","executive","v"]]},
+  {id:"damian_bush", n:"Damian Bush", t:2, p:60, s:"consumer_disc", roles:[
+    ["al_dana_theatre","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

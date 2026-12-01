@@ -5286,6 +5286,30 @@ const PEOPLE = [
   {id:"hassan_safi", n:"Hassan Safi", t:2, p:60, s:"consumer_stap", roles:[
     ["al_ain_farms","Group CEO","executive","ns"],
     ]},
+  {id:"rohit_nanda", n:"Rohit Nanda", t:2, p:58, s:"finance", roles:[
+    ["lst_icap","Chief Financial Officer","executive","v"],
+    ]},
+  {id:"rishi_kapoor", n:"Rishi Kapoor", t:2, p:52, s:"finance", roles:[
+    ["lst_icap","Non-Executive Board Member","board","ns"],
+    ]},
+  {id:"abbas_rizvi", n:"Abbas Rizvi", t:2, p:52, s:"finance", roles:[
+    ["lst_icap","Non-Executive Board Member","board","ns"],
+    ]},
+  {id:"yusef_al_yusef", n:"Yusef Al Yusef", t:2, p:52, s:"finance", roles:[
+    ["lst_icap","Non-Executive Board Member","board","ns"],
+    ]},
+  {id:"ghassan_abdulaal", n:"Ghassan Abdulaal", t:2, p:52, s:"finance", roles:[
+    ["lst_icap","Non-Executive Board Member","board","ns"],
+    ]},
+  {id:"nawal_al_hosany", n:"Nawal Al-Hosany", t:2, p:52, s:"finance", roles:[
+    ["lst_icap","Non-Executive Board Member","board","ns"],
+    ]},
+  {id:"sami_haddad", n:"Sami Haddad", t:2, p:52, s:"industry", roles:[
+    ["lst_oras","Non-Executive Director (re-elected at AGM 13 May 2026)","board","v"],
+    ]},
+  {id:"nada_shousha", n:"Nada Shousha", t:2, p:52, s:"industry", roles:[
+    ["lst_oras","Non-Executive Director (re-elected at AGM 13 May 2026)","board","v"],
+    ]},
 ];
 
 const OWNERSHIP = [

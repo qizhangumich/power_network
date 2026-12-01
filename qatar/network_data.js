@@ -277,6 +277,19 @@ const INSTITUTIONS = [
   {id:"cmu_qatar", n:"Carnegie Mellon University in Qatar", s:"education", t:3, p:56, short:"CMU Qatar"},
   {id:"lusail_university", n:"Lusail University", s:"education", t:3, p:54, short:"Lusail University"},
   {id:"difi", n:"Doha International Family Institute", s:"gov", t:3, p:54, short:"DIFI"},
+  {id:"cmc", n:"Central Municipal Council", s:"gov", t:2, p:58, short:"CMC"},
+  {id:"katara_foundation", n:"Katara Cultural Village Foundation", s:"gov", t:2, p:60, short:"Katara Foundation"},
+  {id:"daam_fund", n:"Social and Sport Contribution Fund", s:"sovereign", t:1, p:64, short:"DAAM Fund"},
+  {id:"qgosm", n:"Qatar General Organization for Standards and Metrology", s:"gov", t:2, p:60, short:"QGOSM"},
+  {id:"competition_cmte", n:"Competition Protection and Anti-Monopoly Committee", s:"gov", t:2, p:58, short:"Competition Cmte"},
+  {id:"q_post", n:"Qatar Postal Services Company", s:"comm", t:2, p:58, short:"Q-Post"},
+  {id:"mowasalat", n:"Mowasalat (Karwa)", s:"industry", t:2, p:60, short:"Mowasalat"},
+  {id:"qnbn", n:"Qatar National Broadband Network", s:"comm", t:2, p:58, short:"QNBN"},
+  {id:"gbi", n:"Gulf Bridge International", s:"comm", t:2, p:56, short:"GBI"},
+  {id:"aspire_zone", n:"Aspire Zone Foundation", s:"gov", t:2, p:62, short:"Aspire Zone"},
+  {id:"qfa", n:"Qatar Football Association", s:"gov", t:2, p:60, short:"QFA"},
+  {id:"qnrf", n:"Qatar National Research Fund", s:"education", t:2, p:56, short:"QNRF"},
+  {id:"civil_defence", n:"General Directorate of Civil Defence", s:"gov", t:2, p:58, short:"Civil Defence"},
 ];
 
 const PEOPLE = [
@@ -975,6 +988,8 @@ const PEOPLE = [
     ["bein","Group Chief Executive Officer","executive","v"],
     ["ooredoo","Board Member","board","v"]]},
   {id:"essa_bin_hilal", n:"Essa Bin Hilal Al Kuwari", t:2, p:52, s:"comm", roles:[
+    ["gbi","Chairman","board","v"],
+    ["qnbn","Chairman","board","v"],
     ["cabinet","Minister of State","executive","ns"],
     ["ooredoo","Board Member","board","v"]]},
   {id:"mohammed_bin_nasser", n:"Mohammed Bin Nasser Al-Hajri", t:2, p:52, s:"comm", roles:[
@@ -1282,6 +1297,7 @@ const PEOPLE = [
     ["lst_qfbq","Group Chief Executive Officer","executive","v"]],
     note:"Group CEO of Lesha Bank since Jul 2023 (ex-Group Chief Business Officer, Al Rayan Bank); Chairman of Oryx Corniche Developments and Lesha Aviation Capital. Possibly the same person as CBQ board member Mohamad Ismail Mandani Al Emadi (unconfirmed)."},
   {id:"h_e_sheikh_b_b_b_b_b_b_b_b_b_b_b_b", n:"H.E. Sheikh Bandar bin Mohammed bin Saud Al-Thani", t:2, p:62, s:"sovereign", roles:[
+    ["daam_fund","Chairman of the Board of Directors","board","v"],
     ["qcb","Governor and Chairman of the Board of Directors","executive","v"],
     ["qia","Chairman","board","v"]]},
   {id:"h_e_sheikh_b_b_b_b_b_b_b_b_b_b_b_b_b", n:"H.E. Sheikh Mohammed bin Hamad bin Khalifa Al Thani", t:2, p:62, s:"sovereign", roles:[
@@ -2614,6 +2630,7 @@ const PEOPLE = [
   {id:"sheikha_bint_jassim", n:"Sheikha bint Jassim Al Thani", t:2, p:58, s:"gov", roles:[
     ["msdf","Assistant Undersecretary for Family Affairs","executive","ns"]]},
   {id:"sheikh_hamad_bin_b_b_b", n:"Sheikh Hamad bin Khalifa bin Ahmed Al Thani", t:2, p:58, s:"gov", roles:[
+    ["qfa","President","board","v"],
     ["msy","Minister of Sports and Youth","executive","v"]]},
   {id:"david_edwards", n:"David Edwards", t:2, p:58, s:"industry", roles:[
     ["qatar_executive","Executive Vice President, Qatar Executive","executive","v"]]},
@@ -2730,6 +2747,10 @@ const PEOPLE = [
     ["difi","Executive Director of Doha International Family Institute","executive","v"]]},
   {id:"hemyan_mansour_rashid", n:"Hemyan Mansour Rashid Al Khater", t:2, p:52, s:"finance", roles:[
     ["qnb","Independent Board Member","board","ns"]]},
+  {id:"hamad_othman_al", n:"Hamad Othman Al Duhaimi", t:2, p:58, s:"gov", roles:[
+    ["civil_defence","Director-General of Civil Defence","executive","v"]]},
+  {id:"ghanem_salem_al", n:"Ghanem Salem Al Nuaimi", t:2, p:58, s:"gov", roles:[
+    ["civil_defence","Director of the Prevention Department","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2888,6 +2909,13 @@ const OWNERSHIP = [
   ["hec_paris_qatar","qf","branch campus under","v"],
   ["cmu_qatar","qf","branch campus under","v"],
   ["difi","qf","member institution of","v"],
+  ["competition_cmte","moci","regulates under","v"],
+  ["q_post","mot_q","operates under","v"],
+  ["qnbn","qia","combined under","v"],
+  ["gbi","qia","combined under","v"],
+  ["qfa","qoc","federation under","v"],
+  ["qnrf","qf","research arm of","v"],
+  ["civil_defence","moi_q","operates under","v"],
 ];
 
 const FAMILY = [
@@ -3011,4 +3039,12 @@ const AKA = {
   hec_paris_qatar:["HEC Qatar"],
   cmu_qatar:["CMU-Q"],
   lusail_university:["LU"],
+  katara_foundation:["Katara"],
+  daam_fund:["DAAM","Social and Sports Contribution Fund"],
+  qgosm:["Qatar General Organization for Standardization"],
+  competition_cmte:["Competition Protection Department"],
+  q_post:["Qatar Post"],
+  mowasalat:["Karwa"],
+  aspire_zone:["AZF"],
+  civil_defence:["GDCD","Civil Defence Qatar"],
 };

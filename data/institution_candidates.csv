@@ -1,4 +1,5 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
+Mubadala-Linked Fund,2,abudhabi,pending,2026-11-28,2026-11-30,Mubadala-Linked Fund Acquires 9.3% Stake in Brazil’s Kepler Weber
 Dubai Science Park,2,dubai,pending,2026-11-18,2026-11-29,TownX completes Dubai Science Park tower 4 months ahead of schedule
 ADNOC Logistics,8,abudhabi,rejected,2026-11-10,2026-11-12,Earnings call transcript: ADNOC Logistics & Services posts record Q3 2026
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
@@ -12,6 +13,7 @@ CENTERBRIDGE PARTNERS,3,abudhabi,rejected,2026-11-15,2026-11-16,"CANACCORD GENUI
 Riyadh Financial,3,saudi,rejected,2026-11-19,2026-11-24,11 Injured in Houthi attack on Riyadh Financial District Tower
 Undersecretary of Ministry,3,qatar,rejected,2026-11-15,2026-11-23,Undersecretary of Ministry of Interior meets Cypriot Ambassador
 Council of Asia,3,qatar,rejected,2026-11-20,2026-11-21,Acting President of Venezuela Meets President of Olympic Council of Asia
+Communications and Information Technology,3,qatar,rejected,2026-11-12,2026-12-01,Minister of Communications and Information Technology Holds Bilateral Meetings on Sidelines of ITU Plenipotentiary Conference
 Abha International Airport,3,saudi,rejected,2026-10-08,2026-10-08,Saudi Arabia: Attacks target facilities at Abha International Airport and King Khalid International Airport
 Civil Defence and Ambulance Authority,3,oman,added,2026-10-14,2026-10-14,HM inaugurates new identity of Civil Defence and Ambulance Authority
 Hanwha Systems,3,abudhabi,rejected,2026-09-17,2026-09-17,Hanwha Systems to work with UAE’s Edge Group on integrated air defense network
@@ -42,8 +44,7 @@ Quality Infrastructure for Sustainable Development,2,oman,rejected,2026-11-12,20
 Hawiyat Najm Park,2,oman,rejected,2026-11-11,2026-11-12,Work progressing well at Hawiyat Najm Park project
 Volkswagen Group,2,qatar,rejected,2026-11-21,2026-11-21,"Volkswagen Group hails Qatar as trusted long-term partner, sees scope for deeper cooperation"
 President of Olympic Council,2,qatar,rejected,2026-11-20,2026-11-21,Acting President of Venezuela Meets President of Olympic Council of Asia
-Communications and Information Technology,2,qatar,rejected,2026-11-12,2026-11-12,Minister of Communications and Information Technology Holds Bilateral Meetings on Sidelines of ITU Plenipotentiary Conference
-Muharraq City,2,bahrain,rejected,2026-11-09,2026-11-25,Focus on Muharraq City Development Project
+Siemens Energy,2,saudi,rejected,2026-11-13,2026-12-01,"Siemens Energy signs $1.5bn Saudi grid deal, expands Dammam factory"
 TAQA Petroleum,2,abudhabi,rejected,2026-11-05,2026-11-05,Shell Lubricants Egypt Signs Partnership with TAQA Petroleum to Expand Nationwide Distribution
 Forbes Global Properties,2,dubai,rejected,2026-11-18,2026-11-23,duplicate of existing driven_properties (Driven Properties
 Bank of Italy,2,qatar,rejected,2026-11-03,2026-11-03,Sheikh Bandar meets governor of the Bank of Italy
@@ -167,13 +168,11 @@ Saudi Investment Bank,2,saudi,rejected,2026-09-03,2026-09-04,Saudi Investment Ba
 BlueFive Capital,2,abudhabi,added,2026-09-11,2026-09-12,Abu Dhabi’s BlueFive Capital acquires 30% stake in supercar producer Bugatti Rimac
 Offshore Energy,1,abudhabi,rejected,2026-11-11,2026-11-11,ADNOC widens its Asian footprint with decade-long LNG offtake deal
 Space42 and IEC Telecom,1,abudhabi,rejected,2026-11-16,2026-11-16,Space42 and IEC Telecom open a new chapter for L-band
-I Squared Capital,1,abudhabi,rejected,2026-11-09,2026-11-09,"Avolon, I Squared Capital and ADIA launch aircraft leasing and infrastructure investment platform"
 Briefs Finance,1,abudhabi,rejected,2026-11-13,2026-11-13,Adnoc in talks to route more offshore crude to traders in 2027
 SriLankan Airlines,1,abudhabi,rejected,2026-11-24,2026-11-24,"China to suspend Etihad Airways, SriLankan Airlines Shanghai route from Aug 17"
 TIZA Global Mark Start of Construction,1,abudhabi,rejected,2026-11-13,2026-11-13,"Masdar, Citaglobal and TIZA Global Mark Start of Construction for Floating Solar Projects"
 Port Technology,1,abudhabi,rejected,2026-11-11,2026-11-11,AD Ports Group posts record Q3 profit despite regional disruption
 ADNOC Partners,1,abudhabi,rejected,2026-11-16,2026-11-16,ADNOC Partners With OpenAI and G42 to Expand AI in Energy Operations
-Riviera Maritime Media,1,abudhabi,rejected,2026-11-09,2026-11-09,ADNOC approaches LNG carrier owners for premium Gulf bareboat charter deals
 Port of Salalah,1,oman,rejected,2026-11-12,2026-11-12,Port of Salalah container volumes rise 18% in nine months
 Municipal Council,1,oman,rejected,2026-11-15,2026-11-15,Contract signed to provide technical services for Municipal Council elections
 Commerce Ministry,1,oman,rejected,2026-11-19,2026-11-19,"ROP, Commerce Ministry issue public and commercial guidelines ahead of National Day"
@@ -187,9 +186,11 @@ Singapore Airlines Group,1,qatar,rejected,2026-11-12,2026-11-12,Singapore Airlin
 German Press Agency,1,qatar,rejected,2026-11-10,2026-11-10,German Press Agency opens office at Media City Qatar
 Avalon Pharma,1,saudi,rejected,2026-11-13,2026-11-13,Avalon Pharma maintains 2026 targets
 British Airways,1,bahrain,rejected,2026-11-13,2026-11-13,British Airways plane’s tail strikes runway during landing
-Siemens Energy,1,bahrain,rejected,2026-11-13,2026-11-13,"Cumulocity, Siemens Energy to advance industrial AIoT solutions across MEA"
 Egyptian Exchange,1,,rejected,2026-11-29,2026-11-29,Misr Life Insurance announces EGP 12.80 per share as the final offer price for its IPO on the Egyptian Exchange
 Aker Solutions,1,qatar,rejected,2026-11-10,2026-11-10,Aker Solutions secures engineering role in Qatar offshore project
+UAE Ministry,1,,rejected,2026-12-01,2026-12-01,UAE postpones new music-licensing fees for businesses due to start December 1
+I Squared Capital,1,abudhabi,rejected,2026-11-09,2026-11-09,"Avolon, I Squared Capital and ADIA launch aircraft leasing and infrastructure investment platform"
+Riviera Maritime Media,1,abudhabi,rejected,2026-11-09,2026-11-09,ADNOC approaches LNG carrier owners for premium Gulf bareboat charter deals
 Hull City,1,oman,rejected,2026-11-08,2026-11-08,Odegaard's strike helps Arsenal secure 1-0 win over Hull City
 HRSD Ministry,1,saudi,rejected,2026-11-07,2026-11-07,Naseej Tech pens SAR 11M contract with HRSD Ministry
 Navi Mumbai Airport,1,oman,rejected,2026-11-06,2026-11-06,Shift to Navi Mumbai Airport from Muscat: Higher costs for some travelers
@@ -235,7 +236,6 @@ Social Development Ministry,1,oman,added,2026-10-18,2026-10-18,Social Developmen
 Sustainable Development,1,qatar,rejected,2026-10-18,2026-10-18,"Qatar: Continued Exploitation of Natural Resources in Occupied Palestinian Territory, Syrian Golan Poses Obstacle to Sustainable Development"
 Turkish Airlines,1,bahrain,rejected,2026-10-18,2026-10-18,"Turkish Airlines, CFM sign MoU for over 600 LEAP-1B engines"
 FIFA Council,1,qatar,rejected,2026-10-17,2026-10-17,QFA takes part in FIFA Council's 37th meeting
-UAE Ministry,1,bahrain,rejected,2026-10-17,2026-10-17,UAE Ministry of Defence confirms ICMM scientific programme
 African Energy,1,abudhabi,rejected,2026-10-16,2026-10-16,"ADNOC Makes Strong Debut at African Energy Week 2026, Signals Growing Ambitions Across Africa"
 Bank of China,1,qatar,rejected,2026-10-15,2026-10-15,"Qatar Central Bank, People’s Bank of China sign agreement to extend local currency swap"
 Clear Channel Outdoor Holdings,1,abudhabi,rejected,2026-10-14,2026-10-14,"Clear Channel Outdoor Holdings, Inc. Announces Completion of Acquisition by Mubadala Capital"
@@ -296,5 +296,6 @@ Dell Technologies,1,,rejected,2026-09-07,2026-09-07,Dell Technologies and Armada
 Saudi Investment,1,saudi,rejected,2026-09-04,2026-09-04,Saudi Investment Bank to exit AmEx Saudi Arabia via $381mln stake sale
 Arrive Logistics,1,abudhabi,rejected,2026-09-03,2026-09-03,"Arrive Logistics Deal: No Debt, More Growth"
 Trump-Linked World Liberty Financial,1,abudhabi,rejected,2026-08-28,2026-08-28,WSJ: UAE Royal Sheikh Tahnoon Bin Zayed Holds 49% Stake in Trump-Linked World Liberty Financial Banking Venture
+Muharraq City,0,bahrain,rejected,2026-11-25,2026-11-25,Focus on Muharraq City Development Project
 Brixmor Property Group,0,abudhabi,rejected,2026-09-29,2026-09-29,Adia backs buyout of US-based Slate Grocery REIT
 Advanced Energy,0,saudi,rejected,2026-09-22,2026-09-22,Advanced Energy Trading and Contracting

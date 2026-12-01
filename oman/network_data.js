@@ -270,6 +270,20 @@ const INSTITUTIONS = [
   {id:"fincorp", n:"The Financial Corporation Company SAOG", s:"finance", t:3, p:52, short:"FINCORP"},
   {id:"armed_forces_hosp", n:"Armed Forces Hospital", s:"health", t:2, p:56, short:"Armed Forces Hosp"},
   {id:"al_wadi_al", n:"Al Wadi Al Kabir Industrial City", s:"industry", t:3, p:52, short:"Al Wadi Al Kabir"},
+  {id:"ifc_oman", n:"International Financial Centre of Oman", s:"finance", t:1, p:74, short:"IFC Oman"},
+  {id:"ohrc", n:"Oman Human Rights Commission", s:"gov", t:2, p:56, short:"OHRC"},
+  {id:"state_audit_inst", n:"State Audit Institution", s:"gov", t:1, p:64, short:"State Audit Inst."},
+  {id:"oman_endowment_fdn", n:"Oman Endowment Foundation", s:"finance", t:2, p:58, short:"Oman Endowment Fdn"},
+  {id:"royal_acad_mgmt", n:"Royal Academy of Management", s:"education", t:2, p:56, short:"Royal Acad. Mgmt"},
+  {id:"natl_fund_emerg", n:"National Fund for Emergencies", s:"finance", t:2, p:54, short:"Natl Fund Emerg."},
+  {id:"mwasalat", n:"Mwasalat (Oman National Transport Company)", s:"industry", t:2, p:56, short:"Mwasalat"},
+  {id:"natl_training_fund", n:"National Training Fund", s:"education", t:2, p:52, short:"Natl Training Fund"},
+  {id:"sharakah", n:"Sharakah (Fund for Development of Youth Projects)", s:"finance", t:3, p:52, short:"Sharakah"},
+  {id:"oman_housing_bank", n:"Oman Housing Bank", s:"finance", t:2, p:56, short:"Oman Housing Bank"},
+  {id:"royal_opera_house", n:"Royal Opera House Muscat", s:"consumer_disc", t:2, p:55, short:"Royal Opera House"},
+  {id:"mod_oman", n:"Ministry of Defence", s:"gov", t:1, p:76, short:"MoD Oman"},
+  {id:"tender_board", n:"Tender Board", s:"gov", t:2, p:56, short:"Tender Board"},
+  {id:"dgsm", n:"Directorate General for Standards and Metrology", s:"gov", t:3, p:52, short:"DGSM"},
 ];
 
 const PEOPLE = [
@@ -278,6 +292,7 @@ const PEOPLE = [
     ["omgov","Sultan of Oman","political","v"]],
     note:"Also holds the PM, defence, finance and central-bank chairmanships in the Omani system."},
   {id:"theyazin", n:"H.H. Sayyid Theyazin bin Haitham Al Said", t:0, p:80, s:"gov", roles:[
+    ["ifc_oman","Chairman of the Board; Deputy Prime Minister for Economic Affairs","board","v"],
     ["omgov","Crown Prince","political","v"],
     ["com_om","Minister of Culture, Sports & Youth","political","v"]]},
   {id:"shihab", n:"H.H. Sayyid Shihab bin Tariq Al Said", t:0, p:84, s:"gov", roles:[
@@ -289,6 +304,7 @@ const PEOPLE = [
     ["mofa_om","Foreign Minister","political","v"]],
     note:"The face of Oman's quiet-mediator diplomacy."},
   {id:"habsi", n:"Sultan bin Salim Al Habsi", t:1, p:80, s:"finance", roles:[
+    ["ifc_oman","Deputy Chairman of the Board; Minister of Finance","board","v"],
     ["oq_rpi","Deputy Chairman","board","ns"],
     ["cdaa","Board Member, ex officio (Minister of Finance)","board","v"],
     ["mof_om","Minister of Finance","political","v"]]},
@@ -477,6 +493,7 @@ const PEOPLE = [
   {id:"srinivasaraghava_giridhar", n:"Srinivasaraghava Giridhar", t:2, p:58, s:"finance", roles:[
     ["lst_nbob","Chief Financial Officer","executive","v"]]},
   {id:"mulham_basheer_al", n:"Mulham Basheer Al Jarf", t:2, p:62, s:"energy", roles:[
+    ["ifc_oman","Board Director","board","v"],
     ["future_fund_oman","Deputy President for Investment, Oman Investment Authority","executive","v"],
     ["edo","Non-Executive Director","board","v"],
     ["oq","Chairman","board","v"],
@@ -693,6 +710,7 @@ const PEOPLE = [
   {id:"saud_al_habsi", n:"Saud Al Habsi", t:2, p:52, s:"sovereign", roles:[
     ["oia","Board Member","board","v"]]},
   {id:"abdulsalam_bin_mohammed", n:"Abdulsalam bin Mohammed Al Murshidi", t:2, p:58, s:"sovereign", roles:[
+    ["ifc_oman","Board Director; Chairman of Oman Investment Authority","board","v"],
     ["oia","President of OIA","executive","v"]]},
   {id:"majid_salim_al", n:"Majid Salim Al Fannah Al Araimi", t:2, p:62, s:"industry", roles:[
     ["lst_gecs","Chairman","board","v"]]},
@@ -1106,6 +1124,7 @@ const PEOPLE = [
   {id:"jameel_al_shaqsi", n:"Jameel Al Shaqsi", t:2, p:52, s:"finance", roles:[
     ["cbo","Member of the Board of Directors","board","ns"]]},
   {id:"khalid_bin_hilal", n:"Khalid bin Hilal Al Busaidi", t:2, p:58, s:"gov", roles:[
+    ["royal_acad_mgmt","Chairman of the Board of Trustees; Minister of the Diwan of Royal Court","board","v"],
     ["moin_om","Undersecretary of the Ministry of Interior","executive","ns"]]},
   {id:"abdullah_bin_mohammed", n:"Abdullah bin Mohammed Al Rashdi", t:2, p:60, s:"consumer_stap", roles:[
     ["nitaj","Chief Executive Officer","executive","v"]]},
@@ -2262,6 +2281,24 @@ const PEOPLE = [
     ["imco","Board of Trustees Chairman","board","ns"]]},
   {id:"ali_salim_al", n:"Ali Salim Al Mashani", t:2, p:58, s:"industry", roles:[
     ["al_wadi_al","Director General","executive","ns"]]},
+  {id:"ahmed_bin_jaafar", n:"Ahmed bin Jaafar Al Musalami", t:2, p:52, s:"finance", roles:[
+    ["ifc_oman","Board Director; Governor of the Central Bank of Oman","board","v"]]},
+  {id:"mahmoud_bin_abdullah", n:"Mahmoud bin Abdullah Al Awaini", t:2, p:52, s:"finance", roles:[
+    ["ifc_oman","Board Director","board","v"]]},
+  {id:"sheikh_ghuson_bin", n:"Sheikh Ghuson bin Hilal Al Alawi", t:2, p:62, s:"gov", roles:[
+    ["state_audit_inst","Chairman of the State Audit Institution","board","v"]]},
+  {id:"hani_mohammed_al", n:"Hani Mohammed Al Zubair", t:2, p:62, s:"finance", roles:[
+    ["sharakah","Chairman of the Board","board","v"]]},
+  {id:"maryam_al_balushi", n:"Maryam Al Balushi", t:2, p:62, s:"finance", roles:[
+    ["sharakah","Vice Chair of the Board","board","v"]]},
+  {id:"rashad_jaffar_al", n:"Rashad Jaffar Al Shaikh", t:2, p:52, s:"finance", roles:[
+    ["sharakah","Director","board","v"]]},
+  {id:"hassan_abdul_amir", n:"Hassan Abdul Amir Shaban", t:2, p:52, s:"finance", roles:[
+    ["sharakah","Director","board","v"]]},
+  {id:"malvika_khimji", n:"Malvika Khimji", t:2, p:52, s:"finance", roles:[
+    ["sharakah","Director","board","v"]]},
+  {id:"said_bin_mohammed", n:"Said bin Mohammed Al Saqri", t:2, p:62, s:"education", roles:[
+    ["royal_acad_mgmt","Vice Chairman of the Board of Trustees; Minister of Economy","board","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2445,6 +2482,11 @@ const OWNERSHIP = [
   ["fincorp","lst_oeio","subsidiary","ns"],
   ["al_wadi_al","madayn","industrial zone operated by","ns"],
   ["univ_medical_city","squ","operated by (teaching hospital on SQU campus)","v"],
+  ["oman_endowment_fdn","mara_oman","reports to","v"],
+  ["royal_acad_mgmt","omgov","board chaired by Diwan of Royal Court","v"],
+  ["natl_fund_emerg","mof_om","established within","v"],
+  ["mwasalat","asyad","subsidiary of","v"],
+  ["dgsm","moci_om","directorate of","v"],
 ];
 
 const FAMILY = [
@@ -2538,4 +2580,16 @@ const AKA = {
   oman_rail:["ORC"],
   fincorp:["FINC"],
   armed_forces_hosp:["SAF Hospital"],
+  ifc_oman:["OIFC"],
+  ohrc:["National Human Rights Commission"],
+  state_audit_inst:["SAI"],
+  oman_endowment_fdn:["OEF","Omani Waqf Establishment"],
+  royal_acad_mgmt:["RAM"],
+  natl_fund_emerg:["NFE"],
+  mwasalat:["ONTC","Oman National Transport Company"],
+  natl_training_fund:["NTF"],
+  sharakah:["Fund for Development of Youth Projects"],
+  oman_housing_bank:["OHB"],
+  royal_opera_house:["ROHM"],
+  mod_oman:["MoD"],
 };

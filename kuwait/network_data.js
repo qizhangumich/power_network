@@ -286,6 +286,20 @@ const INSTITUTIONS = [
   {id:"ossc", n:"Oil Sector Services Company", s:"industry", t:3, p:50, short:"OSSC"},
   {id:"odc", n:"Oil Development Company", s:"energy", t:3, p:52, short:"ODC"},
   {id:"dhaman", n:"Health Assurance Hospitals Company (Dhaman)", s:"health", t:2, p:58, short:"Dhaman"},
+  {id:"paaet", n:"Public Authority for Applied Education and Training", s:"education", t:2, p:64, short:"PAAET"},
+  {id:"cait", n:"Central Agency for Information Technology", s:"tech", t:2, p:58, short:"CAIT"},
+  {id:"capt", n:"Central Agency for Public Tenders", s:"gov", t:2, p:60, short:"CAPT"},
+  {id:"sab_kuwait", n:"State Audit Bureau", s:"gov", t:1, p:64, short:"SAB Kuwait"},
+  {id:"zakat_house", n:"Kuwait Zakat House", s:"sovereign", t:2, p:56, short:"Zakat House"},
+  {id:"nccal", n:"National Council for Culture Arts and Letters", s:"comm", t:2, p:56, short:"NCCAL"},
+  {id:"pama", n:"Public Authority for Minors Affairs", s:"gov", t:2, p:56, short:"PAMA"},
+  {id:"kuwait_credit_bank", n:"Kuwait Credit Bank", s:"finance", t:2, p:56, short:"Kuwait Credit Bank"},
+  {id:"paac", n:"Public Authority for Assessment of Compensation", s:"gov", t:2, p:54, short:"PAAC"},
+  {id:"pay_kuwait", n:"Public Authority for Youth", s:"gov", t:3, p:52, short:"PAY Kuwait"},
+  {id:"pada", n:"Public Authority for Disability Affairs", s:"gov", t:2, p:54, short:"PADA"},
+  {id:"iru_kuwait", n:"Insurance Regulatory Unit", s:"finance", t:2, p:58, short:"IRU Kuwait"},
+  {id:"spc_kuwait", n:"Supreme Petroleum Council", s:"energy", t:1, p:72, short:"SPC Kuwait"},
+  {id:"kng", n:"Kuwait National Guard", s:"gov", t:1, p:68, short:"KNG"},
 ];
 
 const PEOPLE = [
@@ -2475,6 +2489,14 @@ const PEOPLE = [
     ["oca","President","executive","v"]]},
   {id:"walid_abdul_latif", n:"Walid Abdul Latif Al-Nusif", t:2, p:58, s:"comm", roles:[
     ["al_qabas","Editor-in-Chief","executive","v"]]},
+  {id:"hassan_mohammed_al", n:"Hassan Mohammed Al-Fajjam", t:2, p:58, s:"education", roles:[
+    ["paaet","Director General","executive","v"]]},
+  {id:"esam_al_roumi", n:"Esam Al-Roumi", t:2, p:58, s:"gov", roles:[
+    ["sab_kuwait","President","executive","v"]]},
+  {id:"majed_al_azmi", n:"Majed Al-Azmi", t:2, p:58, s:"sovereign", roles:[
+    ["zakat_house","Acting Director General","executive","ns"]]},
+  {id:"sheikh_mubarak_hamoud", n:"Sheikh Mubarak Hamoud Al-Jaber Al-Sabah", t:2, p:58, s:"gov", roles:[
+    ["kng","Chief of the National Guard","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -2667,6 +2689,12 @@ const OWNERSHIP = [
   ["ossc","kpc","subsidiary of","ns"],
   ["odc","kpc","subsidiary of","ns"],
   ["dhaman","moh_kuwait","public-private partnership with","v"],
+  ["paaet","min_of_education","supervised by","v"],
+  ["cait","cabinet_kw","chaired by Minister of Cabinet Affairs","ns"],
+  ["capt","cabinet_kw","operates under jurisdiction of","ns"],
+  ["sab_kuwait","national_assembly","reports annual accounts review to","v"],
+  ["pama","ministry_of_justice","board chaired by Minister of Justice","ns"],
+  ["kng","kwgov","independent command under the Amir as Supreme Commander","ns"],
 ];
 
 const FAMILY = [
@@ -2744,4 +2772,9 @@ const AKA = {
   min_awqaf_affairs:["MOIAI"],
   public_auth_sport:["PAS","Public Authority for Youth and Sport"],
   dhaman:["DHAMAN"],
+  sab_kuwait:["SAB"],
+  kuwait_credit_bank:["KCB","Credit and Savings Bank"],
+  pay_kuwait:["PAY","Kuwait Youth Public Authority"],
+  iru_kuwait:["IRU"],
+  spc_kuwait:["SPC"],
 };

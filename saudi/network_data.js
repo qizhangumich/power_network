@@ -1231,6 +1231,7 @@ const PEOPLE = [
     ["manara_minerals","Chairman of the Board","board","v"],
     ["pif","Deputy Governor, Head of International Investments Division and Acting Head of Shared Services Division","executive","v"]]},
   {id:"saad_alkroud", n:"Saad Alkroud", t:2, p:46, s:"sovereign", roles:[
+    ["lst_1150","Vice Chairman of the Board (also Chief of Staff","executive","ns"],
     ["qiddiya_investment","Board Member","board","v"],
     ["kafd","Chairman of the Board of Directors","board","v"],
     ["kfshrc","Board Member","board","v"],
@@ -3605,6 +3606,7 @@ const PEOPLE = [
   {id:"ayman_abdo", n:"Ayman Abdo", t:2, p:52, s:"health", roles:[
     ["lst_4017","Executive Board Member and Senior Vice President","board","v"]]},
   {id:"anees_moumina", n:"Anees Moumina", t:2, p:52, s:"health", roles:[
+    ["lst_1150","Non-Executive Board Member","board","v"],
     ["lst_4017","Independent Board Member","board","v"]]},
   {id:"torben_hilbertz", n:"Torben Hilbertz", t:2, p:52, s:"health", roles:[
     ["lst_4017","Independent Board Member","board","v"]]},
@@ -4372,6 +4374,14 @@ const PEOPLE = [
     ["al_arabiya","General Manager","executive","ns"]]},
   {id:"zaid_bin_kami", n:"Zaid bin Kami", t:2, p:46, s:"comm", roles:[
     ["al_arabiya","Deputy General Manager","executive","ns"]]},
+  {id:"maram_mohammed_alnumay", n:"Maram Mohammed AlNumay", t:2, p:52, s:"finance", roles:[
+    ["lst_1150","Board Member","board","v"]]},
+  {id:"abdullah_abdulaziz_al_b", n:"Abdullah Abdulaziz Al Romaizan", t:2, p:52, s:"finance", roles:[
+    ["lst_1150","Independent Board Member","board","v"]]},
+  {id:"abdulrahman_mohammedramzi_ad", n:"Abdulrahman Mohammedramzi Addas", t:2, p:62, s:"finance", roles:[
+    ["lst_1150","Independent Board Member (Audit Committee Chair)","board","v"]]},
+  {id:"haitham_rashid_al", n:"Haitham Rashid Al Shaikhmubarak", t:2, p:52, s:"finance", roles:[
+    ["lst_1150","Independent Board Member","board","v"]]},
 ];
 
 const OWNERSHIP = [

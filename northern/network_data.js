@@ -232,7 +232,6 @@ const INSTITUTIONS = [
   {id:"ajman_hr_dept", n:"Ajman Human Resources Department", s:"gov", t:3, p:52, short:"Ajman HR Dept"},
   {id:"shj_family_council", n:"Sharjah Family and Community Council", s:"gov", t:2, p:58, short:"Shj Family Council"},
   {id:"sharjah_asset_mgmt", n:"Sharjah Asset Management", s:"sovereign", t:1, p:64, short:"Sharjah Asset Mgmt"},
-  {id:"rak_inv_dev", n:"Ras Al Khaimah Investment and Development Office", s:"sovereign", t:1, p:66, short:"RAK Inv & Dev Office"},
   {id:"evoteq", n:"EVOTEQ", s:"tech", t:2, p:58, short:"EVOTEQ"},
   {id:"momentum_logistics", n:"Momentum Logistics", s:"industry", t:2, p:56, short:"Momentum Logistics"},
   {id:"bpgic_fujairah", n:"Brooge Petroleum and Gas Investment Company", s:"energy", t:2, p:60, short:"BPGIC Fujairah"},
@@ -301,6 +300,7 @@ const PEOPLE = [
   {id:"adel_ali", n:"Adel Al Ali", t:2, p:76, s:"industry", roles:[
     ["airarabia","Group CEO","executive","v"]]},
   {id:"huraimel", n:"Khaled Al Huraimel", t:2, p:70, s:"industry", roles:[
+    ["evoteq","Chairman","board","v"],
     ["beeah","Group CEO","executive","v"]]},
   {id:"massaad", n:"Abdallah Massaad", t:2, p:66, s:"materials", roles:[
     ["rakceramics","Group CEO","executive","v"]]},
@@ -514,6 +514,7 @@ const PEOPLE = [
   {id:"fawaz_alrajhi", n:"Fawaz Alrajhi", t:2, p:62, s:"materials", roles:[
     ["rakceramics","Vice Chairman of the Board","board","v"]]},
   {id:"khalid_bin_saud", n:"Khalid Bin Saud Al Qasimi", t:2, p:52, s:"materials", roles:[
+    ["rak_ido","Vice Chairman","board","v"],
     ["rakceramics","Board Member","board","v"]]},
   {id:"abdulla_al_abdouli", n:"Abdulla Al Abdouli", t:2, p:52, s:"materials", roles:[
     ["rakceramics","Board Member","board","v"]]},
@@ -701,6 +702,7 @@ const PEOPLE = [
   {id:"june_dowling", n:"June Dowling", t:2, p:58, s:"industry", roles:[
     ["gulftainer","Director Human Resources","executive","v"]]},
   {id:"daniel_caton", n:"Daniel Caton", t:2, p:60, s:"industry", roles:[
+    ["momentum_logistics","Managing Director","executive","v"],
     ["gulftainer","Managing Director Momentum Logistics","executive","v"]]},
   {id:"david_westmoreland", n:"David Westmoreland", t:2, p:58, s:"industry", roles:[
     ["gulftainer","General Counsel","executive","v"]]},
@@ -715,6 +717,7 @@ const PEOPLE = [
   {id:"najla_ahmed_al", n:"Najla Ahmed Al-Midfa", t:2, p:52, s:"energy", roles:[
     ["danagas","Board Member","board","v"]]},
   {id:"omar_ibrahim_al", n:"Omar Ibrahim Al-Mulla", t:2, p:52, s:"energy", roles:[
+    ["sharjah_asset_mgmt","Chief Executive Officer - Osool Investments","executive","v"],
     ["sharjah_cement","Board Member","board","v"],
     ["danagas","Board Member","board","v"]]},
   {id:"ahmed_abdulhamid_alahmadi", n:"Ahmed Abdulhamid Alahmadi", t:2, p:52, s:"energy", roles:[
@@ -829,6 +832,7 @@ const PEOPLE = [
   {id:"majid_faisal_khalid", n:"Majid Faisal Khalid Al Qasemi", t:2, p:62, s:"gov", roles:[
     ["scci","First Vice Chairman","board","ns"]]},
   {id:"waleed_abdelrahman_bukhatir", n:"Waleed AbdelRahman BuKhatir", t:2, p:62, s:"gov", roles:[
+    ["expo_centre_sharjah","Board Member","board","v"],
     ["scci","Second Vice Chairman","board","v"]]},
   {id:"mohammed_ahmed_amin", n:"Mohammed Ahmed Amin Al Awadi", t:2, p:58, s:"gov", roles:[
     ["scci","Director-General","executive","v"]]},
@@ -1028,6 +1032,7 @@ const PEOPLE = [
   {id:"sheikh_saqer_humaid", n:"Sheikh Saqer Humaid Al Qasimi", t:2, p:62, s:"health", roles:[
     ["julphar","Chairman","board","v"]]},
   {id:"rabih_khouri", n:"Rabih Khouri", t:2, p:62, s:"health", roles:[
+    ["rak_ido","Chief Investment Officer","executive","v"],
     ["julphar","Vice Chairman","board","v"]]},
   {id:"abdulaziz_al_zaabi", n:"Abdulaziz Al Zaabi", t:2, p:52, s:"health", roles:[
     ["julphar","Board Member","board","v"]]},
@@ -1106,6 +1111,7 @@ const PEOPLE = [
   {id:"winfred_thompson", n:"Winfred Thompson", t:2, p:52, s:"education", roles:[
     ["aurak","Board of Trustees Member","board","v"]]},
   {id:"rashed_iqbal", n:"Rashed Iqbal", t:2, p:52, s:"education", roles:[
+    ["rak_ido","Chief Data & Technology Officer","executive","v"],
     ["aurak","Board of Trustees Member","board","v"]]},
   {id:"ayesha_mohammed_abdulla", n:"Ayesha Mohammed Abdulla Yasin", t:2, p:52, s:"education", roles:[
     ["aurak","Board of Trustees Member","board","v"]]},
@@ -1480,6 +1486,7 @@ const PEOPLE = [
   {id:"sheikh_faisal_bin_b_b", n:"Sheikh Faisal bin Saoud Al Qassimi", t:2, p:52, s:"gov", roles:[
     ["sharjah_airport_auth","Director","board","v"]]},
   {id:"salah_abdul_rahman", n:"Salah Abdul Rahman Bukhatir", t:2, p:62, s:"conglomerate", roles:[
+    ["beam_education","Chairman and Chief Executive Officer","executive","v"],
     ["bukhatir","Chairman","board","v"]]},
   {id:"waleed_abdul_rahman", n:"Waleed Abdul Rahman Bukhatir", t:2, p:52, s:"conglomerate", roles:[
     ["bukhatir","Board Member","board","v"]]},
@@ -1488,6 +1495,7 @@ const PEOPLE = [
   {id:"abdul_rahman_bukhatir", n:"Abdul Rahman Bukhatir", t:2, p:52, s:"conglomerate", roles:[
     ["bukhatir","Founder and President","board","v"]]},
   {id:"ayman_ahmed", n:"Ayman Ahmed", t:2, p:58, s:"conglomerate", roles:[
+    ["conmix","Chief Executive Officer - Industries Trading & Services Sectors","executive","v"],
     ["bukhatir","CEO, Industries, Trading and Services Sectors","executive","v"]]},
   {id:"omran_abdullah_omran", n:"Omran Abdullah Omran Taryam", t:2, p:62, s:"finance", roles:[
     ["invest_bank","Vice Chairman","board","ns"]]},
@@ -1835,6 +1843,54 @@ const PEOPLE = [
     ["fujairah_airport","Director General of Fujairah International Airport","executive","ns"]]},
   {id:"nawar_al_qassimi", n:"Nawar Al Qassimi", t:2, p:58, s:"gov", roles:[
     ["sharjah_art_fdn","Vice President of Sharjah Art Foundation","executive","v"]]},
+  {id:"razi_doulani", n:"Razi Doulani", t:2, p:58, s:"sovereign", roles:[
+    ["rak_ido","Chief Audit Officer","executive","v"]]},
+  {id:"louise_flanagan", n:"Louise Flanagan", t:2, p:58, s:"sovereign", roles:[
+    ["rak_ido","General Counsel & Head of Risk","executive","v"]]},
+  {id:"mohammed_bin_saud", n:"Mohammed bin Saud Al Qasimi", t:2, p:62, s:"sovereign", roles:[
+    ["sharjah_asset_mgmt","Chairman","board","v"]]},
+  {id:"ibrahim_al_houtti", n:"Ibrahim Al Houtti", t:2, p:60, s:"sovereign", roles:[
+    ["sharjah_asset_mgmt","Chief Executive Officer - Executive Office","executive","v"]]},
+  {id:"saud_bin_mohammed", n:"Saud bin Mohammed Al Qasimi", t:2, p:60, s:"sovereign", roles:[
+    ["sharjah_asset_mgmt","Chief Executive Officer - Real Estate Sector","executive","v"]]},
+  {id:"saeed_sharar", n:"Saeed Sharar", t:2, p:60, s:"sovereign", roles:[
+    ["sharjah_asset_mgmt","Chief Executive Officer - Osool Services","executive","v"]]},
+  {id:"salim_al_midfa", n:"Salim Al Midfa", t:2, p:60, s:"sovereign", roles:[
+    ["sharjah_asset_mgmt","Chief Executive Officer - Corporate Communications and Customer Service","executive","v"]]},
+  {id:"siavosh_hossein", n:"Siavosh Hossein", t:2, p:62, s:"energy", roles:[
+    ["bpgic_fujairah","Chairman of the Board","board","v"]]},
+  {id:"tony_boutros", n:"Tony Boutros", t:2, p:62, s:"energy", roles:[
+    ["bpgic_fujairah","Director (Chairman of the Audit Committee)","board","v"]]},
+  {id:"kamal_pharran", n:"Kamal Pharran", t:2, p:52, s:"energy", roles:[
+    ["bpgic_fujairah","Director","board","v"]]},
+  {id:"saleh_mohamed_yammout", n:"Saleh Mohamed Yammout", t:2, p:52, s:"energy", roles:[
+    ["bpgic_fujairah","Director","board","v"]]},
+  {id:"rasool_alameri", n:"Rasool Alameri", t:2, p:52, s:"energy", roles:[
+    ["bpgic_fujairah","Director","board","v"]]},
+  {id:"ines_bezaznia", n:"Ines Bezaznia", t:2, p:60, s:"energy", roles:[
+    ["bpgic_fujairah","Interim Chief Executive Officer & Chief Financial Officer","executive","ns"]]},
+  {id:"jihad_tayara", n:"Jihad Tayara", t:2, p:60, s:"tech", roles:[
+    ["evoteq","Chief Executive Officer","executive","v"]]},
+  {id:"issa_ataya", n:"Issa Ataya", t:2, p:60, s:"realestate", roles:[
+    ["alef","Chief Executive Officer","executive","ns"]]},
+  {id:"noreen_nasralla", n:"Noreen Nasralla", t:2, p:58, s:"realestate", roles:[
+    ["alef","Group Chief Marketing Officer","executive","ns"]]},
+  {id:"tim_senior", n:"Tim Senior", t:2, p:46, s:"materials", roles:[
+    ["conmix","General Manager","executive","ns"]]},
+  {id:"anish_vijapura", n:"Anish Vijapura", t:2, p:60, s:"energy", roles:[
+    ["green_petrochem","Managing Director","executive","v"]]},
+  {id:"abdalla_sultan_al", n:"Abdalla Sultan Al Owais", t:2, p:62, s:"consumer_disc", roles:[
+    ["expo_centre_sharjah","Chairman of the Board of Directors","board","v"]]},
+  {id:"saif_mohammed_al", n:"Saif Mohammed Al Midfa", t:2, p:60, s:"consumer_disc", roles:[
+    ["expo_centre_sharjah","Chief Executive Officer","executive","v"]]},
+  {id:"sheikha_azza_al", n:"Sheikha Azza Al Qassimi", t:2, p:58, s:"consumer_disc", roles:[
+    ["expo_centre_sharjah","Chief Operating Officer","executive","v"]]},
+  {id:"sultan_al_shattaf", n:"Sultan Al Shattaf Al Shamsi", t:2, p:58, s:"consumer_disc", roles:[
+    ["expo_centre_sharjah","Chief Commercial Officer","executive","v"]]},
+  {id:"majid_faisal_khalid_b", n:"Majid Faisal Khalid Al Qasimi", t:2, p:52, s:"consumer_disc", roles:[
+    ["expo_centre_sharjah","Board Member","board","v"]]},
+  {id:"mohamed_ali_hilal", n:"Mohamed Ali Hilal Al Hazami", t:2, p:52, s:"consumer_disc", roles:[
+    ["expo_centre_sharjah","Board Member","board","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -1959,7 +2015,6 @@ const OWNERSHIP = [
   ["fuj_media_office","fujgov","established by Emiri Decree No. 10/2014 (Ruler of Fujairah)","v"],
   ["rak_media_office","rakgov","established under Law No. 5/2018 (Ruler of RAK)","v"],
   ["sharjah_asset_mgmt","shjgov","government investment arm","v"],
-  ["rak_inv_dev","rakgov","government investment arm","v"],
   ["evoteq","beeah","subsidiary","v"],
   ["momentum_logistics","gulftainer","subsidiary","v"],
   ["expo_centre_sharjah","scci","subsidiary","v"],
@@ -2016,7 +2071,7 @@ const AKA = {
   afz:["Free Zones Authority of Ajman"],
   uaqftz:["UAQ FTZ"],
   shams:["Sharjah Media City Free Zone Authority"],
-  rak_ido:["RAKIA","Ras Al Khaimah Investment Authority"],
+  rak_ido:["RAKIA","Ras Al Khaimah Investment Authority","Ras Al Khaimah Investment and Development Office","RAK Inv & Dev Office"],
   al_hamra:["Al Hamra Group","Al Hamra Real Estate Development"],
   rak_gas:["RAKGAS","Ras Al Khaimah Gas Commission"],
   rak_ports:["Saqr Port","Saqr Port Authority"],
