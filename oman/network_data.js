@@ -277,7 +277,7 @@ const INSTITUTIONS = [
   {id:"royal_acad_mgmt", n:"Royal Academy of Management", s:"education", t:2, p:56, short:"Royal Acad. Mgmt"},
   {id:"natl_fund_emerg", n:"National Fund for Emergencies", s:"finance", t:2, p:54, short:"Natl Fund Emerg."},
   {id:"mwasalat", n:"Mwasalat (Oman National Transport Company)", s:"industry", t:2, p:56, short:"Mwasalat"},
-  {id:"natl_training_fund", n:"National Training Fund", s:"education", t:2, p:52, short:"Natl Training Fund"},
+  {id:"natl_training_fund", n:"National Training Fund (abolished 2020 — merged into Ministry of Labour)", s:"education", t:2, p:52, short:"Natl Training Fund"},
   {id:"sharakah", n:"Sharakah (Fund for Development of Youth Projects)", s:"finance", t:3, p:52, short:"Sharakah"},
   {id:"oman_housing_bank", n:"Oman Housing Bank", s:"finance", t:2, p:56, short:"Oman Housing Bank"},
   {id:"royal_opera_house", n:"Royal Opera House Muscat", s:"consumer_disc", t:2, p:55, short:"Royal Opera House"},
@@ -1184,6 +1184,7 @@ const PEOPLE = [
   {id:"madiha_bint_ahmed", n:"Madiha bint Ahmed Al Shibaniya", t:2, p:58, s:"education", roles:[
     ["moe","Minister of Education","executive","ns"]]},
   {id:"khamis_bin_saif", n:"Khamis bin Saif Al Jabri", t:2, p:62, s:"gov", roles:[
+    ["tender_board","Minister of Economy; Chairman of the Board, Tender Board","board","ns"],
     ["oman_sail","Chief Executive Officer","executive","v"],
     ["vision_2040_unit","Chairman","board","ns"],
     ["pam_oman","Chief Executive Officer","executive","ns"],
@@ -1772,6 +1773,7 @@ const PEOPLE = [
   {id:"yaqoub_bin_khalfan", n:"Yaqoub bin Khalfan bin Khamis Al-Busaidi", t:2, p:58, s:"gov", roles:[
     ["moafwr","Undersecretary for Fisheries, Ministry of Agriculture, Fisheries and Water Resources","executive","ns"]]},
   {id:"mohammed_bin_said_b", n:"Mohammed bin Said bin Khalfan Al Maamari", t:2, p:52, s:"gov", roles:[
+    ["oman_endowment_fdn","Minister of Endowments and Religious Affairs; Chairman of the Board of Directors, Oman Endowment Foundation","board","ns"],
     ["mara_oman","Minister of Endowments and Religious Affairs","board","ns"]]},
   {id:"ahmed_bin_saleh", n:"Ahmed bin Saleh Al Rashidi", t:2, p:58, s:"gov", roles:[
     ["mara_oman","Undersecretary of the Ministry of Endowments and Religious Affairs","executive","ns"]]},
@@ -2299,9 +2301,26 @@ const PEOPLE = [
     ["sharakah","Director","board","v"]]},
   {id:"said_bin_mohammed", n:"Said bin Mohammed Al Saqri", t:2, p:62, s:"education", roles:[
     ["royal_acad_mgmt","Vice Chairman of the Board of Trustees; Minister of Economy","board","v"]]},
+  {id:"shihab_bin_tarik", n:"Shihab bin Tarik Al Said", t:2, p:58, s:"gov", roles:[
+    ["mod_oman","Deputy Prime Minister for Defence Affairs","executive","v"]]},
+  {id:"badr_bin_mohammed", n:"Badr bin Mohammed Al Nadabi", t:2, p:60, s:"industry", roles:[
+    ["mwasalat","Chief Executive Officer","executive","v"]]},
+  {id:"salaam_bin_said", n:"Salaam bin Said Al Shaqsi", t:2, p:62, s:"finance", roles:[
+    ["oman_housing_bank","Chairman of the Board of Directors","board","v"]]},
+  {id:"humaid_fadhil_al", n:"Humaid Fadhil Al Quraini", t:2, p:62, s:"finance", roles:[
+    ["oman_housing_bank","Vice Chairman of the Board of Directors","board","v"]]},
+  {id:"moosa_masoud_al", n:"Moosa Masoud Al Jadidi", t:2, p:60, s:"finance", roles:[
+    ["oman_housing_bank","Chief Executive Officer","executive","v"]]},
+  {id:"umberto_fanni", n:"Umberto Fanni", t:2, p:58, s:"consumer_disc", roles:[
+    ["royal_opera_house","Director General","executive","v"]]},
+  {id:"badr_bin_salim", n:"Badr bin Salim Al Maamari", t:2, p:62, s:"gov", roles:[
+    ["tender_board","President/Chairman, Authority for Projects, Tenders and Local Content (formerly Secretariat General of the Tender Board)","executive","v"]]},
+  {id:"imad_bin_khamis", n:"Imad bin Khamis Al Shukaili", t:2, p:58, s:"gov", roles:[
+    ["dgsm","Director General of the Directorate General for Standards and Metrology","executive","v"]]},
 ];
 
 const OWNERSHIP = [
+  ["natl_training_fund","mol","abolished by Royal Decree 89/2020, assets/staff transferred","v"],
   ["lst_oab","ominvest","major shareholder (~31%, per most recent disclosure; historically 51%)","ns"],
   ["lst_oqgn","oq","majority shareholder"],
   ["lst_oqep","oq","majority shareholder","ns"],

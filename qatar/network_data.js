@@ -1883,6 +1883,7 @@ const PEOPLE = [
   {id:"hari_sivan", n:"Hari Sivan", t:2, p:58, s:"finance", roles:[
     ["qdb","Executive Director, Digital & Innovation","executive","v"]]},
   {id:"sheikh_khalifa_bin_b_b_b", n:"Sheikh Khalifa bin Jassim Al Thani", t:2, p:62, s:"gov", roles:[
+    ["competition_cmte","Chairman","board","ns"],
     ["qatar_chamber","Chairman","board","v"]]},
   {id:"mohamed_bin_ahmed", n:"Mohamed bin Ahmed bin Twar Al Kuwari", t:2, p:62, s:"gov", roles:[
     ["qatar_chamber","First Vice-Chairman","board","v"]]},
@@ -2751,6 +2752,18 @@ const PEOPLE = [
     ["civil_defence","Director-General of Civil Defence","executive","v"]]},
   {id:"ghanem_salem_al", n:"Ghanem Salem Al Nuaimi", t:2, p:58, s:"gov", roles:[
     ["civil_defence","Director of the Prevention Department","executive","v"]]},
+  {id:"mohamed_bin_ali", n:"Mohamed bin Ali Al-Athba", t:2, p:62, s:"gov", roles:[
+    ["cmc","Chairman","board","v"]]},
+  {id:"khalid_bin_ibrahim", n:"Khalid bin Ibrahim Al Sulaiti", t:2, p:46, s:"gov", roles:[
+    ["katara_foundation","General Manager","executive","v"]]},
+  {id:"nawaf_ibrahim_al", n:"Nawaf Ibrahim Al Hamad Al Mana", t:2, p:62, s:"gov", roles:[
+    ["qgosm","Chairman","board","v"]]},
+  {id:"faleh_bin_mohammed", n:"Faleh bin Mohammed Al-Naemi", t:2, p:62, s:"comm", roles:[
+    ["q_post","Chairman and Managing Director","board","ns"]]},
+  {id:"hassan_jasim_al", n:"Hassan Jasim Al Sayed", t:2, p:60, s:"comm", roles:[
+    ["q_post","Chief Executive Officer","executive","ns"]]},
+  {id:"ahmad_hassan_al", n:"Ahmad Hassan Al-Obaidly", t:2, p:60, s:"industry", roles:[
+    ["mowasalat","Acting Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

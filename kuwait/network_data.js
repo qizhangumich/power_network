@@ -367,6 +367,7 @@ const PEOPLE = [
 
   // ===== ADDED SEP 2026 — KEY MINISTRIES PREVIOUSLY MISSING FROM THE MAP =====
   {id:"alroumi_oil", n:"Tareq Al-Roumi", t:1, p:76, s:"energy", roles:[
+    ["spc_kuwait","Minister of Oil and Chairman of Kuwait Petroleum Corporation","board","ns"],
     ["moo_kw","Minister of Oil","political","v"],
     ["kpc","Chairman of the Board","board","v"]],
     note:"Appointed Minister of Oil on 29 October 2024; the portfolio carries the ex officio KPC board chairmanship."},
@@ -2353,6 +2354,7 @@ const PEOPLE = [
   {id:"sayed_jalal_al", n:"Sayed Jalal Al-Tabtabaei", t:2, p:52, s:"education", roles:[
     ["min_of_education","Minister of Education","board","v"]]},
   {id:"nasser_yousef_mohammed", n:"Nasser Yousef Mohammed Al-Sumait", t:2, p:52, s:"gov", roles:[
+    ["pama","Chairman of the Board","board","ns"],
     ["ministry_of_justice","Minister of Justice","board","v"]]},
   {id:"amthal_hadi_al", n:"Amthal Hadi Al-Huwailah", t:2, p:52, s:"gov", roles:[
     ["min_social_affairs","Minister of Social Affairs, Family and Childhood Affairs","board","v"]]},
@@ -2497,6 +2499,20 @@ const PEOPLE = [
     ["zakat_house","Acting Director General","executive","ns"]]},
   {id:"sheikh_mubarak_hamoud", n:"Sheikh Mubarak Hamoud Al-Jaber Al-Sabah", t:2, p:58, s:"gov", roles:[
     ["kng","Chief of the National Guard","executive","ns"]]},
+  {id:"najat_ibrahim", n:"Najat Ibrahim", t:2, p:58, s:"tech", roles:[
+    ["cait","Acting Director General","executive","ns"]]},
+  {id:"mohammad_al_jassar", n:"Mohammad Al-Jassar", t:2, p:58, s:"comm", roles:[
+    ["nccal","Secretary-General","executive","ns"]]},
+  {id:"alia_al_saqer", n:"Alia Al-Saqer", t:2, p:58, s:"gov", roles:[
+    ["pama","Acting Director General","executive","ns"]]},
+  {id:"nasser_al_sheikh", n:"Nasser Al-Sheikh", t:2, p:58, s:"gov", roles:[
+    ["pay_kuwait","Acting Director General","executive","ns"]]},
+  {id:"dalal_al_othman", n:"Dalal Al-Othman", t:2, p:58, s:"gov", roles:[
+    ["pada","Director General","executive","ns"]]},
+  {id:"mohammad_suleiman_al", n:"Mohammad Suleiman Al-Otaibi", t:2, p:46, s:"finance", roles:[
+    ["iru_kuwait","Head of the Insurance Regulatory Unit","executive","ns"]]},
+  {id:"sheikh_ahmad_al", n:"Sheikh Ahmad Al-Abdullah Al-Ahmad Al-Sabah", t:2, p:62, s:"energy", roles:[
+    ["spc_kuwait","Prime Minister and Chairman of the Supreme Petroleum Council","board","ns"]]},
 ];
 
 const OWNERSHIP = [

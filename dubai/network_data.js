@@ -391,6 +391,7 @@ const PEOPLE = [
     ["dubai_future_fdn","Deputy Managing Director / Board Member","board","v"],
     ["dxbgov","UAE Minister of State for AI, Digital Economy & Remote Work","political","v"]]},
   {id:"alabbar", n:"Mohamed Alabbar", t:1, p:88, s:"realestate", roles:[
+    ["emaar_misr","Managing Director","executive","v"],
     ["zand_bank","Chairman","board","v"],
     ["emaar_development","Executive Board Member","board","v"],
     ["emaar","Founder & Managing Director","executive","v"],
@@ -568,6 +569,7 @@ const PEOPLE = [
   {id:"amit_jain", n:"Amit Jain", t:2, p:58, s:"realestate", roles:[
     ["emaar","Group Chief Executive Officer","executive","v"]]},
   {id:"ahmad_thani_al", n:"Ahmad Thani Al Matrooshi", t:2, p:58, s:"realestate", roles:[
+    ["emaar_misr","Board Member","board","v"],
     ["emaar","Executive Director","executive","v"]]},
   {id:"pawan_chindalia", n:"Pawan Chindalia", t:2, p:58, s:"realestate", roles:[
     ["emaar","Group Chief Financial Officer","executive","v"]]},
@@ -1025,6 +1027,7 @@ const PEOPLE = [
   {id:"abdulrahman_ghanem_a", n:"Abdulrahman Ghanem A. Al Mutaiwee", t:2, p:62, s:"conglomerate", roles:[
     ["dubaiinv","Chairman","board","v"]]},
   {id:"khalid_jassim_mohamed", n:"Khalid Jassim Mohamed Bin Kalban", t:2, p:62, s:"conglomerate", roles:[
+    ["dip","Chairman","board","v"],
     ["lst_ngi","Vice Chairman","board","v"],
     ["dubaiinv","Vice Chairman and Chief Executive Officer","executive","v"]]},
   {id:"ali_fardan_ali", n:"Ali Fardan Ali Al Fardan", t:2, p:52, s:"conglomerate", roles:[
@@ -1601,6 +1604,7 @@ const PEOPLE = [
   {id:"rashed_mohammad_al", n:"Rashed Mohammad Al Awadhi", t:2, p:52, s:"finance", roles:[
     ["lst_amlak","Board Member","board","v"]]},
   {id:"ayad_hammad_al", n:"Ayad Hammad Al Harazeen", t:2, p:52, s:"finance", roles:[
+    ["emaar_misr","Board Member","board","v"],
     ["lst_amlak","Board Member","board","v"]]},
   {id:"essamuddin_galadari", n:"Essamuddin Galadari", t:2, p:52, s:"finance", roles:[
     ["lst_amlak","Board Member","board","v"]]},
@@ -1737,6 +1741,7 @@ const PEOPLE = [
     ["uow_dubai","Board Member","board","v"],
     ["emaar_development","Vice Chairman","board","v"]]},
   {id:"jamal_majid_bin", n:"Jamal Majid Bin Theniyah", t:2, p:52, s:"realestate", roles:[
+    ["emaar_misr","Board Member","board","v"],
     ["emaar_development","Director","board","v"]]},
   {id:"arif_obaid_saeed", n:"Arif Obaid Saeed Al Dehail", t:2, p:52, s:"realestate", roles:[
     ["emaar_development","Director","board","v"]]},
@@ -2898,8 +2903,10 @@ const PEOPLE = [
   {id:"karim_adnan_maksoud", n:"Karim Adnan Maksoud", t:2, p:60, s:"consumer_disc", roles:[
     ["al_habtoor_motors","Managing Director","executive","ns"]]},
   {id:"suhail_al_mazrouei", n:"Suhail Al Mazrouei", t:2, p:62, s:"industry", roles:[
+    ["lst_etihadenergy","Chairman of the Board of Directors","board","ns"],
     ["gulf_navigation","Chairman of the Board of Directors","board","ns"]]},
   {id:"rasool_alameri", n:"Rasool Alameri", t:2, p:62, s:"industry", roles:[
+    ["lst_etihadenergy","Vice Chairman of the Board of Directors","board","ns"],
     ["gulf_navigation","Vice Chairman","board","ns"]]},
   {id:"chris_phillips", n:"Chris Phillips", t:2, p:58, s:"industry", roles:[
     ["gulf_navigation","Chief Commercial and Investment Officer","executive","ns"]]},
@@ -3321,6 +3328,18 @@ const PEOPLE = [
     ["prime_healthcare","Medical Director - Prime Hospital","executive","v"]]},
   {id:"adel_al_sisi", n:"Adel Al Sisi", t:2, p:58, s:"health", roles:[
     ["prime_healthcare","Chief Medical Officer - Prime Hospital","executive","v"]]},
+  {id:"omar_al_mesmar", n:"Omar Al Mesmar", t:2, p:60, s:"realestate", roles:[
+    ["dip","Chief Executive Officer","executive","v"]]},
+  {id:"mohamed_eid", n:"Mohamed Eid", t:2, p:52, s:"realestate", roles:[
+    ["emaar_misr","Executive Director","board","v"]]},
+  {id:"khaled_badawi", n:"Khaled Badawi", t:2, p:52, s:"realestate", roles:[
+    ["emaar_misr","Board Member","board","v"]]},
+  {id:"ali_ahmed_al", n:"Ali Ahmed Al Frayhat", t:2, p:52, s:"realestate", roles:[
+    ["emaar_misr","Board Member","board","v"]]},
+  {id:"mennan_awadallah", n:"Mennan Awadallah", t:2, p:52, s:"realestate", roles:[
+    ["emaar_misr","Board Member","board","v"]]},
+  {id:"hadir_helal", n:"Hadir Helal", t:2, p:52, s:"realestate", roles:[
+    ["emaar_misr","Board Member","board","v"]]},
 ];
 
 const OWNERSHIP = [
