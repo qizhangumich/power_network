@@ -1939,7 +1939,7 @@ const PEOPLE = [
     ["tahakom","Chairman of the Board","board","v"],
     ["nupco","Board Member","board","ns"],
     ["thc","Chairman of the Board","board","ns"],
-    ["lst_7203","Vice Chairman","board","ns"],
+    ["lst_7203","Vice Chairman","board","v"],
     ["lst_6015","Non-Executive Director","board","v"],
     ["riyadhair","Board Member","board","v"]]},
   {id:"sami_ali_sindi", n:"Sami Ali Sindi", t:2, p:52, s:"industry", roles:[
@@ -2963,7 +2963,7 @@ const PEOPLE = [
   {id:"mansour_al_askar", n:"Mansour Al Askar", t:2, p:58, s:"health", roles:[
     ["mngha","Executive Director of Operations (Prince Mohammed Bin Abdulaziz Hospital - Al Madinah)","executive","v"]]},
   {id:"raed_abdullah_ibrahim", n:"Raed Abdullah Ibrahim Bin Ahmed", t:2, p:62, s:"tech", roles:[
-    ["lst_7203","Chairman","board","ns"]]},
+    ["lst_7203","Chairman","board","v"]]},
   {id:"khaled_abdulaziz_alghoneim", n:"Khaled Abdulaziz Alghoneim", t:2, p:52, s:"tech", roles:[
     ["obeikan","Board Member","board","v"],
     ["lst_7203","Board Member","board","ns"]]},

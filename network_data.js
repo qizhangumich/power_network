@@ -3492,10 +3492,10 @@ const PEOPLE = [
     ["bluefive_capital","Board Member","board","v"],
     ]},
   {id:"j_r_me", n:"Jérôme Guiraud", t:2, p:62, s:"industry", roles:[
-    ["lst_oras","Independent Non-Executive Chairman","board","ns"],
+    ["lst_oras","Independent Non-Executive Chairman","board","v"],
     ]},
   {id:"osama_bishai", n:"Osama Bishai", t:2, p:60, s:"industry", roles:[
-    ["lst_oras","Chief Executive Officer & Executive Director","executive","ns"],
+    ["lst_oras","Chief Executive Officer & Executive Director","executive","v"],
     ]},
   {id:"jida_itani", n:"Jida Itani", t:2, p:58, s:"tech", roles:[
     ["hub71","Chief Operating Officer","executive","v"],
@@ -4729,7 +4729,7 @@ const PEOPLE = [
     ["binhamoodah","Group Finance Director","executive","v"],
     ]},
   {id:"sana_khater", n:"Sana Khater", t:2, p:60, s:"finance", roles:[
-    ["lst_icap","Chief Executive Officer","executive","ns"],
+    ["lst_icap","Chief Executive Officer","executive","v"],
     ]},
   {id:"layla_abdulaziz_al", n:"Layla Abdulaziz Al Hyas", t:2, p:58, s:"gov", roles:[
     ["dcd","Executive Director of the Family and Child Welfare Sector","executive","ns"],
