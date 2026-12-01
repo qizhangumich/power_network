@@ -1,0 +1,5 @@
+# Aldar records over AED 900 million in sales at Canopies Sanctuary launch on Yas Island
+source: PropNewsTime
+url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQR19nbkxGUEZJeXFVUTBWdmtNaGxQY1I5QWZVS2V4dW4wNkt5Q3dZVVQxSEl5VWR6aHpOSDhScklMa0tvMDduQzViaVhRRV80X29Hc1pXWHU1WDRsV2hsYWVreV9KbFRjLTNRWmlwaEx5My1fUHNzMHllRW0taUlleUtpRUdUWjM2S2IzWEdiNHhGNkpYamY2Wkd3RURSS3lJbmJzSnZIaU91Y19pQ2FCNWJBa2NuclpQZjlPc2JvR2tGNjBTN0pHQkdjaWtzNWMxNzFJMg?oc=5
+
+Aldar records over AED 900 million in sales at Canopies Sanctuary launch on Yas Island    PropNewsTime

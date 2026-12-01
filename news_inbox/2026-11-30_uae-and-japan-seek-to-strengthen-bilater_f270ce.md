@@ -1,0 +1,5 @@
+# UAE and Japan seek to strengthen bilateral ties
+source: The National
+url: https://news.google.com/rss/articles/CBMirAFBVV95cUxQOHNkOGtpSXZHTDhBYXVFSTgwVk80aWhEVmg3WEZIQUo5SW05OVpfSTdTZVpnRVNtaWE4VU5fNmI3TzAtVE9OR1BiU1U3eElMa0NNRUg5VDl3ejNrcFlucVUzRGNyc01jNWhxbGNrVl80MkozR2ExX2JXNGFGUGVCbVBDVm5ITmc5UmR1aHdTclJBcDV4NGFQMC1jZklMcnZET0h3dU1ZQUt5YWhB?oc=5
+
+UAE and Japan seek to strengthen bilateral ties    The National

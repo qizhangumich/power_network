@@ -1,0 +1,5 @@
+# Masdar aims to identify Azerbaijan's key competencies and competitive advantages
+source: Report.az
+url: https://news.google.com/rss/articles/CBMirAFBVV95cUxQRWxaVmxfbDcwUl9yVkxHME9pSzNUVm9QaFh3bVAzNUtsc2dvZWFZWXlfZmg5NmhJdHMtSlFxUWQ1dmVjUGlKS3J4dmF1WWRxMENVWEZMRFBYa3RzNTh5bXJNbV9mc0VydGVZTUdLYVA5MzRiV01FMi00Q041R0Y0N2tVQUs4cGV2SUc4dGxZSEMxWldmWFg5UGxualE5R3JDcWJaaVZ4ZU9XcWNS?oc=5
+
+Masdar aims to identify Azerbaijan's key competencies and competitive advantages    Report.az

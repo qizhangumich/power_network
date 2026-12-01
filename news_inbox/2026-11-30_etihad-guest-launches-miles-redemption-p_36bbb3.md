@@ -1,0 +1,5 @@
+# Etihad Guest launches miles redemption partnership with Maldivian
+source: TravelBiz Monitor
+url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZVVFdkRjd3YxdS15NmZNazBGSWVDNGlOUnJIUzVmZ20wX0dUbGhYRjJoQ21IaUN6WC01b3BPM01jZVVtY2FfYjlKbFBnWUdRYWRoUVR0d1Q1RUNFTEh4MjNGME84WV9MTmZjWEc2TWR3OGlHMjJrX3pFdTFCM184TklkUFNYVkVZMkw4S0JPeGM5WXNPUEgxTW5XcVVpRmtXWWZicTIxTWlGdUk?oc=5
+
+Etihad Guest launches miles redemption partnership with Maldivian    TravelBiz Monitor

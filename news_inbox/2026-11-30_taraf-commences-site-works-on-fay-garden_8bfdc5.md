@@ -1,0 +1,5 @@
+# Taraf commences site works on Fay Gardens in Masdar City
+source: Zawya
+url: https://news.google.com/rss/articles/CBMiugFBVV95cUxPNVNzR21IQWZ6UThpN0RNZnpGNUlUMXoxRDBCY2hpZ3pEdVNaTlJkdkxWYURqWGFhSUJMWXAzaHFWdUJpajZXaDhiSW5LSmpxTmhLc3M1UlI2TE41bklJY2lqMnlxa2JlZUI2ZlNRbDVIamdtRVZ5ODROMnJRckZLa2E5THo3NUFXVHJFZk5hc1JsM1hlOGdUSThFSjJGTm1aLW5RZnVOTTVaNG5ZTDdKN2IyRlZ5VDAwNUE?oc=5
+
+Taraf commences site works on Fay Gardens in Masdar City    Zawya

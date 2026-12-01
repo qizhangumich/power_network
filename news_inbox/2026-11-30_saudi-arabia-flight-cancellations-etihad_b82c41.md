@@ -1,0 +1,5 @@
+# Saudi Arabia flight cancellations: Etihad, Air India and others extend suspensions
+source: The National
+url: https://news.google.com/rss/articles/CBMiywFBVV95cUxQNGYwaFgybGhObzVaZnVpZTB4ME1MUHI1S2lPeVpXU1p0VUc5OEVjV2thSVFmanA0dm5aTXVfOEItUUZER3ctbjBGcXQzLW5neGUyVTJPcUVQVXFhMmY0cG91RVFZUzMtRHRvb0x0ZlZ5U2ZKVmRSWVl1MEhaYzBmbDhIRC1KYnBXLWZDT1pWQk0yU2g0X3lDbEYzMXdmamh5cXVXdUlmaGpsVDNyTEV1TDFmWXB5V0x4dFRGRTJybDd0amZfVXgwaDlDaw?oc=5
+
+Saudi Arabia flight cancellations: Etihad, Air India and others extend suspensions    The National
