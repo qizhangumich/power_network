@@ -4452,6 +4452,20 @@ const PEOPLE = [
   {id:"mohammed_al_hammadi", n:"Mohammed Al Hammadi", t:2, p:62, s:"health", roles:[
     ["lst_4007","Vice Chairman","board","v"],
     ["lst_4007","Managing Director & CEO","executive","v"]]},
+  {id:"badr_al_bader", n:"Badr Al-Bader", t:2, p:60, s:"education", roles:[
+    ["misk_foundation","Chief Executive Officer","executive","ns"]]},
+  {id:"jehad_salem_othman", n:"Jehad Salem Othman Al Twairki", t:2, p:60, s:"tech", roles:[
+    ["dar_albalad","Chief Executive Officer","executive","v"]]},
+  {id:"bassam_bin_ibrahim", n:"Bassam bin Ibrahim bin Salama", t:2, p:60, s:"tech", roles:[
+    ["dar_albalad","Managing Director","executive","v"]]},
+  {id:"abdulaziz_bin_ibrahim_b", n:"Abdulaziz bin Ibrahim bin Salama", t:2, p:52, s:"tech", roles:[
+    ["dar_albalad","Board Member (Non-Executive)","board","v"]]},
+  {id:"majed_bin_saad", n:"Majed bin Saad Al Osaimi", t:2, p:62, s:"industry", roles:[
+    ["itmam_consulting","Chairman of the Board","board","v"]]},
+  {id:"abdulaziz_bin_abdulrahman_b_b", n:"Abdulaziz bin Abdulrahman Al Faryan", t:2, p:62, s:"industry", roles:[
+    ["itmam_consulting","Vice Chairman of the Board","board","v"]]},
+  {id:"adham_bin_saleh", n:"Adham bin Saleh Qari", t:2, p:60, s:"industry", roles:[
+    ["itmam_consulting","Managing Director and Chief Executive Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [

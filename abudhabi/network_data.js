@@ -357,6 +357,7 @@ const INSTITUTIONS = [
   {id:"national_investor_pr", n:"The National Investor Pr.J.S.C.", s:"finance", t:3, p:52, short:"The National Investor"},
   {id:"apollo_global_mgmt", n:"Apollo Global Management, Inc.", s:"finance", t:3, p:64, short:"Apollo Global Mgmt"},
   {id:"orion_ad", n:"Orion Abu Dhabi", s:"materials", t:2, p:58, short:"Orion AD"},
+  {id:"etimad", n:"Etimad Holding", s:"tech", t:2, p:60, short:"Etimad Holding"},
 ];
 
 const PEOPLE = [
@@ -1281,6 +1282,7 @@ const PEOPLE = [
   {id:"samer_halawa", n:"Samer Halawa", t:2, p:58, s:"sovereign", roles:[
     ["mubadala","Chief Legal Officer","executive","v"],
     ["mubadala_capital","Board Member","board","v"],
+    ["globalfoundries","Director (Mubadala nominee)","board","v"],
     ]},
   {id:"saeed_al_mazrouei", n:"Saeed Al Mazrouei", t:2, p:60, s:"sovereign", roles:[
     ["mubadala","Managing Director & CEO, Abu Dhabi Investment Council","executive","v"],
@@ -5335,6 +5337,9 @@ const PEOPLE = [
   {id:"mohamed_hasan_abdulla", n:"Mohamed Hasan Abdulla Omran Al Shamsi", t:2, p:62, s:"tech", roles:[
     ["lst_alphadata","Chairman of the Board","board","ns"],
     ]},
+  {id:"saif_al_noaimi", n:"Saif Al Noaimi", t:2, p:60, s:"comm", roles:[
+    ["flash","Board Member (2023; subsequently became CEO of Ethara after Flash/ADMM merger)","board","v"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -5637,6 +5642,7 @@ const OWNERSHIP = [
   ["mubadala_capital","apollo_global_mgmt","~10% minority stake acquired Nov 2026","ns"],
   ["lst_adaviation","adq","additional 12.17% stake via ADQ Aviation and Aerospace Services, from Mamoura Diversified Global Holding, Nov 2026","ns"],
   ["orion_ad","adq","joint venture","v"],
+  ["etimad","edge_grp","wholly owned subsidiary","v"],
 ];
 
 const FAMILY = [

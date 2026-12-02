@@ -1442,6 +1442,7 @@ const PEOPLE = [
   {id:"ibrahim_saleh_al", n:"Ibrahim Saleh Al Tharban", t:2, p:52, s:"finance", roles:[
     ["lst_arzan","Board Member","board","v"]]},
   {id:"emad_abdullah_al", n:"Emad Abdullah Al Essa", t:2, p:52, s:"finance", roles:[
+    ["lst_acico","Chairman of the Board","board","v"],
     ["lst_arzan","Board Member","board","v"]]},
   {id:"issa_abdullah_al", n:"Issa Abdullah Al Muzaini", t:2, p:52, s:"finance", roles:[
     ["lst_arzan","Board Member","board","v"]]},
@@ -2517,6 +2518,8 @@ const PEOPLE = [
     ["kng","Undersecretary of the National Guard","executive","v"]]},
   {id:"sheikh_faisal_nawaf", n:"Sheikh Faisal Nawaf Al-Ahmad Al-Sabah", t:2, p:58, s:"gov", roles:[
     ["kng","Deputy Chief of the National Guard","executive","v"]]},
+  {id:"ahmed_ghassan_al", n:"Ahmed Ghassan Al-Khaled", t:2, p:62, s:"materials", roles:[
+    ["lst_acico","Vice Chairman of the Board","board","v"]]},
 ];
 
 const OWNERSHIP = [

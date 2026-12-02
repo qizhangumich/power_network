@@ -2781,6 +2781,8 @@ const PEOPLE = [
     ["qfa","Member of the Executive Committee","board","v"]]},
   {id:"nasser_saeed_mohammed", n:"Nasser Saeed Mohammed Hamid Al Suwaidi", t:2, p:58, s:"industry", roles:[
     ["qcaa","President","executive","ns"]]},
+  {id:"sheikh_mansoor_mohamed", n:"Sheikh Mansoor Mohamed J M Al-Thani", t:2, p:62, s:"consumer_stap", roles:[
+    ["dandy","Chairman of the Board of Directors","board","v"]]},
 ];
 
 const OWNERSHIP = [

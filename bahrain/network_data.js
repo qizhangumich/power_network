@@ -3972,6 +3972,8 @@ const PEOPLE = [
     ["vcbank","Head of Compliance and MLRO","executive","v"]]},
   {id:"damian_bush", n:"Damian Bush", t:2, p:60, s:"consumer_disc", roles:[
     ["al_dana_theatre","Chief Executive Officer","executive","ns"]]},
+  {id:"dimitris_moulavasilis", n:"Dimitris Moulavasilis", t:2, p:62, s:"health", roles:[
+    ["amana_healthcare","Chairman, Amana Healthcare Bahrain (also Group CEO, M42)","board","v"]]},
 ];
 
 const OWNERSHIP = [

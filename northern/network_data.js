@@ -243,6 +243,13 @@ const INSTITUTIONS = [
   {id:"green_petrochem", n:"Green Petrochem Industry FZC", s:"energy", t:3, p:52, short:"Green Petrochem"},
   {id:"beam_education", n:"Bukhatir Education Advancement and Management International", s:"education", t:3, p:53, short:"BEAM Education"},
   {id:"conmix", n:"Conmix Ltd", s:"materials", t:3, p:54, short:"Conmix"},
+  {id:"ewec", n:"Emirates Waste to Energy Company", s:"utilities", t:2, p:62, short:"EWEC"},
+  {id:"beeah_energy", n:"BEEAH Energy", s:"energy", t:3, p:56, short:"BEEAH Energy"},
+  {id:"beeah_recycling", n:"BEEAH Recycling", s:"industry", t:3, p:54, short:"BEEAH Recycling"},
+  {id:"re_life", n:"re.life", s:"tech", t:3, p:52, short:"re.life"},
+  {id:"sharjah_taxi", n:"Sharjah Taxi", s:"industry", t:2, p:58, short:"Sharjah Taxi"},
+  {id:"rafid", n:"Rafid Automotive Solutions", s:"consumer_disc", t:3, p:54, short:"Rafid"},
+  {id:"souq_al_jubail", n:"Souq Al Jubail", s:"consumer_stap", t:3, p:54, short:"Souq Al Jubail"},
 ];
 
 const PEOPLE = [
@@ -263,6 +270,8 @@ const PEOPLE = [
     ["shj_execco","Chairman","political","v"]],
     note:"Grandson of the Ruler; runs day-to-day government execution across Sharjah's departments."},
   {id:"bodour", n:"H.H. Sheikha Bodour Al Qasimi", t:0, p:82, s:"comm", roles:[
+    ["omran_properties","Chairperson of the Board of Directors","board","v"],
+    ["kalimat","Founder & Chief Executive Officer","executive","v"],
     ["eagle_hills_sharjah","Chairperson of Shurooq (chairs Eagle Hills Sharjah Development LLC board)","board","v"],
     ["aus","Chairperson of the Board of Trustees","board","v"],
     ["sba","Chairperson","board","v"],
@@ -393,6 +402,7 @@ const PEOPLE = [
     ["al_qasimi_fdn","Chair of the Board","board","ns"],
     ["rakbank","Chairman","board","v"]]},
   {id:"h_h_shaikha", n:"H.H. Shaikha Amneh Al Qasimi", t:2, p:62, s:"finance", roles:[
+    ["rak_academy","Chairperson - Board of Governors","board","v"],
     ["rak_ido","Chairwoman","board","v"],
     ["rakbank","Vice Chair","board","v"]]},
   {id:"salem_ali_al", n:"Salem Ali Al Sharhan", t:2, p:52, s:"finance", roles:[
@@ -1891,6 +1901,14 @@ const PEOPLE = [
     ["expo_centre_sharjah","Board Member","board","v"]]},
   {id:"mohamed_ali_hilal", n:"Mohamed Ali Hilal Al Hazami", t:2, p:52, s:"consumer_disc", roles:[
     ["expo_centre_sharjah","Board Member","board","v"]]},
+  {id:"ahmed_al_ali", n:"Ahmed Al Ali", t:2, p:46, s:"comm", roles:[
+    ["kalimat","General Manager","executive","v"]]},
+  {id:"colja_christian_smely", n:"Colja Christian Smely", t:2, p:62, s:"education", roles:[
+    ["rak_academy","Chair of the Executive Committee (Board of Governors)","board","v"]]},
+  {id:"heba_fatani", n:"Heba Fatani", t:2, p:58, s:"gov", roles:[
+    ["rak_media_office","Director General","executive","v"]]},
+  {id:"syed_armaan_yehia", n:"Syed Armaan Yehia", t:2, p:60, s:"industry", roles:[
+    ["fly_jinnah","Chief Executive Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2020,6 +2038,13 @@ const OWNERSHIP = [
   ["expo_centre_sharjah","scci","subsidiary","v"],
   ["beam_education","bukhatir","subsidiary","v"],
   ["conmix","bukhatir","subsidiary","v"],
+  ["ewec","beeah","joint venture (BEEAH + Tadweer Group)","v"],
+  ["beeah_energy","beeah","subsidiary","v"],
+  ["beeah_recycling","beeah","subsidiary","v"],
+  ["re_life","beeah","subsidiary","v"],
+  ["sharjah_taxi","sharjah_asset_mgmt","subsidiary","v"],
+  ["rafid","sharjah_asset_mgmt","subsidiary","v"],
+  ["souq_al_jubail","sharjah_asset_mgmt","subsidiary","v"],
 ];
 
 const FAMILY = [

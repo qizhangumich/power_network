@@ -284,6 +284,7 @@ const INSTITUTIONS = [
   {id:"mod_oman", n:"Ministry of Defence", s:"gov", t:1, p:76, short:"MoD Oman"},
   {id:"tender_board", n:"Tender Board", s:"gov", t:2, p:56, short:"Tender Board"},
   {id:"dgsm", n:"Directorate General for Standards and Metrology", s:"gov", t:3, p:52, short:"DGSM"},
+  {id:"hp_sohar", n:"Hutchison Ports Sohar", s:"industry", t:2, p:58, short:"HP Sohar"},
 ];
 
 const PEOPLE = [
@@ -2512,6 +2513,7 @@ const OWNERSHIP = [
   ["natl_fund_emerg","mof_om","established within","v"],
   ["mwasalat","asyad","subsidiary of","v"],
   ["dgsm","moci_om","directorate of","v"],
+  ["hp_sohar","asyad","JV, Rakiza/OIA ~31%","v"],
 ];
 
 const FAMILY = [
@@ -2617,4 +2619,5 @@ const AKA = {
   oman_housing_bank:["OHB"],
   royal_opera_house:["ROHM"],
   mod_oman:["MoD"],
+  hp_sohar:["Oman International Container Terminal","OICT"],
 };
