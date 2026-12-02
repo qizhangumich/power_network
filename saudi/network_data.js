@@ -608,6 +608,8 @@ const INSTITUTIONS = [
   {id:"misk_foundation", n:"Misk Foundation", s:"education", t:2, p:60, short:"Misk Foundation"},
   {id:"taif_university", n:"Taif University", s:"education", t:2, p:56, short:"Taif University"},
   {id:"ar_razi", n:"Saudi Methanol Company (Ar-Razi)", s:"materials", t:3, p:54, short:"Ar-Razi"},
+  {id:"dar_albalad", n:"Dar Albalad for Business Solutions Co.", s:"tech", t:2, p:52, short:"Dar Albalad"},
+  {id:"itmam_consulting", n:"Itmam Consulting Co.", s:"industry", t:3, p:50, short:"Itmam Consulting"},
 ];
 
 const PEOPLE = [
@@ -2072,6 +2074,7 @@ const PEOPLE = [
   {id:"fahad_alrasheed", n:"Fahad Alrasheed", t:2, p:52, s:"realestate", roles:[
     ["new_murabba","Board Member - Independent","board","v"]]},
   {id:"fawaz_alhokair", n:"Fawaz Alhokair", t:2, p:52, s:"realestate", roles:[
+    ["lst_4321","Chairman","board","v"],
     ["new_murabba","Board Member - Independent","board","v"]]},
   {id:"sabah_barakat", n:"Sabah Barakat", t:2, p:60, s:"realestate", roles:[
     ["new_murabba","Acting Chief Executive Officer","executive","ns"]]},
@@ -2471,6 +2474,7 @@ const PEOPLE = [
     ["jeddah_chamber","Chairman of the Board of Directors","board","ns"],
     ["naghi","Chairman","board","v"]]},
   {id:"yaser_yousuf_naghi", n:"Yaser Yousuf Naghi", t:2, p:62, s:"conglomerate", roles:[
+    ["lst_8030","Chairman","board","v"],
     ["naghi","Chairman Cigalah Group","board","v"]]},
   {id:"ammar_y_naghi", n:"Ammar Y Naghi", t:2, p:62, s:"conglomerate", roles:[
     ["naghi","Chairman United Yousef M. Naghi Co. Group","board","v"]]},
@@ -3384,6 +3388,7 @@ const PEOPLE = [
     ["magrabi_hospitals","CEO","executive","ns"],
     ["xenel","Board Member","board","v"]]},
   {id:"aamer_a_alireza", n:"Aamer A. Alireza", t:2, p:62, s:"industry", roles:[
+    ["lst_2190","Chairman","board","v"],
     ["xenel","Board Member & Executive Committee Chairman","board","v"]]},
   {id:"raaid_k_alireza", n:"Raaid K. Alireza", t:2, p:60, s:"industry", roles:[
     ["xenel","Managing Director","executive","v"]]},
@@ -4382,6 +4387,71 @@ const PEOPLE = [
     ["lst_1150","Independent Board Member (Audit Committee Chair)","board","v"]]},
   {id:"haitham_rashid_al", n:"Haitham Rashid Al Shaikhmubarak", t:2, p:52, s:"finance", roles:[
     ["lst_1150","Independent Board Member","board","v"]]},
+  {id:"abdulmajeed_bin_ibrahim", n:"Abdulmajeed bin Ibrahim Al-Sultan", t:2, p:62, s:"finance", roles:[
+    ["lst_1020","Chairman of the Board","board","v"]]},
+  {id:"mohammed_saad_bindawood", n:"Mohammed Saad Bindawood", t:2, p:62, s:"finance", roles:[
+    ["lst_1020","Vice Chairman","board","v"]]},
+  {id:"naif_abdulkareem_al", n:"Naif Abdulkareem Al-Abdulkareem", t:2, p:60, s:"finance", roles:[
+    ["lst_1020","CEO & Managing Director","executive","v"]]},
+  {id:"ibrahim_a_al_b", n:"Ibrahim A. Al-Omar", t:2, p:58, s:"finance", roles:[
+    ["lst_1020","Senior Vice President & Chief Operations Officer","executive","v"]]},
+  {id:"hamad_i_al", n:"Hamad I. Al-Essa", t:2, p:58, s:"finance", roles:[
+    ["lst_1020","Senior Vice President & Chief Compliance and AFC Officer","executive","v"]]},
+  {id:"khalid_abdulrahman_al", n:"Khalid Abdulrahman Al-Rajhi", t:2, p:62, s:"materials", roles:[
+    ["lst_3030","Chairman","board","v"]]},
+  {id:"mohammed_abdulkarim_al", n:"Mohammed Abdulkarim Al Khereiji", t:2, p:62, s:"materials", roles:[
+    ["lst_3030","Vice Chairman","board","v"]]},
+  {id:"muneera_hejab_monahi", n:"Muneera Hejab Monahi AlDossary", t:2, p:62, s:"industry", roles:[
+    ["lst_2190","Vice Chairwoman","board","v"]]},
+  {id:"mauricio_zuazua", n:"Mauricio Zuazua", t:2, p:60, s:"industry", roles:[
+    ["lst_2190","Group CEO","executive","v"]]},
+  {id:"abdulrazzaq_bindawood", n:"Abdulrazzaq BinDawood", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_4161","Chairman","board","v"]]},
+  {id:"abdulkhaliq_bindawood", n:"AbdulKhaliq BinDawood", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_4161","Vice Chairman","board","v"]]},
+  {id:"ahmad_abdulrazzaq_bindawood", n:"Ahmad Abdulrazzaq BinDawood", t:2, p:60, s:"consumer_stap", roles:[
+    ["lst_4161","CEO","executive","v"]]},
+  {id:"samir_abdulhadi", n:"Samir Abdulhadi", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_4163","Chairman","board","v"]]},
+  {id:"ibrahim_alrowais", n:"Ibrahim Alrowais", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_4163","Vice Chairman","board","v"]]},
+  {id:"tarek_alkasabi", n:"Tarek Alkasabi", t:2, p:62, s:"health", roles:[
+    ["lst_4004","Chairman","board","v"]]},
+  {id:"mohiuddin_kamel", n:"Mohiuddin Kamel", t:2, p:62, s:"health", roles:[
+    ["lst_4004","Vice Chairman","board","v"]]},
+  {id:"muteab_bin_abdullah", n:"Muteab bin Abdullah Altukeas", t:2, p:60, s:"health", roles:[
+    ["lst_4004","CEO","executive","v"]]},
+  {id:"prince_mishal_al", n:"Prince Mishal Al Saud", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_6017","Chairman","board","ns"]]},
+  {id:"abdulaziz_bin_abdulrahman_b", n:"Abdulaziz bin Abdulrahman Al Omran", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_6017","Vice Chairman","board","v"]]},
+  {id:"ghassab_bin_salman", n:"Ghassab Bin Salman Bin Mandeel", t:2, p:60, s:"consumer_disc", roles:[
+    ["lst_6017","CEO","executive","v"]]},
+  {id:"salman_alhokair", n:"Salman Alhokair", t:2, p:62, s:"realestate", roles:[
+    ["lst_4321","Vice Chairman","board","v"]]},
+  {id:"kamel_alqalam", n:"Kamel Alqalam", t:2, p:60, s:"realestate", roles:[
+    ["lst_4321","Managing Director","executive","v"]]},
+  {id:"alison_rehill_erguven", n:"Alison Rehill-Erguven", t:2, p:60, s:"realestate", roles:[
+    ["lst_4321","CEO","executive","ns"]]},
+  {id:"rakan_abdullah_abunayyan", n:"Rakan Abdullah Abunayyan", t:2, p:62, s:"finance", roles:[
+    ["lst_8030","Vice Chairman","board","v"]]},
+  {id:"umar_abdulrahman_almahmoud", n:"Umar Abdulrahman AlMahmoud", t:2, p:60, s:"finance", roles:[
+    ["lst_8030","CEO","executive","v"]]},
+  {id:"georgi_markov", n:"Georgi Markov", t:2, p:58, s:"finance", roles:[
+    ["lst_8030","CFO","executive","v"]]},
+  {id:"mazen_abdullah_abduljabbar", n:"Mazen Abdullah Abduljabbar", t:2, p:52, s:"finance", roles:[
+    ["lst_8030","Non-Executive Board Member","board","v"]]},
+  {id:"yousef_ali_zaid", n:"Yousef Ali Zaid Al Quraishi", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_4003","Chairman","board","v"]]},
+  {id:"fozan_mohammed_ahmed", n:"Fozan Mohammed Ahmed AlFozan", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_4003","Vice Chairman","board","v"]]},
+  {id:"ali_mansour", n:"Ali Mansour", t:2, p:60, s:"consumer_disc", roles:[
+    ["lst_4003","CEO","executive","v"]]},
+  {id:"abdulaziz_al_hammadi", n:"Abdulaziz Al Hammadi", t:2, p:62, s:"health", roles:[
+    ["lst_4007","Chairman","board","v"]]},
+  {id:"mohammed_al_hammadi", n:"Mohammed Al Hammadi", t:2, p:62, s:"health", roles:[
+    ["lst_4007","Vice Chairman","board","v"],
+    ["lst_4007","Managing Director & CEO","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -5002,4 +5072,6 @@ const AKA = {
   misk_foundation:["MiSK","Mohammed bin Salman Foundation"],
   taif_university:["TU"],
   ar_razi:["Al-Razi"],
+  dar_albalad:["Dar Al Balad"],
+  itmam_consulting:["ITMAM"],
 };

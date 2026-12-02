@@ -1,16 +1,12 @@
 ﻿region,institution_id,name,sector,power,people_linked,status
-oman,mod_oman,Ministry of Defence,gov,76,1,pending
 kuwait,national_assembly,National Assembly,gov,72,0,skip
-kuwait,kng,Kuwait National Guard,gov,68,1,pending
 bahrain,defence_affairs,Ministry of Defence Affairs,gov,66,1,done
 bahrain,national_guard,National Guard,gov,66,1,done
 qatar,sjc,Supreme Judiciary Council,gov,66,1,skip
 bahrain,judicial_council,Supreme Judicial Council,gov,64,1,done
 kuwait,paaet,Public Authority for Applied Education and Training,education,64,1,pending
 kuwait,sab_kuwait,State Audit Bureau,gov,64,1,pending
-oman,state_audit_inst,State Audit Institution,gov,64,1,pending
 qatar,eni,Eni,energy,64,0,skip
-qatar,daam_fund,Social and Sport Contribution Fund,sovereign,64,1,pending
 saudi,psmmc,Prince Sultan Military Medical City,health,64,0,pending
 abudhabi,omv,OMV,energy,62,0,pending
 abudhabi,moelis,Moelis & Company,finance,62,0,pending
@@ -38,7 +34,6 @@ qatar,qatarenergy_trading,QatarEnergy Trading LLC,energy,60,1,skip
 qatar,katara_foundation,Katara Cultural Village Foundation,gov,60,1,pending
 qatar,qgosm,Qatar General Organization for Standards and Metrology,gov,60,1,pending
 qatar,mowasalat,Mowasalat (Karwa),industry,60,1,pending
-qatar,qfa,Qatar Football Association,gov,60,1,pending
 saudi,fas,Saudi FAS Holding Company,consumer_disc,60,0,pending
 saudi,maaden_aluminium,Ma'aden Aluminium Company,materials,60,1,pending
 saudi,kkh_al_majmaah,King Khalid Hospital - Al Majma'ah,health,60,1,pending
@@ -73,8 +68,6 @@ qatar,qnbfs,QNB Financial Services,finance,58,1,pending
 qatar,cmc,Central Municipal Council,gov,58,1,pending
 qatar,competition_cmte,Competition Protection and Anti-Monopoly Committee,gov,58,1,pending
 qatar,qnbn,Qatar National Broadband Network,comm,58,1,pending
-saudi,lst_6017,Jahez International Company for Information Systems Technology,consumer_disc,58,0,pending
-saudi,lst_4004,Dallah Healthcare Holding Co.,health,58,0,pending
 saudi,lst_4322,Retal Urban Development Co.,realestate,58,0,pending
 saudi,iot_squared,iot squared,tech,58,1,pending
 saudi,taqnia,Saudi Technology Development and Investment Company,tech,58,0,pending
@@ -112,7 +105,6 @@ abudhabi,lst_emobility,Emirates Mobility Company PJSC,industry,57,1,pending
 abudhabi,lst_hayah,Hayah Insurance Company PJSC,finance,57,0,pending
 bahrain,sbpc,Saudi Bahrain Pipeline Company,energy,57,0,skip
 qatar,al_muftah,Al Muftah Group,conglomerate,57,1,pending
-saudi,lst_4003,United Electronics Co. (eXtra),consumer_disc,57,0,pending
 saudi,alturki,Alturki Holding,conglomerate,57,0,pending
 saudi,alesayi,Alesayi Holding,conglomerate,57,0,pending
 saudi,maaden_bauxite,Ma'aden Bauxite and Alumina Company,materials,57,0,pending
@@ -182,7 +174,6 @@ saudi,aljomaih_automotive,Aljomaih Automotive Company,consumer_disc,56,0,pending
 saudi,aljomaih_energy_and,Aljomaih Energy and Water Company,energy,56,0,pending
 saudi,magrabi_hospitals,Magrabi Hospitals and Centers,health,56,1,pending
 abudhabi,birgi_mefar,Birgi Mefar Group,health,55,1,pending
-abudhabi,reem_finance,Reem Finance PJSC,finance,55,0,pending
 abudhabi,nimr_automotive,Nimr Automotive,industry,55,1,pending
 abudhabi,adi_foundation,ADI Foundation,tech,55,1,pending
 dubai,imtiaz_developments,Imtiaz Developments,realestate,55,1,pending
@@ -202,12 +193,12 @@ saudi,sedco_capital,SEDCO Capital Company,finance,55,0,pending
 saudi,madinah_chamber,Madinah Chamber of Commerce and Industry,gov,55,1,pending
 abudhabi,adda,Abu Dhabi Digital Authority,gov,54,1,pending
 abudhabi,marlan_space,Marlan Holding (Marlan Space),tech,54,0,pending
-abudhabi,mhao,Mohamed Hareb Al Otaiba Group,conglomerate,54,0,pending
+abudhabi,mhao,Mohamed Hareb Al Otaiba Group,conglomerate,54,1,pending
 abudhabi,rafed,Rafed,health,54,1,pending
 abudhabi,q_3,Q Holding PJSC,conglomerate,54,0,pending
 abudhabi,q_logistics_hldg,Q Logistics Holding,industry,54,0,pending
 abudhabi,peko,Peko Holdings Limited,tech,54,0,pending
-abudhabi,fabmisr,First Abu Dhabi Bank Misr,finance,54,0,pending
+abudhabi,fabmisr,First Abu Dhabi Bank Misr,finance,54,1,pending
 abudhabi,fab_islamic_fin,First Abu Dhabi Islamic Finance,finance,54,0,pending
 abudhabi,fab_private_bank,FAB Private Bank (Suisse) SA,finance,54,0,pending
 abudhabi,mannesmann_energy,Mannesmann Energy LLC,energy,54,1,pending
@@ -218,7 +209,6 @@ bahrain,blboc,Bahrain Lube Base Oil Company,energy,54,0,pending
 bahrain,sulb,United Steel Company (SULB),materials,54,0,pending
 dubai,dubai_asset_mgmt,Dubai Holding Asset Management,realestate,54,1,pending
 dubai,dh_entertainment,Dubai Holding Entertainment,consumer_disc,54,1,pending
-dubai,mobh,Mohammad Omar Bin Haider Holding Group,conglomerate,54,1,pending
 dubai,driven_properties,Driven Properties,realestate,54,1,pending
 dubai,key_mavens,Key Mavens Group,realestate,54,1,pending
 dubai,minor_hotels_mea,Minor Hotel Group MEA DMCC,consumer_disc,54,1,pending
@@ -227,13 +217,12 @@ dubai,insead,INSEAD,education,54,0,pending
 dubai,merex_investment,Merex Investment Company,realestate,54,1,pending
 dubai,alserkal,Alserkal Group,conglomerate,54,1,pending
 dubai,bayut,Bayut,tech,54,1,pending
-dubai,itp_media,ITP Media Group,comm,54,1,pending
 dubai,faces,Faces,consumer_disc,54,0,pending
 dubai,al_majid_property,Al Majid Property Co LLC,realestate,54,0,pending
 dubai,birmingham_dubai,University of Birmingham Dubai,education,54,1,pending
 dubai,bits_pilani_dubai,BITS Pilani Dubai Campus,education,54,1,pending
 dubai,rit_dubai,Rochester Institute of Technology Dubai,education,54,1,pending
-dubai,b_huth,Dubai Public Policy Research Centre,gov,54,0,pending
+dubai,b_huth,Dubai Public Policy Research Centre,gov,54,1,pending
 dubai,beyond_developments,BEYOND Developments,realestate,54,0,pending
 dubai,p_o_maritime,P&O Maritime Logistics,industry,54,0,pending
 kuwait,al_sagar,Al Sagar Group,conglomerate,54,1,pending
@@ -313,7 +302,6 @@ abudhabi,provis,Provis Real Estate Management,realestate,52,0,pending
 abudhabi,emirates_policy_ctr,Emirates Policy Center,gov,52,0,pending
 abudhabi,q_mobility,Q Mobility LLC,industry,52,0,pending
 abudhabi,danat_al_emarat,Danat Al Emarat Hospital for Women & Children,health,52,1,pending
-abudhabi,healthpoint,Healthpoint Hospital,health,52,1,pending
 bahrain,premo,Premo Group,industry,52,1,pending
 bahrain,al_dana_theatre,Beyon Al Dana Amphitheatre,consumer_disc,52,1,pending
 bahrain,balexco,Bahrain Aluminium Extrusion Co.,materials,52,1,pending
@@ -370,6 +358,7 @@ qatar,al_attiya_motors,Al Attiya Motors & Trading Company,consumer_disc,52,1,pen
 qatar,positron_ai,Positron AI,tech,52,0,pending
 qatar,qatar_diamond_exchange,Qatar Diamond Exchange,finance,52,1,pending
 qatar,qatar_crafts_council,Qatar Fashion and Crafts Council,gov,52,1,pending
+qatar,dandy,Dandy Ltd Company Q.P.S.C.,consumer_stap,52,0,pending
 saudi,axelerated_sol,Axelerated Solutions,tech,52,0,pending
 saudi,western_bakeries,Western Bakeries Company,consumer_stap,52,0,pending
 saudi,red_sea_hospital,The Red Sea Hospital,health,52,0,pending
@@ -382,12 +371,12 @@ saudi,lean_technologies,Lean Technologies,tech,52,0,pending
 saudi,floward,Floward,consumer_disc,52,0,pending
 saudi,alireza,Haji Abdullah Alireza & Co. Ltd.,conglomerate,52,0,pending
 saudi,alinma_capital,Alinma Capital Company,finance,52,0,pending
-abudhabi,foodco,Foodco National Foodstuff PJSC,consumer_stap,51,0,pending
+saudi,dar_albalad,Dar Albalad for Business Solutions Co.,tech,52,0,pending
+abudhabi,foodco,Foodco National Foodstuff PJSC,consumer_stap,51,1,pending
 bahrain,ibn_al_nafees,Ibn Al-Nafees Hospital,health,51,0,pending
 abudhabi,lst_2pointzero,Two Point Zero Group PJSC,tech,50,0,pending
 abudhabi,lst_saga,Sagasse Investment Company Plc,finance,50,0,pending
 abudhabi,lst_e7,E7 Group PJSC,industry,50,1,pending
-abudhabi,lst_alphadata,Alpha Data PJSC,tech,50,1,pending
 abudhabi,lst_scidc,Sharjah Cement and Industrial Development Co. PJSC,materials,50,0,pending
 abudhabi,lst_manazel,Manazel PJSC,realestate,50,0,pending
 abudhabi,lst_sudatel,Sudatel Telecom Group Limited,comm,50,0,pending
@@ -567,7 +556,6 @@ saudi,lst_3007,Oasis Trading and Marketing Co.,materials,50,0,pending
 saudi,lst_3008,Al Kathiri Holding Co.,materials,50,0,pending
 saudi,lst_3010,Arabian Cement Co.,materials,50,0,pending
 saudi,lst_3020,Yamama Cement Co.,materials,50,0,pending
-saudi,lst_3030,Saudi Cement Co.,materials,50,0,pending
 saudi,lst_3040,Qassim Cement Co.,materials,50,0,pending
 saudi,lst_3050,Southern Province Cement Co.,materials,50,0,pending
 saudi,lst_3060,Yanbu Cement Co.,materials,50,0,pending
@@ -603,7 +591,6 @@ saudi,lst_1834,Saudi Manpower Solutions Co. (SMASCO),industry,50,0,pending
 saudi,lst_1835,Tamkeen Human Resources Co.,industry,50,0,pending
 saudi,lst_4270,Saudi Printing and Packaging Co. (SPPC),industry,50,0,pending
 saudi,lst_6004,Catrion Catering Holding Co.,industry,50,0,pending
-saudi,lst_2190,Saudi Industrial Services Co. (SISCO Holding),industry,50,0,pending
 saudi,lst_4031,Saudi Ground Services Co.,industry,50,0,pending
 saudi,lst_4260,Budget Saudi Rent a Car Co.,industry,50,0,pending
 saudi,lst_4261,Theeb Rent a Car Co.,industry,50,0,pending
@@ -641,9 +628,7 @@ saudi,lst_4001,Abdullah Al Othaim Markets Co.,consumer_stap,50,0,pending
 saudi,lst_4006,Farm Superstores Co.,consumer_stap,50,0,pending
 saudi,lst_4061,Anaam International Holding Group,consumer_stap,50,0,pending
 saudi,lst_4160,Thimar Development Holding Co.,consumer_stap,50,0,pending
-saudi,lst_4161,Bindawood Holding Co.,consumer_stap,50,0,pending
 saudi,lst_4162,Almunajem Foods Co.,consumer_stap,50,0,pending
-saudi,lst_4163,Aldawaa Medical Services Co.,consumer_stap,50,0,pending
 saudi,lst_2100,Wafrah for Industry and Development Co.,consumer_stap,50,0,pending
 saudi,lst_2281,Tanmiah Food Co.,consumer_stap,50,0,pending
 saudi,lst_2282,Naqi Water Co.,consumer_stap,50,0,pending
@@ -664,14 +649,12 @@ saudi,lst_6090,Jazan Development Co. (JAZADCO),consumer_stap,50,0,pending
 saudi,lst_2140,Ayyan Investment Co.,health,50,1,pending
 saudi,lst_2230,Saudi Chemical Co.,health,50,0,pending
 saudi,lst_4005,Care National Medical and Rehabilitation Center Co.,health,50,0,pending
-saudi,lst_4007,Al Hammadi Holding Co.,health,50,0,pending
 saudi,lst_4014,Middle East Healthcare Co. (Equipment House),health,50,0,pending
 saudi,lst_4018,Almoosa Health Co.,health,50,0,pending
 saudi,lst_4019,SMC Healthcare Co.,health,50,0,pending
 saudi,lst_4021,Canadian Medical Center Co. (CMCER),health,50,0,pending
 saudi,lst_2070,Saudi Pharmaceutical Industries and Medical Appliances Corp. (SPIMACO),health,50,0,pending
 saudi,lst_4016,Avalon Pharma (Middle East Pharmaceutical Industries Co.),health,50,0,pending
-saudi,lst_1020,Bank Aljazira,finance,50,0,pending
 saudi,lst_1182,Amlak International Finance Co.,finance,50,0,pending
 saudi,lst_1183,SHL Finance Co.,finance,50,0,pending
 saudi,lst_2120,Saudi Investment Recycling Co. (SAIC),finance,50,0,pending
@@ -681,7 +664,6 @@ saudi,lst_4083,Tasheel Finance Co.,finance,50,0,pending
 saudi,lst_4084,Derayah Financial Co.,finance,50,0,pending
 saudi,lst_4130,Saudi Darb Investment Co.,finance,50,0,pending
 saudi,lst_8012,Aljazira Takaful Taawuni Co.,finance,50,0,pending
-saudi,lst_8030,Mediterranean and Gulf Insurance and Reinsurance Co. (MEDGULF),finance,50,0,pending
 saudi,lst_8040,Al Sagr Cooperative Insurance Co. (Mutakamela),finance,50,0,pending
 saudi,lst_8050,Salama Cooperative Insurance Co.,finance,50,0,pending
 saudi,lst_8060,Walaa Cooperative Insurance Co.,finance,50,0,pending
@@ -708,7 +690,6 @@ saudi,lst_4150,Arriyadh Development Co. (ARDCO),realestate,50,0,pending
 saudi,lst_4230,Red Sea International Co.,realestate,50,0,pending
 saudi,lst_4310,Knowledge Economic City (KEC),realestate,50,0,pending
 saudi,lst_4320,Al Andalus Property Co.,realestate,50,0,pending
-saudi,lst_4321,Cenomi Centers (Arabian Centres Co.),realestate,50,0,pending
 saudi,lst_4323,Sumou Real Estate Co.,realestate,50,0,pending
 saudi,lst_4324,Banan Real Estate Co.,realestate,50,0,pending
 saudi,lst_4325,Masar Al Jazira Real Estate Development Co.,realestate,50,0,pending
@@ -742,3 +723,4 @@ saudi,lst_7211,Saudi Azm for Communication and Information Technology Co.,tech,5
 saudi,lst_4165,Almajed for Oud Co.,consumer_stap,50,0,pending
 saudi,modern_food_industries,Modern Food Industries Company,consumer_stap,50,0,pending
 saudi,h_alireza,Haji Husein Alireza & Co. Ltd.,consumer_disc,50,0,pending
+saudi,itmam_consulting,Itmam Consulting Co.,industry,50,0,pending

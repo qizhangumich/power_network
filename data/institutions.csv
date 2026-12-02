@@ -146,7 +146,7 @@ raytheon_em,Raytheon Emirates,Raytheon Emirates,industry,3,58
 lst_ords,Ooredoo Q.P.S.C.,Ooredoo,comm,1,75
 lst_mbme,MBME Group PJSC,MBME Group,health,2,56
 lst_2pointzero,Two Point Zero Group PJSC,2POINTZERO,tech,2,50
-lst_agility,Agility Global PLC,Agility Global PLC,industry,2,50
+lst_agility,Agility Global PLC,Agility Global,industry,2,70
 lst_apex,Apex Investment PSC,Apex Investment PSC,finance,2,50
 lst_sib,Sharjah Islamic Bank PJSC,SIB,finance,2,64
 lst_inb,Invest Bank P.S.C.,Invest Bank,finance,2,60
@@ -173,10 +173,10 @@ lst_e7,E7 Group PJSC,E7 Group PJSC,industry,2,50
 lst_eshraq,Eshraq Investments PJSC,ESHRAQ,realestate,2,55
 lst_adsb,Abu Dhabi Ship Building PJSC,ADSB,industry,2,50
 lst_gmpc,Gulf Medical Projects Company PJSC,GMPC,health,2,50
-lst_alphadata,Alpha Data PJSC,Alpha Data PJSC,tech,2,50
+lst_alphadata,Alpha Data PJSC,Alpha Data,tech,2,60
 lst_eic,Emirates Insurance Company PJSC,EIC,finance,2,50
 lst_palms,Palms Sports PJSC,Palms Sports PJSC,consumer_disc,2,50
-lst_julphar,Gulf Pharmaceutical Industries P.S.C.,JULPHAR,health,2,50
+lst_julphar,Gulf Pharmaceutical Industries P.S.C.,Julphar,health,2,58
 lst_dhafra,Al Dhafra Insurance Company P.S.C.,DHAFRA,finance,2,50
 lst_scidc,Sharjah Cement and Industrial Development Co. PJSC,SCIDC,materials,2,50
 lst_manazel,Manazel PJSC,Manazel PJSC,realestate,2,50

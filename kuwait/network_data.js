@@ -2513,6 +2513,10 @@ const PEOPLE = [
     ["iru_kuwait","Head of the Insurance Regulatory Unit","executive","ns"]]},
   {id:"sheikh_ahmad_al", n:"Sheikh Ahmad Al-Abdullah Al-Ahmad Al-Sabah", t:2, p:62, s:"energy", roles:[
     ["spc_kuwait","Prime Minister and Chairman of the Supreme Petroleum Council","board","ns"]]},
+  {id:"hamad_salem_al", n:"Hamad Salem Al-Barjas", t:2, p:58, s:"gov", roles:[
+    ["kng","Undersecretary of the National Guard","executive","v"]]},
+  {id:"sheikh_faisal_nawaf", n:"Sheikh Faisal Nawaf Al-Ahmad Al-Sabah", t:2, p:58, s:"gov", roles:[
+    ["kng","Deputy Chief of the National Guard","executive","v"]]},
 ];
 
 const OWNERSHIP = [

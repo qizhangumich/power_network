@@ -172,7 +172,7 @@ const INSTITUTIONS = [
   {id:"lst_ords", n:"Ooredoo Q.P.S.C.", s:"comm", t:1, p:75, short:"Ooredoo"},
   {id:"lst_mbme", n:"MBME Group PJSC", s:"health", t:2, p:56, short:"MBME Group"},
   {id:"lst_2pointzero", n:"Two Point Zero Group PJSC", s:"tech", t:2, p:50, short:"2POINTZERO"},
-  {id:"lst_agility", n:"Agility Global PLC", s:"industry", t:2, p:50, short:"Agility Global PLC"},
+  {id:"lst_agility", n:"Agility Global PLC", s:"industry", t:2, p:70, short:"Agility Global"},
   {id:"lst_apex", n:"Apex Investment PSC", s:"finance", t:2, p:50, short:"Apex Investment PSC"},
   {id:"lst_sib", n:"Sharjah Islamic Bank PJSC", s:"finance", t:2, p:64, short:"SIB"},
   {id:"lst_inb", n:"Invest Bank P.S.C.", s:"finance", t:2, p:60, short:"Invest Bank"},
@@ -199,10 +199,10 @@ const INSTITUTIONS = [
   {id:"lst_eshraq", n:"Eshraq Investments PJSC", s:"realestate", t:2, p:55, short:"ESHRAQ"},
   {id:"lst_adsb", n:"Abu Dhabi Ship Building PJSC", s:"industry", t:2, p:50, short:"ADSB"},
   {id:"lst_gmpc", n:"Gulf Medical Projects Company PJSC", s:"health", t:2, p:50, short:"GMPC"},
-  {id:"lst_alphadata", n:"Alpha Data PJSC", s:"tech", t:2, p:50, short:"Alpha Data PJSC"},
+  {id:"lst_alphadata", n:"Alpha Data PJSC", s:"tech", t:2, p:60, short:"Alpha Data"},
   {id:"lst_eic", n:"Emirates Insurance Company PJSC", s:"finance", t:2, p:50, short:"EIC"},
   {id:"lst_palms", n:"Palms Sports PJSC", s:"consumer_disc", t:2, p:50, short:"Palms Sports PJSC"},
-  {id:"lst_julphar", n:"Gulf Pharmaceutical Industries P.S.C.", s:"health", t:2, p:50, short:"JULPHAR"},
+  {id:"lst_julphar", n:"Gulf Pharmaceutical Industries P.S.C.", s:"health", t:2, p:58, short:"Julphar"},
   {id:"lst_dhafra", n:"Al Dhafra Insurance Company P.S.C.", s:"finance", t:2, p:50, short:"DHAFRA"},
   {id:"lst_scidc", n:"Sharjah Cement and Industrial Development Co. PJSC", s:"materials", t:2, p:50, short:"SCIDC"},
   {id:"lst_manazel", n:"Manazel PJSC", s:"realestate", t:2, p:50, short:"Manazel PJSC"},
@@ -2690,6 +2690,7 @@ const PEOPLE = [
     ["q","Board Member","board","v"],
     ["itc","Chairman, Integrated Transport Centre (Abu Dhabi Mobility)","board","v"],
     ["adha","Chairman of the Board","board","v"],
+    ["fsra","Vice Chairman","board","v"],
     ]},
   {id:"faisal_yousuf_selaitin", n:"Faisal Yousuf Selaitin", t:2, p:62, s:"finance", roles:[
     ["sca","Vice Chairman of the Board of Directors","board","ns"],
@@ -5310,6 +5311,30 @@ const PEOPLE = [
   {id:"nada_shousha", n:"Nada Shousha", t:2, p:52, s:"industry", roles:[
     ["lst_oras","Non-Executive Director (re-elected at AGM 13 May 2026)","board","v"],
     ]},
+  {id:"claudia_soares", n:"Claudia Soares", t:2, p:58, s:"health", roles:[
+    ["healthpoint","Senior Director of Clinical Operations","executive","v"],
+    ]},
+  {id:"manel_boufaied", n:"Manel Boufaied", t:2, p:58, s:"health", roles:[
+    ["healthpoint","Director of Clinical Operations","executive","v"],
+    ]},
+  {id:"hamdan_al_dahmani", n:"Hamdan Al Dahmani", t:2, p:62, s:"finance", roles:[
+    ["reem_finance","Chairman","board","v"],
+    ]},
+  {id:"sara_al_binali", n:"Sara Al Binali", t:2, p:60, s:"finance", roles:[
+    ["reem_finance","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"ahmed_issa", n:"Ahmed Issa", t:2, p:60, s:"finance", roles:[
+    ["fabmisr","Chief Executive Officer & Managing Director","executive","v"],
+    ]},
+  {id:"mohammed_ali_khamis", n:"Mohammed Ali Khamis Mohamed Al Hosani", t:2, p:62, s:"consumer_stap", roles:[
+    ["foodco","Chairman","board","ns"],
+    ]},
+  {id:"mohamed_hareb_al_b", n:"Mohamed Hareb Al Otaiba", t:2, p:62, s:"conglomerate", roles:[
+    ["mhao","Chairman","board","ns"],
+    ]},
+  {id:"mohamed_hasan_abdulla", n:"Mohamed Hasan Abdulla Omran Al Shamsi", t:2, p:62, s:"tech", roles:[
+    ["lst_alphadata","Chairman of the Board","board","ns"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -5633,6 +5658,7 @@ const FAMILY = [
 ];
 
 const AKA = {
+  mubadala_capital:["Mubadala-Linked Fund"],
   adairports:["Zayed International Airport"],
   tarek_sultan:["Tarek Abdulaziz Sultan Al Essa"],
   mbz:["Mohamed bin Zayed","Mohammed bin Zayed","MBZ"],

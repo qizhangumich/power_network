@@ -290,6 +290,7 @@ const INSTITUTIONS = [
   {id:"qfa", n:"Qatar Football Association", s:"gov", t:2, p:60, short:"QFA"},
   {id:"qnrf", n:"Qatar National Research Fund", s:"education", t:2, p:56, short:"QNRF"},
   {id:"civil_defence", n:"General Directorate of Civil Defence", s:"gov", t:2, p:58, short:"Civil Defence"},
+  {id:"dandy", n:"Dandy Ltd Company Q.P.S.C.", s:"consumer_stap", t:2, p:52, short:"Dandy"},
 ];
 
 const PEOPLE = [
@@ -418,6 +419,7 @@ const PEOPLE = [
     ["moehe_q","Minister of Education & Higher Education","political","v"]],
     note:"Moved from the Foreign Ministry / government spokesperson role to Education & Higher Education in the 12 Nov 2024 cabinet reshuffle."},
   {id:"buthaina", n:"H.E. Buthaina Al Nuaimi", t:1, p:72, s:"gov", roles:[
+    ["daam_fund","Member of the Board of Directors","board","v"],
     ["msdf","Minister of Social Development and Family","executive","v"],
     ["qatar_social_work","Minister of Social Development and Family and Chairperson of the Board of Directors of the Qatar Foundation for Social Work","board","v"],
     ["cabinet","Minister of Social Development & Family","political","v"]],
@@ -2042,7 +2044,7 @@ const PEOPLE = [
   {id:"ghanem_bin_mubarak", n:"Ghanem bin Mubarak Al Ali", t:2, p:58, s:"gov", roles:[
     ["moc_qatar","Undersecretary","executive","ns"]]},
   {id:"mohamed_bin_faleh", n:"Mohamed bin Faleh Al-Hajri", t:2, p:58, s:"industry", roles:[
-    ["qcaa","President (In Charge of Managing QCAA)","executive","v"]]},
+    ["qcaa","Former President (In Charge of Managing QCAA), until Nov 2026","executive","v","former:until Nov 2026"]]},
   {id:"issa_bin_saad", n:"Issa bin Saad Al-Jafali Al-Nuaimi", t:2, p:58, s:"gov", roles:[
     ["public_prosecution","Attorney General","executive","v"]]},
   {id:"khalid_abdul_rahman", n:"Khalid Abdul Rahman Essa Al Mannai", t:2, p:60, s:"conglomerate", roles:[
@@ -2631,6 +2633,7 @@ const PEOPLE = [
   {id:"sheikha_bint_jassim", n:"Sheikha bint Jassim Al Thani", t:2, p:58, s:"gov", roles:[
     ["msdf","Assistant Undersecretary for Family Affairs","executive","ns"]]},
   {id:"sheikh_hamad_bin_b_b_b", n:"Sheikh Hamad bin Khalifa bin Ahmed Al Thani", t:2, p:58, s:"gov", roles:[
+    ["daam_fund","Member of the Board of Directors","board","v"],
     ["qfa","President","board","v"],
     ["msy","Minister of Sports and Youth","executive","v"]]},
   {id:"david_edwards", n:"David Edwards", t:2, p:58, s:"industry", roles:[
@@ -2764,6 +2767,20 @@ const PEOPLE = [
     ["q_post","Chief Executive Officer","executive","ns"]]},
   {id:"ahmad_hassan_al", n:"Ahmad Hassan Al-Obaidly", t:2, p:60, s:"industry", roles:[
     ["mowasalat","Acting Chief Executive Officer","executive","ns"]]},
+  {id:"sheikh_saud_bin", n:"Sheikh Saud bin Abdulrahman bin Hassan Al Thani", t:2, p:62, s:"sovereign", roles:[
+    ["daam_fund","Vice Chairman of the Board of Directors","board","v"]]},
+  {id:"abdullah_bin_eid", n:"Abdullah bin Eid Al Sulaiti", t:2, p:52, s:"sovereign", roles:[
+    ["daam_fund","Member of the Board of Directors","board","v"]]},
+  {id:"abdulrahman_bin_abdul", n:"Abdulrahman bin Abdul Latif Al Manaei", t:2, p:60, s:"sovereign", roles:[
+    ["daam_fund","Chief Executive Officer","executive","v"]]},
+  {id:"sheikh_dr_tamim", n:"Sheikh Dr. Tamim bin Mohammed Al Thani", t:2, p:52, s:"gov", roles:[
+    ["qfa","Vice President","board","v"]]},
+  {id:"mansoor_al_ansari", n:"Mansoor Al Ansari", t:2, p:58, s:"gov", roles:[
+    ["qfa","Secretary General","executive","v"]]},
+  {id:"sheikh_ali_bin_b_b_b_b", n:"Sheikh Ali bin Saud Al Thani", t:2, p:52, s:"gov", roles:[
+    ["qfa","Member of the Executive Committee","board","v"]]},
+  {id:"nasser_saeed_mohammed", n:"Nasser Saeed Mohammed Hamid Al Suwaidi", t:2, p:58, s:"industry", roles:[
+    ["qcaa","President","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3060,4 +3077,5 @@ const AKA = {
   mowasalat:["Karwa"],
   aspire_zone:["AZF"],
   civil_defence:["GDCD","Civil Defence Qatar"],
+  dandy:["DNDY"],
 };

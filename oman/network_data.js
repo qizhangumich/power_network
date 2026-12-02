@@ -2317,6 +2317,12 @@ const PEOPLE = [
     ["tender_board","President/Chairman, Authority for Projects, Tenders and Local Content (formerly Secretariat General of the Tender Board)","executive","v"]]},
   {id:"imad_bin_khamis", n:"Imad bin Khamis Al Shukaili", t:2, p:58, s:"gov", roles:[
     ["dgsm","Director General of the Directorate General for Standards and Metrology","executive","v"]]},
+  {id:"mohammed_bin_nasser", n:"Mohammed bin Nasser Al Za'abi", t:2, p:58, s:"gov", roles:[
+    ["mod_oman","Secretary General of the Ministry of Defence","executive","v"]]},
+  {id:"ahmed_bin_salim", n:"Ahmed bin Salim Al Rujaibi", t:2, p:62, s:"gov", roles:[
+    ["state_audit_inst","Deputy Chairman for Government Units Auditing","board","v"]]},
+  {id:"zahra_bint_mohammed", n:"Zahra bint Mohammed Ridha Al Lawati", t:2, p:62, s:"gov", roles:[
+    ["state_audit_inst","Deputy to the Chairman for Audit on Corporations Investments and Companies","board","v"]]},
 ];
 
 const OWNERSHIP = [

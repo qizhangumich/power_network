@@ -3340,6 +3340,12 @@ const PEOPLE = [
     ["emaar_misr","Board Member","board","v"]]},
   {id:"hadir_helal", n:"Hadir Helal", t:2, p:52, s:"realestate", roles:[
     ["emaar_misr","Board Member","board","v"]]},
+  {id:"ali_akawi", n:"Ali Akawi", t:2, p:60, s:"comm", roles:[
+    ["itp_media","Chief Executive Officer","executive","ns"]]},
+  {id:"mohammed_baharoon", n:"Mohammed Baharoon", t:2, p:58, s:"gov", roles:[
+    ["b_huth","Director General","executive","ns"]]},
+  {id:"rashed_mohammed_omar", n:"Rashed Mohammed Omar Bin Haider", t:2, p:62, s:"conglomerate", roles:[
+    ["mobh","Deputy Chairman","board","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3523,6 +3529,7 @@ const FAMILY = [
 
 const AKA = {
   driven_properties:["Forbes Global Properties"],
+  tecom:["Dubai Science Park"],
   tanfeeth:["Tanfeeth"],
   lst_etihadenergy:["Gulf Navigation Holding", "GULFNAV"],
   lst_gfh:["GFH Bank"],
