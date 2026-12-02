@@ -1,0 +1,5 @@
+# ADNOC Report Finds Energy AI Investment, Adoption Accelerating
+source: Rigzone
+url: https://news.google.com/rss/articles/CBMiugFBVV95cUxNdnhHVGpYNHlvWFk0SU9uNlRMRXRxdVFOZW1qcEd3TlF4bkN0YmlIMmhwajR2WGVLUGd4WmY2ck11NmM2djV6bC1FNlBJcmc3Nm9LRjlvZ0t0RVNPMEJhQ1lrUk54X2I2d2RlRTAzUTlHd0VpTURSSVdnTExBWjZ5RV81SmxFVE5KczkwVnZ0eHZRRXpYVW8tYWcxWnUwSW5Vc1ZtVUlHZTJWdXE1cDBraGF2a1J0ZThkOXc?oc=5
+
+ADNOC Report Finds Energy AI Investment, Adoption Accelerating    Rigzone

@@ -1,0 +1,5 @@
+# INPEX Enters Agreement With ADNOC To Expand Crude Oil Offtake
+source: TradingView
+url: https://news.google.com/rss/articles/CBMiywFBVV95cUxOZlN4bGtaTEZJcUlVZXMwbXJLTzNaUDllWGlhdnJHTnVfekpxd0tFWUV0ZW1zSk1lTWZuc3hkbVJUZ3hoUWJNQ3NuQzJuLVpoOUE3bjB0YXJtMFJJc1RFZmlVYnBWRGxScl9pTldXa05ubFpBOHdPdWg4ZEhlUWY2WHhzSVp4MXh2blMxSkRkZVVZV3JPUTlWS3pCNGpDbDdQeHFXaUR0QzdLT3JpblZId2lUaWJhT2NGalZ4dFV3NjBjQkZ1ZDh4bVZCbw?oc=5
+
+INPEX Enters Agreement With ADNOC To Expand Crude Oil Offtake    TradingView

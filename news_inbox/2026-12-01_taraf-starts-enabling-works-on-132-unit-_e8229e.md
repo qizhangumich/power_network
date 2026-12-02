@@ -1,0 +1,5 @@
+# Taraf starts enabling works on 132-unit Masdar City development
+source: Zawya
+url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNmJQbkZCMFllNW9kdktvWUh6WTUwM1Ftb0c3T0pkMERnRUlpby1keEtEQkxWb25yYThrVVVzUmo5ZWY2eEtkM1RDaEZFZ0U5d2lfTjc5ZTN4TnBLWjY0VEROc3B4TDRvdjg5SFNTSlVnbUZHYUMzWVdNb0N2OHRMS2xNQkpNRXBmTnFaN0lhdVN3RXl4enR6NXNiWF80Qm9kbm5oN3pUQXBjeEJoRkp3RTZhcG9qdlAtbF9pYzhIdTE?oc=5
+
+Taraf starts enabling works on 132-unit Masdar City development    Zawya

@@ -1,0 +1,5 @@
+# Aldar hands over custom designed cold store facility to Emirates Snack Foods in Dubai South
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOUNSdm5WcVJ3ZUtjX0xDTUVFV1N4RTBfeDQzcFRJQ3lpMkNXU3VSUkpsdElnYTNVR215OXVxWEtXQVk0M3FNcXIyRmJrVUI3TmEwM2xRR0FacGF2NDBFS1J3VXhGeTZQZUVpLTJCSUM0SEtLLXRuUUJmY2xHTU9BVGNURFZyY3htSFc2djBxS2lkVzhuOTJjeHRlRHFBSnA1T01pM3VqdWx0dlhodzBsSk1hN1preG5xdU1ITWhfQ2V4cGRCcURJVnBUQ0EteUJqcXZsOQ?oc=5
+
+Aldar hands over custom designed cold store facility to Emirates Snack Foods in Dubai South    Zawya

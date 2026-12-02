@@ -1,0 +1,5 @@
+# Weatherford wins ADNOC contract extensions for completions, liner hangers
+source: World Oil
+url: https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVM1a1RiTFpsS3BpZmVROGMtVVNGSVB2OWNuckJ3LWhOUjAwTVU1N1o1ODdXX29FblY5MVR4NEd0bW1qMWVLNm1PVlFFcEM3UXhwS0dzQ0VhYmNNOWVVRnR0MlIxUmtIRzA0cUF2TXdDWkZ3NExycVp4aFVSRk03QjhMbjBTNmFCd3ZmMFlYQXVodkwtX3plUGthUXJuUXI2ZkxYamJRUFRjdEFLTWRySFJiYw?oc=5
+
+Weatherford wins ADNOC contract extensions for completions, liner hangers    World Oil

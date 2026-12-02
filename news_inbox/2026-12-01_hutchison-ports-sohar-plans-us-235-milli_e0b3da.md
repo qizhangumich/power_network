@@ -1,0 +1,5 @@
+# Hutchison Ports Sohar plans US$235 million terminal investment
+source: The Maritime Standard
+url: https://news.google.com/rss/articles/CBMingFBVV95cUxNZ3A2ZUNtS2hmWEFBelBFUUtLdk5XM0l5b0RQQ3Ntb1UwVWhibTFoUXZqMW9MVV9RTTA3OHVtVHhGX05FOHVJVG1mVXZzZXlzYnhuLWNOTjVwMm4ybUgzdkVPV2Q3V3hTM0otOXJlOXJmMmd5WUNTT2FvdHlRQk1MOGE0ZGF5ZzZMQkQ4Y3pUblhVTFFaQ1dqdUpmMDIxQQ?oc=5
+
+Hutchison Ports Sohar plans US$235 million terminal investment    The Maritime Standard

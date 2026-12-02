@@ -1,0 +1,5 @@
+# EDGE Group and Tokai Tokyo Financial Holdings agree to explore advanced technology cooperation
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM3dkUjhJNFRkcGp6NVROME9oaEs0Q2UwY2wyUUZCdGppWUMyeElDZ3ExVExrbmtRZmhXUE9CdV9jeWhlNUlvYUUyd0EtU1FlNU5UUnpBbnR6YkhUbHMzOVVkTFZ3SFBHQmJ5NDV5RkctckJack5mNm8xa3lCTXE3cnEzNWVXUjk3OVREcmNZUFZzVFBKQjhaeEY2bnBLMVlBM0pubTREMV9RWUNQZ292NzhmaWh0anRpdVdVaFNqa2tNVmdXWTdlOE45d1ZqdEw4ZU0wcU55Q2ZzZGlUcXZTeEdabVNuTFRmOTJOTQ?oc=5
+
+EDGE Group and Tokai Tokyo Financial Holdings agree to explore advanced technology cooperation    Zawya

@@ -1,0 +1,5 @@
+# Astrobase Space Technologies Raises USD75M in Series A Funding
+source: FinSMEs
+url: https://news.google.com/rss/articles/CBMioAFBVV95cUxPd05HY3BESm90UXY1VUdVZGVqdzBDOTZoZ1F2YWxYUFVFNHVkNmxlZkx0SENwaXZUNjBaYW9XdWpfbzFzWk9oaWFyWUNUTFJIRXBwTm5vMFRsWVdYRkdLcjhtSV9jRHl5OUcxTUd4WjMydHYxa3c1NURmeFlCT1pjX2dYTFFTTnZIb3g0RjZhTmJQM0lUZGFPcVkyTkRkTTJ4?oc=5
+
+Astrobase Space Technologies Raises USD75M in Series A Funding    FinSMEs

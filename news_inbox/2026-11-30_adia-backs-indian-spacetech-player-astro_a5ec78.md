@@ -1,0 +1,5 @@
+# Adia backs Indian spacetech player Astrobase’s USD 75 mn funding round
+source: EnterpriseAM
+url: https://news.google.com/rss/articles/CBMirwFBVV95cUxPdGxRejJ1aXpVaVBTcFZwNlJNRGVJT1NfcHVsNGdUY3RWLXpHNjRmcEFJOXE3SDlyLWJVbXZ4WHdfdmFHYV81V2JWVW5RSnJCLXpzZER4SktNT2F3eGQzTWpzTm9sS2V3N01lS0hiM3ltQXMxMXFyYWJRMWQzVmpyT0lIMWxieU1ia09DOTlVX2JfOGZKSG5ZVURHaHJZSVBfbzhfUGRrUzJiZnd3THdR?oc=5
+
+Adia backs Indian spacetech player Astrobase’s USD 75 mn funding round    EnterpriseAM

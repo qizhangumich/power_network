@@ -1,0 +1,5 @@
+# Ras Al Khaimah closes US$326mn financing for solar wastewater plant
+source: Technical Review Middle East
+url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWlYtZmJwTzN6NDlKMjNmSGU2N3dmcDc2dDhFNnBOUTBYSzEyT1ZPbll1alVyNG5YdU9vMUMzVGxEZHA3RUJFZXRaTDNlejhnLXZvdU01NXB1SGhHa1hkVllJUDhfV2hhNUtVcjFHQkF5QXM4YWtVS0lwbERyOEx1Um5ON0diNnZzZEhwR0h0QUY5dFhmWFdfUlJmYnQycThENU9PVjRPS2pLZWdwRDhRejI2Y1VDYjNvSnE4c05fSmh0elk?oc=5
+
+Ras Al Khaimah closes US$326mn financing for solar wastewater plant    Technical Review Middle East
