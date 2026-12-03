@@ -1,0 +1,5 @@
+# Lukashenko congratulated United Arab Emirates President on 55th anniversary of UAE founding
+source: СБ. Беларусь сегодня
+url: https://news.google.com/rss/articles/CBMiugFBVV95cUxNUk12YzBCdzFwamlSZi1DczlJUkYxRDFPa3B1eGFfdmY0Rjd6c3J3QzRBdTZPbTZfMkQ4ejdNYzJMcy1DTlgweHMxWllRU00ybFhkSEsyc0NzZlhJeXVIekN5aWFWVExoUm51ODhGeEpCZWxyQm91dElFVzQyZVVjMWNDUk5lUDBCU2RvUExzMGtKREptT21vTGROU1R1LTBUZFppaElNSUI0LXFTRURXUnhqdGF3N3ZaTXc?oc=5
+
+Lukashenko congratulated United Arab Emirates President on 55th anniversary of UAE founding    СБ. Беларусь сегодня

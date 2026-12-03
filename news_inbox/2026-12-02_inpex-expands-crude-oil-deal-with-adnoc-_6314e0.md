@@ -1,0 +1,5 @@
+# Inpex expands crude oil deal with ADNOC from 2027
+source: Investing.com
+url: https://news.google.com/rss/articles/CBMisAFBVV95cUxOdHBtcGlCZGhqNFBUVE5JdXhBQ3hWdEVuNl9PNnM1MVYyQS1ZcG9MaEllcFBOLTJsa1lyWG00RkJVeEdDXzNsaFpBbGlGMTNoYm1DMmJraG9YbXBwQmtxVmg4SzY1LWZpM1lpazdYZ0hqekc4a0VyVC1zMHYzS0w1OTZDOFk5UmFBSWhUbXJpcXo0UnRfN1NQQUZZOC1Xcm8wT0o1MjgxclF4WGt3WmpjZA?oc=5
+
+Inpex expands crude oil deal with ADNOC from 2027    Investing.com

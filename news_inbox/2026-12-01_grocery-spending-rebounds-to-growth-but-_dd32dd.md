@@ -1,0 +1,5 @@
+# Grocery spending rebounds to growth, but electronics and appliances keep shrinking
+source: EnterpriseAM
+url: https://news.google.com/rss/articles/CBMiugFBVV95cUxNWGtsNVVRUjlSVGp5c1phTTdUMG52YzJZQ1A0SjJ5eGVXelNiNE05bGhrZVA1UkZuUWpOQUowZUtvRXNNMVF0WHM5R3I4ZjFKbldDY29hTFlWc0hvakZxZmpGVmZXTUhEcjRXRWgtM2xUU08wWFdCdk9oQTVQUUxIUmdrR3lWRUljY1k2RnVhMnRpamJfT2dWb0Q0QTBRSHJzbENGbFVocGhmUzZEbkp2SVBHRkpwcHpiekE?oc=5
+
+Grocery spending rebounds to growth, but electronics and appliances keep shrinking    EnterpriseAM

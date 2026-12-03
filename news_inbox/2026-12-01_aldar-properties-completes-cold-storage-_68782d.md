@@ -1,0 +1,5 @@
+# Aldar Properties Completes Cold Storage Facility for Emirates Snack Foods in Dubai
+source: www.marketscreener.com
+url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQkY0bnVmVWF0aEpEZHVFcEhSTEsxMmtjNzJwblJ0ZXA1OUI5SU85TW9Qc3J6UDdtMDVQZk16Vm9tVHltRDRwZWpkTTE5RlRBRnMzdVdGbll5V2FXVkwtdVRfMTRURmszcHFsRnc4WGpfSWNSaVlWYnZmVkM5UHVLODdsMlZnZV93YllqekVYMUpVRE5VMXFOdEdKWFpNbmUxMGhwNkNxTmV3YkZJQkwyTjFpaElmM09HSkZQaDU5QmVXckZvMDltUlVtdDlWb2pZ?oc=5
+
+Aldar Properties Completes Cold Storage Facility for Emirates Snack Foods in Dubai    www.marketscreener.com

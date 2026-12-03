@@ -1,0 +1,5 @@
+# RWE and Masdar select Omterra for 194 Dogger Bank South turbines
+source: Windtech International
+url: https://news.google.com/rss/articles/CBMixAFBVV95cUxOY190ODdUaHJyYlJnQTdqQzc2cjRjMmJQQUswUkVUQ2RKYTRmcmY3cC0yU3owR0h3SkdraTJOV2E4Z0luSmNmMjE1aklNb0Y5bklVd3JwSjJ2X3JrZUFqclI1M05ORG1OUm1vaUk0MVpMR0xSV281Nmk3OHZuMjdSci0wVnp0OGlOeGp4RFpUaE5YNm03NzBFb2VnbFBMakh0Q0E3ZzFKWHdZSU9UalR5MFdvU1FIakpnNXk0bWhmLXZQSjVE?oc=5
+
+RWE and Masdar select Omterra for 194 Dogger Bank South turbines    Windtech International

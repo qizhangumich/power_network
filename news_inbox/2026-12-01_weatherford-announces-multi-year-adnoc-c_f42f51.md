@@ -1,0 +1,5 @@
+# Weatherford Announces Multi-Year ADNOC Contract Extensions Across Completions Portfolio
+source: Yahoo Finance
+url: https://news.google.com/rss/articles/CBMioAFBVV95cUxPcEpsVmRseFU0dV9qNmtvTFB0SUNHeTN2RU9ram9lSW42UUk4Uy1QLW9nZnAyWVBMLVdRWEN6UFJ2cHZ2NHlET2VYYm1xOFdCM0JRRnlwVDJqZ1Qxcmc4U1Q3VVMtNzlWdFpLMDl1Ti0zc1JWWWxkRFp2UWVHU0E4WGQ5WFAzUDRUVGZocko5SjRORjdwWFRzWktpd2Rvb2Zi?oc=5
+
+Weatherford Announces Multi-Year ADNOC Contract Extensions Across Completions Portfolio    Yahoo Finance

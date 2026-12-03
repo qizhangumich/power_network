@@ -1,0 +1,5 @@
+# Linklaters advises on Taweelah C
+source: Gas to Power Journal
+url: https://news.google.com/rss/articles/CBMinwFBVV95cUxOdmdWV285RVozYUJFLWVMWnpoVjJGM1VfM0k1V1BoYTFQWDNFaGR1REJkLXdSem0xVll0NG8yLWRaMFRnYnZtMkU5WFV5b2RDd05TUWo1Y0kxQ0VSSnNQazFyUENVQzVsd1B4WklkeDV5SDBTM0ltMjgydTVNY2NTWTAzSWxsZnFOUG1nakVXUGUzRGVrUDBKem1ydGlfTXc?oc=5
+
+Linklaters advises on Taweelah C    Gas to Power Journal

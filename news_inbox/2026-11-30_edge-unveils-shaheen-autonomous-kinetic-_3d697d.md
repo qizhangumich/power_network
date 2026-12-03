@@ -1,0 +1,5 @@
+# EDGE Unveils SHAHEEN Autonomous Kinetic Interceptor to Counter Hostile Drones
+source: defensearabia.com
+url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRF9LSUhGUXdYRDF5bUFucHdvZ0R5bUlxaVVHV3Y1ZFYzeXVJMWE5YzVlb0ZNYWtZU055WHJZRDlZZTI1RHRPTGd0Ym05YnZyMVpuX0dyZENpTngzQnRuT0k2UWRYbGppdWRuckozRWo2OG45MzRtWTBnTTd2V0hGeFBLNzI5QXRVbEpSbGNnaUlBUDVaWFFpdGNTV05Wa3FOb3ZCTVBOdlZtQk0?oc=5
+
+EDGE Unveils SHAHEEN Autonomous Kinetic Interceptor to Counter Hostile Drones    defensearabia.com

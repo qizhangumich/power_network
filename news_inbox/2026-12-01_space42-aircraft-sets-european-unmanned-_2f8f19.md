@@ -1,0 +1,5 @@
+# Space42 Aircraft Sets European Unmanned Flight Record
+source: CairoScene
+url: https://news.google.com/rss/articles/CBMijgFBVV95cUxPYkhkRkxJMk9fZ1BycDJEaEhzd2o4dDNnZ2FKR0JnUjRlQkkzS3BKdHE2SWFMcndBU3loUW5wU1AtOHBOcnQwZ0s1QjRSMkVEUTVyTW5jdVcwdEhSN2JQaURhdEJqRHZFeFk2RV9pNjFBMTNPYndPWHdnSkpiUUVpNm8wMFU1U01HREdsTmdR?oc=5
+
+Space42 Aircraft Sets European Unmanned Flight Record    CairoScene

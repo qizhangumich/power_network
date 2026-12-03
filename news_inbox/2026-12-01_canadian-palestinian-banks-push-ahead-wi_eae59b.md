@@ -1,0 +1,5 @@
+# Canadian, Palestinian banks push ahead with UAE plans
+source: EnterpriseAM
+url: https://news.google.com/rss/articles/CBMinwFBVV95cUxNdHZTRmRHWEw4djFjU2Q2bElwNkoyaEdVOC1hUzhmZVdnUFlGcVl1TWptMlVHMEE1b21XSjF3bmxOU1NRUGJxTUhCWFJOMWtLOTJ4MkRocGhLZ3RraUtWMDcyNndTUndWaUNoT3loUGZmMDE5cy1QSmVyVF96ZUJVckhERXh1WkUyMkRjbEdodjRpaks1WDZ3czlKNE9lRms?oc=5
+
+Canadian, Palestinian banks push ahead with UAE plans    EnterpriseAM

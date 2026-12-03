@@ -1,0 +1,5 @@
+# Abu Dhabi Securities Exchange to list Grayscale bitcoin and ethereum ETFs on Dec 9
+source: 디지털투데이
+url: https://news.google.com/rss/articles/CBMixwFBVV95cUxQOHVBZE1xenA5WENIU3JGZGJMenMtSDgxYll3T3gxYmh3QlJsMWJkZjd0cU80QWJMS09DZjlENU4wUWUwLVNWdWZXMWVzQ1M5Ynd5aFZXbEFELUNxZ0dONDNvR2liYlZIUThFSUlMcEliYTlvSDBEMzI0bUwwZ0dtaEVMTlp0MUdBSGNMT1dEVnFuc3BYTGpnYXZpUFBubmhKclpua3lINU9DVEdzSlJjcFZWNFcyZEdHdVFWRTN1d2djUGctb09v?oc=5
+
+Abu Dhabi Securities Exchange to list Grayscale bitcoin and ethereum ETFs on Dec 9    디지털투데이

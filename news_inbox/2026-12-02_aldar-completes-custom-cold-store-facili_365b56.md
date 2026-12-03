@@ -1,0 +1,5 @@
+# Aldar Completes Custom Cold Store Facility for Emirates Snack Foods
+source: UPPERNEWS
+url: https://news.google.com/rss/articles/CBMinAFBVV95cUxPUkg3ZDB6MHNhb0RzMUJfWVZuSDYtMGpZTHpfbjNwZl9hdWxidjJfX3lVZTdGU1R4VC1Tekd5ZEcxUjlRRkhWSzlkc3p1NTZQM0JFeERpUzkwUFYzRG5LNG5KM2YzNGNDUnBhTkRjV1BFREVwbm94dGVhS1VhRFpFbTN1YzVBOWpzMUc5cVh5Vjc5bjhSNlZRRnlld0c?oc=5
+
+Aldar Completes Custom Cold Store Facility for Emirates Snack Foods    UPPERNEWS

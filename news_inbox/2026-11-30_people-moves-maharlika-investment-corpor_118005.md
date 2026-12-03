@@ -1,0 +1,5 @@
+# People Moves: Maharlika Investment Corporation appoints CEO
+source: AsianInvestor
+url: https://news.google.com/rss/articles/CBMipgFBVV95cUxOeW5CeTNZNENNMHdjU1NmUld3eHNWbk9keG9jR0xwaGFPVEswd21IOV91b29BRHRIeVdhc05wWVpaWTFGZ0d4dllQZFVrOExPbGtXUlozTzA5eXBFUVVac1M4MG4xZXVSdTZ4MFJQZHUwTXEzUmFBdFdtb2Y2d1k4YV9rX0lEMVZkUUZkTjVhOUZRVWxWelZrcVpRWjdFUExmdWZQZWZn?oc=5
+
+People Moves: Maharlika Investment Corporation appoints CEO    AsianInvestor
