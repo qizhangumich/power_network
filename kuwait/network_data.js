@@ -95,7 +95,7 @@ const INSTITUTIONS = [
   {id:"lst_gih", n:"Gulf Investment House", s:"finance", t:2, p:58, short:"GIH"},
   {id:"lst_bayaninv", n:"Bayan Investment Holding Co.", s:"finance", t:2, p:50, short:"BAYANINV"},
   {id:"lst_osoul", n:"Osoul Investment", s:"finance", t:2, p:50, short:"Osoul Investment"},
-  {id:"lst_kfic", n:"KFIC Invest K.S.C.P", s:"finance", t:2, p:50, short:"KFIC Invest K.S.C.P"},
+  {id:"lst_kfic", n:"KFIC Invest K.S.C.P", s:"finance", t:2, p:56, short:"KFIC Invest K.S.C.P"},
   {id:"lst_kamco", n:"KAMCO Investment", s:"finance", t:2, p:66, short:"KAMCO Invest"},
   {id:"lst_nih", n:"National International Holding K.S.C", s:"finance", t:2, p:50, short:"NIH"},
   {id:"lst_unicap", n:"Unicap Investment and Finance", s:"finance", t:2, p:50, short:"UNICAP"},
