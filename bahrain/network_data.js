@@ -236,6 +236,8 @@ const INSTITUTIONS = [
   {id:"bahrain_steel", n:"Bahrain Steel", s:"materials", t:3, p:56, short:"Bahrain Steel"},
   {id:"sulb", n:"United Steel Company (SULB)", s:"materials", t:3, p:54, short:"SULB"},
   {id:"usco", n:"United Stainless Steel Company (USCO)", s:"materials", t:3, p:52, short:"USCO"},
+  {id:"devmark", n:"Devmark Real Estate", s:"realestate", t:3, p:52, short:"Devmark"},
+  {id:"miebach", n:"Miebach", s:"industry", t:3, p:52, short:"Miebach"},
 ];
 
 const PEOPLE = [
@@ -4108,6 +4110,8 @@ const OWNERSHIP = [
   ["bahrain_steel","foulath","wholly-owned subsidiary","ns"],
   ["sulb","foulath","JV (51% Foulath / 49% Yamato Kogyo)","ns"],
   ["usco","foulath","wholly-owned subsidiary","ns"],
+  ["devmark","gfh","portfolio company","v"],
+  ["miebach","investcorp","portfolio company","v"],
 ];
 
 const FAMILY = [

@@ -285,6 +285,7 @@ const INSTITUTIONS = [
   {id:"tender_board", n:"Tender Board", s:"gov", t:2, p:56, short:"Tender Board"},
   {id:"dgsm", n:"Directorate General for Standards and Metrology", s:"gov", t:3, p:52, short:"DGSM"},
   {id:"hp_sohar", n:"Hutchison Ports Sohar", s:"industry", t:2, p:58, short:"HP Sohar"},
+  {id:"ligentia", n:"Ligentia Group", s:"industry", t:3, p:55, short:"Ligentia"},
 ];
 
 const PEOPLE = [
@@ -518,6 +519,7 @@ const PEOPLE = [
   {id:"sabrina_al_bakri", n:"Sabrina Al Bakri", t:2, p:58, s:"energy", roles:[
     ["oq","Chief Financial Officer","executive","v"]]},
   {id:"ali_mohamed_al", n:"Ali Mohamed Al Lawati", t:2, p:58, s:"energy", roles:[
+    ["lst_oqbi","Chairman","board","v"],
     ["al_hassan_eng","Chairman","board","ns"],
     ["oq","Chief People & Technology Officer","executive","v"]]},
   {id:"azzan_al_abdullatif", n:"Azzan Al Abdullatif", t:2, p:58, s:"energy", roles:[
@@ -1465,6 +1467,7 @@ const PEOPLE = [
   {id:"najla_m_sultan", n:"Najla M. Sultan", t:2, p:58, s:"conglomerate", roles:[
     ["mustafa_sultan_ent","Director Administration","executive","v"]]},
   {id:"talal_al_zawawi", n:"Talal Al-Zawawi", t:2, p:62, s:"conglomerate", roles:[
+    ["lst_sahs","Chairman","board","v"],
     ["zawawi","Chairman, Sahara Hospitality Company SAOG (Zawawi Group company)","board","ns"]]},
   {id:"abdulmunim_al_zawawi", n:"Abdulmunim Al-Zawawi", t:2, p:52, s:"conglomerate", roles:[
     ["zawawi","Director, Carillion Alawi LLC (Zawawi Group company)","board","ns"]]},
@@ -2105,6 +2108,7 @@ const PEOPLE = [
   {id:"sayyid_aymen_al", n:"Sayyid Aymen Al Busaidi", t:2, p:62, s:"industry", roles:[
     ["lst_voes","Chairman","board","v"]]},
   {id:"yousuf_salman_al", n:"Yousuf Salman Al Saleh", t:2, p:62, s:"industry", roles:[
+    ["lst_occi","Board Member","board","v"],
     ["lst_voes","Vice Chairman","board","v"]]},
   {id:"marhoon_mubarak_darwish", n:"Marhoon Mubarak Darwish Al Oweisi", t:2, p:62, s:"industry", roles:[
     ["lst_voes","Audit Committee Chairman","board","v"]]},
@@ -2324,6 +2328,74 @@ const PEOPLE = [
     ["state_audit_inst","Deputy Chairman for Government Units Auditing","board","v"]]},
   {id:"zahra_bint_mohammed", n:"Zahra bint Mohammed Ridha Al Lawati", t:2, p:62, s:"gov", roles:[
     ["state_audit_inst","Deputy to the Chairman for Audit on Corporations Investments and Companies","board","v"]]},
+  {id:"mohammed_ali_mohammed", n:"Mohammed Ali Mohammed Al Fannah", t:2, p:62, s:"finance", roles:[
+    ["lst_sihc","Chairman","board","ns"]]},
+  {id:"saleh_al_mahthuri", n:"Saleh Al Mahthuri", t:2, p:62, s:"materials", roles:[
+    ["lst_oqbi","Deputy Chairman","board","v"]]},
+  {id:"alzubair_al_mahri", n:"AlZubair Al Mahri", t:2, p:52, s:"materials", roles:[
+    ["lst_oqbi","Board Secretary","board","v"]]},
+  {id:"hamed_al_rumhi", n:"Hamed Al Rumhi", t:2, p:52, s:"materials", roles:[
+    ["lst_oqbi","Board Member","board","v"]]},
+  {id:"bader_al_hamad", n:"Bader Al Hamad", t:2, p:52, s:"materials", roles:[
+    ["lst_oqbi","Board Member","board","v"]]},
+  {id:"ali_al_kharusi", n:"Ali Al Kharusi", t:2, p:52, s:"materials", roles:[
+    ["lst_oqbi","Board Member","board","v"]]},
+  {id:"salim_al_habsi", n:"Salim Al Habsi", t:2, p:52, s:"materials", roles:[
+    ["lst_oqbi","Board Member","board","v"]]},
+  {id:"ihsan_al_jandal", n:"Ihsan Al Jandal", t:2, p:60, s:"materials", roles:[
+    ["lst_oqbi","Acting Chief Executive Officer","executive","ns"]]},
+  {id:"haythem_bin_mahmoud", n:"Haythem bin Mahmoud Macki", t:2, p:62, s:"industry", roles:[
+    ["lst_afai","Chairman of the Board","board","v"]]},
+  {id:"fatma_yusuf_alawi", n:"Fatma Yusuf Alawi Al Ibrahim", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_dtcs","Chairperson","board","v"]]},
+  {id:"lamia_saud_salim", n:"Lamia Saud Salim Al Ansi", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_dtcs","Deputy Chairperson","board","v"]]},
+  {id:"yousuf_abdullah_al", n:"Yousuf Abdullah Al Bulushi", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_dtcs","Board Member","board","v"]]},
+  {id:"khaled_masud_ansari", n:"Khaled Masud Ansari", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_dtcs","Board Member","board","v"]]},
+  {id:"said_salim_al", n:"Said Salim Al Hajri", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_dtcs","Board Member","board","v"]]},
+  {id:"ali_ahmed_abdullah", n:"Ali Ahmed Abdullah Al Najjar", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_ghos","Chairman","board","ns"]]},
+  {id:"haythem_bin_mahmood", n:"Haythem bin Mahmood bin Abdulnabi Macki", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_ghos","Deputy Chairman","board","ns"]]},
+  {id:"mohammed_amer_satour", n:"Mohammed Amer Satour", t:2, p:62, s:"finance", roles:[
+    ["lst_mcti","Chairman","board","v"]]},
+  {id:"anand_budhia", n:"Anand Budhia", t:2, p:52, s:"finance", roles:[
+    ["lst_mcti","Board Member (President of Audit Committee)","board","v"]]},
+  {id:"bipin_dharamsey_nensey", n:"Bipin Dharamsey Nensey", t:2, p:52, s:"finance", roles:[
+    ["lst_mcti","Board Member (President of Nomination and Remuneration Committee)","board","v"]]},
+  {id:"salem_nasser_al", n:"Salem Nasser Al-Bortmany", t:2, p:52, s:"finance", roles:[
+    ["lst_mcti","Board Member","board","v"]]},
+  {id:"nasser_khalifa_al", n:"Nasser Khalifa Al-Kalbani", t:2, p:52, s:"finance", roles:[
+    ["lst_mcti","Board Member","board","v"]]},
+  {id:"prerna_singh", n:"Prerna Singh", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_nbii","Chairman","board","ns"]]},
+  {id:"humaid_masoud_ali", n:"Humaid Masoud Ali Al-Maqbali", t:2, p:62, s:"materials", roles:[
+    ["lst_occi","Board Chairman","board","v"]]},
+  {id:"ali_abdullah_ali", n:"Ali Abdullah Ali Al-Badi", t:2, p:62, s:"materials", roles:[
+    ["lst_occi","Board Deputy Chairman","board","v"]]},
+  {id:"haitham_ahmed_mohammed", n:"Haitham Ahmed Mohammed Al-Bahrani", t:2, p:52, s:"materials", roles:[
+    ["lst_occi","Board Member","board","v"]]},
+  {id:"abdullah_nasser_al_b", n:"Abdullah Nasser Al Nuaimi", t:2, p:52, s:"materials", roles:[
+    ["lst_occi","Board Member","board","v"]]},
+  {id:"ma_an_abdullah", n:"Ma'an Abdullah Salim Al Salmi", t:2, p:52, s:"materials", roles:[
+    ["lst_occi","Board Member","board","v"]]},
+  {id:"farid_deen_muhammed", n:"Farid Deen Muhammed Khan", t:2, p:52, s:"materials", roles:[
+    ["lst_occi","Board Member","board","v"]]},
+  {id:"raymond_h_bejjani", n:"Raymond H. Bejjani", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_sahs","Director and Deputy Chairman","board","v"]]},
+  {id:"amir_arafah", n:"Amir Arafah", t:2, p:62, s:"industry", roles:[
+    ["lst_bacs","Chairman","board","v"]]},
+  {id:"mansour_alsaid", n:"Mansour AlSaid", t:2, p:62, s:"industry", roles:[
+    ["lst_bacs","Vice Chairman","board","v"]]},
+  {id:"emad_assaf", n:"Emad Assaf", t:2, p:52, s:"industry", roles:[
+    ["lst_bacs","Board Member","board","v"]]},
+  {id:"mansour_alshamali", n:"Mansour AlShamali", t:2, p:52, s:"industry", roles:[
+    ["lst_bacs","Board Member","board","v"]]},
+  {id:"ahmed_ali_darweesh", n:"Ahmed Ali Darweesh", t:2, p:52, s:"industry", roles:[
+    ["lst_bacs","Board Member","board","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2514,6 +2586,7 @@ const OWNERSHIP = [
   ["mwasalat","asyad","subsidiary of","v"],
   ["dgsm","moci_om","directorate of","v"],
   ["hp_sohar","asyad","JV, Rakiza/OIA ~31%","v"],
+  ["ligentia","asyad","subsidiary","v"],
 ];
 
 const FAMILY = [

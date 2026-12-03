@@ -293,6 +293,9 @@ const INSTITUTIONS = [
   {id:"trudoc", n:"TruDoc Healthcare", s:"health", t:3, p:52, short:"TruDoc"},
   {id:"p_o_maritime", n:"P&O Maritime Logistics", s:"industry", t:3, p:54, short:"P&O Maritime Log."},
   {id:"emaar_misr", n:"Emaar Misr for Development S.A.E.", s:"realestate", t:2, p:58, short:"Emaar Misr"},
+  {id:"taghleef_ind", n:"Taghleef Industries", s:"materials", t:3, p:58, short:"Taghleef Ind."},
+  {id:"gulf_extrusions", n:"Gulf Extrusions", s:"materials", t:3, p:54, short:"Gulf Extrusions"},
+  {id:"vox_cinemas", n:"VOX Cinemas", s:"consumer_disc", t:3, p:55, short:"VOX Cinemas"},
 ];
 
 const PEOPLE = [
@@ -3517,6 +3520,9 @@ const OWNERSHIP = [
   ["beyond_developments","omniyat","subsidiary of","ns"],
   ["p_o_maritime","dpworld","subsidiary","ns"],
   ["emaar_misr","emaar","majority-owned subsidiary (~84%)","ns"],
+  ["taghleef_ind","alghurair","subsidiary","v"],
+  ["gulf_extrusions","alghurair","subsidiary","v"],
+  ["vox_cinemas","maf","subsidiary","v"],
 ];
 
 const FAMILY = [
@@ -3648,4 +3654,5 @@ const AKA = {
   zand_bank:["Zand"],
   trudoc:["TruDoc 24x7"],
   p_o_maritime:["P&O Maritime"],
+  taghleef_ind:["Ti Films"],
 };

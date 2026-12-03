@@ -358,6 +358,10 @@ const INSTITUTIONS = [
   {id:"apollo_global_mgmt", n:"Apollo Global Management, Inc.", s:"finance", t:3, p:64, short:"Apollo Global Mgmt"},
   {id:"orion_ad", n:"Orion Abu Dhabi", s:"materials", t:2, p:58, short:"Orion AD"},
   {id:"etimad", n:"Etimad Holding", s:"tech", t:2, p:60, short:"Etimad Holding"},
+  {id:"borouge_intl", n:"Borouge Group International AG", s:"materials", t:1, p:66, short:"Borouge Intl"},
+  {id:"covestro", n:"Covestro AG", s:"materials", t:2, p:62, short:"Covestro"},
+  {id:"guardian_fire_svcs", n:"Guardian Fire Services", s:"industry", t:3, p:52, short:"Guardian Fire Svcs"},
+  {id:"kanawha_scales", n:"Kanawha Scales & Systems", s:"industry", t:3, p:52, short:"Kanawha Scales"},
 ];
 
 const PEOPLE = [
@@ -5340,6 +5344,9 @@ const PEOPLE = [
   {id:"saif_al_noaimi", n:"Saif Al Noaimi", t:2, p:60, s:"comm", roles:[
     ["flash","Board Member (2023; subsequently became CEO of Ethara after Flash/ADMM merger)","board","v"],
     ]},
+  {id:"saeed_al_awar", n:"Saeed Al Awar", t:2, p:46, s:"finance", roles:[
+    ["rothschildco","Partner and Head of Middle East","executive","v"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -5643,6 +5650,10 @@ const OWNERSHIP = [
   ["lst_adaviation","adq","additional 12.17% stake via ADQ Aviation and Aerospace Services, from Mamoura Diversified Global Holding, Nov 2026","ns"],
   ["orion_ad","adq","joint venture","v"],
   ["etimad","edge_grp","wholly owned subsidiary","v"],
+  ["borouge_intl","xrg","joint venture","v"],
+  ["covestro","xrg","subsidiary","v"],
+  ["guardian_fire_svcs","lst_icap","portfolio company","v"],
+  ["kanawha_scales","lst_icap","portfolio company","v"],
 ];
 
 const FAMILY = [
@@ -5751,4 +5762,5 @@ const AKA = {
   ad_national_takaful:["TKFL"],
   national_investor_pr:["TNI"],
   apollo_global_mgmt:["Apollo"],
+  borouge_intl:["Borouge International","BGI"],
 };

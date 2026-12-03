@@ -309,6 +309,7 @@ const PEOPLE = [
   {id:"adel_ali", n:"Adel Al Ali", t:2, p:76, s:"industry", roles:[
     ["airarabia","Group CEO","executive","v"]]},
   {id:"huraimel", n:"Khaled Al Huraimel", t:2, p:70, s:"industry", roles:[
+    ["ewec","Chairman","board","v"],
     ["evoteq","Chairman","board","v"],
     ["beeah","Group CEO","executive","v"]]},
   {id:"massaad", n:"Abdallah Massaad", t:2, p:66, s:"materials", roles:[
@@ -451,6 +452,7 @@ const PEOPLE = [
   {id:"firas_wahbeh", n:"Firas Wahbeh", t:2, p:58, s:"industry", roles:[
     ["beeah","Chief Brand Officer","executive","v"]]},
   {id:"rafael_sanjurjo_lopez", n:"Rafael Sanjurjo Lopez", t:2, p:58, s:"industry", roles:[
+    ["beeah_tandeef","CEO of Tandeef by BEEAH","executive","v"],
     ["beeah","CEO, Waste Collection & City Cleaning","executive","v"]]},
   {id:"daker_rabaya", n:"Daker Rabaya", t:2, p:58, s:"industry", roles:[
     ["beeah","CEO, Waste Processing & Recycling","executive","v"]]},
@@ -692,6 +694,7 @@ const PEOPLE = [
   {id:"rashid_bin_humaid", n:"Rashid Bin Humaid Bin Rashid Al Noaimi", t:2, p:62, s:"finance", roles:[
     ["ajmanbank","Vice Chairman","board","v"]]},
   {id:"adel_abdulla_ali", n:"Adel Abdulla Ali", t:2, p:60, s:"industry", roles:[
+    ["air_arabia_egypt","Board Member","board","ns"],
     ["airarabia","Chief Executive Officer","board","v"]]},
   {id:"peter_richards", n:"Peter Richards", t:2, p:52, s:"industry", roles:[
     ["gulftainer","Board Member","board","v"]]},
@@ -1204,6 +1207,7 @@ const PEOPLE = [
   {id:"shanavas_mohammed", n:"Shanavas Mohammed", t:2, p:58, s:"health", roles:[
     ["rak_hospital","Chief Financial Officer","executive","v"]]},
   {id:"sheikh_majid_al", n:"Sheikh Majid Al Mualla", t:2, p:52, s:"comm", roles:[
+    ["uaq_blue_economy","Chairman, Higher Committee of the Sustainable Blue Economy Strategy","board","v"],
     ["uaq_tourism_dept","Chairman","board","v"],
     ["sba","Board Member","board","v"]]},
   {id:"abdulaziz_taryam", n:"Abdulaziz Taryam", t:2, p:52, s:"comm", roles:[
@@ -1909,6 +1913,10 @@ const PEOPLE = [
     ["rak_media_office","Director General","executive","v"]]},
   {id:"syed_armaan_yehia", n:"Syed Armaan Yehia", t:2, p:60, s:"industry", roles:[
     ["fly_jinnah","Chief Executive Officer","executive","v"]]},
+  {id:"arif_abdul_latif", n:"Arif Abdul Latif", t:2, p:62, s:"realestate", roles:[
+    ["arif_developments","Founder and Chairman","board","ns"]]},
+  {id:"sager_bin_saud", n:"Sager bin Saud Al Mualla", t:2, p:62, s:"gov", roles:[
+    ["uaq_blue_economy","Chairman, Executive Committee of the Sustainable Blue Economy Strategy","board","v"]]},
 ];
 
 const OWNERSHIP = [

@@ -300,6 +300,8 @@ const INSTITUTIONS = [
   {id:"iru_kuwait", n:"Insurance Regulatory Unit", s:"finance", t:2, p:58, short:"IRU Kuwait"},
   {id:"spc_kuwait", n:"Supreme Petroleum Council", s:"energy", t:1, p:72, short:"SPC Kuwait"},
   {id:"kng", n:"Kuwait National Guard", s:"gov", t:1, p:68, short:"KNG"},
+  {id:"jordan_kuwait_bk", n:"Jordan Kuwait Bank", s:"finance", t:3, p:54, short:"Jordan Kuwait Bk"},
+  {id:"n_africa", n:"North Africa Holding Company", s:"finance", t:3, p:53, short:"N Africa Holding"},
 ];
 
 const PEOPLE = [
@@ -784,6 +786,7 @@ const PEOPLE = [
   {id:"abdulaziz_saad_al", n:"Abdulaziz Saad Al Rashed", t:2, p:52, s:"finance", roles:[
     ["lst_burg","Independent Non-Executive Board Member","board","v"]]},
   {id:"osama_rashed_saqer", n:"Osama Rashed Saqer Al Armeli", t:2, p:52, s:"finance", roles:[
+    ["lst_kfic","Independent Board Member","board","v"],
     ["lst_burg","Independent Non-Executive Board Member","board","v"]]},
   {id:"abdullah_alosta", n:"Abdullah Alosta", t:2, p:46, s:"finance", roles:[
     ["lst_burg","General Manager - Board Secretariat and Corporate Governance","executive","v"]]},
@@ -1757,6 +1760,7 @@ const PEOPLE = [
     ["lst_kamco","Managing Director - Equity and Fixed Income","executive","v"],
     ["maqasa_kcc","Board Member","board","v"]]},
   {id:"abdullah_hamad_alterkait", n:"Abdullah Hamad AlTerkait", t:2, p:52, s:"finance", roles:[
+    ["lst_alsafat","Chairman","board","v"],
     ["maqasa_kcc","Board Member","board","v"]]},
   {id:"izzat_aziz_abouamarah", n:"Izzat Aziz AbouAmarah", t:2, p:52, s:"finance", roles:[
     ["maqasa_kcc","Board Member","board","v"]]},
@@ -2017,10 +2021,12 @@ const PEOPLE = [
   {id:"abdallah_saud_al", n:"Abdallah Saud Al-Humaidhi", t:2, p:62, s:"finance", roles:[
     ["lst_facil","Vice Chairman and Chief Executive Officer","executive","ns"]]},
   {id:"basim_abdullah_al", n:"Basim Abdullah Al-Othman", t:2, p:62, s:"finance", roles:[
+    ["lst_nih","Vice Chairman","board","ns"],
     ["lst_coast","Chairman of the Board","board","v"]]},
   {id:"osama_abdullah_al", n:"Osama Abdullah Al-Ayoub", t:2, p:52, s:"finance", roles:[
     ["lst_coast","Board Member","board","ns"]]},
   {id:"abdulwahab_ali_al", n:"Abdulwahab Ali Al-Wazzan", t:2, p:52, s:"finance", roles:[
+    ["lst_nih","Chairman","board","ns"],
     ["lst_coast","Board Member","board","ns"]]},
   {id:"ayad_abdullah_sumait", n:"Ayad Abdullah Sumait", t:2, p:52, s:"finance", roles:[
     ["lst_coast","Board Member","board","ns"]]},
@@ -2520,6 +2526,14 @@ const PEOPLE = [
     ["kng","Deputy Chief of the National Guard","executive","v"]]},
   {id:"ahmed_ghassan_al", n:"Ahmed Ghassan Al-Khaled", t:2, p:62, s:"materials", roles:[
     ["lst_acico","Vice Chairman of the Board","board","v"]]},
+  {id:"waleed_mohammad_al", n:"Waleed Mohammad Al Sager", t:2, p:62, s:"finance", roles:[
+    ["lst_kfic","Chairman (representing Al Mustaqbal Investment Co.)","board","v"]]},
+  {id:"eisa_alhasawi", n:"Eisa AlHasawi", t:2, p:62, s:"finance", roles:[
+    ["lst_kfic","Vice Chairman and Chief Executive Officer","board","v"]]},
+  {id:"ali_abdulrahman_al", n:"Ali Abdulrahman Al Wazzan", t:2, p:52, s:"finance", roles:[
+    ["lst_kfic","Independent Board Member","board","v"]]},
+  {id:"mohammed_mustafa_al", n:"Mohammed Mustafa Al Marzouq", t:2, p:60, s:"finance", roles:[
+    ["lst_taminv","CEO of Investment","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2718,6 +2732,8 @@ const OWNERSHIP = [
   ["sab_kuwait","national_assembly","reports annual accounts review to","v"],
   ["pama","ministry_of_justice","board chaired by Minister of Justice","ns"],
   ["kng","kwgov","independent command under the Amir as Supreme Commander","ns"],
+  ["jordan_kuwait_bk","kipco","subsidiary","v"],
+  ["n_africa","kipco","subsidiary","v"],
 ];
 
 const FAMILY = [
@@ -2800,4 +2816,6 @@ const AKA = {
   pay_kuwait:["PAY","Kuwait Youth Public Authority"],
   iru_kuwait:["IRU"],
   spc_kuwait:["SPC"],
+  jordan_kuwait_bk:["JKB"],
+  n_africa:["NAHC"],
 };

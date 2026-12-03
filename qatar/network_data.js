@@ -291,6 +291,7 @@ const INSTITUTIONS = [
   {id:"qnrf", n:"Qatar National Research Fund", s:"education", t:2, p:56, short:"QNRF"},
   {id:"civil_defence", n:"General Directorate of Civil Defence", s:"gov", t:2, p:58, short:"Civil Defence"},
   {id:"dandy", n:"Dandy Ltd Company Q.P.S.C.", s:"consumer_stap", t:2, p:52, short:"Dandy"},
+  {id:"golden_pass_lng", n:"Golden Pass LNG", s:"energy", t:2, p:60, short:"Golden Pass LNG"},
 ];
 
 const PEOPLE = [
@@ -2948,6 +2949,7 @@ const OWNERSHIP = [
   ["qfa","qoc","federation under","v"],
   ["qnrf","qf","research arm of","v"],
   ["civil_defence","moi_q","operates under","v"],
+  ["golden_pass_lng","qatarenergy","joint venture","v"],
 ];
 
 const FAMILY = [

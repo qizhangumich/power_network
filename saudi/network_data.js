@@ -610,6 +610,8 @@ const INSTITUTIONS = [
   {id:"ar_razi", n:"Saudi Methanol Company (Ar-Razi)", s:"materials", t:3, p:54, short:"Ar-Razi"},
   {id:"dar_albalad", n:"Dar Albalad for Business Solutions Co.", s:"tech", t:2, p:52, short:"Dar Albalad"},
   {id:"itmam_consulting", n:"Itmam Consulting Co.", s:"industry", t:3, p:50, short:"Itmam Consulting"},
+  {id:"neom_green_h2", n:"NEOM Green Hydrogen Company", s:"energy", t:2, p:58, short:"NEOM Green H2"},
+  {id:"gulf_coast_gv", n:"Gulf Coast Growth Ventures", s:"materials", t:2, p:58, short:"Gulf Coast GV"},
 ];
 
 const PEOPLE = [
@@ -4905,6 +4907,8 @@ const OWNERSHIP = [
   ["al_arabiya","mbcgroup","owned by","v"],
   ["taif_university","moe_sa","operates under","v"],
   ["ar_razi","sabic","JV (SABIC / Mitsubishi Gas Chemical)","ns"],
+  ["neom_green_h2","acwa","joint venture","v"],
+  ["gulf_coast_gv","sabic","joint venture","v"],
 ];
 
 const FAMILY = [
@@ -5088,4 +5092,6 @@ const AKA = {
   ar_razi:["Al-Razi"],
   dar_albalad:["Dar Al Balad"],
   itmam_consulting:["ITMAM"],
+  neom_green_h2:["NGHC"],
+  gulf_coast_gv:["GCGV"],
 };
