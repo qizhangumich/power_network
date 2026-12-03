@@ -776,6 +776,7 @@ const PEOPLE = [
   {id:"mohamad_ismail_mandani", n:"Mohamad Ismail Mandani Al Emadi", t:2, p:52, s:"finance", roles:[
     ["cbq","Board Member","board","v"]]},
   {id:"salem_khalaf_al", n:"Salem Khalaf Al Mannai", t:2, p:60, s:"finance", roles:[
+    ["lst_qlmi","Vice Chairman","board","ns"],
     ["alternatifbank","Board Member","board","v"],
     ["cbq","Board Member","board","v"],
     ["lst_qati","Group Chief Executive Officer","executive","v"]]},
@@ -1021,6 +1022,7 @@ const PEOPLE = [
   {id:"thomas_chevanne", n:"Thomas Chevanne", t:2, p:58, s:"comm", roles:[
     ["ooredoo","Group Chief Strategy and M&A Officer","executive","v"]]},
   {id:"khalid_bin_thani", n:"Khalid bin Thani bin Abdullah Al Thani", t:2, p:62, s:"finance", roles:[
+    ["lst_mcgs","Vice-Chairman and Managing Director","board","ns"],
     ["al_ahli_hospital","Vice Chairman & Managing Director","executive","v"],
     ["lst_qiik","Chairman","board","v"]]},
   {id:"abdullah_thani_a", n:"Abdullah Thani A. T. Al-Thani", t:2, p:62, s:"finance", roles:[
@@ -1122,6 +1124,7 @@ const PEOPLE = [
   {id:"khalifa_essa_a", n:"Khalifa Essa A Al-Khulaifi", t:2, p:52, s:"materials", roles:[
     ["lst_qncd","Board Member","board","v"]]},
   {id:"tamim_bin_fahad", n:"Tamim Bin Fahad Al-Thani", t:2, p:52, s:"materials", roles:[
+    ["lst_akhi","Managing Director","board","v"],
     ["lst_qncd","Board Member","board","v"]]},
   {id:"khaled_sultan_k", n:"Khaled Sultan K Kh Al-Rabban", t:2, p:60, s:"materials", roles:[
     ["qse","Board Member","board","v"],
@@ -1228,6 +1231,7 @@ const PEOPLE = [
     ["al_ahli_hospital","Board Member","board","v"],
     ["lst_eres","Board Member","board","v"]]},
   {id:"sheikh_abdullah_bin", n:"Sheikh Abdullah bin Thani bin Abdullah Al Thani", t:2, p:62, s:"realestate", roles:[
+    ["lst_mcgs","Chairman","board","ns"],
     ["lst_eres","Board Member","board","v"],
     ["al_ahli_hospital","Chairman of the Board","board","v"]]},
   {id:"mr_ayed_dabsan", n:"Mr. Ayed Dabsan Al-Qahtani", t:2, p:52, s:"realestate", roles:[
@@ -1402,10 +1406,12 @@ const PEOPLE = [
   {id:"rajesh_krishnan", n:"Rajesh Krishnan", t:2, p:58, s:"conglomerate", roles:[
     ["mannaicorp","President - Automotive Group","executive","v"]]},
   {id:"sheikh_mohamed_bin_b", n:"Sheikh Mohamed bin Fahad bin Mohamed Jabor Al-Thani", t:2, p:62, s:"finance", roles:[
+    ["lst_akhi","Vice Chairman","board","v"],
     ["dohabank","Chairman","board","v"]]},
   {id:"nasser_khalid_nasser", n:"Nasser Khalid Nasser Abdullah Al-Mesnad", t:2, p:62, s:"finance", roles:[
     ["dohabank","Vice Chairman","board","v"]]},
   {id:"sheikh_khalid_bin_b", n:"Sheikh Khalid bin Saoud bin Khalid Hamad Al-Thani", t:2, p:62, s:"finance", roles:[
+    ["lst_dbis","Chairman of the Board","board","ns"],
     ["dohabank","Vice Chairman","board","v"]]},
   {id:"abdulrahman_mohamed_marzooq", n:"AbdulRahman Mohamed Marzooq AlShamlan", t:2, p:52, s:"finance", roles:[
     ["dohabank","Board Member","board","v"]]},
@@ -1489,6 +1495,7 @@ const PEOPLE = [
   {id:"abdulla_al_hamadi", n:"Abdulla Al-Hamadi", t:2, p:58, s:"realestate", roles:[
     ["udc","Executive Director Subsidiaries","executive","v"]]},
   {id:"hussain_akbar_al", n:"Hussain Akbar Al-Baker", t:2, p:58, s:"realestate", roles:[
+    ["lst_dbis","Vice Chairman and Managing Director","board","ns"],
     ["udc","Executive Director Commercial & Properties","executive","v"]]},
   {id:"anas_ibrahim", n:"Anas Ibrahim", t:2, p:58, s:"realestate", roles:[
     ["udc","Executive Director Investment & Development","executive","v"]]},
@@ -2584,6 +2591,7 @@ const PEOPLE = [
   {id:"bader_abdullah_al_b", n:"Bader Abdullah Al-Darwish Fakhroo", t:2, p:62, s:"conglomerate", roles:[
     ["darwish","Chairman and Managing Director","board","ns"]]},
   {id:"sheikh_jassim_bin_b_b_b", n:"Sheikh Jassim bin Hamad bin Jassim Al Thani", t:2, p:62, s:"finance", roles:[
+    ["lst_bema","Chairman","board","ns"],
     ["qinvest","Chairman","board","ns"]]},
   {id:"hussain_abdulla", n:"Hussain Abdulla", t:2, p:60, s:"finance", roles:[
     ["qinvest","Co-Chief Executive Officer","executive","ns"]]},
@@ -2784,6 +2792,28 @@ const PEOPLE = [
     ["qcaa","President","executive","ns"]]},
   {id:"sheikh_mansoor_mohamed", n:"Sheikh Mansoor Mohamed J M Al-Thani", t:2, p:62, s:"consumer_stap", roles:[
     ["dandy","Chairman of the Board of Directors","board","v"]]},
+  {id:"aimen_saba_azara", n:"Aimen Saba Azara", t:2, p:60, s:"finance", roles:[
+    ["lst_qgri","Group Chief Executive Officer","executive","v"]]},
+  {id:"sheikh_khalifa_jassim", n:"Sheikh Khalifa Jassim M J Al-Thani", t:2, p:52, s:"finance", roles:[
+    ["lst_qgri","Board Member (non-independent, representing Middle East Business Development Company)","board","ns"]]},
+  {id:"khalid_mohammed_asad", n:"Khalid Mohammed Asad Al-Emadi", t:2, p:60, s:"health", roles:[
+    ["lst_mcgs","Chief Executive Officer","executive","ns"]]},
+  {id:"jamal_abdulla_ahmad", n:"Jamal Abdulla Ahmad Al Jamal", t:2, p:62, s:"finance", roles:[
+    ["lst_qisi","Chairman of the Board","board","ns"]]},
+  {id:"sheikh_abdulrahman_bin_b_b_b", n:"Sheikh Abdulrahman bin Mohamed bin Jabor Al Thani", t:2, p:62, s:"materials", roles:[
+    ["lst_qimd","Chairman","board","ns"]]},
+  {id:"sheikh_abdulla_bin", n:"Sheikh Abdulla Bin Ahmed Al-Thani", t:2, p:62, s:"finance", roles:[
+    ["lst_akhi","Chairman","board","v"]]},
+  {id:"sheikh_tamim_bin_b_b", n:"Sheikh Tamim bin Hamad bin Jassim bin Jaber Al Thani", t:2, p:62, s:"finance", roles:[
+    ["lst_qlmi","Chairman","board","ns"]]},
+  {id:"abdulaziz_abdulla_al", n:"Abdulaziz Abdulla Al Mahmoud", t:2, p:62, s:"industry", roles:[
+    ["lst_mfms","Chairman of the Board of Directors","board","ns"]]},
+  {id:"mark_cooke", n:"Mark Cooke", t:2, p:60, s:"industry", roles:[
+    ["lst_mfms","Chief Executive Officer","executive","ns"]]},
+  {id:"sheikh_hamad_bin_b_b_b_b", n:"Sheikh Hamad bin Mohammed Al-Thani", t:2, p:60, s:"realestate", roles:[
+    ["lst_mrds","Chief Executive Officer","executive","ns"]]},
+  {id:"hamad_hassan_al", n:"Hamad Hassan Al Jamali", t:2, p:60, s:"finance", roles:[
+    ["lst_nlcs","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

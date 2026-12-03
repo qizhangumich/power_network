@@ -13,7 +13,6 @@ abudhabi,omv,OMV,energy,62,0,skip
 abudhabi,moelis,Moelis & Company,finance,62,0,skip
 abudhabi,globalfoundries,GlobalFoundries,tech,62,1,pending
 abudhabi,covestro,Covestro AG,materials,62,0,pending
-bahrain,min_social_dev,Ministry of Social Development,gov,62,1,done
 kuwait,part_kuwait,Public Authority for Roads and Transportation (abolished Dec 2025 — departments transferred to Ministry of Public Works & Ministry of Interior per Amiri Decree),industry,62,0,skip
 northern,ewec,Emirates Waste to Energy Company,utilities,62,1,pending
 qatar,psa_qatar,Planning and Statistics Authority,gov,62,0,skip
@@ -321,7 +320,6 @@ abudhabi,q_mobility,Q Mobility LLC,industry,52,0,pending
 abudhabi,danat_al_emarat,Danat Al Emarat Hospital for Women & Children,health,52,1,pending
 abudhabi,guardian_fire_svcs,Guardian Fire Services,industry,52,0,pending
 abudhabi,kanawha_scales,Kanawha Scales & Systems,industry,52,0,pending
-bahrain,premo,Premo Group,industry,52,1,pending
 bahrain,al_dana_theatre,Beyon Al Dana Amphitheatre,consumer_disc,52,1,pending
 bahrain,balexco,Bahrain Aluminium Extrusion Co.,materials,52,1,pending
 bahrain,al_jishi,Al-Jishi Corporation,health,52,1,pending
@@ -538,18 +536,12 @@ oman,lst_mfci,Muscat Finance SAOG,finance,50,0,pending
 oman,lst_ochl,Oman Chlorine SAOG,materials,50,0,pending
 oman,lst_oric,Oman Reinsurance Company SAOG,finance,50,0,pending
 oman,lst_omif,Oman India Fertiliser Company SAOG,materials,50,0,pending
-qatar,lst_qgri,Qatar General Insurance & Reinsurance Company Q.P.S.C.,finance,50,0,pending
-qatar,lst_mcgs,Medicare Group Q.P.S.C.,health,50,0,pending
-qatar,lst_qisi,Qatar Islamic Insurance Group Q.P.S.C.,finance,50,0,pending
-qatar,lst_bema,Damaan Islamic Insurance Company (Beema) Q.P.S.C.,finance,50,0,pending
-qatar,lst_qimd,Qatar Industrial Manufacturing Company Q.P.S.C.,materials,50,0,pending
-qatar,lst_akhi,Al Khaleej Takaful Insurance Company Q.P.S.C.,finance,50,0,pending
-qatar,lst_qlmi,QLM Life & Medical Insurance Company Q.P.S.C.,finance,50,0,pending
-qatar,lst_mfms,Mosanada Facility Management Services Q.P.S.C.,industry,50,0,pending
-qatar,lst_mrds,Mazaya Real Estate Development Q.P.S.C.,realestate,50,0,pending
+qatar,lst_qisi,Qatar Islamic Insurance Group Q.P.S.C.,finance,50,1,pending
+qatar,lst_bema,Damaan Islamic Insurance Company (Beema) Q.P.S.C.,finance,50,1,pending
+qatar,lst_qimd,Qatar Industrial Manufacturing Company Q.P.S.C.,materials,50,1,pending
+qatar,lst_mrds,Mazaya Real Estate Development Q.P.S.C.,realestate,50,1,pending
 qatar,lst_mhar,Al Mahhar Holding Company Q.P.S.C.,conglomerate,50,0,pending
-qatar,lst_nlcs,Alijarah Holding Q.P.S.C.,finance,50,0,pending
-qatar,lst_dbis,Dlala Brokerage and Investment Holding Company Q.P.S.C.,finance,50,0,pending
+qatar,lst_nlcs,Alijarah Holding Q.P.S.C.,finance,50,1,pending
 qatar,lst_tqes,Qatar Electronic Systems Company (Techno Q) Q.P.S.C.,tech,50,0,pending
 qatar,lst_qcfs,Qatar Cinema and Film Distribution Co. Q.P.S.C.,consumer_disc,50,0,pending
 qatar,lst_qgmd,Qatari German Company for Medical Devices Q.P.S.C.,health,50,0,pending
@@ -557,18 +549,6 @@ qatar,lst_ihgs,INMA Holding Company Q.P.S.C.,conglomerate,50,0,pending
 qatar,lst_falh,Al Faleh Educational Holding Company Q.P.S.C.,consumer_disc,50,0,pending
 qatar,lst_qois,Qatar Oman Investment Company Q.S.C.,finance,50,0,pending
 qatar,wifaq_center,Wifaq Family Consulting Centre,gov,50,1,pending
-saudi,lst_3002,Najran Cement Co.,materials,50,0,pending
-saudi,lst_3003,City Cement Co.,materials,50,0,pending
-saudi,lst_3005,United Arab Cement Co.,materials,50,0,pending
-saudi,lst_3007,Oasis Trading and Marketing Co.,materials,50,0,pending
-saudi,lst_3008,Al Kathiri Holding Co.,materials,50,0,pending
-saudi,lst_3010,Arabian Cement Co.,materials,50,0,pending
-saudi,lst_3020,Yamama Cement Co.,materials,50,0,pending
-saudi,lst_3040,Qassim Cement Co.,materials,50,0,pending
-saudi,lst_3050,Southern Province Cement Co.,materials,50,0,pending
-saudi,lst_3060,Yanbu Cement Co.,materials,50,0,pending
-saudi,lst_3080,Eastern Province Cement Co.,materials,50,0,pending
-saudi,lst_3090,Tabuk Cement Co.,materials,50,0,pending
 saudi,lst_3091,Jouf Cement Co.,materials,50,0,pending
 saudi,lst_3092,Riyadh Cement Co.,materials,50,0,pending
 saudi,lst_1321,East Pipes Integrated Co.,materials,50,0,pending

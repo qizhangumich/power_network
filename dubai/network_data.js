@@ -960,7 +960,7 @@ const PEOPLE = [
   {id:"mohammad_yousuf_al", n:"Mohammad Yousuf Al Najjar", t:2, p:58, s:"finance", roles:[
     ["difc","Senior Vice President - Development and Projects, Property Development, DIFC Investments Ltd.","executive","v"]]},
   {id:"ali_al_bwardy", n:"Ali Al Bwardy", t:2, p:62, s:"consumer_stap", roles:[
-    ["albwardy_invest","Chairman","board","ns"],
+    ["albwardy_invest","Chairman","board","v"],
     ["spinneys","Chairman","board","v"]]},
   {id:"sunil_kumar", n:"Sunil Kumar", t:2, p:60, s:"consumer_stap", roles:[
     ["lst_sukoontakafl","Head of Finance & Accounts","executive","v"],
@@ -1165,7 +1165,7 @@ const PEOPLE = [
     ["lst_talabat","Chief Retail Officer","executive","v"]]},
   {id:"khalifa_hassan_abdulla", n:"Khalifa Hassan Abdulla Al Daboos", t:2, p:60, s:"sovereign", roles:[
     ["ithra_dubai","Director","board","v"],
-    ["national_bonds","Chairman","board","ns"],
+    ["national_bonds","Chairman","board","v"],
     ["dae","Managing Director and Board Member","board","ns"],
     ["icd","Deputy Chief Executive Officer","executive","v"]]},
   {id:"ahmed_buti_saeed", n:"Ahmed Buti Saeed Al Muhairbi", t:2, p:52, s:"energy", roles:[

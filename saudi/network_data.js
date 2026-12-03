@@ -106,8 +106,8 @@ const INSTITUTIONS = [
   {id:"lst_3002", n:"Najran Cement Co.", s:"materials", t:2, p:50, short:"Najran Cement Co."},
   {id:"lst_3003", n:"City Cement Co.", s:"materials", t:2, p:50, short:"City Cement Co."},
   {id:"lst_3004", n:"Northern Region Cement Co.", s:"materials", t:2, p:55, short:"Northern Cement"},
-  {id:"lst_3005", n:"United Arab Cement Co.", s:"materials", t:2, p:50, short:"3005"},
-  {id:"lst_3007", n:"Oasis Trading and Marketing Co.", s:"materials", t:2, p:50, short:"3007"},
+  {id:"lst_3005", n:"Umm Al-Qura Cement Company", s:"materials", t:2, p:50, short:"3005"},
+  {id:"lst_3007", n:"Zahrat Al Waha for Trading Co.", s:"materials", t:2, p:50, short:"3007"},
   {id:"lst_3008", n:"Al Kathiri Holding Co.", s:"materials", t:2, p:50, short:"3008"},
   {id:"lst_3010", n:"Arabian Cement Co.", s:"materials", t:2, p:50, short:"Arabian Cement Co."},
   {id:"lst_3020", n:"Yamama Cement Co.", s:"materials", t:2, p:50, short:"Yamama Cement Co."},
@@ -1235,6 +1235,7 @@ const PEOPLE = [
     ["manara_minerals","Chairman of the Board","board","v"],
     ["pif","Deputy Governor, Head of International Investments Division and Acting Head of Shared Services Division","executive","v"]]},
   {id:"saad_alkroud", n:"Saad Alkroud", t:2, p:46, s:"sovereign", roles:[
+    ["lst_3050","Chairman","board","v"],
     ["lst_1150","Vice Chairman of the Board (also Chief of Staff","executive","ns"],
     ["qiddiya_investment","Board Member","board","v"],
     ["kafd","Chairman of the Board of Directors","board","v"],
@@ -1290,6 +1291,7 @@ const PEOPLE = [
   {id:"hassan_madani_m", n:"Hassan Madani M. AlAli", t:2, p:58, s:"materials", roles:[
     ["maaden","Executive Vice President, Phosphate Business Unit","executive","v"]]},
   {id:"ahmad_al_alshaikh", n:"Ahmad Al-AlShaikh", t:2, p:58, s:"materials", roles:[
+    ["lst_3040","Vice Chairman","board","v"],
     ["maaden","Executive Vice President, Aluminum Business Unit","executive","v"]]},
   {id:"jim_north", n:"Jim North", t:2, p:58, s:"materials", roles:[
     ["maaden","Executive Vice President, Gold & Growth Metals","executive","v"]]},
@@ -1392,6 +1394,7 @@ const PEOPLE = [
     ["alpha_capital","Board Member","board","v"],
     ["lst_1010","Chairman of the Board","board","v"]]},
   {id:"eng_mutaz_kusai", n:"Eng. Mutaz Kusai AlAzzawi", t:2, p:62, s:"finance", roles:[
+    ["lst_3010","Chairman","board","ns"],
     ["panda_retail","Board Member","board","v"],
     ["lst_1010","Vice-Chairman of the Board","board","v"]]},
   {id:"ibrahim_hassan_sharbatly", n:"Ibrahim Hassan Sharbatly", t:2, p:52, s:"finance", roles:[
@@ -1755,6 +1758,7 @@ const PEOPLE = [
   {id:"eng_khamis_saeed", n:"Eng. Khamis Saeed Al-Dossary", t:2, p:46, s:"materials", roles:[
     ["lst_2350","General Manager – Maintenance","executive","v"]]},
   {id:"dr_muhammad_bin", n:"Dr. Muhammad bin Nasser bin Abdullah Aldawood", t:2, p:62, s:"energy", roles:[
+    ["lst_3040","Chairman","board","v"],
     ["dussur","Chairman of the Board","board","v"],
     ["manara_minerals","Non-Executive Director","board","v"],
     ["alat","Acting Chief Executive Officer","executive","v"],
@@ -4299,6 +4303,7 @@ const PEOPLE = [
   {id:"abdullah_abdulaziz_al", n:"Abdullah Abdulaziz Al-Othaim", t:2, p:62, s:"consumer_disc", roles:[
     ["l_azurde","Chairman of the Board (Non-Executive Member)","board","v"]]},
   {id:"saud_ghassan_al", n:"Saud Ghassan Al-Sulaiman", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_3010","Vice Chairman","board","ns"],
     ["l_azurde","Deputy/Vice Chairman of the Board (Independent Member)","board","v"]]},
   {id:"sabah_khalil_almoayyed", n:"Sabah Khalil Almoayyed", t:2, p:52, s:"consumer_disc", roles:[
     ["l_azurde","Board Member","board","v"]]},
@@ -4468,6 +4473,60 @@ const PEOPLE = [
     ["itmam_consulting","Vice Chairman of the Board","board","v"]]},
   {id:"adham_bin_saleh", n:"Adham bin Saleh Qari", t:2, p:60, s:"industry", roles:[
     ["itmam_consulting","Managing Director and Chief Executive Officer","executive","v"]]},
+  {id:"ataa_abdulqader_bakkar", n:"Ataa Abdulqader Bakkar", t:2, p:60, s:"materials", roles:[
+    ["lst_3002","CEO","executive","v"]]},
+  {id:"fahd_al_rajhi", n:"Fahd Al Rajhi", t:2, p:62, s:"materials", roles:[
+    ["lst_3002","Chairman","board","ns"]]},
+  {id:"majed_musallam", n:"Majed Musallam", t:2, p:62, s:"materials", roles:[
+    ["lst_3002","Vice Chairman","board","ns"]]},
+  {id:"badr_bin_omar", n:"Badr bin Omar Alabdullatif", t:2, p:62, s:"materials", roles:[
+    ["lst_3003","Chairman","board","ns"]]},
+  {id:"saleh_bin_ibrahim_b", n:"Saleh bin Ibrahim Al-Shabnan", t:2, p:62, s:"materials", roles:[
+    ["lst_3003","Vice Chairman","board","ns"]]},
+  {id:"majid_al_osailan", n:"Majid Al-Osailan", t:2, p:60, s:"materials", roles:[
+    ["lst_3003","CEO","executive","ns"]]},
+  {id:"abdullah_abdulaziz_suleiman", n:"Abdullah Abdulaziz Suleiman Alabdulatif", t:2, p:62, s:"materials", roles:[
+    ["lst_3005","Chairman","board","ns"]]},
+  {id:"saud_mahamed_ali", n:"Saud Mahamed Ali Al Sabhan", t:2, p:62, s:"materials", roles:[
+    ["lst_3005","Vice Chairman","board","ns"]]},
+  {id:"mohamed_fadl_kamel", n:"Mohamed Fadl Kamel Al-Hawi", t:2, p:60, s:"materials", roles:[
+    ["lst_3005","Acting CEO","executive","ns"]]},
+  {id:"ahmed_hammoud_altheyab", n:"Ahmed Hammoud Altheyab", t:2, p:62, s:"materials", roles:[
+    ["lst_3007","Chairman","board","ns"]]},
+  {id:"taha_mohammed_abdul", n:"Taha Mohammed Abdul Wahid Azhari", t:2, p:62, s:"materials", roles:[
+    ["lst_3007","Vice Chairman","board","ns"]]},
+  {id:"george_abdulkarim_moussa", n:"George Abdulkarim Moussa", t:2, p:60, s:"materials", roles:[
+    ["lst_3007","CEO","executive","ns"]]},
+  {id:"meshal_mohammed_nasser", n:"Meshal Mohammed Nasser Al Kathiri", t:2, p:60, s:"materials", roles:[
+    ["lst_3008","CEO","executive","v"]]},
+  {id:"khaled_bin_abdul", n:"Khaled Bin Abdul Mohsen Al-Khayyal", t:2, p:62, s:"materials", roles:[
+    ["lst_3008","Chairman","board","v"]]},
+  {id:"naif_bin_sultan", n:"Naif bin Sultan bin Mohammed bin Saud Al Kabeer", t:2, p:62, s:"materials", roles:[
+    ["lst_3020","Chairman","board","v"]]},
+  {id:"jihad_bin_abdulaziz", n:"Jihad bin Abdulaziz Al-Rasheed", t:2, p:60, s:"materials", roles:[
+    ["lst_3020","CEO","executive","v"]]},
+  {id:"omar_bin_abdullah", n:"Omar bin Abdullah Al-Omar", t:2, p:60, s:"materials", roles:[
+    ["lst_3040","CEO","executive","v"]]},
+  {id:"mansour_abdulaziz_al", n:"Mansour Abdulaziz Al Saghayer", t:2, p:62, s:"materials", roles:[
+    ["lst_3050","Vice Chairman","board","ns"]]},
+  {id:"abdulsalam_al_duraibi", n:"Abdulsalam Al-Duraibi", t:2, p:60, s:"materials", roles:[
+    ["lst_3050","CEO","executive","v"]]},
+  {id:"mohammed_bin_abdullah_b_b_b_b", n:"Mohammed bin Abdullah Al Khereiji", t:2, p:62, s:"materials", roles:[
+    ["lst_3060","Chairman","board","ns"]]},
+  {id:"riyad_abaalkhail", n:"Riyad Abaalkhail", t:2, p:62, s:"materials", roles:[
+    ["lst_3060","Vice Chairman","board","ns"]]},
+  {id:"ali_abdullah_alayed", n:"Ali Abdullah Alayed", t:2, p:60, s:"materials", roles:[
+    ["lst_3060","CEO","executive","v"]]},
+  {id:"mohammed_al_farraj", n:"Mohammed Al Farraj", t:2, p:62, s:"materials", roles:[
+    ["lst_3080","Chairman","board","ns"]]},
+  {id:"ibrahim_salem_al", n:"Ibrahim Salem Al Ruwais", t:2, p:62, s:"materials", roles:[
+    ["lst_3080","Vice Chairman","board","ns"]]},
+  {id:"yazid_al_shathri", n:"Yazid Al-Shathri", t:2, p:62, s:"materials", roles:[
+    ["lst_3090","Chairman","board","ns"]]},
+  {id:"tareq_alangari", n:"Tareq Alangari", t:2, p:62, s:"materials", roles:[
+    ["lst_3090","Vice Chairman","board","ns"]]},
+  {id:"abdulqader_shoikan", n:"Abdulqader Shoikan", t:2, p:60, s:"materials", roles:[
+    ["lst_3090","CEO","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -4920,6 +4979,8 @@ const FAMILY = [
 ];
 
 const AKA = {
+  lst_3005:["United Arab Cement Co.","UACC"],
+  lst_3007:["Oasis Trading and Marketing Co."],
   solutions_by_stc:["solutions by stc","SBS"],
   qiddiya:["Qiddiya City"],
   lubna:["Lubna S. Olayan","Lubna Sulaiman Olayan"],

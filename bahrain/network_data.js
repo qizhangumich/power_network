@@ -3976,6 +3976,12 @@ const PEOPLE = [
     ["al_dana_theatre","Chief Executive Officer","executive","ns"]]},
   {id:"dimitris_moulavasilis", n:"Dimitris Moulavasilis", t:2, p:62, s:"health", roles:[
     ["amana_healthcare","Chairman, Amana Healthcare Bahrain (also Group CEO, M42)","board","v"]]},
+  {id:"fernando_gomez", n:"Fernando Gomez", t:2, p:58, s:"industry", roles:[
+    ["premo","Corporate HR Director","executive","ns"]]},
+  {id:"zeyad_adel_darwish", n:"Zeyad Adel Darwish", t:2, p:58, s:"gov", roles:[
+    ["min_social_dev","Undersecretary","executive","v"]]},
+  {id:"mahmood_abdulwahed_matrook", n:"Mahmood Abdulwahed Matrook", t:2, p:58, s:"gov", roles:[
+    ["min_social_dev","Assistant Undersecretary for Welfare and Social Rehabilitation","executive","v"]]},
 ];
 
 const OWNERSHIP = [
