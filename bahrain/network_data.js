@@ -297,7 +297,7 @@ const PEOPLE = [
     ["abc","Group Chief Executive Officer","executive","v"]]},
   {id:"usman_nbb", n:"Usman Ahmed", t:2, p:68, s:"finance", roles:[
     ["sico_bank","Executive Director","board","v"],
-    ["nbb","Group Chief Executive Officer (departing Dec 2026 for Masraf Al Rayan GCEO)","executive","v"]]},
+    ["nbb","Group Chief Executive Officer (until 31 Dec 2026; succeeded by Isa Hasan Maseeh from 1 Jan 2027, departing for Masraf Al Rayan GCEO)","executive","v"]]},
   {id:"almajed_edamah", n:"Khaled Abdulrahman Al Majed", t:2, p:60, s:"realestate", roles:[
     ["edamah","Chief Executive Officer","executive","v"]]},
 
@@ -3982,6 +3982,8 @@ const PEOPLE = [
     ["min_social_dev","Undersecretary","executive","v"]]},
   {id:"mahmood_abdulwahed_matrook", n:"Mahmood Abdulwahed Matrook", t:2, p:58, s:"gov", roles:[
     ["min_social_dev","Assistant Undersecretary for Welfare and Social Rehabilitation","executive","v"]]},
+  {id:"isa_hasan_maseeh", n:"Isa Hasan Maseeh", t:2, p:60, s:"finance", roles:[
+    ["nbb","Group CEO-designate (named 2 Dec 2026, effective 1 Jan 2027, succeeding Usman Ahmed)","executive","v"]]},
 ];
 
 const OWNERSHIP = [

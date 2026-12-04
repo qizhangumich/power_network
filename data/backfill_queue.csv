@@ -29,7 +29,7 @@ abudhabi,fortress,Fortress Investment Group,finance,60,0,pending
 abudhabi,bayanat_ai,Bayanat AI,tech,60,1,pending
 abudhabi,etimad,Etimad Holding,tech,60,0,pending
 bahrain,public_prosecution,Public Prosecution,gov,60,1,done
-dubai,aither,Aither,tech,60,0,pending
+dubai,aither,Aither,tech,60,0,skip
 kuwait,capt,Central Agency for Public Tenders,gov,60,0,skip
 qatar,sinopec,Sinopec,energy,60,0,skip
 qatar,ras_laffan_petrochem,Ras Laffan Petrochemicals Company,materials,60,1,skip
@@ -60,7 +60,7 @@ kuwait,dhaman,Health Assurance Hospitals Company (Dhaman),health,58,1,pending
 kuwait,cait,Central Agency for Information Technology,tech,58,1,pending
 kuwait,iru_kuwait,Insurance Regulatory Unit,finance,58,1,pending
 northern,uaq_ded,Umm Al Quwain Department of Economic Development,gov,58,1,pending
-northern,al_bahar,Mohamed Abdulrahman Al-Bahar Co.,industry,58,1,pending
+northern,al_bahar,Mohamed Abdulrahman Al-Bahar Co.,industry,58,1,skip
 northern,shj_family_council,Sharjah Family and Community Council,gov,58,1,pending
 northern,sharjah_taxi,Sharjah Taxi,industry,58,0,pending
 oman,oman_endowment_fdn,Oman Endowment Foundation,finance,58,1,pending
@@ -130,7 +130,7 @@ bahrain,synergy_shared_svcs,Synergy Shared Services Company W.L.L.,industry,56,1
 bahrain,bahrain_steel,Bahrain Steel,materials,56,1,pending
 dubai,al_nabooda,Khalifa Juma Al Nabooda Group,conglomerate,56,1,pending
 dubai,level_shoes,Level Shoes,consumer_disc,56,1,pending
-dubai,syncreon,Syncreon International Group,industry,56,0,pending
+dubai,syncreon,Syncreon International Group,industry,56,0,skip
 dubai,dh_community_mgmt,Dubai Holding Community Management,realestate,56,1,pending
 kuwait,zakat_house,Kuwait Zakat House,sovereign,56,1,pending
 kuwait,nccal,National Council for Culture Arts and Letters,comm,56,1,pending
@@ -138,10 +138,10 @@ kuwait,kuwait_credit_bank,Kuwait Credit Bank,finance,56,0,skip
 northern,fujairah_municipality,Fujairah Municipality,gov,56,1,pending
 northern,sharjah_sust_city,Sharjah Sustainable City,realestate,56,0,pending
 northern,air_arabia_egypt,Air Arabia Egypt,industry,56,1,pending
-northern,planet_pharmacies,Planet Pharmacies,health,56,0,pending
+northern,planet_pharmacies,Planet Pharmacies,health,56,0,skip
 northern,skhf,Sheikh Khalifa Hospital Fujairah,health,56,1,pending
-northern,obaidullah_hosp,Ibrahim Bin Hamad Obaidullah Hospital,health,56,0,pending
-northern,arab_heavy_industries,Arab Heavy Industries PJSC,industry,56,0,pending
+northern,obaidullah_hosp,Ibrahim Bin Hamad Obaidullah Hospital,health,56,0,skip
+northern,arab_heavy_industries,Arab Heavy Industries PJSC,industry,56,0,skip
 northern,momentum_logistics,Momentum Logistics,industry,56,1,pending
 northern,beeah_energy,BEEAH Energy,energy,56,0,pending
 oman,armed_forces_hosp,Armed Forces Hospital,health,56,0,skip
@@ -184,10 +184,11 @@ saudi,magrabi_hospitals,Magrabi Hospitals and Centers,health,56,1,pending
 abudhabi,birgi_mefar,Birgi Mefar Group,health,55,1,pending
 abudhabi,nimr_automotive,Nimr Automotive,industry,55,1,pending
 abudhabi,adi_foundation,ADI Foundation,tech,55,1,pending
+abudhabi,vision_bank,Vision Bank Limited,finance,55,1,pending
 dubai,imtiaz_developments,Imtiaz Developments,realestate,55,1,pending
 dubai,al_ghurair_dev,Al Ghurair Development,realestate,55,1,pending
 dubai,vox_cinemas,VOX Cinemas,consumer_disc,55,0,pending
-northern,rak_minerals,RAK Minerals and Metals Investments LLC,materials,55,0,pending
+northern,rak_minerals,RAK Minerals and Metals Investments LLC,materials,55,0,skip
 oman,mawarid_green,Mawarid Green Technologies,industry,55,1,pending
 oman,al_nahdha_hospital,Al Nahdha Hospital,health,55,1,pending
 oman,oman_rail,Oman Rail Company,industry,55,0,skip
@@ -212,7 +213,7 @@ abudhabi,fabmisr,First Abu Dhabi Bank Misr,finance,54,1,pending
 abudhabi,fab_islamic_fin,First Abu Dhabi Islamic Finance,finance,54,0,pending
 abudhabi,fab_private_bank,FAB Private Bank (Suisse) SA,finance,54,0,pending
 abudhabi,mannesmann_energy,Mannesmann Energy LLC,energy,54,1,pending
-bahrain,gulf_handling,Gulf Handling Company,industry,54,0,pending
+bahrain,gulf_handling,Gulf Handling Company,industry,54,0,skip
 bahrain,aleastur,"Aleastur (Asturiana de Aleaciones, S.A.)",materials,54,1,pending
 bahrain,insead,INSEAD,education,54,0,pending
 bahrain,blboc,Bahrain Lube Base Oil Company,energy,54,0,pending
@@ -253,8 +254,8 @@ northern,snh,Sharjah National Hotels,consumer_disc,54,1,pending
 northern,fujairah_petroleum,Fujairah Petroleum Company,energy,54,1,pending
 northern,ajman_statistics_ctr,Ajman Statistics Centre,gov,54,1,pending
 northern,rak_petroleum,RAK Petroleum plc,energy,54,0,skip
-northern,fujairah_gold,Fujairah Gold FZC,materials,54,0,pending
-northern,fujairah_refining,Fujairah Refining Company,energy,54,0,pending
+northern,fujairah_gold,Fujairah Gold FZC,materials,54,0,skip
+northern,fujairah_refining,Fujairah Refining Company,energy,54,0,skip
 northern,sharjah_op,Sharjah Cooperative Society,consumer_stap,54,1,pending
 northern,beeah_tandeef,BEEAH Tandeef,industry,54,1,pending
 northern,uaq_fin_admin,Umm Al Quwain Department of Finance and Administrative Affairs,gov,54,0,pending
@@ -338,18 +339,18 @@ dubai,emirates_leisure,Emirates Leisure Retail,consumer_disc,52,0,pending
 dubai,mahe_dubai,Manipal Academy of Higher Education Dubai,education,52,1,pending
 dubai,dubai_national_ins,Dubai National Insurance & Reinsurance Co. P.S.C.,finance,52,1,pending
 dubai,trudoc,TruDoc Healthcare,health,52,1,pending
-kuwait,ekuity,Ekuity Holding,finance,52,0,pending
+kuwait,ekuity,Ekuity Holding,finance,52,0,skip
 kuwait,odc,Oil Development Company,energy,52,0,pending
 kuwait,pay_kuwait,Public Authority for Youth,gov,52,1,pending
 northern,uaq_municipality,Umm Al Quwain Municipality,gov,52,1,pending
 northern,rak_awqaf_authority,General Authority of Islamic Affairs and Endowments (Ras Al Khaimah),gov,52,1,pending
-northern,air_arabia_holidays,Air Arabia Holidays,consumer_disc,52,0,pending
+northern,air_arabia_holidays,Air Arabia Holidays,consumer_disc,52,0,skip
 northern,asas_real_estate,ASAS Real Estate,realestate,52,1,pending
-northern,menacool,Mena Cool Transportation,industry,52,0,pending
-northern,arex,AREX,industry,52,0,pending
+northern,menacool,Mena Cool Transportation,industry,52,0,skip
+northern,arex,AREX,industry,52,0,skip
 northern,arif_developments,Arif Developments,realestate,52,1,pending
 northern,rakcam,Ras Al Khaimah Centre for Advanced Materials,education,52,1,pending
-northern,julphar_life,Julphar Life LLC,consumer_stap,52,0,pending
+northern,julphar_life,Julphar Life LLC,consumer_stap,52,0,skip
 northern,univ_of_bolton,University of Bolton - Ras Al Khaimah Academic Centre,education,52,0,pending
 northern,fuj_media_office,Fujairah Government Media Office,gov,52,1,pending
 northern,rak_media_office,Ras Al Khaimah Government Media Office,gov,52,1,pending

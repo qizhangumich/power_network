@@ -362,6 +362,7 @@ const INSTITUTIONS = [
   {id:"covestro", n:"Covestro AG", s:"materials", t:2, p:62, short:"Covestro"},
   {id:"guardian_fire_svcs", n:"Guardian Fire Services", s:"industry", t:3, p:52, short:"Guardian Fire Svcs"},
   {id:"kanawha_scales", n:"Kanawha Scales & Systems", s:"industry", t:3, p:52, short:"Kanawha Scales"},
+  {id:"vision_bank", n:"Vision Bank Limited", s:"finance", t:3, p:55, short:"Vision Bank"},
 ];
 
 const PEOPLE = [
@@ -5347,6 +5348,12 @@ const PEOPLE = [
   {id:"saeed_al_awar", n:"Saeed Al Awar", t:2, p:46, s:"finance", roles:[
     ["rothschildco","Partner and Head of Middle East","executive","v"],
     ]},
+  {id:"adel_mohamed_al", n:"Adel Mohamed Al Hosani", t:2, p:58, s:"energy", roles:[
+    ["adnocdrill","Chief Human Resources Officer (CHRO)","executive","ns"],
+    ]},
+  {id:"jeremy_parrish", n:"Jeremy Parrish", t:2, p:62, s:"finance", roles:[
+    ["vision_bank","Chairman","board","v"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -5654,6 +5661,7 @@ const OWNERSHIP = [
   ["covestro","xrg","subsidiary","v"],
   ["guardian_fire_svcs","lst_icap","portfolio company","v"],
   ["kanawha_scales","lst_icap","portfolio company","v"],
+  ["vision_bank","gii","subsidiary","v"],
 ];
 
 const FAMILY = [
@@ -5763,4 +5771,5 @@ const AKA = {
   national_investor_pr:["TNI"],
   apollo_global_mgmt:["Apollo"],
   borouge_intl:["Borouge International","BGI"],
+  vision_bank:["Anglo-Gulf Trade Bank","AGTB"],
 };

@@ -1,6 +1,7 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
+Chair of Siemens Energy,2,qatar,pending,2026-12-03,2026-12-03,QFZ CEO meets with Chair of Siemens Energy Supervisory Board
+RAK Water City,2,northern,pending,2026-12-03,2026-12-03,Gotion signs MoU for RAK Water City unlocking Mena green value
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
-ADNOC Logistics,6,abudhabi,rejected,2026-11-12,2026-11-12,Earnings call transcript: ADNOC Logistics & Services posts record Q3 2026
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
 Taweelah C Power,4,abudhabi,rejected,2026-11-23,2026-11-24,Financial Close Achieved for AED 7.76 Billion Taweelah C Power Plant
 Abu Dhabi Investment,4,abudhabi,rejected,2026-09-28,2026-10-11,A subsidiary holds the shares behind Abu Dhabi Investment Authority’s Eikon Therapeutics (EIKN) stake.
@@ -12,7 +13,6 @@ Gujarat Energy,3,qatar,rejected,2026-11-13,2026-12-02,ADNOC signs agreement to s
 Riyadh Financial,3,saudi,rejected,2026-11-19,2026-11-24,11 Injured in Houthi attack on Riyadh Financial District Tower
 Undersecretary of Ministry,3,qatar,rejected,2026-11-15,2026-11-23,Undersecretary of Ministry of Interior meets Cypriot Ambassador
 Council of Asia,3,qatar,rejected,2026-11-20,2026-11-21,Acting President of Venezuela Meets President of Olympic Council of Asia
-Communications and Information Technology,3,qatar,rejected,2026-11-12,2026-12-01,Minister of Communications and Information Technology Holds Bilateral Meetings on Sidelines of ITU Plenipotentiary Conference
 Abha International Airport,3,saudi,rejected,2026-10-08,2026-10-08,Saudi Arabia: Attacks target facilities at Abha International Airport and King Khalid International Airport
 Civil Defence and Ambulance Authority,3,oman,added,2026-10-14,2026-10-14,HM inaugurates new identity of Civil Defence and Ambulance Authority
 Hanwha Systems,3,abudhabi,rejected,2026-09-17,2026-09-17,Hanwha Systems to work with UAE’s Edge Group on integrated air defense network
@@ -37,7 +37,6 @@ Sempra Infrastructure Partners,2,abudhabi,rejected,2026-11-13,2026-11-14,Sempra 
 Deutsche Bank,2,qatar,rejected,2026-11-18,2026-11-19,"Deutsche Bank leak: What was exposed, and who’s probing2h ago3m read"
 Zam Elect Properties,2,,rejected,2026-11-21,2026-11-22,4.Zam Elect Properties wins Top Property Seller Award 2026 from Shah Rukh Khan
 Two American Airlines,2,oman,rejected,2026-11-28,2026-11-28,Two American Airlines planes clip wings at airport
-Quality Infrastructure for Sustainable Development,2,oman,rejected,2026-11-12,2026-11-13,Oman climbs seven places in 2026 Quality Infrastructure for Sustainable Development Index
 Volkswagen Group,2,qatar,rejected,2026-11-21,2026-11-21,"Volkswagen Group hails Qatar as trusted long-term partner, sees scope for deeper cooperation"
 President of Olympic Council,2,qatar,rejected,2026-11-20,2026-11-21,Acting President of Venezuela Meets President of Olympic Council of Asia
 Meteorology Department,2,qatar,rejected,2026-11-20,2026-12-02,Meteorology Department warns of poor horizontal visibility today
@@ -170,21 +169,25 @@ Space42 and IEC Telecom,1,abudhabi,rejected,2026-11-16,2026-11-16,Space42 and IE
 Briefs Finance,1,abudhabi,rejected,2026-11-13,2026-11-13,Adnoc in talks to route more offshore crude to traders in 2027
 SriLankan Airlines,1,abudhabi,rejected,2026-11-24,2026-11-24,"China to suspend Etihad Airways, SriLankan Airlines Shanghai route from Aug 17"
 TIZA Global Mark Start of Construction,1,abudhabi,rejected,2026-11-13,2026-11-13,"Masdar, Citaglobal and TIZA Global Mark Start of Construction for Floating Solar Projects"
+Adnoc Logistics,1,abudhabi,rejected,2026-12-02,2026-12-02,Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze
 ADNOC Partners,1,abudhabi,rejected,2026-11-16,2026-11-16,ADNOC Partners With OpenAI and G42 to Expand AI in Energy Operations
-Thai Trade Center,1,dubai,rejected,2026-11-12,2026-11-12,Thai Trade Center Dubai launches new campaign 2m read
-Port of Salalah,1,oman,rejected,2026-11-12,2026-11-12,Port of Salalah container volumes rise 18% in nine months
+Transitional Sovereignty Council,1,oman,rejected,2026-12-03,2026-12-03,HM sends written message to Sudan’s Transitional Sovereignty Council Chairman
 Municipal Council,1,oman,rejected,2026-11-15,2026-11-15,Contract signed to provide technical services for Municipal Council elections
 Commerce Ministry,1,oman,rejected,2026-11-19,2026-11-19,"ROP, Commerce Ministry issue public and commercial guidelines ahead of National Day"
-Hawiyat Najm Park,1,oman,rejected,2026-11-12,2026-11-12,Hawiyat Najm Park project to boost tourism potential
 Qatar Financial,1,qatar,rejected,2026-11-23,2026-11-23,Court affirms Qatar Financial Markets Authority's power to approve board candidate lists
 Mexico City,1,qatar,rejected,2026-11-18,2026-11-18,Years of Culture and JEDARIART Bring Qatari Artist Huda Basahal to Mexico City for New Public Mural
 Bank of England,1,qatar,rejected,2026-11-29,2026-11-29,"Bank of England may not enter tightening cycle, says QNB"
 Mekdam Holding,1,qatar,rejected,2026-11-13,2026-11-13,"Mekdam Holding, MEEZA and Quandela sign MoU to accelerate quantum computing deployment across Gulf"
-Singapore Airlines Group,1,qatar,rejected,2026-11-12,2026-11-12,Singapore Airlines Group H1 net profit declines 43.9%
+Communications and Information Technology,1,qatar,rejected,2026-12-01,2026-12-01,Minister of Communications and Information Technology Discusses PP-26 Outcomes with ITU Secretary-General
 Avalon Pharma,1,saudi,rejected,2026-11-13,2026-11-13,Avalon Pharma maintains 2026 targets
+Quality Infrastructure for Sustainable Development,1,bahrain,rejected,2026-11-13,2026-11-13,UAE ranks fifth in Quality Infrastructure for Sustainable Development Index
 British Airways,1,bahrain,rejected,2026-11-13,2026-11-13,British Airways plane’s tail strikes runway during landing
 Egyptian Exchange,1,,rejected,2026-11-29,2026-11-29,Misr Life Insurance announces EGP 12.80 per share as the final offer price for its IPO on the Egyptian Exchange
 UAE Ministry,1,,rejected,2026-12-01,2026-12-01,UAE postpones new music-licensing fees for businesses due to start December 1
+Thai Trade Center,1,dubai,rejected,2026-11-12,2026-11-12,Thai Trade Center Dubai launches new campaign 2m read
+Port of Salalah,1,oman,rejected,2026-11-12,2026-11-12,Port of Salalah container volumes rise 18% in nine months
+Hawiyat Najm Park,1,oman,rejected,2026-11-12,2026-11-12,Hawiyat Najm Park project to boost tourism potential
+Singapore Airlines Group,1,qatar,rejected,2026-11-12,2026-11-12,Singapore Airlines Group H1 net profit declines 43.9%
 Offshore Energy,1,abudhabi,rejected,2026-11-11,2026-11-11,ADNOC widens its Asian footprint with decade-long LNG offtake deal
 Port Technology,1,abudhabi,rejected,2026-11-11,2026-11-11,AD Ports Group posts record Q3 profit despite regional disruption
 Hamad International Airport,1,qatar,rejected,2026-11-10,2026-11-10,Hamad International Airport offers free screenings of Made in Qatar short films
@@ -220,7 +223,6 @@ Crafts Council,1,qatar,added,2026-10-27,2026-10-27,"Chairperson of QM Announces 
 Qatar Real Estate,1,qatar,rejected,2026-10-27,2026-10-27,Minister of Municipality inaugurates 4th Qatar Real Estate Forum 2026
 Kuwait Airport,1,kuwait,added,2026-10-27,2026-10-27,Customs foils attempt to smuggle 33.5 kg of tumbak through Kuwait Airport
 Balkan Green Energy,1,abudhabi,rejected,2026-10-26,2026-10-26,"Masdar buys giant solar farm in Greece, signs data center development MoU"
-Transitional Sovereignty Council,1,oman,rejected,2026-10-26,2026-10-26,HM receives written message from Chairman of Transitional Sovereignty Council of Sudan
 IMF World Bank,1,kuwait,rejected,2026-10-26,2026-10-26,Chairman-led Burgan Bank delegation reinforces Kuwait’s global financial connections at 2026 IMF–World Bank Annual Meetings
 Go Energy,1,saudi,rejected,2026-10-25,2026-10-25,"Go Energy, SARCO partner on low-carbon fuels project in Saudi Arabia"
 Palestinian Authority,1,oman,rejected,2026-10-24,2026-10-24,Palestinian Authority condemns 'collective punishment'
