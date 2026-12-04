@@ -1,0 +1,5 @@
+# World Utilities Congress 2027 to bring global utility leaders together in Abu Dhabi
+source: Water Tech Online
+url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVlAzbnVNSVBUd3d1Y285bUd2b1pkT0lkT216ZG9yU3hKbVcySG1sVG5ENzFxZGdOTWoyV0ttNnMzZkctTGg0SGhMQUlWLTlQZmszQVcwNGtqVzVwZTNqa1VjQjQ2RVhjczlET3VQVUppVm9icEUtZkdwaDBMMWI0RjdVaWdMdFZtZjE1N2pGejd1RWNLNHZEVFpIUDYySmVqSTlfbTV2RmE4RWpjUmJSNU5vZGFIR096STJ0bUxfdGNFdzB6a3RnTklxT0llZDFtdzQwUw?oc=5
+
+World Utilities Congress 2027 to bring global utility leaders together in Abu Dhabi    Water Tech Online

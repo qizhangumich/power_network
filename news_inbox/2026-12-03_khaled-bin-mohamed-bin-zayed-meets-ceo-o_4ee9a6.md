@@ -1,0 +1,5 @@
+# Khaled bin Mohamed bin Zayed meets CEO of Atria Health and Research Institute
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTAtWXhwdkw3VTBkN2F0VHpBS0d5WXo4Y1I3SFRpMVZVN2tEc0hqMFhsaXBVR2VKRDFXbzJYNEtVODBVM3FHOF81XzBVY29lcGxZcXhrUWRrcEVrRHZvMGx6UFZOTG41Q2JnWExnUHktT2oyZENpV2JBX1FGSEd5V1BPU1lvREE0YUFxQ2Rkb2drVnlnWGZGQ0thWkhiUTUyWXVGS2R0VHFlWWxmZTgzRHFRd3dXX3BOM0EwWnJSR1ZnWFZQR0hOZHpyLUI?oc=5
+
+Khaled bin Mohamed bin Zayed meets CEO of Atria Health and Research Institute    مكتب أبوظبي الإعلامي

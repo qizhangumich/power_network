@@ -1,0 +1,5 @@
+# IDFC FIRST Bank Approves Rs 7,500 Cr Fundraise From Global Investors
+source: TradingView
+url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOVRHb19pdjhnMjBpMFZ3QndnN0ZrTDhoTE1nRjJFUHl1WDdLVWlfbHBueHc5Y1RWck9nSkk3N0daVXl3bEt1RXN6OEVmb0lSdGRzVHEtLWgwaG1Hd0s2eDF6TnFjc2dGTFVpbkVtM0FaZHl5emZYSXhScGVQY2FzMzdKcGFyakpqS2YyVjF5bkRoWlZNWUdXNUZqWWFadlpOTVQ0R1J5VVNQWU9saFh6ZHdFc1ZLdnRVREFLTDdPNWV1NUU?oc=5
+
+IDFC FIRST Bank Approves Rs 7,500 Cr Fundraise From Global Investors    TradingView

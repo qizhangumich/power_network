@@ -1,0 +1,5 @@
+# Sheikh Khaled meets World Bank Group president to discuss economic ties
+source: The National
+url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGx1VVFkdFFLREtiaXVHaVRqeWVVMEx6blhhRXNqOG45TlpLanNuTWcyTkFubC14RkVsUEZ6RUE1eXNjSXdfUXlxSFFjSktqYW5JVUpTZ0tWWm1mUFZzRS1VWDJRR2V5Vmt3Nk1lQjQ1TG9mVDZYekpYM0wybV9xRUlRbHVPSzJESlF1SG5QVDdDVlpsaVFWRk5lSHozenJ4bHo5OHJqeGhLa0U5Y0ozSVQ1amZJQ1pqMGpvOFk3ZUVDdw?oc=5
+
+Sheikh Khaled meets World Bank Group president to discuss economic ties    The National

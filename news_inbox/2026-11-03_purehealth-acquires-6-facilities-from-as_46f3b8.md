@@ -1,0 +1,5 @@
+# PureHealth acquires 6 facilities from Aspen Clinics
+source: Zawya
+url: https://news.google.com/rss/articles/CBMiswFBVV95cUxPYW0tZURCdkZMX2dKZXdIaUxKVGlsemMxTzY4TFZtVDRIZXIyWmE2RE5uNkFwajZtT2ptZDh3UkxWVUdBbjFiMTNRaWxibUhnSkxxVDhKYkkyeTB1RUVTcUd6aF9ORkJVajlHU2RWSFZKTkVqWjVrQTE2OTJqYlRhVmEybTdYc1lySTZNMzFVYmdXcXUycllDN2w1REYxSVVkU0VZZVVaZElkMEo2WTAwVTNXdw?oc=5
+
+PureHealth acquires 6 facilities from Aspen Clinics    Zawya

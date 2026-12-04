@@ -1,0 +1,5 @@
+# CPPIB to join IDFC First Bank’s cap table as ADIA, Warburg Pincus top up bets
+source: VCCircle
+url: https://news.google.com/rss/articles/CBMiogFBVV95cUxNbW1mVDlHWUlId2FjWjZPY1V4TXZyMTVlblJMeTNjOWhLV3Q2YzVsVktlVEF3WlRGVjBROWtYaV93S1d3ZlNUb1lrUFJjODcyQkxpZm94QUlISTB2UUVtaE1yWHFXMTV3TVoxZjVSb0xYWjdqSVNpWWJsdnlpcFJxdl9wazJkeU02bDJlS0c4clY1WUVEZG9MTFo3a1h2YWxxMWfSAaoBQVVfeXFMTmxkSkFlZXFkZkxkNDAzTkFhSUpod0dtMjJFV3NJc04za2k2dTktOS1TSkNaZkJwSWJWbk9oN2JoZVROTEt6ZHBIUHpPS0h3a2ZObnBQb2xsdEh5akx4VVVubDhzVHJmaUFXV2JucTdTRkp6RkRfTDNrbS0xMWZ2dTZvcXM0cnZpU19odURjR3daeWhIclVqeTdTUmtWMGxmNV9UYUZ5RFdMVnc?oc=5
+
+CPPIB to join IDFC First Bank’s cap table as ADIA, Warburg Pincus top up bets    VCCircle

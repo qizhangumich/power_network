@@ -1,0 +1,5 @@
+# Khalifa bin Tahnoon bin Mohammed attends activations at 18th Formula 1 Etihad Airways Abu Dhabi Grand Prix
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcVZKLU5VQ0x1MThLNnNmOFRGcVB2Z3lBQmhVX1R5WnJSR2lKcW93Z3dMY1l2WlFUS0xhTjVod1Q3dXZOTmY4X2pLaWUyOWljaGtVVFVvbDc1bm1GbnJ1WllJYzNTLVhIaDVKYUZLWWp2S0RPeW9qQUh5d0p0a0Y4R3FxRlRINjl4cHlfOGJPQUZZNkFoVXc4Mml4UkJGc1hTbjdpSm81LVJMV21lRXZkVThqUHdXb3lFWkd6eE9IemxWanZsRnVSclBvLWRudmNTMkc3UThkelZ4LTl5VUptTGE5QQ?oc=5
+
+Khalifa bin Tahnoon bin Mohammed attends activations at 18th Formula 1 Etihad Airways Abu Dhabi Grand Prix    مكتب أبوظبي الإعلامي
