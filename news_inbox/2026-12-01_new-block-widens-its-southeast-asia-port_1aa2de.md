@@ -1,0 +1,5 @@
+# New block widens its Southeast Asia portfolio as Inpex expands oil offtake with ADNOC
+source: Offshore Energy
+url: https://news.google.com/rss/articles/CBMixwFBVV95cUxPelhRbFFjdFlJQjVkblJHQXNJSGNYNXFqcTNWMkN3aGQ2dUhOaTRIOFlwbU0wd0tTWFRRYThkdkxDTDBBR3pmdjZlaFk1c0dUT1N2bU4tcC1LSllBbGt2V01na1NOTWNXc2g5Nk1KZmI4b0dQMWhMQ1FWaGxYdm9aVXNNR1NZTjFSS2xQeGtNWXd3TzRrbk5KaW16MlhPbjRLTTB2aW9xcy1vUmV3YS1OU1lzM1dLZXJOdHNPTWU5VFg2UzZrbDdF?oc=5
+
+New block widens its Southeast Asia portfolio as Inpex expands oil offtake with ADNOC    Offshore Energy

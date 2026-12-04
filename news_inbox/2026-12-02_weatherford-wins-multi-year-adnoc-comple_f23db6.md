@@ -1,0 +1,5 @@
+# Weatherford Wins Multi-Year ADNOC Completions Contract Extensions
+source: SaudiGulf Projects
+url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGZ6WlEwODlTTWZodnk1U1VKclIyb1Q3a1NPSkJsczZjMGlIbnBsZ1FmNzNrT1V6cGh6bGlrWkhqX08wUm5BX0JGWDRxTGRfTXlMNTVIMERFUE9TdmliUFZETHZHc19GSHhraC1yS1B0WFdHbWl1UGNNMThtS01yVTAtel9CR3UyQXdyNk8yc2RHSDQtRV8xcm9iLWZENmQxRmxMMkw0S0Y1SENUOVNsZkRIMC1DRUVra1M0?oc=5
+
+Weatherford Wins Multi-Year ADNOC Completions Contract Extensions    SaudiGulf Projects

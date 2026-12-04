@@ -1,0 +1,5 @@
+# Aldar hands over custom-designed cold storage facility to Emirates Snack Foods in Dubai South
+source: PropNewsTime
+url: https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTzhVSGpyYTA1UnlmVFJNZTloMHF2Y0FyczVMdmp0eHl1RjJKMUNWMk9aRVlsbjEtUUpVNzVKT1F6V1NaOGxRWkJIcVJzU3E3ZTlwTGVfcnNjMTlGSWp2VDhWQ1hBV1NHSFk1LUxaTWhtLUxORDZJUlYtZl95V09vME5vV1JQY2lObGFXWDA4Q0MtY01Wc3J4ZTZBZWVRTnlZQTRUU0hFRTI1cDkydXFoVDJUTjJaZzlvMXA2RFhpYzlMajNIWEdwaUJYY1lMR2t4eFNPR2dTT1dudE9LUmc?oc=5
+
+Aldar hands over custom-designed cold storage facility to Emirates Snack Foods in Dubai South    PropNewsTime

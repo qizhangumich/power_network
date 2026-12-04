@@ -1,0 +1,5 @@
+# Khaled bin Mohamed bin Zayed meets President of World Bank Group
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNckZJd3ZjRnd2QmNWNmt1SXpnUVlPbklJMlk4djBNZndHcDJNS29lY202RlptU1dFRjNuQUtOREVMaDlpWGNNT29GSkxFMkJSSXA2Tm5vSWU1MDVJWkhveUxkZEJkR2Z2ajRxQ3k2ckFWTXFvYUJxcW9vOEgwSF9XcVd3bXZoQk5OZUszMmxEWkhjNDV0c0NxR2JKemtUTkY1RHVlckl1UWJyTTM4NGJMMjZkYnc2MG9aV2FB?oc=5
+
+Khaled bin Mohamed bin Zayed meets President of World Bank Group    مكتب أبوظبي الإعلامي

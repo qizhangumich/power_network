@@ -1,0 +1,5 @@
+# Gulf’s Vast Wartime Spending Spans Theme Parks, Airports and Pipelines
+source: Bloomberg.com
+url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSW9fSm4xLXNxX04zWWdSUnVRc3JKbks2Nnd0bnVIMndpUVZGUDE1QmNoZzF5eHgxMF9UdWFRSDY5a1Roc3ZrbHpaQmJnNW9Wbkdld3hVazVFNjQwdlhET19QUlpGUzNmRmNvNDYyRm1xeTl0TWFodGpBQWZLN0RPOHo2MUZEOUlONUJaY2Q2TVo5TkxiYlo5ZkRsS0JvbEpTWkExRy1LcU0yajN1NE9jeUZGZS0yVDFPM3dXRU9qR18?oc=5
+
+Gulf’s Vast Wartime Spending Spans Theme Parks, Airports and Pipelines    Bloomberg.com

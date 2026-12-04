@@ -1,0 +1,5 @@
+# Abu Dhabi Investment Authority Buys 700,000 Inventurus Knowledge Solutions Shares At 1,628 Rupees per Share Via Block Deal, NSE Data Shows
+source: TradingView
+url: https://news.google.com/rss/articles/CBMisAJBVV95cUxNSmg2b0FJQUl0YjNkUTZ1djFIYTYteTE5X1VKMndJTmF6dlZNOUc4el8xZE1NNDgyaktoWC1Gd1NVaksyZTViUENPVG5YRTFNWkxkZ3g1b2NTQTVnQ2hPampXQzFZV1V6cThoMVhHa2JwclA5UnpTRDFRRjA5UnlVN1ExUF9tM1U1T20wX1JLdFJvX0VXYVl6WTFBYkN4bDg5X09XbWJiVHdIalZtb0p1VmF0ZGlnRV8zcjZNcmNORHBHR29vdFQ2R1Rick8wX0lMai1NMV9nVFZaZEppVVVOSmVhNUl2ckJZSktORERVQ1ZsOHFCMUhyZ0xGUDZhNTk4bFBXZ254ZG9PaXRqUURseXNWemdnQ1FPZXM3SnBaemtnZWFEUTl2R3BSTWpUSEZY?oc=5
+
+Abu Dhabi Investment Authority Buys 700,000 Inventurus Knowledge Solutions Shares At 1,628 Rupees per Share Via Block Deal, NSE Data Shows    TradingView

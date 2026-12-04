@@ -1,0 +1,5 @@
+# UAE Unshackles Financial Free Zones to Boost Global Appeal
+source: Bloomberg
+url: https://news.google.com/rss/articles/CBMivgFBVV95cUxNSkdlLXVxUkhqbUdkMHNMOGE5RGRSdXFIZTV2RmRzM1B2cU5uQVRPNURQVlFpUlhMUHJhX2xIeWJNTkIyRGxMOVdoSDR5RHd4OGpXSWhMNXhkVzBOdmtHVU82TnpVLWhnTU1PR1drZzVySk5STTlPZHkyMmdGTTJVb2NCSkU2UGhSbmh0UjdIdlYzTjlzMkhxYm9STldxbDk4QnZXUGIwN2t0eE04MjhGd1JPZmVVeUJodGJTVXZB?oc=5
+
+UAE Unshackles Financial Free Zones to Boost Global Appeal    Bloomberg
