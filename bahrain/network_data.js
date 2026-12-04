@@ -3984,6 +3984,18 @@ const PEOPLE = [
     ["min_social_dev","Assistant Undersecretary for Welfare and Social Rehabilitation","executive","v"]]},
   {id:"isa_hasan_maseeh", n:"Isa Hasan Maseeh", t:2, p:60, s:"finance", roles:[
     ["nbb","Group CEO-designate (named 2 Dec 2026, effective 1 Jan 2027, succeeding Usman Ahmed)","executive","v"]]},
+  {id:"sean_mccauley", n:"Sean McCauley", t:2, p:60, s:"realestate", roles:[
+    ["devmark","Chief Executive Officer","executive","v"]]},
+  {id:"richard_aybar", n:"Richard Aybar", t:2, p:60, s:"realestate", roles:[
+    ["devmark","Managing Director","executive","v"]]},
+  {id:"jorge_motje", n:"Jorge Motje", t:2, p:60, s:"industry", roles:[
+    ["miebach","Co-Chief Executive Officer","executive","v"]]},
+  {id:"jurgen_hess", n:"Jurgen Hess", t:2, p:60, s:"industry", roles:[
+    ["miebach","Co-Chief Executive Officer","executive","v"]]},
+  {id:"rahul_bhalla", n:"Rahul Bhalla", t:2, p:60, s:"industry", roles:[
+    ["invita","Chief Executive","executive","ns"]]},
+  {id:"robert_holtkamp", n:"Robert Holtkamp", t:2, p:46, s:"materials", roles:[
+    ["balexco","General Manager","executive","v"]]},
 ];
 
 const OWNERSHIP = [

@@ -117,7 +117,7 @@ const INSTITUTIONS = [
   {id:"lst_kuwaitre", n:"Kuwait Reinsurance Co K.S.P.C", s:"finance", t:2, p:50, short:"KUWAITRE"},
   {id:"lst_fti", n:"First Takaful Insurance", s:"finance", t:2, p:50, short:"FTI"},
   {id:"lst_wethaq", n:"Wethaq Takaful Insurance", s:"finance", t:2, p:50, short:"WETHAQ"},
-  {id:"lst_nre", n:"National Real Estate Co K.S.C", s:"realestate", t:2, p:50, short:"NRE"},
+  {id:"lst_nre", n:"National Real Estate Co K.S.C", s:"realestate", t:2, p:58, short:"NRE"},
   {id:"lst_tam", n:"Tamdeen Real Estate Co KSC", s:"realestate", t:2, p:50, short:"TAM"},
   {id:"lst_areec", n:"Ajial Real Estate Entertainment", s:"realestate", t:2, p:50, short:"AREEC"},
   {id:"lst_arabrec", n:"Al Arabiya Real Estate Co KSC", s:"realestate", t:2, p:50, short:"ARABREC"},
@@ -360,6 +360,7 @@ const PEOPLE = [
   {id:"aldousari_equate", n:"Nasser Mohamad Al-Dousari", t:2, p:62, s:"materials", roles:[
     ["equate","Chief Executive Officer","executive","v"]]},
   {id:"dana_alsabah_kipco", n:"Sheikha Dana Naser Al-Sabah", t:1, p:66, s:"sovereign", roles:[
+    ["jordan_kuwait_bk","Chairperson of the Board of Directors","board","v"],
     ["auk","Founder and Chair of the Board of Trustees","board","v"],
     ["kipco","Group Chief Executive Officer","executive","v"]]},
   {id:"alsharian_mabanee", n:"Waleed Khaled Alsharian", t:2, p:62, s:"realestate", roles:[
@@ -459,6 +460,7 @@ const PEOPLE = [
   {id:"henadi_al_saleh", n:"Henadi Al-Saleh", t:2, p:60, s:"industry", roles:[
     ["agility","CEO & Board Member","executive","v"]]},
   {id:"faisal_jamil_sultan", n:"Faisal Jamil Sultan Al-Essa", t:2, p:52, s:"industry", roles:[
+    ["lst_nre","Vice Chairman and Chief Executive Officer","executive","ns"],
     ["agility","Board Member","board","v"]]},
   {id:"essa_al_saleh", n:"Essa Al-Saleh", t:2, p:52, s:"industry", roles:[
     ["agility","Board Member","board","v"]]},
@@ -1988,6 +1990,7 @@ const PEOPLE = [
   {id:"abdulrahman_mohammad_al_b", n:"Abdulrahman Mohammad Al-Khannah", t:2, p:60, s:"finance", roles:[
     ["lst_beyout","Group Chief Executive Officer","executive","ns"]]},
   {id:"saleh_saleh_naser", n:"Saleh Saleh Naser Al-Selmi", t:2, p:62, s:"finance", roles:[
+    ["lst_fti","Deputy Chairman","board","ns"],
     ["lst_ifa","Chairman of the Board","board","ns"]]},
   {id:"ramy_habli", n:"Ramy Habli", t:2, p:62, s:"finance", roles:[
     ["lst_ifa","Deputy Chairman","board","ns"]]},
@@ -2534,6 +2537,24 @@ const PEOPLE = [
     ["lst_kfic","Independent Board Member","board","v"]]},
   {id:"mohammed_mustafa_al", n:"Mohammed Mustafa Al Marzouq", t:2, p:60, s:"finance", roles:[
     ["lst_taminv","CEO of Investment","executive","v"]]},
+  {id:"marwan_jamil_muasher", n:"Marwan Jamil Muasher", t:2, p:62, s:"finance", roles:[
+    ["jordan_kuwait_bk","Vice Chairman of the Board of Directors","board","v"]]},
+  {id:"haethum_samih_buttikhi", n:"Haethum Samih Buttikhi", t:2, p:60, s:"finance", roles:[
+    ["jordan_kuwait_bk","Chief Executive Officer","executive","v"]]},
+  {id:"khalil_anis_khalil", n:"Khalil Anis Khalil Nasr", t:2, p:52, s:"finance", roles:[
+    ["jordan_kuwait_bk","Board Member","board","v"]]},
+  {id:"rashid_yaqoub_al", n:"Rashid Yaqoub Al-Nafisi", t:2, p:62, s:"realestate", roles:[
+    ["lst_mazaya","Chairman of the Board of Directors","board","v"]]},
+  {id:"hassan_bassam_al", n:"Hassan Bassam Al-Houry", t:2, p:52, s:"realestate", roles:[
+    ["lst_nre","Independent Board Member","board","ns"]]},
+  {id:"christopher_michael_gordon", n:"Christopher Michael Gordon", t:2, p:52, s:"realestate", roles:[
+    ["lst_nre","Independent Board Member","board","ns"]]},
+  {id:"tarek_abdulaziz_sultan", n:"Tarek Abdulaziz Sultan Al-Essa", t:2, p:52, s:"realestate", roles:[
+    ["lst_nre","Non-Executive Board Member (representing The Sultan Center Food Products Co.)","board","ns"]]},
+  {id:"hamed_mohamed_alaiban", n:"Hamed Mohamed Alaiban", t:2, p:62, s:"finance", roles:[
+    ["lst_fti","Chairman of the Board of Directors","board","ns"]]},
+  {id:"bader_fahed_al", n:"Bader Fahed Al-Rezaihan", t:2, p:62, s:"comm", roles:[
+    ["lst_digitus","Vice Chairman and Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

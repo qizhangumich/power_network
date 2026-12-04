@@ -471,6 +471,7 @@ const PEOPLE = [
     ["fertiglobe","Chairman","board","v"],
     ["khalifa_u","Member, Board of Trustees","board","v"],
     ["riq","Chairman","board","ns"],
+    ["borouge_intl","Chairman, Supervisory Board (Managing Director & Group CEO, ADNOC; Executive Chairman, XRG)","board","v"],
     ], note:"Runs the hydrocarbon engine and its clean-energy / AI diversification arms; COP28 President."},
   {id:"jassem_zaabi", n:"Jassem Mohamed Bu Ataba Al Zaabi", t:1, p:95, s:"gov", roles:[
     ["dof","Chairman","government","v"],
@@ -718,6 +719,7 @@ const PEOPLE = [
     ["adnocdrill","Vice Chairman","board","v"],
     ["mubadala_energy","Chairman (–2024)","board","ns","former:until 2024"],
     ["aiq","Chairman of the Board","board","v"],
+    ["borouge_intl","Non-Executive Director, Supervisory Board (ADNOC nominee)","board","v"],
     ]},
   {id:"abdulmunim", n:"Abdulmunim Saif Al Kindy", t:2, p:70, s:"energy", roles:[
     ["adnoc","Executive Director, Upstream","executive","v"],
@@ -728,6 +730,7 @@ const PEOPLE = [
     ["adnocgas","CEO","executive","v"],
     ["borouge","Board Member, Borouge Group International Supervisory Board","board","v"],
     ["ruwais_lng","CEO ADNOC Gas","executive","v"],
+    ["borouge_intl","Non-Executive Director, Supervisory Board (ADNOC nominee)","board","v"],
     ]},
   {id:"seiari", n:"Abdulrahman Al Seiari", t:2, p:60, s:"energy", roles:[
     ["adnocdrill","CEO (until Jun 2025)","executive","v","former:until Jun 2025"],
@@ -962,6 +965,7 @@ const PEOPLE = [
     ["mubadala","Managing Director & CEO, Mubadala Capital","executive","v"],
     ["mubadala_capital","Managing Director & Chief Executive Officer","executive","v"],
     ["aldar_capital","Chief Executive Officer, Mubadala Capital (co-announced Aldar Capital launch)","executive","v"],
+    ["fortress","Director (Mubadala Capital nominee; CEO & Managing Director, Mubadala Capital)","board","v"],
     ]},
   {id:"mansour_almulla", n:"Mansour Mohamed AlMulla", t:2, p:72, s:"sovereign", roles:[
     ["adq","Deputy Group Chief Executive Officer","executive","v"],
@@ -1302,6 +1306,7 @@ const PEOPLE = [
     ]},
   {id:"luca_molinari", n:"Luca Molinari", t:2, p:58, s:"sovereign", roles:[
     ["mubadala","Co-CEO, Private Equity","executive","v"],
+    ["cepsa_moeve","Chairman (Mubadala nominee; Co-Deputy CEO, Direct Investments Platform, Mubadala Investment Company)","board","v"],
     ]},
   {id:"mohammed_nasser_al", n:"Mohammed Nasser Al Shamsi", t:2, p:52, s:"sovereign", roles:[
     ["ihc","Board Member, Independent/Non-Executive","board","v"],
@@ -1927,6 +1932,7 @@ const PEOPLE = [
     ["adnocls","Director","board","v"],
     ["insead","Executive MBA","alumni","v"],
     ["adnoc_refining","Board Member (also CEO Downstream, ADNOC Group)","board","v"],
+    ["covestro","Member, Supervisory Board (shareholder representative, elected at 2026 AGM following XRG takeover)","board","v"],
     ]},
   {id:"khaled_mohamed_abdulla", n:"Khaled Mohamed Abdulla Alalkeem Alzaabi", t:2, p:52, s:"energy", roles:[
     ["adnocls","Director","board","v"],
@@ -2180,12 +2186,15 @@ const PEOPLE = [
     ]},
   {id:"roger_kearns", n:"Roger Kearns", t:2, p:60, s:"materials", roles:[
     ["borouge","Chief Executive Officer, Borouge Group International","executive","v"],
+    ["borouge_intl","Chief Executive Officer","executive","v"],
     ]},
   {id:"stefan_doboczky", n:"Stefan Doboczky", t:2, p:58, s:"materials", roles:[
     ["borouge","Chief Commercial Officer, Borouge Group International","executive","v"],
+    ["borouge_intl","Chief Commercial Officer","executive","v"],
     ]},
   {id:"hasan_karam", n:"Hasan Karam", t:2, p:58, s:"materials", roles:[
     ["borouge","Chief Operating Officer, Borouge Group International","executive","v"],
+    ["borouge_intl","Chief Operating Officer","executive","v"],
     ]},
   {id:"daniel_turnheim", n:"Daniel Turnheim", t:2, p:58, s:"materials", roles:[
     ["borouge","Interim Chief Financial Officer, Borouge Group International","executive","v"],
@@ -2193,9 +2202,12 @@ const PEOPLE = [
   {id:"rainer_seele", n:"Rainer Seele", t:2, p:52, s:"materials", roles:[
     ["borouge","Board Member, Borouge Group International Supervisory Board","board","v"],
     ["fertiglobe","Director","board","v"],
+    ["borouge_intl","Non-Executive Director, Supervisory Board (ADNOC/XRG nominee; President Global Chemicals, XRG)","board","v"],
+    ["covestro","Chairman, Supervisory Board (President, Global Chemicals, XRG P.J.S.C.)","board","v"],
     ]},
   {id:"klaus_froehlich", n:"Klaus Froehlich", t:2, p:52, s:"materials", roles:[
     ["borouge","Board Member, Borouge Group International Supervisory Board","board","v"],
+    ["borouge_intl","Non-Executive Director, Supervisory Board (ADNOC nominee)","board","v"],
     ]},
   {id:"alfred_stern", n:"Alfred Stern", t:2, p:52, s:"materials", roles:[
     ["borouge","Board Member, Borouge Group International Supervisory Board","board","v"],
@@ -5353,6 +5365,30 @@ const PEOPLE = [
     ]},
   {id:"jeremy_parrish", n:"Jeremy Parrish", t:2, p:62, s:"finance", roles:[
     ["vision_bank","Chairman","board","v"],
+    ]},
+  {id:"patrick_jany", n:"Patrick Jany", t:2, p:58, s:"materials", roles:[
+    ["borouge_intl","Chief Financial Officer (effective May 2026; Daniel Turnheim serving as interim CFO until then)","executive","v"],
+    ]},
+  {id:"mercedes_alonso_benito", n:"Mercedes Alonso Benito", t:2, p:52, s:"materials", roles:[
+    ["covestro","Member, Supervisory Board (Senior Director, Speciality Chemicals Asset Management, XRG P.J.S.C.); elected at 2026 AGM","board","v"],
+    ]},
+  {id:"guy_janssens", n:"Guy Janssens", t:2, p:52, s:"materials", roles:[
+    ["covestro","Member, Supervisory Board (shareholder representative, elected at 2026 AGM following XRG takeover)","board","v"],
+    ]},
+  {id:"maya_el_hachem", n:"Maya El Hachem", t:2, p:60, s:"industry", roles:[
+    ["bcg","Managing Director & Partner; Dubai and Abu Dhabi Offices Lead","executive","ns"],
+    ]},
+  {id:"robert_murphy", n:"Robert Murphy", t:2, p:52, s:"energy", roles:[
+    ["cepsa_moeve","Director, Board (Mubadala nominee)","board","ns"],
+    ]},
+  {id:"antoun_ghanem", n:"Antoun Ghanem", t:2, p:52, s:"finance", roles:[
+    ["fortress","Director (Mubadala nominee)","board","ns"],
+    ]},
+  {id:"saeed_juma_al", n:"Saeed Juma Al Marashda", t:2, p:60, s:"tech", roles:[
+    ["etimad","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"marc_antaki", n:"Marc Antaki", t:2, p:52, s:"tech", roles:[
+    ["globalfoundries","Non-Executive Director (Mubadala nominee; Deputy Chief Strategy and Risk Officer, Mubadala Investment Company)","board","v"],
     ]},
 ];
 

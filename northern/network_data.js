@@ -1917,6 +1917,14 @@ const PEOPLE = [
     ["arif_developments","Founder and Chairman","board","ns"]]},
   {id:"sager_bin_saud", n:"Sager bin Saud Al Mualla", t:2, p:62, s:"gov", roles:[
     ["uaq_blue_economy","Chairman, Executive Committee of the Sustainable Blue Economy Strategy","board","v"]]},
+  {id:"daker_el_rabaya", n:"Daker El-Rabaya", t:2, p:60, s:"industry", roles:[
+    ["beeah_recycling","CEO - BEEAH Recycling","executive","ns"]]},
+  {id:"salim_al_owais", n:"Salim Al Owais", t:2, p:60, s:"tech", roles:[
+    ["re_life","Chief Executive Officer","executive","v"]]},
+  {id:"khalid_al_kindi", n:"Khalid Al Kindi", t:2, p:60, s:"industry", roles:[
+    ["sharjah_taxi","Managing Director","executive","v"]]},
+  {id:"abdulla_al_shamsi", n:"Abdulla Al Shamsi", t:2, p:58, s:"consumer_stap", roles:[
+    ["souq_al_jubail","Director, Sharjah City Markets","executive","v"]]},
 ];
 
 const OWNERSHIP = [

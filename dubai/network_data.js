@@ -520,6 +520,7 @@ const PEOPLE = [
     ["emirates_islamic","Director","board","v"],
     ["enbd","Board Member","board","v"]]},
   {id:"khalid_juma_al", n:"Khalid Juma Al Majid", t:2, p:52, s:"finance", roles:[
+    ["al_majid_property","Vice Chairman","board","v"],
     ["al_majid_motors","Vice Chairman","board","v"],
     ["jumaalmajid","Vice Chairman","board","v"],
     ["enbd","Board Member","board","v"]]},
@@ -823,6 +824,7 @@ const PEOPLE = [
   {id:"khalifa_bin_braik", n:"Khalifa Bin Braik", t:2, p:60, s:"conglomerate", roles:[
     ["maf","Chief Executive Officer - Asset Management","executive","v"]]},
   {id:"ignace_lahoud", n:"Ignace Lahoud", t:2, p:60, s:"conglomerate", roles:[
+    ["vox_cinemas","Chief Executive Officer - Majid Al Futtaim Entertainment","executive","ns"],
     ["maf","Chief Executive Officer - Entertainment & Lifestyle","executive","v"]]},
   {id:"hamed_kazim", n:"Hamed Kazim", t:2, p:52, s:"conglomerate", roles:[
     ["maf","Non-Executive Director","board","v"]]},
@@ -966,6 +968,7 @@ const PEOPLE = [
     ["lst_sukoontakafl","Head of Finance & Accounts","executive","v"],
     ["spinneys","Chief Executive Officer","executive","v"]]},
   {id:"dr_ali_saeed", n:"Dr. Ali Saeed Bin Harmal Aldhaheri", t:2, p:62, s:"health", roles:[
+    ["lst_watania","Chairman of the Board of Directors","board","v"],
     ["lst_amanat","Chairman","board","v"]]},
   {id:"abdulla_mohammed_alhosani", n:"Abdulla Mohammed Alhosani", t:2, p:62, s:"health", roles:[
     ["lst_amanat","Vice Chairman","board","v"]]},
@@ -2088,6 +2091,7 @@ const PEOPLE = [
   {id:"rabie_atieh", n:"Rabie Atieh", t:2, p:60, s:"industry", roles:[
     ["transguard","Chief Executive Officer","executive","ns"]]},
   {id:"michael_doersam", n:"Michael Doersam", t:2, p:52, s:"industry", roles:[
+    ["emirates_leisure","Board Member - MMI/Emirates Leisure Retail","board","v"],
     ["transguard","Director (Board of Directors)","board","ns"]]},
   {id:"nidal_khatib", n:"Nidal Khatib", t:2, p:52, s:"industry", roles:[
     ["transguard","Director (Board of Directors)","board","ns"]]},
@@ -2164,9 +2168,11 @@ const PEOPLE = [
   {id:"amer_walid_al", n:"Amer Walid Al Zoubi", t:2, p:60, s:"realestate", roles:[
     ["tiger","CEO of Tiger Properties","executive","v"]]},
   {id:"juma_al_majid", n:"Juma Al Majid", t:2, p:62, s:"conglomerate", roles:[
+    ["al_majid_property","Founder & Chairman","board","v"],
     ["al_majid_motors","Founder and Chairman","board","v"],
     ["jumaalmajid","Visionary Founder and Chairman","board","v"]]},
   {id:"tarig_shalabi", n:"Tarig Shalabi", t:2, p:60, s:"conglomerate", roles:[
+    ["al_majid_property","Group Chief Executive Officer","executive","v"],
     ["al_majid_motors","Group Chief Executive Officer","executive","v"],
     ["jumaalmajid","Group Chief Executive Officer","executive","v"]]},
   {id:"akef_al_attar", n:"Akef Al Attar", t:2, p:58, s:"conglomerate", roles:[
@@ -3349,6 +3355,32 @@ const PEOPLE = [
     ["b_huth","Director General","executive","ns"]]},
   {id:"rashed_mohammed_omar", n:"Rashed Mohammed Omar Bin Haider", t:2, p:62, s:"conglomerate", roles:[
     ["mobh","Deputy Chairman","board","ns"]]},
+  {id:"adil_taqi", n:"Adil Taqi", t:2, p:60, s:"realestate", roles:[
+    ["beyond_developments","Chief Executive Officer","executive","ns"]]},
+  {id:"partha_barua", n:"Partha Barua", t:2, p:60, s:"consumer_disc", roles:[
+    ["diamondlease","Managing Director","executive","ns"]]},
+  {id:"pratibha_rao", n:"Pratibha Rao", t:2, p:58, s:"education", roles:[
+    ["emirates_intl_sch","School Principal - Emirates International School Jumeirah","executive","v"]]},
+  {id:"ian_ward", n:"Ian Ward", t:2, p:58, s:"education", roles:[
+    ["emirates_intl_sch","School Principal - Emirates International School Meadows","executive","v"]]},
+  {id:"janine_badawy", n:"Janine Badawy", t:2, p:58, s:"education", roles:[
+    ["emirates_intl_sch","Director of Schools","executive","v"]]},
+  {id:"tyrone_reid", n:"Tyrone Reid", t:2, p:60, s:"consumer_disc", roles:[
+    ["emirates_leisure","Group Chief Executive Officer - MMI & Emirates Leisure Retail","executive","ns"]]},
+  {id:"christian_witsch", n:"Christian Witsch", t:2, p:60, s:"materials", roles:[
+    ["gulf_extrusions","Chief Executive Officer","executive","ns"]]},
+  {id:"martin_helweg", n:"Martin Helweg", t:2, p:60, s:"industry", roles:[
+    ["p_o_maritime","Chief Executive Officer","executive","v"]]},
+  {id:"khaled_bin_zayed", n:"Khaled Bin Zayed Al Nahyan", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_alfirdous","Chairman of the Board","board","v"]]},
+  {id:"hussein_shobokshi", n:"Hussein Shobokshi", t:2, p:62, s:"finance", roles:[
+    ["lst_naho","Chairman of the Board","board","v"]]},
+  {id:"youssef_mohamed_medhat", n:"Youssef Mohamed Medhat Elfar", t:2, p:62, s:"finance", roles:[
+    ["lst_naho","Vice Chairman and Chief Executive Officer","executive","v"]]},
+  {id:"anuj_agarwal", n:"Anuj Agarwal", t:2, p:60, s:"finance", roles:[
+    ["lst_watania","Chief Executive Officer","executive","v"]]},
+  {id:"matar_hamdan_sultan", n:"Matar Hamdan Sultan Al Ameri", t:2, p:62, s:"finance", roles:[
+    ["lst_watania","Vice Chairman","board","v"]]},
 ];
 
 const OWNERSHIP = [
