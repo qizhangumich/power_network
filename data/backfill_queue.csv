@@ -17,7 +17,7 @@ qatar,qe_renewables,QatarEnergy Renewable Solutions,energy,62,0,skip
 qatar,aspire_zone,Aspire Zone Foundation,gov,62,0,skip
 saudi,lucid,"Lucid Group, Inc.",consumer_disc,62,1,skip
 abudhabi,cerebras,Cerebras Systems,tech,60,0,pending
-abudhabi,oxy,Occidental Petroleum,energy,60,0,pending
+abudhabi,oxy,Occidental Petroleum,energy,60,0,skip
 abudhabi,rothschildco,Rothschild & Co,finance,60,1,pending
 abudhabi,bcg,Boston Consulting Group,industry,60,1,pending
 abudhabi,louis_dreyfus,Louis Dreyfus Company,consumer_stap,60,0,pending
@@ -34,8 +34,8 @@ qatar,qgosm,Qatar General Organization for Standards and Metrology,gov,60,1,skip
 qatar,mowasalat,Mowasalat (Karwa),industry,60,1,skip
 qatar,golden_pass_lng,Golden Pass LNG,energy,60,0,pending
 saudi,fas,Saudi FAS Holding Company,consumer_disc,60,0,skip
-saudi,maaden_aluminium,Ma'aden Aluminium Company,materials,60,1,pending
-saudi,kkh_al_majmaah,King Khalid Hospital - Al Majma'ah,health,60,1,pending
+saudi,maaden_aluminium,Ma'aden Aluminium Company,materials,60,1,skip
+saudi,kkh_al_majmaah,King Khalid Hospital - Al Majma'ah,health,60,1,skip
 abudhabi,cnpc,CNPC,energy,58,0,pending
 abudhabi,kepco,KEPCO,utilities,58,0,pending
 abudhabi,raytheon_em,Raytheon Emirates,industry,58,0,pending
