@@ -1,0 +1,5 @@
+# Khaled bin Mohamed bin Zayed meets guests visiting Abu Dhabi during Formula 1 Etihad Airways Abu Dhabi Grand Prix
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNmpVUlpxdFNTSVpzdERJdmV1ZjZjRXAtbEhGandqZnk1anQxaElYdDEwOHVDVW81ZHJLSmk4cHZ2UkVYQ3dYV2RMUzR2aUp4RjZiZEN1b2tReEVNN21YaWxXVXpaWFVoM2tPbnFHQWV2bkRjU2JtT1RkYW5BU3VVZ2lENE1aUGRaTXBVb014bGxHOWwxN0pZWEdPQU1iN1QwS19xTEZzSzFaUkhWUFlRRVlpZE1sQ0tjMGFrcm1ZMzhKblRPNVNESmlZN0g0X0JTM2R4eklfMDFUQ0h4QW1YOFdFY3BVUGNzSmtoNE9XdkxMZ2JRazFBNTBhQkc?oc=5
+
+Khaled bin Mohamed bin Zayed meets guests visiting Abu Dhabi during Formula 1 Etihad Airways Abu Dhabi Grand Prix    مكتب أبوظبي الإعلامي

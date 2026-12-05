@@ -1,0 +1,5 @@
+# IDFC FIRST Bank To Raise Rs 7,500 Crore From ADIA, CPPIB, LIC
+source: TradingView
+url: https://news.google.com/rss/articles/CBMitwFBVV95cUxQR1pxY2xFRndkeTViYjZVV2dQQUFHWTRWUFFVWlVVRngtYXBYblFuMW1GTjRhVXBtSEhGejZya2wtNzJQMndUbEoyZHAwcWQ3VERrSmhJaFE4VGpzV1ZMT1NYeXdla2VhQ21GRGVwUlI1bDA4QU9ReDZIcVZMQmt5ejRLeEFnZ2VTSnltNnJycWpLMEt6ZURaOWVkRUFFTEFMbmVZY3ZReFFhcVV1NVdzV0t1c2x1UFE?oc=5
+
+IDFC FIRST Bank To Raise Rs 7,500 Crore From ADIA, CPPIB, LIC    TradingView
