@@ -2476,7 +2476,7 @@ const PEOPLE = [
   {id:"mohsin_jagani", n:"Mohsin Jagani", t:2, p:58, s:"energy", roles:[
     ["dolphin_energy","Chief Internal Audit","executive","v"]]},
   {id:"ibrahim_ibrahim", n:"Ibrahim Ibrahim", t:2, p:62, s:"energy", roles:[
-    ["al_attiyah_fdn","Vice Chairman of the Board of Trustees","board","v"]]},
+    ["al_attiyah_fdn","Vice Chairman of the Board of Trustees (–Dec 2026)","board","v","former:until Dec 2026"]]},
   {id:"ali_bin_ibrahim", n:"Ali bin Ibrahim Al-Naimi", t:2, p:52, s:"energy", roles:[
     ["al_attiyah_fdn","Board Member","board","v"]]},
   {id:"abdulaziz_bin_ahmed", n:"Abdulaziz bin Ahmed Al-Malki", t:2, p:52, s:"energy", roles:[

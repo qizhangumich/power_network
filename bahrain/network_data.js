@@ -355,8 +355,6 @@ const PEOPLE = [
     ["nbb","Board Member","board","v"]]},
   {id:"dr_paul_david", n:"Dr. Paul David Pester", t:2, p:52, s:"finance", roles:[
     ["nbb","Board Member","board","v"]]},
-  {id:"isa_hasan_maseeh", n:"Isa Hasan Maseeh", t:2, p:52, s:"finance", roles:[
-    ["nbb","Board Member","board","v"]]},
   {id:"mohamed_farouk_almoayyed", n:"Mohamed Farouk Almoayyed", t:2, p:52, s:"finance", roles:[
     ["almoayyed_sons","Chairman of the Board","board","v"],
     ["nbb","Board Member","board","v"]]},
@@ -3983,6 +3981,7 @@ const PEOPLE = [
   {id:"mahmood_abdulwahed_matrook", n:"Mahmood Abdulwahed Matrook", t:2, p:58, s:"gov", roles:[
     ["min_social_dev","Assistant Undersecretary for Welfare and Social Rehabilitation","executive","v"]]},
   {id:"isa_hasan_maseeh", n:"Isa Hasan Maseeh", t:2, p:60, s:"finance", roles:[
+    ["nbb","Board Member","board","v"],
     ["nbb","Group CEO-designate (named 2 Dec 2026, effective 1 Jan 2027, succeeding Usman Ahmed)","executive","v"]]},
   {id:"sean_mccauley", n:"Sean McCauley", t:2, p:60, s:"realestate", roles:[
     ["devmark","Chief Executive Officer","executive","v"]]},
