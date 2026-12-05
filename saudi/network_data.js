@@ -112,7 +112,7 @@ const INSTITUTIONS = [
   {id:"lst_3010", n:"Arabian Cement Co.", s:"materials", t:2, p:50, short:"Arabian Cement Co."},
   {id:"lst_3020", n:"Yamama Cement Co.", s:"materials", t:2, p:50, short:"Yamama Cement Co."},
   {id:"lst_3030", n:"Saudi Cement Co.", s:"materials", t:2, p:50, short:"Saudi Cement Co."},
-  {id:"lst_3040", n:"Qassim Cement Co.", s:"materials", t:2, p:50, short:"Qassim Cement Co."},
+  {id:"lst_3040", n:"Qassim Cement Co.", s:"materials", t:2, p:59, short:"Qassim Cement"},
   {id:"lst_3050", n:"Southern Province Cement Co.", s:"materials", t:2, p:50, short:"3050"},
   {id:"lst_3060", n:"Yanbu Cement Co.", s:"materials", t:2, p:50, short:"Yanbu Cement Co."},
   {id:"lst_3080", n:"Eastern Province Cement Co.", s:"materials", t:2, p:50, short:"3080"},
@@ -1023,6 +1023,8 @@ const PEOPLE = [
   {id:"sulaiman_bin_abdulkadir", n:"Sulaiman bin Abdulkadir Almuhaidib", t:2, p:62, s:"consumer_stap", roles:[
     ["almarai","Vice Chairman","board","v"]]},
   {id:"abdulrahman_abdulmohsen_al", n:"Abdulrahman Abdulmohsen Al Fadley", t:2, p:52, s:"consumer_stap", roles:[
+    ["adf","Chairman of the Board","board","v"],
+    ["sago","Chairman of the Board","board","v"],
     ["nwc","Chairman of the Board (Minister of Environment","board","ns"],
     ["swa","Board Chairman (Minister of Environment, Water and Agriculture)","board","v"],
     ["salic","Chairman of the Board","board","v"],
@@ -1944,6 +1946,7 @@ const PEOPLE = [
     ["new_murabba","Board Member - Independent","board","v"],
     ["riyadhair","Board Member","board","v"]]},
   {id:"raid_abdullah_ismail", n:"Raid Abdullah Ismail", t:2, p:52, s:"industry", roles:[
+    ["cruise_saudi","Chairman","board","ns"],
     ["tahakom","Chairman of the Board","board","v"],
     ["nupco","Board Member","board","ns"],
     ["thc","Chairman of the Board","board","ns"],
@@ -2275,6 +2278,7 @@ const PEOPLE = [
   {id:"tal_hisham_nazer", n:"Tal Hisham Nazer", t:2, p:60, s:"finance", roles:[
     ["lst_8210","Managing Director","executive","ns"]]},
   {id:"abdulaziz_al_arifi", n:"Abdulaziz Al-Arifi", t:2, p:58, s:"gov", roles:[
+    ["gib_capital","Chairman","board","v"],
     ["ndf","Governor","executive","v"]]},
   {id:"khalid_bin_ibrahim", n:"Khalid bin Ibrahim Shareef", t:2, p:58, s:"gov", roles:[
     ["ndf","Vice Governor","executive","v"]]},
@@ -2326,8 +2330,10 @@ const PEOPLE = [
   {id:"noha_said_kattan", n:"Noha Said Kattan", t:2, p:52, s:"gov", roles:[
     ["gea","Board Member","board","v"]]},
   {id:"abdulmajeed_ahmed_al", n:"Abdulmajeed Ahmed Al-hagbani", t:2, p:52, s:"gov", roles:[
+    ["sela","Vice Chairperson","board","v"],
     ["gea","Board Member","board","v"]]},
   {id:"rakan_hussein_alharthy", n:"Rakan Hussein Alharthy", t:2, p:52, s:"gov", roles:[
+    ["sela","Board Member and Managing Director","board","v"],
     ["qiddiya_investment","Board Member","board","v"],
     ["qiddiya","Board Member","board","v"],
     ["gea","Board Member","board","v"]]},
@@ -3533,6 +3539,7 @@ const PEOPLE = [
   {id:"omar_alsulimani", n:"Omar AlSulimani", t:2, p:58, s:"consumer_stap", roles:[
     ["salic","Chief Corporate Communication Officer","executive","v"]]},
   {id:"abdulaziz_alsubeaei", n:"Abdulaziz Alsubeaei", t:2, p:62, s:"finance", roles:[
+    ["masic","Board and Executive Committee Member","board","v"],
     ["jadwa_investment","Vice Chairman","board","v"]]},
   {id:"tariq_al_sudairy", n:"Tariq Al-Sudairy", t:2, p:60, s:"finance", roles:[
     ["jadwa_investment","Managing Director & CEO","executive","v"]]},
@@ -3759,6 +3766,7 @@ const PEOPLE = [
   {id:"khalid_al_faisal", n:"Khalid Al Faisal bin AbdulAziz Al-Saud", t:2, p:62, s:"education", roles:[
     ["alfaisal_university","Chairman, Board of Trustees","board","v"]]},
   {id:"turki_alfaisal_bin", n:"Turki AlFaisal Bin Abdulaziz Al Saud", t:2, p:52, s:"education", roles:[
+    ["kfcris","Chairman of the Board of Directors","board","v"],
     ["alfaisal_university","Trustee - King Faisal Foundation (KFF)","board","v"]]},
   {id:"saud_bin_turki", n:"Saud Bin Turki Al-Faisal Al Saud", t:2, p:52, s:"education", roles:[
     ["alfaisal_university","Trustee - King Faisal Foundation (KFF)","board","v"]]},
@@ -3855,6 +3863,7 @@ const PEOPLE = [
   {id:"javier_ferreira", n:"Javier Ferreira", t:2, p:60, s:"tech", roles:[
     ["scopely","Co-Chief Executive Officer","executive","v"]]},
   {id:"shihana_alazzaz", n:"Shihana Alazzaz", t:2, p:62, s:"gov", roles:[
+    ["sela","Chairwoman","board","v"],
     ["saip","Chairman of the Board of Directors","board","ns"]]},
   {id:"abdulaziz_al_suwailem", n:"Abdulaziz Al-Suwailem", t:2, p:60, s:"gov", roles:[
     ["saip","Chief Executive Officer","executive","ns"]]},
@@ -4527,6 +4536,45 @@ const PEOPLE = [
     ["lst_3090","Vice Chairman","board","ns"]]},
   {id:"abdulqader_shoikan", n:"Abdulqader Shoikan", t:2, p:60, s:"materials", roles:[
     ["lst_3090","CEO","executive","ns"]]},
+  {id:"prince_abdulaziz_bin_b_b", n:"Prince Abdulaziz bin Mohammed bin Ayaf", t:2, p:62, s:"education", roles:[
+    ["prince_sultan_uni","Chairman of the Board of Trustees","board","v"]]},
+  {id:"ahmed_s_yamani", n:"Ahmed S. Yamani", t:2, p:58, s:"education", roles:[
+    ["prince_sultan_uni","President","executive","v"]]},
+  {id:"saad_saleh_al", n:"Saad Saleh Al Rwaita", t:2, p:58, s:"education", roles:[
+    ["prince_sultan_uni","Vice President for Administrative and Financial Affairs","executive","v"]]},
+  {id:"princess_maha_bint_b", n:"Princess Maha bint Mohammed Al Faisal", t:2, p:58, s:"education", roles:[
+    ["kfcris","Secretary-General","executive","v"]]},
+  {id:"ahmed_bin_abdulaziz", n:"Ahmed bin Abdulaziz Al-Faris", t:2, p:58, s:"gov", roles:[
+    ["sago","Governor","executive","ns"]]},
+  {id:"munir_bin_fahd", n:"Munir bin Fahd Al-Sahli", t:2, p:60, s:"finance", roles:[
+    ["adf","Chief Executive Officer","executive","v"]]},
+  {id:"muadh_bin_fahd", n:"Muadh bin Fahd Al-Bulaihi", t:2, p:52, s:"finance", roles:[
+    ["adf","Board Member","board","v"]]},
+  {id:"osamah_mohammed_shaker", n:"Osamah Mohammed Shaker", t:2, p:60, s:"finance", roles:[
+    ["gib_capital","Chief Executive Officer","executive","ns"]]},
+  {id:"taha_nazer", n:"Taha Nazer", t:2, p:60, s:"consumer_disc", roles:[
+    ["cruise_saudi","Acting Chief Executive Officer","executive","ns"]]},
+  {id:"fahad_al_nuhait", n:"Fahad Al-Nuhait", t:2, p:62, s:"consumer_stap", roles:[
+    ["hpdc","Chief Executive Officer","executive","ns"],
+    ["saudi_coffee","Chairman","board","v"]]},
+  {id:"khalid_n_abu", n:"Khalid N. Abu Theeb", t:2, p:60, s:"consumer_stap", roles:[
+    ["saudi_coffee","Chief Executive Officer","executive","ns"]]},
+  {id:"abdullah_bin_abdullatif", n:"Abdullah bin Abdullatif Al-Fozan", t:2, p:62, s:"conglomerate", roles:[
+    ["al_fozan","Chairman","board","ns"]]},
+  {id:"abdullah_omar_k", n:"Abdullah Omar K. Alesayi", t:2, p:62, s:"conglomerate", roles:[
+    ["alesayi","Chairman","board","ns"]]},
+  {id:"abdulaziz_al_rashed", n:"Abdulaziz Al Rashed", t:2, p:62, s:"conglomerate", roles:[
+    ["al_rashed_rar","Chairman","board","ns"]]},
+  {id:"rasheed_al_rushaid", n:"Rasheed Al-Rushaid", t:2, p:62, s:"energy", roles:[
+    ["al_rushaid","Chairman & CEO","board","ns"]]},
+  {id:"naser_alsubeaei", n:"Naser Alsubeaei", t:2, p:62, s:"finance", roles:[
+    ["masic","Chairman","board","ns"]]},
+  {id:"abdulaziz_mohammed_al_b_b", n:"Abdulaziz Mohammed Al-Subai'i", t:2, p:52, s:"finance", roles:[
+    ["masic","Board Member","board","v"]]},
+  {id:"ali_bin_ibrahim", n:"Ali Bin Ibrahim Almajdouie", t:2, p:62, s:"industry", roles:[
+    ["almajdouie","Chairman","board","ns"]]},
+  {id:"saad_saleh_alaboodi", n:"Saad Saleh Alaboodi", t:2, p:60, s:"tech", roles:[
+    ["site","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

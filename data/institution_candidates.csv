@@ -1,7 +1,5 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
 Emirates Snack Foods,2,dubai,pending,2026-12-01,2026-12-03,Aldar hands over custom designed cold store facility to Emirates Snack Foods in Dubai South
-Chair of Siemens Energy,2,qatar,pending,2026-12-03,2026-12-03,QFZ CEO meets with Chair of Siemens Energy Supervisory Board
-RAK Water City,2,northern,pending,2026-12-03,2026-12-03,Gotion signs MoU for RAK Water City unlocking Mena green value
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Taweelah C Power,5,abudhabi,rejected,2026-11-23,2026-12-01,Linklaters advises TAQA on landmark US$2.1bn Taweelah C Power Project in Abu Dhabi
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
@@ -40,6 +38,8 @@ Volkswagen Group,2,qatar,rejected,2026-11-21,2026-11-21,"Volkswagen Group hails 
 Gujarat Energy,2,qatar,rejected,2026-12-02,2026-12-02,QatarEnergy signs 10-year LNG supply agreement with India’s Gujarat Energy Limited
 President of Olympic Council,2,qatar,rejected,2026-11-20,2026-11-21,Acting President of Venezuela Meets President of Olympic Council of Asia
 Meteorology Department,2,qatar,rejected,2026-11-20,2026-12-02,Meteorology Department warns of poor horizontal visibility today
+Chair of Siemens Energy,2,qatar,rejected,2026-12-03,2026-12-03,QFZ CEO meets with Chair of Siemens Energy Supervisory Board
+RAK Water City,2,northern,rejected,2026-12-03,2026-12-03,Gotion signs MoU for RAK Water City unlocking Mena green value
 Siemens Energy,2,saudi,rejected,2026-12-01,2026-12-04,"Siemens Energy signs $1.5bn Saudi grid deal, expands Dammam factory"
 Mubadala-Linked Fund,2,abudhabi,rejected,2026-11-28,2026-11-30,duplicate of existing mubadala_capital (Mubadala Capital); AKA added
 Dubai Science Park,2,dubai,rejected,2026-11-18,2026-11-29,"duplicate of existing tecom (TECOM Group) -- one of its business districts/free zones, not a separate entity; AKA added"

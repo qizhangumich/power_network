@@ -910,6 +910,7 @@ const PEOPLE = [
   {id:"eisa_saif_ahmed", n:"Eisa Saif Ahmed Handhal Altamimi", t:2, p:52, s:"finance", roles:[
     ["sharjah_islamic_bk","Director","board","ns"]]},
   {id:"mohamed_ahmed_abdalla", n:"Mohamed Ahmed Abdalla Mohamed", t:2, p:60, s:"finance", roles:[
+    ["asas_real_estate","Deputy Chairman","board","v"],
     ["snh","Deputy Chairman","board","v"],
     ["sharjah_islamic_bk","Chief Executive Officer","executive","v"]]},
   {id:"omar_ali_al", n:"Omar Ali Al Ghazal", t:2, p:58, s:"gov", roles:[
@@ -1925,6 +1926,14 @@ const PEOPLE = [
     ["sharjah_taxi","Managing Director","executive","v"]]},
   {id:"abdulla_al_shamsi", n:"Abdulla Al Shamsi", t:2, p:58, s:"consumer_stap", roles:[
     ["souq_al_jubail","Director, Sharjah City Markets","executive","v"]]},
+  {id:"khalifa_saeed_ghanim", n:"Khalifa Saeed Ghanim", t:2, p:58, s:"gov", roles:[
+    ["uaq_fin_admin","Director General","executive","v"]]},
+  {id:"ahmed_juma_al", n:"Ahmed Juma Al Musharrekh", t:2, p:60, s:"consumer_disc", roles:[
+    ["rafid","Managing Director","executive","v"]]},
+  {id:"mohammed_nayeem_quraishi", n:"Mohammed Nayeem Quraishi", t:2, p:60, s:"energy", roles:[
+    ["beeah_energy","Chief Executive Officer","executive","ns"]]},
+  {id:"iqbal_ali_lakhani", n:"Iqbal Ali Lakhani", t:2, p:62, s:"industry", roles:[
+    ["fly_jinnah","Chairman","board","ns"]]},
 ];
 
 const OWNERSHIP = [

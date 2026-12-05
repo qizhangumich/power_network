@@ -1868,6 +1868,7 @@ const PEOPLE = [
   {id:"abdulaziz_ismail_al", n:"Abdulaziz Ismail Al Ansari", t:2, p:52, s:"finance", roles:[
     ["qdb","Board Member","board","v"]]},
   {id:"ashraf_abdul_rahim", n:"Ashraf Abdul Rahim Abu Issa", t:2, p:52, s:"finance", roles:[
+    ["qatar_crafts_council","Board Member","board","v"],
     ["abu_issa","Chairman and CEO","board","v"],
     ["qdb","Board Member","board","v"]]},
   {id:"mohammed_abdulaziz_al", n:"Mohammed Abdulaziz Al Dulaimi", t:2, p:52, s:"finance", roles:[
@@ -2814,6 +2815,24 @@ const PEOPLE = [
     ["lst_mrds","Chief Executive Officer","executive","ns"]]},
   {id:"hamad_hassan_al", n:"Hamad Hassan Al Jamali", t:2, p:60, s:"finance", roles:[
     ["lst_nlcs","Chief Executive Officer","executive","ns"]]},
+  {id:"alex_savva", n:"Alex Savva", t:2, p:60, s:"energy", roles:[
+    ["golden_pass_lng","President and Chief Executive Officer","executive","v"]]},
+  {id:"shawn_carsten", n:"Shawn Carsten", t:2, p:58, s:"energy", roles:[
+    ["golden_pass_lng","Vice President of Finance and Chief Financial Officer","executive","v"]]},
+  {id:"jeremy_horn", n:"Jeremy Horn", t:2, p:58, s:"energy", roles:[
+    ["golden_pass_lng","Vice President of Operations","executive","v"]]},
+  {id:"jeff_hammad", n:"Jeff Hammad", t:2, p:58, s:"energy", roles:[
+    ["golden_pass_lng","Chief Commercial Officer","executive","ns"]]},
+  {id:"tania_fares", n:"Tania Fares", t:2, p:52, s:"gov", roles:[
+    ["qatar_crafts_council","Board Member","board","v"]]},
+  {id:"jennie_rosen", n:"Jennie Rosen", t:2, p:52, s:"gov", roles:[
+    ["qatar_crafts_council","Board Member","board","v"]]},
+  {id:"sheikh_abdulaziz_bin_b", n:"Sheikh Abdulaziz bin Hamad Al Thani", t:2, p:52, s:"gov", roles:[
+    ["qatar_crafts_council","Board Member","board","v"]]},
+  {id:"ahmad_mohammed_al", n:"Ahmad Mohammed Al-Kuwari", t:2, p:60, s:"comm", roles:[
+    ["qnbn","Chief Executive Officer","executive","v"]]},
+  {id:"ghanim_nasser_al", n:"Ghanim Nasser Al Saadi", t:2, p:58, s:"finance", roles:[
+    ["qatar_diamond_exchange","Director","executive","v"]]},
 ];
 
 const OWNERSHIP = [

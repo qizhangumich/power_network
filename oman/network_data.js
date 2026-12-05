@@ -1279,6 +1279,7 @@ const PEOPLE = [
   {id:"yahya_saif_said", n:"Yahya Saif Said Al Busafi", t:2, p:52, s:"industry", roles:[
     ["asyad_shipping","Board Member","board","v"]]},
   {id:"omar_mahmood_nasser", n:"Omar Mahmood Nasser Al Mahrizi", t:2, p:52, s:"industry", roles:[
+    ["mwasalat","Chairman of the Board of Directors","board","v"],
     ["asyad_shipping","Board Member","board","v"]]},
   {id:"imad_al_khaduri", n:"Imad Al Khaduri", t:2, p:58, s:"industry", roles:[
     ["asyad_shipping","Chief Commercial Officer","executive","v"]]},
@@ -1938,9 +1939,9 @@ const PEOPLE = [
   {id:"hatim_al_taie", n:"Hatim Al Taie", t:2, p:62, s:"comm", roles:[
     ["al_roya","Chairman & Chief Executive Officer","board","ns"]]},
   {id:"ahmed_al_hashemi", n:"Ahmed Al Hashemi", t:2, p:60, s:"industry", roles:[
-    ["hafeet_rail","Chief Executive Officer","executive","ns"]]},
+    ["hafeet_rail","Chief Executive Officer","executive","v"]]},
   {id:"mohammed_bin_zahran", n:"Mohammed bin Zahran Al Mahruqi", t:2, p:60, s:"industry", roles:[
-    ["hafeet_rail","Deputy Chief Executive Officer","executive","ns"]]},
+    ["hafeet_rail","Deputy Chief Executive Officer","executive","v"]]},
   {id:"ahmed_bin_mohammed_b_b", n:"Ahmed bin Mohammed Al Abri", t:2, p:62, s:"industry", roles:[
     ["khazaen_dry_port","Chairman","board","ns"]]},
   {id:"saad_bait_naseeb", n:"Saad Bait Naseeb", t:2, p:60, s:"industry", roles:[
@@ -2396,6 +2397,26 @@ const PEOPLE = [
     ["lst_bacs","Board Member","board","v"]]},
   {id:"ahmed_ali_darweesh", n:"Ahmed Ali Darweesh", t:2, p:52, s:"industry", roles:[
     ["lst_bacs","Board Member","board","v"]]},
+  {id:"anacin_kum", n:"Anacin Kum", t:2, p:60, s:"industry", roles:[
+    ["hp_sohar","Chief Executive Officer","executive","ns"]]},
+  {id:"dan_gill", n:"Dan Gill", t:2, p:60, s:"industry", roles:[
+    ["ligentia","Group Chief Executive Officer","executive","v"]]},
+  {id:"sameh_hassan_saleh", n:"Sameh Hassan Saleh Batook", t:2, p:62, s:"industry", roles:[
+    ["mwasalat","Vice Chairman of the Board of Directors","board","v"]]},
+  {id:"kamil_bin_fahd", n:"Kamil bin Fahd Al Said", t:2, p:52, s:"consumer_disc", roles:[
+    ["royal_opera_house","Member of the Board of Directors","board","ns"]]},
+  {id:"nasser_hamad_al", n:"Nasser Hamad Al Taee", t:2, p:52, s:"consumer_disc", roles:[
+    ["royal_opera_house","Advisor to the Board of Directors","board","v"]]},
+  {id:"jihad_bint_jabr", n:"Jihad bint Jabr Al Busaidi", t:2, p:58, s:"gov", roles:[
+    ["dgsm","Director of the Standards Department","executive","v"]]},
+  {id:"juma_saleh_al", n:"Juma Saleh Al Ghailani", t:2, p:62, s:"education", roles:[
+    ["bayan_college","Chairman of the Board of Directors","board","v"]]},
+  {id:"mohammed_bin_mubarak", n:"Mohammed bin Mubarak Al Araimi", t:2, p:62, s:"education", roles:[
+    ["bayan_college","Chairman of the Board of Trustees","board","v"]]},
+  {id:"marius_wolmarans", n:"Marius Wolmarans", t:2, p:46, s:"consumer_disc", roles:[
+    ["natl_omani_hosp","Group General Manager Atana Hotels","executive","ns"]]},
+  {id:"tariq_ali_al_b", n:"Tariq Ali Al Sahlani", t:2, p:46, s:"consumer_disc", roles:[
+    ["natl_omani_hosp","Cluster General Manager Atana Hotels and Resorts (Musandam)","executive","v"]]},
 ];
 
 const OWNERSHIP = [

@@ -1325,6 +1325,7 @@ const PEOPLE = [
   {id:"kaj_erik_relander", n:"Kaj-Erik Relander", t:2, p:52, s:"finance", roles:[
     ["adgm","Board Member","board","v"],
     ["adq","Board Member","board","v"],
+    ["e_capital","Board Member","board","v"],
     ]},
   {id:"rashed_abdulkarim_al", n:"Rashed Abdulkarim Al Blooshi", t:2, p:58, s:"finance", roles:[
     ["adgm","CEO, ADGM Registration Authority","executive","v"],
@@ -1965,6 +1966,7 @@ const PEOPLE = [
     ]},
   {id:"murtaza_hussain", n:"Murtaza Hussain", t:2, p:58, s:"sovereign", roles:[
     ["lunate","Managing Partner","executive","v"],
+    ["e_capital","Board Member (also Chief Investment Officer, ADQ)","board","v"],
     ]},
   {id:"seif_fikry", n:"Seif Fikry", t:2, p:58, s:"sovereign", roles:[
     ["lunate","Managing Partner","executive","v"],
@@ -5389,6 +5391,9 @@ const PEOPLE = [
     ]},
   {id:"marc_antaki", n:"Marc Antaki", t:2, p:52, s:"tech", roles:[
     ["globalfoundries","Non-Executive Director (Mubadala nominee; Deputy Chief Strategy and Risk Officer, Mubadala Investment Company)","board","v"],
+    ]},
+  {id:"hamad_al_shehhi", n:"Hamad Al Shehhi", t:2, p:52, s:"consumer_stap", roles:[
+    ["louis_dreyfus","Member, Management Board (Louis Dreyfus Company International Holding B.V.)","board","v"],
     ]},
 ];
 
