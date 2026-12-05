@@ -1,0 +1,5 @@
+# ADIA to invest $500m in ArcLight-backed power infrastructure platform AlphaGen
+source: PEI Private Equity
+url: https://news.google.com/rss/articles/CBMivgFBVV95cUxOVXVQeDhLNk1nYnJGWlFDb29nLThCdjktYkVITmlQTlI2ZlczZ1VFWTc5c25Oc29VT2pIcFVNVG1YYVZ0UXVqbnFYcEY4ZmpGZUlnbWVfMUR5LXNLalEtTUlETHF0dXUxcUItU1I0Y1hLQlFZRlFIXzJucEo2YnlINW9pN2E3S05CM0F2N1lFTDJqTTFHR1UxV0I4TDhoQjZQZVBTdzQ1UXgzY0FwUzJXdjV0aVNkTExTd2VhRm1R?oc=5
+
+ADIA to invest $500m in ArcLight-backed power infrastructure platform AlphaGen    PEI Private Equity

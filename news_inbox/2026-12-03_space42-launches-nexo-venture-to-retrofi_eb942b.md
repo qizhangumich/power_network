@@ -1,0 +1,5 @@
+# Space42 launches NEXO venture to retrofit UAE cars for driverless rides
+source: Dealroom
+url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc0xaT3ZpNlF2eFRtenBVWFFIa2VQZlRpMUw5ZHhNS290a195WEZMb0dWeUJrSVZFU055eXlkdVU1YmlxOWFSM1VDM2FmSERSYW8xU3kxd0dGbGo4U2d1dGpVVm5CMlV5czVUd1dmSzluZ2pNRy1Ya0pqbWRLbkp3b3J0Ykh3MGRKZEQ4NnJFYU5iRXptNG5FcDZZclJOOTlSVGV5Zy00MmU?oc=5
+
+Space42 launches NEXO venture to retrofit UAE cars for driverless rides    Dealroom

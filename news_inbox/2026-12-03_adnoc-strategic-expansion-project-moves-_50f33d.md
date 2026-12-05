@@ -1,0 +1,5 @@
+# Adnoc strategic expansion project moves closer to contract award
+source: Upstream Online
+url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOVhlVExTUzhlTWFlNXNWbUZhcVdkTGlkTG8yRjRadFgzbzY1czAwRmJfT25tU25Neml0WjlvMlJxSEQxVWxHMlhjVF9EdTRkWWhCOUtzcE01V0JyUWtUYnptandfZUs0c0RzdFViOXRKNDkzbGlYaTdWSEFGYzAyMDFKYm1HWmtkWkpRVUdHd0FXbUF6Z2Roakh6R3V0R2w5MWxPa3RrZzZIWGpKcDdDLUYyUE1wZmp2bWRMYURfbEtJZVU?oc=5
+
+Adnoc strategic expansion project moves closer to contract award    Upstream Online

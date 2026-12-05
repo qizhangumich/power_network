@@ -1,0 +1,5 @@
+# The Month in Energy | November 2026
+source: Trending Now Sustainable Construction
+url: https://news.google.com/rss/articles/CBMilAJBVV95cUxPYmNSekctSDJ4SHNBT3dTVk9TNzhCaTlCejVhS25zWjNaZ0o5SW1CdUpQVHYya2hjeWwwRTRWeVhoNXltRFhORU92SkVLdUpFaE43S3R6SkhmUG9mQjk2b3NZVGlXVVZlZndfa09nTjJTd1NfYm5Tb09jUDNMLVF4NTZVNXF3SlZfV1h4ZlNmQW4xa2kyS2RwSGpGck9kQW1pLVRDYVFOYXdySGdTcEkxTmpoTmFQWm02WGVFVzlEajRiMWhYdlk5M3NueWdKVlNudlFLYzhIVGZSWW9Idml2X0I5V3NQbElFNGtOOTNRVXpjbFpGdk1fYzIwQXItREJ6UVNwbDdoclZNU2Rqb203SnpsV3M?oc=5
+
+The Month in Energy | November 2026    Trending Now Sustainable Construction

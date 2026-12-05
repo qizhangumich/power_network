@@ -1,0 +1,5 @@
+# ADFW Unveils Its Biggest Ever Agenda with Global Financial Leaders Managing Over USD 71 Trillion in Assets
+source: The Malaysian Reserve
+url: https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYTgzVHJsMk8yaUVtRTRIV3R5V3VuTjhRWlpraC14R0xkSnRIRXpwczFzLVR6emQzeTFfQkpXLWVhZm5YSjRaaENEejA5UGtyakZQYTZ1dDBVLUxsU3IwTnkyQ1RGeGlqUDdOMEFsVFRTcDlTTXZHeHh3cWxMeWdSMnpDSFpkeEsxLXpNNm92b3YtUjdUTmpYdVN3cGZsdXpFVVppM0dkclZwcG14NXQ3Wm51VXcxXzVxWXVOeFF3V0dQd1l0TlZBZjlrWHBKUWtlR0toT2l6SGw1c3dyNHhZSm1OMDc?oc=5
+
+ADFW Unveils Its Biggest Ever Agenda with Global Financial Leaders Managing Over USD 71 Trillion in Assets    The Malaysian Reserve

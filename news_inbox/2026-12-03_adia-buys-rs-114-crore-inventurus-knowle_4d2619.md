@@ -1,0 +1,5 @@
+# ADIA buys Rs 114 crore Inventurus Knowledge shares; OrbiMed exits Suraksha Diagnostic
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc2pXX2lxc2p3bmxTdURqNHlpZWZnNUJOSVZldTBoS2F3bVlNOGdTU0FqTnl6VDJXQnY0eEdHOVlFYllvZThsekRHV19teXljdk1aeUQzaVh2V1prb21LTVFuU2VPRUg1QzBEVUdWN1diUzJQN3dDNTAwNnY4dDEyN3pWVG42aEliUGhjYUFoa2pWRmFLUUZhS0N3S3hBU3ZBUXZmVEhZXzhZZUh6NlpoS09NcmhFdmpySm1PTnFpc1ItY3BmdHE3cFN5S0NVNGticFFyT2RZdUpJUldRZnBONA?oc=5
+
+ADIA buys Rs 114 crore Inventurus Knowledge shares; OrbiMed exits Suraksha Diagnostic    TradingView
