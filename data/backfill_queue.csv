@@ -128,7 +128,7 @@ kuwait,zakat_house,Kuwait Zakat House,sovereign,56,1,pending
 kuwait,nccal,National Council for Culture Arts and Letters,comm,56,1,pending
 kuwait,kuwait_credit_bank,Kuwait Credit Bank,finance,56,0,skip
 northern,fujairah_municipality,Fujairah Municipality,gov,56,1,pending
-northern,sharjah_sust_city,Sharjah Sustainable City,realestate,56,0,pending
+northern,sharjah_sust_city,Sharjah Sustainable City,realestate,56,0,skip
 northern,air_arabia_egypt,Air Arabia Egypt,industry,56,1,pending
 northern,planet_pharmacies,Planet Pharmacies,health,56,0,skip
 northern,skhf,Sheikh Khalifa Hospital Fujairah,health,56,1,pending
@@ -200,8 +200,8 @@ abudhabi,mannesmann_energy,Mannesmann Energy LLC,energy,54,1,pending
 bahrain,gulf_handling,Gulf Handling Company,industry,54,0,skip
 bahrain,aleastur,"Aleastur (Asturiana de Aleaciones, S.A.)",materials,54,1,pending
 bahrain,insead,INSEAD,education,54,0,pending
-bahrain,blboc,Bahrain Lube Base Oil Company,energy,54,0,pending
-bahrain,sulb,United Steel Company (SULB),materials,54,0,pending
+bahrain,blboc,Bahrain Lube Base Oil Company,energy,54,0,skip
+bahrain,sulb,United Steel Company (SULB),materials,54,0,skip
 bahrain,al_areen,Al Areen Holding Company B.S.C.,realestate,54,1,pending
 dubai,dubai_asset_mgmt,Dubai Holding Asset Management,realestate,54,1,pending
 dubai,dh_entertainment,Dubai Holding Entertainment,consumer_disc,54,1,pending
