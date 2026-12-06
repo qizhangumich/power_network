@@ -1,0 +1,5 @@
+# ADNOC Marks 55 Years of Progress Driving UAE Energy Leadership
+source: CEO Insights Asia
+url: https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3EwNDhGMzFFWllhVHpVaVdYMGRDc3dkUkk3VFJNWUhadE5mTF9KWm12UTQ3aEhlcGpCMVFWMVJrY3BnZ1RVeDZXV2dLdlJldS1ibjcyeWEtUVZzQkRJRVJubnBtMGNCZnp4NDcxZy1SWk9WV09ENVNYUnhUaGVBbmxsdUZhTzZJMTRZR3VDNjFqcVlhb1p4MlNTRldvbWxoRl8xQ0N1LUJjYW11OUF3S2cwQmVsQQ?oc=5
+
+ADNOC Marks 55 Years of Progress Driving UAE Energy Leadership    CEO Insights Asia
