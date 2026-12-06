@@ -1,0 +1,5 @@
+# Manchester City charges: Premier League report says Khaldoon al-Mubarak, Ferran Soriano knew of funding scheme
+source: thepress.net
+url: https://news.google.com/rss/articles/CBMinAJBVV95cUxPOWVhWlFNdU8tTF9Rc1B3R0VHY01tVnZHNHBHdWVLb2N6eC1PX2VCSEFKNDdUN3FGRWNQQkVuamhfeXI1X3pDRkdjdkppVVhCNnBpc29RR2hWMEdIVGNPVnprdEhvLW9hVXRpcHNoN3JrcXk4NlNSZ0wtblctcUZoXzZQZGpFWDNmTmpmUkRMWnVWQWRnMmhVYlZfdm9iU3dXbzJhVXJiblBDWUZPQXNjS2FsSS15UnhEOUI5M1djY3JHUl9ySEZfSUdkZWpIR0prQzdWRGJQYWxOc2xnTnRRaEJWdm00MGlmdkRBSko1UUo1ZWlqY2pMNTRhZF9oUjE2dFNnY0tRTGI0V0xmUzhtWWxUTnBkX3FWekJSLQ?oc=5
+
+Manchester City charges: Premier League report says Khaldoon al-Mubarak, Ferran Soriano knew of funding scheme    thepress.net

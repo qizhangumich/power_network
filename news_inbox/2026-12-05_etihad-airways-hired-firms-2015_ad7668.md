@@ -1,0 +1,5 @@
+# Etihad Airways Hired Firms, 2015
+source: OpenSecrets
+url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ280T2xsNjFfQ3FjMTFmWG5yekUxdXpjeHFHNTRrb0NGRDZTemxrelBhNk5DalV6X0kxcnJSamFSNDlERVRDLVFoSTRPYU1PekM3UmJCemFUc0kwbFI5V1NwUVlLSGxQaWhUUkJjVS1nTkkwQnJ2aWlQZTgwWHBNYkFhMzFpZFZBLUVhaThwSjE5MUxiYnc4aWltQUh0bGd0N3BJMXBFTmNzQ28?oc=5
+
+Etihad Airways Hired Firms, 2015    OpenSecrets

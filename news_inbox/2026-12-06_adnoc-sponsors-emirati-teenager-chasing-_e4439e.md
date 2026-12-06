@@ -1,0 +1,5 @@
+# ADNOC sponsors Emirati teenager chasing Formula 1 dream
+source: Arabian Business
+url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMGVGQUpnekF4SGUwUnNyVUFJX21mc2ZzZEpGb3JZZTBOVFRCV29uSTY5TU5wMnF1MWRXODBSbFpFTkVvRjNjNEZaeVR2WXk3RXdUbDFzaGFhWVhGWWVLb2E0cFlkcjd2RjJtR1ZHa1JHV2VQS1FQV1loOEVEZzJ5X3RGYmxQeVBjcTNQRmRpLUdNcE55TU5FTGFZeEhXeFdWTFFOdEtUako?oc=5
+
+ADNOC sponsors Emirati teenager chasing Formula 1 dream    Arabian Business

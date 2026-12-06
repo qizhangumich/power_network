@@ -1,0 +1,5 @@
+# Advising Centerbridge and Mubadala on £1.17bn acquisition of Canaccord Wealth
+source: Walkers Global
+url: https://news.google.com/rss/articles/CBMiywFBVV95cUxQS080ZTNfU25iY2txOXdxcHNWcnp2VU4xMlIzcU1UekIwMVlBYzBLLVNlT1lIdXJYeWdadDVCWFVJREJpQmcxYnIwRmRHbWlEV2h3YkQ5TjdtQ3JyU2k1MzVKNjZnd0dOa3JRRjRKazU4NmRDcXVPMmFKSi1SMC1GX3M3ZVBqSklxTXBXclFIUU4xa0pJdWhha0ttcFBsQTA2RnRON0FoYkVQMXM1SFNjQzdpWHZoZlFiTE9TWFM1QkRBa0FZN01SaERzWQ?oc=5
+
+Advising Centerbridge and Mubadala on £1.17bn acquisition of Canaccord Wealth    Walkers Global
