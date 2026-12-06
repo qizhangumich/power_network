@@ -238,6 +238,9 @@ const INSTITUTIONS = [
   {id:"usco", n:"United Stainless Steel Company (USCO)", s:"materials", t:3, p:52, short:"USCO"},
   {id:"devmark", n:"Devmark Real Estate", s:"realestate", t:3, p:52, short:"Devmark"},
   {id:"miebach", n:"Miebach", s:"industry", t:3, p:52, short:"Miebach"},
+  {id:"faysal_bank", n:"Faysal Bank Limited", s:"finance", t:2, p:62, short:"Faysal Bank"},
+  {id:"gbcorp", n:"GBCORP B.S.C.(c)", s:"finance", t:2, p:56, short:"GBCORP"},
+  {id:"al_areen", n:"Al Areen Holding Company B.S.C.", s:"realestate", t:2, p:54, short:"Al Areen Holding"},
 ];
 
 const PEOPLE = [
@@ -3995,6 +3998,10 @@ const PEOPLE = [
     ["invita","Chief Executive","executive","ns"]]},
   {id:"robert_holtkamp", n:"Robert Holtkamp", t:2, p:46, s:"materials", roles:[
     ["balexco","General Manager","executive","v"]]},
+  {id:"yousaf_hussain", n:"Yousaf Hussain", t:2, p:60, s:"finance", roles:[
+    ["faysal_bank","President & CEO","executive","v"]]},
+  {id:"ahlam_zainal", n:"Ahlam Zainal", t:2, p:60, s:"realestate", roles:[
+    ["al_areen","Chief Executive Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -4131,6 +4138,9 @@ const OWNERSHIP = [
   ["usco","foulath","wholly-owned subsidiary","ns"],
   ["devmark","gfh","portfolio company","v"],
   ["miebach","investcorp","portfolio company","v"],
+  ["faysal_bank","lst_ithmr","indirect majority shareholder (~66.7% stake, held via wholly-owned Ithmaar Bank, itself not yet its own node)","v"],
+  ["gbcorp","gfh","majority shareholder (stake raised from 50.41% to 62.91% via share swaps, Mar 2022)","v"],
+  ["al_areen","gfh","subsidiary of GFH Financial Group, develops the ~2m sqm Al Areen masterplan","v"],
 ];
 
 const FAMILY = [
@@ -4227,4 +4237,6 @@ const AKA = {
   vcbank:["c"],
   takaful_intl:["TAKAFUL"],
   foulath:["Foulath","c"],
+  faysal_bank:["FBL"],
+  gbcorp:["Global Banking Corporation","GB Corp","c"],
 };

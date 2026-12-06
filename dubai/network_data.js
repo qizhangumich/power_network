@@ -296,6 +296,7 @@ const INSTITUTIONS = [
   {id:"taghleef_ind", n:"Taghleef Industries", s:"materials", t:3, p:58, short:"Taghleef Ind."},
   {id:"gulf_extrusions", n:"Gulf Extrusions", s:"materials", t:3, p:54, short:"Gulf Extrusions"},
   {id:"vox_cinemas", n:"VOX Cinemas", s:"consumer_disc", t:3, p:55, short:"VOX Cinemas"},
+  {id:"emirates_snack_foods", n:"Emirates Snack Foods LLC", s:"consumer_stap", t:2, p:54, short:"Emirates Snack Foods"},
 ];
 
 const PEOPLE = [
@@ -628,6 +629,7 @@ const PEOPLE = [
   {id:"mohamed_saif_al", n:"Mohamed Saif Al Suwaidi", t:2, p:52, s:"industry", roles:[
     ["dpworld","Board Member","board","v"]]},
   {id:"robert_woods", n:"Robert Woods", t:2, p:52, s:"industry", roles:[
+    ["p_o_ferries","Chairman, P&O Ferries (DP World Independent Non-Executive Director)","board","v"],
     ["dpworld","Board Member","board","v"]]},
   {id:"phumzile_langeni", n:"Phumzile Langeni", t:2, p:52, s:"industry", roles:[
     ["imperial_logistics","Deputy Chairman","board","v"],
@@ -924,6 +926,7 @@ const PEOPLE = [
   {id:"arshad_ghafur", n:"Arshad Ghafur", t:2, p:52, s:"finance", roles:[
     ["difc","Board Member (DIFC Higher Board)","board","v"]]},
   {id:"abdulla_j_m", n:"Abdulla J M Kalban", t:2, p:52, s:"finance", roles:[
+    ["dubal","Vice Chairman","board","ns"],
     ["difc","Board Member (DIFC Authority Board of Directors)","board","v"],
     ["ega","Managing Director","executive","v"]]},
   {id:"salem_al_sharhan", n:"Salem Al Sharhan", t:2, p:52, s:"finance", roles:[
@@ -3381,6 +3384,14 @@ const PEOPLE = [
     ["lst_watania","Chief Executive Officer","executive","v"]]},
   {id:"matar_hamdan_sultan", n:"Matar Hamdan Sultan Al Ameri", t:2, p:62, s:"finance", roles:[
     ["lst_watania","Vice Chairman","board","v"]]},
+  {id:"mohamed_bahaa_khairy", n:"Mohamed Bahaa Khairy Al Qaseer", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_alfirdous","Board Member (nominated to vacant seat; AGM confirmation not independently verified)","board","ns"]]},
+  {id:"olivier_harnisch", n:"Olivier Harnisch", t:2, p:60, s:"consumer_disc", roles:[
+    ["emaar_hospitality","Chief Executive Officer","executive","v"]]},
+  {id:"christoph_mares", n:"Christoph Mares", t:2, p:58, s:"consumer_disc", roles:[
+    ["emaar_hospitality","Chief Operating Officer","executive","ns"]]},
+  {id:"feda_saimua", n:"Feda Saimua", t:2, p:58, s:"consumer_stap", roles:[
+    ["emirates_snack_foods","Managing Partner","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3687,4 +3698,5 @@ const AKA = {
   trudoc:["TruDoc 24x7"],
   p_o_maritime:["P&O Maritime"],
   taghleef_ind:["Ti Films"],
+  emirates_snack_foods:["ESF"],
 };

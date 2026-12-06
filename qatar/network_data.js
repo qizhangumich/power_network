@@ -135,7 +135,7 @@ const INSTITUTIONS = [
   {id:"lst_meza", n:"MEEZA QSTP-LLC", s:"tech", t:2, p:60, short:"MEEZA"},
   {id:"lst_qigd", n:"Qatari Investors Group Q.P.S.C.", s:"conglomerate", t:2, p:58, short:"QIGD"},
   {id:"lst_qncd", n:"Qatar National Cement Company Q.P.S.C.", s:"materials", t:2, p:60, short:"QNCD"},
-  {id:"lst_mcgs", n:"Medicare Group Q.P.S.C.", s:"health", t:2, p:50, short:"MCGS"},
+  {id:"lst_mcgs", n:"Medicare Group Q.P.S.C.", s:"health", t:2, p:57, short:"MCGS"},
   {id:"lst_dohi", n:"Doha Insurance Group Q.P.S.C.", s:"finance", t:2, p:50, short:"DOHI"},
   {id:"lst_gwcs", n:"Gulf Warehousing Company Q.P.S.C. (GWC)", s:"industry", t:2, p:58, short:"GWCS"},
   {id:"lst_qisi", n:"Qatar Islamic Insurance Group Q.P.S.C.", s:"finance", t:2, p:50, short:"QISI"},
@@ -292,6 +292,7 @@ const INSTITUTIONS = [
   {id:"civil_defence", n:"General Directorate of Civil Defence", s:"gov", t:2, p:58, short:"Civil Defence"},
   {id:"dandy", n:"Dandy Ltd Company Q.P.S.C.", s:"consumer_stap", t:2, p:52, short:"Dandy"},
   {id:"golden_pass_lng", n:"Golden Pass LNG", s:"energy", t:2, p:60, short:"Golden Pass LNG"},
+  {id:"indosat_ooredoo", n:"Indosat Ooredoo Hutchison Tbk", s:"comm", t:2, p:66, short:"Indosat Ooredoo"},
 ];
 
 const PEOPLE = [
@@ -2096,7 +2097,7 @@ const PEOPLE = [
     ["msy","Undersecretary","executive","ns"],
     ["scdl","Member of the Board of Directors","board","ns"]]},
   {id:"mohammed_bin_saleh", n:"Mohammed bin Saleh Al-Sada", t:2, p:62, s:"education", roles:[
-    ["al_attiyah_fdn","Board Member","board","v"],
+    ["al_attiyah_fdn","Vice Chairman of the Board of Trustees","board","v"],
     ["udst","Chairman, Board of Trustees","board","v"]]},
   {id:"ibrahim_saleh_al", n:"Ibrahim Saleh Al-Naimi", t:2, p:52, s:"education", roles:[
     ["udst","Member, Board of Trustees","board","v"]]},
@@ -2833,6 +2834,24 @@ const PEOPLE = [
     ["qnbn","Chief Executive Officer","executive","v"]]},
   {id:"ghanim_nasser_al", n:"Ghanim Nasser Al Saadi", t:2, p:58, s:"finance", roles:[
     ["qatar_diamond_exchange","Director","executive","v"]]},
+  {id:"jens_luehring", n:"Jens Luehring", t:2, p:60, s:"materials", roles:[
+    ["basf_coatings","Chief Executive Officer (designate)","executive","v"]]},
+  {id:"michael_pontzen", n:"Michael Pontzen", t:2, p:58, s:"materials", roles:[
+    ["basf_coatings","Chief Financial Officer","executive","v"]]},
+  {id:"ewout_van_jarwaarde", n:"Ewout van Jarwaarde", t:2, p:58, s:"materials", roles:[
+    ["basf_coatings","Chief Transformation Officer","executive","v"]]},
+  {id:"frank_naber", n:"Frank Naber", t:2, p:58, s:"materials", roles:[
+    ["basf_coatings","Executive Vice President Surface Treatment","executive","v"]]},
+  {id:"patrick_zhao", n:"Patrick Zhao", t:2, p:58, s:"materials", roles:[
+    ["basf_coatings","Executive Vice President Mobility Coatings","executive","v"]]},
+  {id:"steve_arndt", n:"Steve Arndt", t:2, p:58, s:"materials", roles:[
+    ["basf_coatings","Executive Vice President Refinish Coatings","executive","v"]]},
+  {id:"nils_lessmann", n:"Nils Lessmann", t:2, p:58, s:"materials", roles:[
+    ["basf_coatings","Executive Vice President Operations Mobility/Refinish","executive","v"]]},
+  {id:"vikram_sinha", n:"Vikram Sinha", t:2, p:60, s:"comm", roles:[
+    ["indosat_ooredoo","President Director & CEO","executive","v"]]},
+  {id:"nezar_patria", n:"Nezar Patria", t:2, p:52, s:"comm", roles:[
+    ["indosat_ooredoo","President Commissioner","board","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2999,6 +3018,7 @@ const OWNERSHIP = [
   ["qnrf","qf","research arm of","v"],
   ["civil_defence","moi_q","operates under","v"],
   ["golden_pass_lng","qatarenergy","joint venture","v"],
+  ["indosat_ooredoo","ooredoo","indirect stake held via the Ooredoo Hutchison Asia Pte Ltd joint-holding company (a 50/50 JV with CK Hutchison) which is not yet its own node in the map","ns"],
 ];
 
 const FAMILY = [
@@ -3131,4 +3151,5 @@ const AKA = {
   aspire_zone:["AZF"],
   civil_defence:["GDCD","Civil Defence Qatar"],
   dandy:["DNDY"],
+  indosat_ooredoo:["Indosat","IOH"],
 };

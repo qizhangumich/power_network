@@ -82,7 +82,7 @@ const INSTITUTIONS = [
   {id:"lst_2381", n:"Arabian Drilling Co.", s:"energy", t:2, p:60, short:"Arabian Drilling"},
   {id:"lst_2382", n:"ADES Holding Co.", s:"energy", t:2, p:64, short:"ADES"},
   {id:"lst_1201", n:"Takween Advanced Industries Co.", s:"materials", t:2, p:50, short:"1201"},
-  {id:"lst_1202", n:"Middle East Paper Co. (Mepco)", s:"materials", t:2, p:50, short:"1202"},
+  {id:"lst_1202", n:"Middle East Paper Co. (Mepco)", s:"materials", t:2, p:56, short:"1202"},
   {id:"lst_1210", n:"Basic Chemical Industries Co. (BCI)", s:"materials", t:2, p:50, short:"1210"},
   {id:"lst_1301", n:"Aslak Co.", s:"materials", t:2, p:50, short:"Aslak Co."},
   {id:"lst_1304", n:"Al Yamamah Steel Industries Co.", s:"materials", t:2, p:58, short:"Al Yamamah Steel"},
@@ -930,7 +930,7 @@ const PEOPLE = [
     ["rajhi_invest","Board Vice Chairman","board","v"],
     ["alrajhi","Board Member","board","v"]]},
   {id:"khalid_bin_abdulrahman", n:"Khalid bin Abdulrahman Al Gwaiz", t:2, p:52, s:"finance", roles:[
-    ["lst_4142","Chairman of the Board","board","ns"],
+    ["lst_4142","Chairman of the Board","board","v"],
     ["saudi_binladin_grp","CEO (Binladin International Holding Group)","executive","ns"],
     ["alrajhi","Board Member","board","v"]]},
   {id:"hamza_bin_othman", n:"Hamza bin Othman Khushaim", t:2, p:52, s:"finance", roles:[
@@ -1500,7 +1500,7 @@ const PEOPLE = [
   {id:"sarah_jammaz_alsuhaimi", n:"Sarah Jammaz Alsuhaimi", t:2, p:62, s:"energy", roles:[
     ["lst_4030","Chairwoman","board","v"]]},
   {id:"abdulla_mohammed_alzamil", n:"Abdulla Mohammed Alzamil", t:2, p:62, s:"energy", roles:[
-    ["lst_2240","Chairman (non-executive)","board","ns"],
+    ["lst_2240","Chairman (non-executive)","board","v"],
     ["zamil_steel","Chairman","board","ns"],
     ["saudi_global_ports","Chairman of the Board","board","v"],
     ["lst_4030","Vice Chairman","board","v"]]},
@@ -3571,7 +3571,7 @@ const PEOPLE = [
   {id:"saeed_saleh_al", n:"Saeed Saleh Al Ghamdi", t:2, p:60, s:"finance", roles:[
     ["al_nahdi_family","Chief Executive Officer","executive","ns"]]},
   {id:"bakr_almuhanna", n:"Bakr AlMuhanna", t:2, p:62, s:"industry", roles:[
-    ["lst_4040","Chairman of the Board","board","ns"],
+    ["lst_4040","Chairman of the Board","board","v"],
     ["saudi_global_ports","Vice Chairman of the Board","board","v"]]},
   {id:"rob_harrison", n:"Rob Harrison", t:2, p:60, s:"industry", roles:[
     ["saudi_global_ports","Chief Executive Officer","executive","v"]]},

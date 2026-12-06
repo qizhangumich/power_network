@@ -1,5 +1,4 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
-Emirates Snack Foods,2,dubai,pending,2026-12-01,2026-12-03,Aldar hands over custom designed cold store facility to Emirates Snack Foods in Dubai South
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Taweelah C Power,5,abudhabi,rejected,2026-11-23,2026-12-01,Linklaters advises TAQA on landmark US$2.1bn Taweelah C Power Project in Abu Dhabi
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
@@ -168,7 +167,6 @@ BlueFive Capital,2,abudhabi,added,2026-09-11,2026-09-12,Abu Dhabi’s BlueFive C
 Space42 and IEC Telecom,1,abudhabi,rejected,2026-11-16,2026-11-16,Space42 and IEC Telecom open a new chapter for L-band
 SriLankan Airlines,1,abudhabi,rejected,2026-11-24,2026-11-24,"China to suspend Etihad Airways, SriLankan Airlines Shanghai route from Aug 17"
 Adnoc Logistics,1,abudhabi,rejected,2026-12-02,2026-12-02,Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze
-Sempra Infrastructure Partners,1,abudhabi,rejected,2026-11-14,2026-11-14,Sempra: Sale Of 45% Stake In Sempra Infrastructure Partners To KKR-Led Consortium Completed
 ADNOC Partners,1,abudhabi,rejected,2026-11-16,2026-11-16,ADNOC Partners With OpenAI and G42 to Expand AI in Energy Operations
 Transitional Sovereignty Council,1,oman,rejected,2026-12-03,2026-12-03,HM sends written message to Sudan’s Transitional Sovereignty Council Chairman
 Municipal Council,1,oman,rejected,2026-11-15,2026-11-15,Contract signed to provide technical services for Municipal Council elections
@@ -176,10 +174,13 @@ Commerce Ministry,1,oman,rejected,2026-11-19,2026-11-19,"ROP, Commerce Ministry 
 Qatar Financial,1,qatar,rejected,2026-11-23,2026-11-23,Court affirms Qatar Financial Markets Authority's power to approve board candidate lists
 Mexico City,1,qatar,rejected,2026-11-18,2026-11-18,Years of Culture and JEDARIART Bring Qatari Artist Huda Basahal to Mexico City for New Public Mural
 Bank of England,1,qatar,rejected,2026-11-29,2026-11-29,"Bank of England may not enter tightening cycle, says QNB"
+Social Development,1,qatar,rejected,2026-12-05,2026-12-05,Doha Forum 2026: Minister of Social Development and Family Calls for Greater Inclusion of Women and Girls with Disabilities
 Communications and Information Technology,1,qatar,rejected,2026-12-01,2026-12-01,Minister of Communications and Information Technology Discusses PP-26 Outcomes with ITU Secretary-General
 Ebara Elliott Energy,1,bahrain,rejected,2026-12-04,2026-12-04,Ebara Elliott Energy secures compressor order for Brazil renewable fuels project
 Egyptian Exchange,1,,rejected,2026-11-29,2026-11-29,Misr Life Insurance announces EGP 12.80 per share as the final offer price for its IPO on the Egyptian Exchange
 UAE Ministry,1,,rejected,2026-12-01,2026-12-01,UAE postpones new music-licensing fees for businesses due to start December 1
+OPEC Fund,1,kuwait,rejected,2026-12-05,2026-12-05,"Kuwait's ambassador to Austria, OPEC Fund chief discuss cooperation"
+Sempra Infrastructure Partners,1,abudhabi,rejected,2026-11-14,2026-11-14,Sempra: Sale Of 45% Stake In Sempra Infrastructure Partners To KKR-Led Consortium Completed
 Briefs Finance,1,abudhabi,rejected,2026-11-13,2026-11-13,Adnoc in talks to route more offshore crude to traders in 2027
 TIZA Global Mark Start of Construction,1,abudhabi,rejected,2026-11-13,2026-11-13,"Masdar, Citaglobal and TIZA Global Mark Start of Construction for Floating Solar Projects"
 Mekdam Holding,1,qatar,rejected,2026-11-13,2026-11-13,"Mekdam Holding, MEEZA and Quandela sign MoU to accelerate quantum computing deployment across Gulf"
@@ -201,7 +202,6 @@ Hull City,1,oman,rejected,2026-11-08,2026-11-08,Odegaard's strike helps Arsenal 
 HRSD Ministry,1,saudi,rejected,2026-11-07,2026-11-07,Naseej Tech pens SAR 11M contract with HRSD Ministry
 Navi Mumbai Airport,1,oman,rejected,2026-11-06,2026-11-06,Shift to Navi Mumbai Airport from Muscat: Higher costs for some travelers
 Bank of England Governor,1,qatar,rejected,2026-11-06,2026-11-06,QCB Governor meets Bank of England Governor
-Social Development,1,oman,rejected,2026-11-05,2026-11-05,GUtech Launches the Uniquely Abled Academy Under the Patronage of the Minister of Social Development
 Awqaf Ministry,1,qatar,rejected,2026-11-04,2026-11-04,Awqaf Ministry issues statement on Istisqa prayer in Qatar
 EXCLUSIVEMoon World Resorts,1,,rejected,2026-11-03,2026-11-03,EXCLUSIVEMoon World Resorts signs Artemis II’s Jeremy Hansen3m read
 Labour Ministry,1,qatar,added,2026-11-03,2026-11-03,Labour Ministry shuts down two recruitment offices in Qatar
@@ -288,7 +288,6 @@ GCC Capital,1,,rejected,2026-09-22,2026-09-22,VIDEO: Testimonials from Zawya’s
 Syrian Airlines,1,,rejected,2026-09-21,2026-09-21,"Syrian Airlines adds Copenhagen, Vienna flights1m read"
 Salalah Airport,1,oman,rejected,2026-09-20,2026-09-20,"Salalah Airport handles 687,000 passengers during khareef"
 Explore Sustainable Energy,1,abudhabi,rejected,2026-09-19,2026-09-19,Beam Global And Masdar City Sign MoU To Explore Sustainable Energy Infrastructure Opportunities
-Opec Fund,1,,rejected,2026-09-19,2026-09-19,Opec Fund approves $645m in financing across 14 countries
 Executive Council,1,abudhabi,rejected,2026-09-18,2026-09-18,Abu Dhabi sets out next steps: AI joins Executive Council meeting for first time
 US Department,1,saudi,rejected,2026-09-18,2026-09-18,US agrees to sell F-35 ⁠fighter jets to Saudi Arabia
 Canada Investment,1,qatar,rejected,2026-09-17,2026-09-17,Minister of Finance participates in Canada Investment Summit

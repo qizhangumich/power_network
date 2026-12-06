@@ -1078,6 +1078,7 @@ const PEOPLE = [
   {id:"sheikh_mohammed_jarrah", n:"Sheikh Mohammed Jarrah Al-Sabah", t:2, p:62, s:"finance", roles:[
     ["lst_kib","Chairman","board","v"]]},
   {id:"anwar_jawad_bukhamseen", n:"Anwar Jawad Bukhamseen", t:2, p:52, s:"finance", roles:[
+    ["lst_winsre","Chairman","board","ns"],
     ["bukhamseen","Managing Director","executive","v"],
     ["lst_kib","Board Member","board","v"]]},
   {id:"jassim_hassan_zainal", n:"Jassim Hassan Zainal", t:2, p:52, s:"finance", roles:[
@@ -2555,6 +2556,14 @@ const PEOPLE = [
     ["lst_fti","Chairman of the Board of Directors","board","ns"]]},
   {id:"bader_fahed_al", n:"Bader Fahed Al-Rezaihan", t:2, p:62, s:"comm", roles:[
     ["lst_digitus","Vice Chairman and Chief Executive Officer","executive","ns"]]},
+  {id:"ahmad_abdulrazaq_al", n:"Ahmad Abdulrazaq Al-Bahar", t:2, p:62, s:"finance", roles:[
+    ["lst_madar","Chairman","board","v"]]},
+  {id:"hamad_saleh_al", n:"Hamad Saleh Al-Thekeir", t:2, p:62, s:"finance", roles:[
+    ["lst_madar","Vice Chairman","board","v"]]},
+  {id:"ayman_abdullatif_al", n:"Ayman Abdullatif Al-Shaya", t:2, p:62, s:"finance", roles:[
+    ["lst_ains","Chairman","board","ns"]]},
+  {id:"sami_sharif", n:"Sami Sharif", t:2, p:60, s:"finance", roles:[
+    ["lst_kins","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

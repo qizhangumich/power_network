@@ -63,7 +63,7 @@ const INSTITUTIONS = [
   {id:"lst_amat", n:"Al Madina Takaful SAOG", s:"finance", t:2, p:54, short:"AMAT"},
   {id:"lst_aofs", n:"Al Omaniya Financial Services SAOG", s:"finance", t:2, p:50, short:"AOFS"},
   {id:"lst_bwpc", n:"Barka Water and Power Company SAOG", s:"utilities", t:2, p:58, short:"Barka Water & Power"},
-  {id:"lst_batp", n:"Al Batinah Power Company SAOG", s:"utilities", t:2, p:50, short:"BATP"},
+  {id:"lst_batp", n:"Al Batinah Power Company SAOG", s:"utilities", t:2, p:58, short:"BATP"},
   {id:"lst_bkdb", n:"Bank Dhofar SAOG", s:"finance", t:2, p:64, short:"BankDhofar"},
   {id:"lst_bknz", n:"Bank Nizwa SAOG", s:"finance", t:2, p:58, short:"Bank Nizwa SAOG"},
   {id:"lst_atmi", n:"Al Jazeera Steel Products Company SAOG", s:"materials", t:2, p:58, short:"ATMI"},
@@ -2417,6 +2417,10 @@ const PEOPLE = [
     ["natl_omani_hosp","Group General Manager Atana Hotels","executive","ns"]]},
   {id:"tariq_ali_al_b", n:"Tariq Ali Al Sahlani", t:2, p:46, s:"consumer_disc", roles:[
     ["natl_omani_hosp","Cluster General Manager Atana Hotels and Resorts (Musandam)","executive","v"]]},
+  {id:"rashid_bin_hamad", n:"Rashid bin Hamad Al Balushi", t:2, p:62, s:"gov", roles:[
+    ["ohrc","Chairman","board","v"]]},
+  {id:"saud_saleh_al", n:"Saud Saleh Al Maawali", t:2, p:62, s:"gov", roles:[
+    ["ohrc","Deputy Chairman","board","ns"]]},
 ];
 
 const OWNERSHIP = [

@@ -1934,6 +1934,8 @@ const PEOPLE = [
     ["beeah_energy","Chief Executive Officer","executive","ns"]]},
   {id:"iqbal_ali_lakhani", n:"Iqbal Ali Lakhani", t:2, p:62, s:"industry", roles:[
     ["fly_jinnah","Chairman","board","ns"]]},
+  {id:"hamza_al_jefri", n:"Hamza Al Jefri", t:2, p:60, s:"utilities", roles:[
+    ["ewec","Chief Executive Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [

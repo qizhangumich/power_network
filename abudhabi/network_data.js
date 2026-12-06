@@ -363,6 +363,8 @@ const INSTITUTIONS = [
   {id:"guardian_fire_svcs", n:"Guardian Fire Services", s:"industry", t:3, p:52, short:"Guardian Fire Svcs"},
   {id:"kanawha_scales", n:"Kanawha Scales & Systems", s:"industry", t:3, p:52, short:"Kanawha Scales"},
   {id:"vision_bank", n:"Vision Bank Limited", s:"finance", t:3, p:55, short:"Vision Bank"},
+  {id:"menzies_aviation", n:"Menzies Aviation", s:"industry", t:2, p:62, short:"Menzies Aviation"},
+  {id:"clear_channel", n:"Clear Channel Outdoor Holdings", s:"comm", t:2, p:68, short:"Clear Channel"},
 ];
 
 const PEOPLE = [
@@ -3394,6 +3396,7 @@ const PEOPLE = [
     ]},
   {id:"ehab_aziz", n:"Ehab Aziz", t:2, p:58, s:"industry", roles:[
     ["lst_agility","Chief Financial Officer","executive","v"],
+    ["menzies_aviation","Non-Executive Chairman","board","v"],
     ]},
   {id:"hamid_jafar", n:"Hamid Jafar", t:2, p:62, s:"energy", roles:[
     ["lst_dana","Chairman of the Board","board","v"],
@@ -5395,6 +5398,9 @@ const PEOPLE = [
   {id:"hamad_al_shehhi", n:"Hamad Al Shehhi", t:2, p:52, s:"consumer_stap", roles:[
     ["louis_dreyfus","Member, Management Board (Louis Dreyfus Company International Holding B.V.)","board","v"],
     ]},
+  {id:"hassan_el_houry", n:"Hassan El-Houry", t:2, p:60, s:"industry", roles:[
+    ["menzies_aviation","Group Chief Executive Officer","executive","v"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -5703,6 +5709,8 @@ const OWNERSHIP = [
   ["guardian_fire_svcs","lst_icap","portfolio company","v"],
   ["kanawha_scales","lst_icap","portfolio company","v"],
   ["vision_bank","gii","subsidiary","v"],
+  ["menzies_aviation","lst_agility","100% owned (completed 2026 acquisition; merged with Agility's National Aviation Services under the Menzies brand)","v"],
+  ["clear_channel","mubadala_capital","co-owner with TWG Global; ~$6.2bn all-cash take-private acquisition completed 14 Oct 2026","v"],
 ];
 
 const FAMILY = [
@@ -5813,4 +5821,5 @@ const AKA = {
   apollo_global_mgmt:["Apollo"],
   borouge_intl:["Borouge International","BGI"],
   vision_bank:["Anglo-Gulf Trade Bank","AGTB"],
+  menzies_aviation:["John Menzies","NAS"],
 };
