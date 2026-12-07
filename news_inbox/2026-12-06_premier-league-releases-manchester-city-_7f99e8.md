@@ -1,0 +1,5 @@
+# Premier League releases Manchester City guilty verdict in full
+source: The Times
+url: https://news.google.com/rss/articles/CBMirwFBVV95cUxOWFZuQWpwNndiQlVJMU9YWjgwVUpwZWY3d01DUTZwenlma1Y3d0FsUl9rWFBHd1lPdGNjSVBqOHdxN0Jib0RuQ3UyRjViWnNmNURBS01hUFhVblpyWnpPODFvblgtQ1BNYk5qVS1mWFZnVUxKNV96bzJHVzVpZ0QxZE5yekJrS04tWDVweTl0WGNWMzNkVHpUV0JmcFFmR2RheDFqcjdDVzdnYk8zVnpF?oc=5
+
+Premier League releases Manchester City guilty verdict in full    The Times

@@ -1,0 +1,5 @@
+# Space42 Partners with Amazon Leo to Deliver Low Earth Orbit Broadband Services in UAE
+source: www.marketscreener.com
+url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUEpUQUVEcFQ2OVVnT0x4SGx3U0RtRXo1RWFMcDMxdDZoRXZpSE94ZFNiN0V3MFVqTkQtc2xsclhSeGFhUEh5T1d1NENVRWw0N01OSEVyRWNucEw3Nm9HX2V3OTFYZnJVeDF5NHhqTmstVmE4bjN4M2M2V3FrM0p1b1JpNnRzRHFVOVd3eDVaSERaSk5Yb0FSNmY0UEJLTGxHVWVDYmgyeU5ob0xQQjV0Z3JzZzNJUC15czNmUW5ucG5nR3V2MzJkM1hGb28wQmJYeVlCTA?oc=5
+
+Space42 Partners with Amazon Leo to Deliver Low Earth Orbit Broadband Services in UAE    www.marketscreener.com

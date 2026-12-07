@@ -1,0 +1,5 @@
+# City executives could face action from regulator — damning verdict explained
+source: The Times
+url: https://news.google.com/rss/articles/CBMivgFBVV95cUxOM3RjaU04dFk4S1VMb2QxT3dScHNXVmFvMGdwZEV6N3ZERndRYURSUl9PbjZPd2pLTUVfTjZOU1B0bm1kMjR0ZEh4YlZqM3hSS21TN0RmYm4xYzJxWWJRTnQwaFVLLVp4U1FjazJSZzBHQjZXRlV6OFBNak1fWGtPXzNiLXRXWlBSRGFpMi11azg5QjVIU2tPbEdUUTRBX0VFRDZsR1JIa3RIS0tvaGczZFRoa3l5NTluQUJaUjNB?oc=5
+
+City executives could face action from regulator — damning verdict explained    The Times

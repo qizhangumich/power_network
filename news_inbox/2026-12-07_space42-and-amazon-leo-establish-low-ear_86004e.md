@@ -1,0 +1,5 @@
+# Space42 and Amazon Leo Establish Low Earth Orbit Broadband Services in the UAE
+source: GlobeNewswire
+url: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTGc3UlJwb0lRR1JPVkJ1NVVWYmNjc0Z5NEo5SWtKd3oyeC1IbVZVckIxYnpNZDBCaGRLV0loVFpsRDh0ekVJZm1VdGhTUXZmX0d6Wjg3T01IZ3R1WFB2RGNYVy1zSjdwNk82TEFMMVdaU29QZVJBQVU5UU9FSjRUWlBmbllGMXhEcUlyRTRERm9KVk5YWElKZUVJZjhrc1duN3k2OVRwcFZxckQtVzNpN0dEbGNQUEF2bHpRZGZfeVRtaGs4UlFIaDBpbDhBRzNjT01DbGRrYmlwY25rczN0ZmZNRzY?oc=5
+
+Space42 and Amazon Leo Establish Low Earth Orbit Broadband Services in the UAE    GlobeNewswire

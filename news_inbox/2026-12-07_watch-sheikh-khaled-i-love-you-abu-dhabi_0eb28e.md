@@ -1,0 +1,5 @@
+# Watch: ‘Sheikh Khaled, I love you’: Abu Dhabi Crown Prince’s warm response to young boy
+source: Gulf News
+url: https://news.google.com/rss/articles/CBMivAFBVV95cUxNb3BzaHhrXzY4M3RReFRSZzlXVU5mQndjMGcyT0NRUUcwdjBHS2JqcUE4dmpwV0JwUXpTYUpFZTlfSm94R1djSlhqR2lnM0h0ZVVFQ1ZycUNLa18yWTdxWDRueUJpMzZSQXhEaVBweldwQmlVczRoVi1CUE9TZ0xVLWxHYWdNcUZmckNnRlYwRUZOazFmZHRzVU9OcUo3R2t1c0FPXzFiTGRBc3BYREZnSndWVEl5OWNfWFJ4UNIBzAFBVV95cUxOODdpWDcwZnBremhkRXk2MjdyYW0wQ1c4RTJLSUlnX2dEczdxc2w4aWt3LWdfSWNRUVIycDFUcVdiN3Z0UmRMZVJva0ZOVkp0Y2YwNGdJWVRST1Z6OHFaY0VHX2phUzNrUUZpOGVucDZtU0g2WGpocnQyODg1bElGTlJpU0I4OU9HTVFDTk50NkY1dTJ5THZ1MXVmcFlvMS1TNndTdUV1VTUyR3JOM3pvX0d3SXhONmE4OGF5NzlJV2dORUZLTGNPN0NySVg?oc=5
+
+Watch: ‘Sheikh Khaled, I love you’: Abu Dhabi Crown Prince’s warm response to young boy    Gulf News

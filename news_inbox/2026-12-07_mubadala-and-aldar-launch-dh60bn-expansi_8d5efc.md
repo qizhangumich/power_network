@@ -1,0 +1,5 @@
+# Mubadala and Aldar launch Dh60bn expansion of Abu Dhabi’s ADGM hub
+source: www.thenationalnews.com
+url: https://news.google.com/rss/articles/CBMixgFBVV95cUxON1NwUlF4bFZ5RGlNMWpKOTEyUmFaMkhhNW5qdjRBU25MLWY4bFhvUnlMVDJ6emdwNXBPTFdkVE5LZTRwVW12cmZJZHRXam9BbFVyanVDMWJfbDJaRVZtNU9mekRvcXFDS1Q3VmNJTmk4eDZ2eG1aUWhCUHZ2enJOUTVlWV9hWXhsdFowbTBkU2lncDBHaFRBQ0F5MXVrTGJKY3lYVEJzTnk3dVc1WHdmMU5tMHBCa2xGRHg2ZEllU0pXRlRXWVE?oc=5
+
+Mubadala and Aldar launch Dh60bn expansion of Abu Dhabi’s ADGM hub    www.thenationalnews.com
