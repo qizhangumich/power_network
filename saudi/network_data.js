@@ -612,6 +612,8 @@ const INSTITUTIONS = [
   {id:"itmam_consulting", n:"Itmam Consulting Co.", s:"industry", t:3, p:50, short:"Itmam Consulting"},
   {id:"neom_green_h2", n:"NEOM Green Hydrogen Company", s:"energy", t:2, p:58, short:"NEOM Green H2"},
   {id:"gulf_coast_gv", n:"Gulf Coast Growth Ventures", s:"materials", t:2, p:58, short:"Gulf Coast GV"},
+  {id:"sarcc", n:"Smart Accommodation for Residential Complexes Company", s:"realestate", t:2, p:58, short:"SARCC"},
+  {id:"red_sea_aluminium", n:"Red Sea Aluminium Industrial Company", s:"materials", t:2, p:54, short:"Red Sea Aluminium"},
 ];
 
 const PEOPLE = [
@@ -1068,6 +1070,7 @@ const PEOPLE = [
   {id:"samir_assaf", n:"Samir Assaf", t:2, p:52, s:"finance", roles:[
     ["sab","Board Member","board","ns"]]},
   {id:"khalid_bin_abdullah", n:"Khalid bin Abdullah Al-Molhem", t:2, p:52, s:"finance", roles:[
+    ["lst_3092","Vice Chairman of the Board","board","ns"],
     ["lst_4072","Director - Independent Non-Executive","board","v"],
     ["sab","Board Member","board","ns"]]},
   {id:"saad_abdulmuhsin_al", n:"Saad Abdulmuhsin Al-Fadly", t:2, p:62, s:"finance", roles:[
@@ -1584,6 +1587,7 @@ const PEOPLE = [
   {id:"mohammed_abdulmohsen_al", n:"Mohammed Abdulmohsen Al-Grenees", t:2, p:52, s:"finance", roles:[
     ["lst_1030","Board Member","board","v"]]},
   {id:"musaab_al_muhaidib", n:"Musaab Al Muhaidib", t:2, p:62, s:"materials", roles:[
+    ["lst_1214","Vice Chairman of the Board","board","ns"],
     ["lst_1202","Chairman","board","ns"],
     ["al_muhaidib","Board Member","board","v"],
     ["lst_2060","Chairman","board","v"]]},
@@ -1711,6 +1715,7 @@ const PEOPLE = [
   {id:"eng_riyadh_salem", n:"Eng. Riyadh Salem Idris", t:2, p:52, s:"materials", roles:[
     ["lst_2310","Board Member","board","v"]]},
   {id:"eng_saeed_o", n:"Eng. Saeed O. Al-Esayi", t:2, p:52, s:"materials", roles:[
+    ["lst_1323","Deputy Chairman","board","v"],
     ["lst_2310","Board Member","board","v"]]},
   {id:"mr_saeed_a", n:"Mr. Saeed A. Basamh", t:2, p:52, s:"materials", roles:[
     ["lst_2310","Board Member","board","v"]]},
@@ -2501,10 +2506,12 @@ const PEOPLE = [
   {id:"bandar_bin_sulaiman", n:"Bandar bin Sulaiman AlBuhairi", t:2, p:52, s:"consumer_stap", roles:[
     ["al_othaim","Board Member","board","v"]]},
   {id:"adib_al_zamil", n:"Adib Al Zamil", t:2, p:60, s:"conglomerate", roles:[
+    ["lst_1323","Chairman of the Board","board","v"],
     ["jadwa_investment","Chairman","board","v"],
     ["sanabil","Board Member","board","v"],
     ["zamil","Chief Executive Officer","executive","v"]]},
   {id:"sattam_al_zamil", n:"Sattam Al Zamil", t:2, p:58, s:"conglomerate", roles:[
+    ["lst_1323","Board Member","board","v"],
     ["zamil","Chief Financial Officer","executive","v"]]},
   {id:"fadi_jardali", n:"Fadi Jardali", t:2, p:58, s:"conglomerate", roles:[
     ["zamil","Chief Strategy Business Development Officer","executive","v"]]},
@@ -3457,6 +3464,7 @@ const PEOPLE = [
   {id:"hayfa_abuzabibah", n:"Hayfa Abuzabibah", t:2, p:58, s:"conglomerate", roles:[
     ["al_dabbagh","Chief Omnipreneurship Officer, People & Culture","executive","v"]]},
   {id:"salah_rashed_al", n:"Salah Rashed Al-Rashed", t:2, p:62, s:"finance", roles:[
+    ["lst_3092","Chairman of the Board","board","ns"],
     ["lst_1080","Chairman","board","v"]]},
   {id:"abdulmohsen_ibrahim_altouq", n:"Abdulmohsen Ibrahim AlTouq", t:2, p:62, s:"finance", roles:[
     ["tdf","Board Member","board","v"],
@@ -4002,6 +4010,7 @@ const PEOPLE = [
   {id:"khalid_abdullah_al", n:"Khalid Abdullah Al Shami", t:2, p:62, s:"materials", roles:[
     ["lst_1304","Chairman of the Board","board","ns"]]},
   {id:"raed_ibrahim_al", n:"Raed Ibrahim Al Mudaiheem", t:2, p:62, s:"materials", roles:[
+    ["lst_1302","Vice Chairman of the Board","board","ns"],
     ["lst_1304","Vice Chairman of the Board","board","ns"]]},
   {id:"sahal_al_thobiti", n:"Sahal Al Thobiti", t:2, p:60, s:"materials", roles:[
     ["lst_1304","Chief Executive Officer","executive","ns"]]},
@@ -4458,6 +4467,7 @@ const PEOPLE = [
   {id:"mazen_abdullah_abduljabbar", n:"Mazen Abdullah Abduljabbar", t:2, p:52, s:"finance", roles:[
     ["lst_8030","Non-Executive Board Member","board","v"]]},
   {id:"yousef_ali_zaid", n:"Yousef Ali Zaid Al Quraishi", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_1303","Chairman of the Board","board","ns"],
     ["lst_4003","Chairman","board","v"]]},
   {id:"fozan_mohammed_ahmed", n:"Fozan Mohammed Ahmed AlFozan", t:2, p:62, s:"consumer_disc", roles:[
     ["lst_4003","Vice Chairman","board","v"]]},
@@ -4564,6 +4574,7 @@ const PEOPLE = [
   {id:"abdullah_omar_k", n:"Abdullah Omar K. Alesayi", t:2, p:62, s:"conglomerate", roles:[
     ["alesayi","Chairman","board","ns"]]},
   {id:"abdulaziz_al_rashed", n:"Abdulaziz Al Rashed", t:2, p:62, s:"conglomerate", roles:[
+    ["lst_1324","Non-Executive Board Member","board","ns"],
     ["al_rashed_rar","Chairman","board","ns"]]},
   {id:"rasheed_al_rushaid", n:"Rasheed Al-Rushaid", t:2, p:62, s:"energy", roles:[
     ["al_rushaid","Chairman & CEO","board","ns"]]},
@@ -4575,6 +4586,60 @@ const PEOPLE = [
     ["almajdouie","Chairman","board","ns"]]},
   {id:"saad_saleh_alaboodi", n:"Saad Saleh Alaboodi", t:2, p:60, s:"tech", roles:[
     ["site","Chief Executive Officer","executive","ns"]]},
+  {id:"eisa_bin_yeslam", n:"Eisa bin Yeslam Ba-Eisa", t:2, p:62, s:"materials", roles:[
+    ["lst_3091","Chairman of the Board","board","ns"]]},
+  {id:"soeil_bin_jarallah", n:"Soeil bin Jarallah Al Ayed", t:2, p:60, s:"materials", roles:[
+    ["lst_3092","Board Member & CEO","executive","ns"]]},
+  {id:"vipul_shiv_sahai", n:"Vipul Shiv Sahai Mathur", t:2, p:62, s:"materials", roles:[
+    ["lst_1321","Chairman of the Board","board","ns"]]},
+  {id:"yazeed_abdulrahman_nasser", n:"Yazeed Abdulrahman Nasser Altoaimi", t:2, p:62, s:"materials", roles:[
+    ["lst_1321","Vice Chairman of the Board","board","ns"]]},
+  {id:"mohammed_saleh_ali", n:"Mohammed Saleh Ali Darweesh", t:2, p:60, s:"materials", roles:[
+    ["lst_1321","Acting CEO","executive","ns"]]},
+  {id:"mohammed_bin_manea", n:"Mohammed Bin Manea Aballala", t:2, p:62, s:"materials", roles:[
+    ["lst_1322","Chairman of the Board","board","ns"]]},
+  {id:"ibrahim_ali_bin", n:"Ibrahim Ali Bin Musallam", t:2, p:62, s:"materials", roles:[
+    ["lst_1322","Vice Chairman of the Board","board","ns"]]},
+  {id:"ibrahim_hayel_saeed", n:"Ibrahim Hayel Saeed Anam", t:2, p:52, s:"materials", roles:[
+    ["lst_1323","Board Member","board","v"]]},
+  {id:"mohnish_rikhy", n:"Mohnish Rikhy", t:2, p:60, s:"materials", roles:[
+    ["lst_1323","Chief Executive Officer","executive","ns"]]},
+  {id:"sabih_taher_masri", n:"Sabih Taher Masri", t:2, p:62, s:"industry", roles:[
+    ["lst_1212","Chairman of the Board","board","v"]]},
+  {id:"khaled_masri", n:"Khaled Masri", t:2, p:62, s:"industry", roles:[
+    ["lst_1212","Vice Chairman of the Board","board","v"]]},
+  {id:"fozan_bin_mohammad", n:"Fozan bin Mohammad Al-Fozan", t:2, p:62, s:"industry", roles:[
+    ["lst_1302","Chairman of the Board","board","ns"]]},
+  {id:"zeyad_al_barrak", n:"Zeyad Al Barrak", t:2, p:60, s:"industry", roles:[
+    ["lst_1302","Acting Chief Executive Officer","executive","ns"]]},
+  {id:"mahmoud_al_toukhi", n:"Mahmoud Al-Toukhi", t:2, p:62, s:"industry", roles:[
+    ["lst_1303","Vice Chairman of the Board","board","ns"]]},
+  {id:"tariq_bin_mohammad", n:"Tariq bin Mohammad Al-Tahini", t:2, p:60, s:"industry", roles:[
+    ["lst_1303","Chief Executive Officer","executive","ns"]]},
+  {id:"abdulelah_abu_nayyan", n:"Abdulelah Abu Nayyan", t:2, p:62, s:"industry", roles:[
+    ["lst_1214","Chairman of the Board","board","ns"]]},
+  {id:"yousuf_saleh_aba", n:"Yousuf Saleh Aba Al-Khail", t:2, p:62, s:"industry", roles:[
+    ["lst_2040","Chairman of the Board","board","ns"]]},
+  {id:"abdulaziz_abdulkarim_al", n:"Abdulaziz Abdulkarim Al-Khereiji", t:2, p:62, s:"industry", roles:[
+    ["lst_2040","Vice Chairman of the Board","board","ns"]]},
+  {id:"azzam_al_mudaihim", n:"Azzam Al-Mudaihim", t:2, p:60, s:"industry", roles:[
+    ["lst_2040","Chief Executive Officer","executive","ns"]]},
+  {id:"abdullah_alghabin", n:"Abdullah Alghabin", t:2, p:62, s:"industry", roles:[
+    ["lst_2110","Chairman of the Board","board","ns"]]},
+  {id:"khalid_khashoggi", n:"Khalid Khashoggi", t:2, p:60, s:"industry", roles:[
+    ["lst_2110","Chief Executive Officer","executive","ns"]]},
+  {id:"ahmad_bin_khaled", n:"Ahmad bin Khaled Al Saud", t:2, p:62, s:"industry", roles:[
+    ["lst_2160","Chairman of the Board","board","ns"]]},
+  {id:"abdulaziz_bin_mohammed_b", n:"Abdulaziz bin Mohammed Al Saud", t:2, p:62, s:"industry", roles:[
+    ["lst_2160","Vice Chairman of the Board","board","ns"]]},
+  {id:"feras_ghassab_al", n:"Feras Ghassab Al Harbi", t:2, p:60, s:"industry", roles:[
+    ["lst_2160","Chief Executive Officer","executive","ns"]]},
+  {id:"ibrahim_hamad_abdullah", n:"Ibrahim Hamad Abdullah Al Babtain", t:2, p:62, s:"industry", roles:[
+    ["lst_2320","Chairman of the Board","board","ns"]]},
+  {id:"abdulaziz_ibrahim_al", n:"Abdulaziz Ibrahim Al Babtain", t:2, p:62, s:"industry", roles:[
+    ["lst_2320","Vice Chairman of the Board","board","ns"]]},
+  {id:"khalid_johar", n:"Khalid Johar", t:2, p:62, s:"realestate", roles:[
+    ["sarcc","Chairman","board","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -5016,6 +5081,8 @@ const OWNERSHIP = [
   ["ar_razi","sabic","JV (SABIC / Mitsubishi Gas Chemical)","ns"],
   ["neom_green_h2","acwa","joint venture","v"],
   ["gulf_coast_gv","sabic","joint venture","v"],
+  ["sarcc","pif","wholly-owned subsidiary (established Oct 2024)","v"],
+  ["red_sea_aluminium","pif","25% stake via wholly-owned SPV (binding agreement","ns"],
 ];
 
 const FAMILY = [
@@ -5203,4 +5270,6 @@ const AKA = {
   itmam_consulting:["ITMAM"],
   neom_green_h2:["NGHC"],
   gulf_coast_gv:["GCGV"],
+  sarcc:["sarcc"],
+  red_sea_aluminium:["https://thenationalnews.com/business/economy/2026/12/02/saudi-arabias-pif-to-take-25-stake-in-red-sea-aluminium"],
 };

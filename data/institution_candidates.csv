@@ -1,4 +1,6 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
+President of World Bank Group,2,abudhabi,pending,2026-12-03,2026-12-03,Khaled bin Mohamed meets President of World Bank Group
+Coventry City,2,oman,pending,2026-12-05,2026-12-06,Man United v Coventry ​City delayed after protest at Carrington training ground
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Taweelah C Power,5,abudhabi,rejected,2026-11-23,2026-12-01,Linklaters advises TAQA on landmark US$2.1bn Taweelah C Power Project in Abu Dhabi
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
@@ -6,9 +8,7 @@ Abu Dhabi Investment,4,abudhabi,rejected,2026-09-28,2026-10-11,A subsidiary hold
 Than Financial,4,abudhabi,rejected,2026-09-26,2026-09-26,Man City chairman Khaldoon Al Mubarak responds to reports surrounding 115 charges in Premier League financial probe
 Airport and King Khalid International Airport,4,saudi,rejected,2026-10-08,2026-10-08,text-parsing fragment of two headline-adjacent airport names
 Hamad University for Military and Technology,4,qatar,rejected,2026-09-29,2026-09-30,"HH the Amir Issues Amiri Decision Establishing, Organizing Tamim bin Hamad University for Military and Technology Sciences"
-CENTERBRIDGE PARTNERS,3,abudhabi,rejected,2026-11-15,2026-11-16,"CANACCORD GENUITY GROUP INC. ANNOUNCES SALE OF ITS WEALTH MANAGEMENT BUSINESS IN THE UK & CROWN DEPENDENCIES TO CENTERBRIDGE PARTNERS, L.P. "
 Riyadh Financial,3,saudi,rejected,2026-11-19,2026-11-24,11 Injured in Houthi attack on Riyadh Financial District Tower
-Undersecretary of Ministry,3,qatar,rejected,2026-11-15,2026-11-23,Undersecretary of Ministry of Interior meets Cypriot Ambassador
 Council of Asia,3,qatar,rejected,2026-11-20,2026-11-21,Acting President of Venezuela Meets President of Olympic Council of Asia
 Abha International Airport,3,saudi,rejected,2026-10-08,2026-10-08,Saudi Arabia: Attacks target facilities at Abha International Airport and King Khalid International Airport
 Civil Defence and Ambulance Authority,3,oman,added,2026-10-14,2026-10-14,HM inaugurates new identity of Civil Defence and Ambulance Authority
@@ -23,17 +23,18 @@ TAQA Water Solutions,3,abudhabi,added,2026-09-09,2026-09-09,TAQA Water Solutions
 Masdar City,3,abudhabi,added,2026-08-26,2026-09-03,"Masdar City Launches Emirati Package to Empower National Entrepreneurs, Aligning with Emirati Women's Day and the Year of Family"
 Dubai Healthcare City,3,dubai,added,2026-09-10,2026-09-11,"Dubai Healthcare City begins work on Dh3b Creek GardensMore than 1,400 homes planned in a 127,000-square-metre community overlooking Dubai C"
 SNB Capital,3,saudi,added,2026-09-03,2026-09-05,SNB Capital North America Index Fund
-Riyadh Airport,2,saudi,rejected,2026-11-15,2026-11-22,Riyadh Airport updates: Qatar Airways resumes operations while five airlines extend cancellations
 ATL Partners,2,abudhabi,rejected,2026-11-23,2026-11-27,ATL Partners Completes Recapitalisation of Arrive Logistics Stake with Mubadala Capital
 Rock Creek Tennis Center,2,abudhabi,rejected,2026-11-19,2026-11-19,Mubadala D.C. Open Chairman Secures 60-Year Lease on Rock Creek Tennis Center
 Canadian Finance,2,abudhabi,rejected,2026-11-25,2026-11-25,Canadian Finance Minister says his country and the UAE are 'open for business'
 Mubadala And Centerbridge Partners,2,abudhabi,rejected,2026-11-16,2026-11-17,Mubadala And Centerbridge Partners To Acquire Canaccord Genuity's UK Wealth Management Business
 Asian Power,2,abudhabi,rejected,2026-11-25,2026-11-27,Masdar triumphs at Asian Power Awards 2026
 Hutchison Ports,2,oman,added,2026-11-24,2026-12-01,Hutchison Ports Sohar plans US$235 million terminal investment
+Centerbridge Partners,2,abudhabi,rejected,2026-11-16,2026-11-16,"Mubadala, Centerbridge Partners to acquire Canaccord Wealth for $1.54bln"
 Deutsche Bank,2,qatar,rejected,2026-11-18,2026-11-19,"Deutsche Bank leak: What was exposed, and who’s probing2h ago3m read"
 Zam Elect Properties,2,,rejected,2026-11-21,2026-11-22,4.Zam Elect Properties wins Top Property Seller Award 2026 from Shah Rukh Khan
 Two American Airlines,2,oman,rejected,2026-11-28,2026-11-28,Two American Airlines planes clip wings at airport
 Volkswagen Group,2,qatar,rejected,2026-11-21,2026-11-21,"Volkswagen Group hails Qatar as trusted long-term partner, sees scope for deeper cooperation"
+Undersecretary of Ministry,2,qatar,rejected,2026-11-22,2026-11-23,Undersecretary of Ministry of Interior meets Cypriot Ambassador
 Gujarat Energy,2,qatar,rejected,2026-12-02,2026-12-02,QatarEnergy signs 10-year LNG supply agreement with India’s Gujarat Energy Limited
 President of Olympic Council,2,qatar,rejected,2026-11-20,2026-11-21,Acting President of Venezuela Meets President of Olympic Council of Asia
 Meteorology Department,2,qatar,rejected,2026-11-20,2026-12-02,Meteorology Department warns of poor horizontal visibility today
@@ -165,11 +166,11 @@ Fakhruddin Properties,2,dubai,added,2026-09-08,2026-09-10,Fakhruddin Properties 
 Saudi Investment Bank,2,saudi,rejected,2026-09-03,2026-09-04,Saudi Investment Bank to exit AmEx Saudi Arabia via $381mln stake sale
 BlueFive Capital,2,abudhabi,added,2026-09-11,2026-09-12,Abu Dhabi’s BlueFive Capital acquires 30% stake in supercar producer Bugatti Rimac
 Space42 and IEC Telecom,1,abudhabi,rejected,2026-11-16,2026-11-16,Space42 and IEC Telecom open a new chapter for L-band
+Riyadh Airport,1,saudi,rejected,2026-11-22,2026-11-22,Riyadh Airport latest update: IndiGo extends flight cancellations
 SriLankan Airlines,1,abudhabi,rejected,2026-11-24,2026-11-24,"China to suspend Etihad Airways, SriLankan Airlines Shanghai route from Aug 17"
 Adnoc Logistics,1,abudhabi,rejected,2026-12-02,2026-12-02,Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze
 ADNOC Partners,1,abudhabi,rejected,2026-11-16,2026-11-16,ADNOC Partners With OpenAI and G42 to Expand AI in Energy Operations
 Transitional Sovereignty Council,1,oman,rejected,2026-12-03,2026-12-03,HM sends written message to Sudan’s Transitional Sovereignty Council Chairman
-Municipal Council,1,oman,rejected,2026-11-15,2026-11-15,Contract signed to provide technical services for Municipal Council elections
 Commerce Ministry,1,oman,rejected,2026-11-19,2026-11-19,"ROP, Commerce Ministry issue public and commercial guidelines ahead of National Day"
 Qatar Financial,1,qatar,rejected,2026-11-23,2026-11-23,Court affirms Qatar Financial Markets Authority's power to approve board candidate lists
 Mexico City,1,qatar,rejected,2026-11-18,2026-11-18,Years of Culture and JEDARIART Bring Qatari Artist Huda Basahal to Mexico City for New Public Mural
@@ -180,6 +181,7 @@ Ebara Elliott Energy,1,bahrain,rejected,2026-12-04,2026-12-04,Ebara Elliott Ener
 Egyptian Exchange,1,,rejected,2026-11-29,2026-11-29,Misr Life Insurance announces EGP 12.80 per share as the final offer price for its IPO on the Egyptian Exchange
 UAE Ministry,1,,rejected,2026-12-01,2026-12-01,UAE postpones new music-licensing fees for businesses due to start December 1
 OPEC Fund,1,kuwait,rejected,2026-12-05,2026-12-05,"Kuwait's ambassador to Austria, OPEC Fund chief discuss cooperation"
+Municipal Council,1,oman,rejected,2026-11-15,2026-11-15,Contract signed to provide technical services for Municipal Council elections
 Sempra Infrastructure Partners,1,abudhabi,rejected,2026-11-14,2026-11-14,Sempra: Sale Of 45% Stake In Sempra Infrastructure Partners To KKR-Led Consortium Completed
 Briefs Finance,1,abudhabi,rejected,2026-11-13,2026-11-13,Adnoc in talks to route more offshore crude to traders in 2027
 TIZA Global Mark Start of Construction,1,abudhabi,rejected,2026-11-13,2026-11-13,"Masdar, Citaglobal and TIZA Global Mark Start of Construction for Floating Solar Projects"

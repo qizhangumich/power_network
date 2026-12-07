@@ -4002,6 +4002,8 @@ const PEOPLE = [
     ["faysal_bank","President & CEO","executive","v"]]},
   {id:"ahlam_zainal", n:"Ahlam Zainal", t:2, p:60, s:"realestate", roles:[
     ["al_areen","Chief Executive Officer","executive","v"]]},
+  {id:"mian_muhammad_younis", n:"Mian Muhammad Younis", t:2, p:62, s:"finance", roles:[
+    ["faysal_bank","Chairman / Non-Executive Director","board","v"]]},
 ];
 
 const OWNERSHIP = [

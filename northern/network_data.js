@@ -1936,6 +1936,46 @@ const PEOPLE = [
     ["fly_jinnah","Chairman","board","ns"]]},
   {id:"hamza_al_jefri", n:"Hamza Al Jefri", t:2, p:60, s:"utilities", roles:[
     ["ewec","Chief Executive Officer","executive","v"]]},
+  {id:"abdullah_al_hantoubi", n:"Abdullah Al Hantoubi", t:2, p:58, s:"gov", roles:[
+    ["fujairah_municipality","Deputy Director of the Fujairah Municipality","executive","v"]]},
+  {id:"salem_ahmed_al", n:"Salem Ahmed Al Mazrouei", t:2, p:52, s:"gov", roles:[
+    ["uaq_police","Deputy Commander-in-Chief of Umm Al Quwain Police General Command","board","v"]]},
+  {id:"sheikh_abdullah_bin_b_b_b", n:"Sheikh Abdullah bin Saud bin Rashid Al Mualla", t:2, p:62, s:"gov", roles:[
+    ["uaq_fin_admin","Chairman of the Department of Finance","board","ns"]]},
+  {id:"haya_jamal", n:"Haya Jamal", t:2, p:58, s:"gov", roles:[
+    ["fuj_creative_city","Client Relations Manager","executive","v"]]},
+  {id:"taghreed_moustafa", n:"Taghreed Moustafa", t:2, p:58, s:"gov", roles:[
+    ["fuj_creative_city","Human Resources Manager","executive","v"]]},
+  {id:"mohamed_al_jazzar", n:"Mohamed Al Jazzar", t:2, p:58, s:"gov", roles:[
+    ["fuj_creative_city","Finance Manager","executive","v"]]},
+  {id:"rawan_nabil", n:"Rawan Nabil", t:2, p:58, s:"gov", roles:[
+    ["fuj_creative_city","Operations Manager","executive","v"]]},
+  {id:"aida_saud_alraisi", n:"Aida Saud Alraisi", t:2, p:58, s:"gov", roles:[
+    ["fuj_creative_city","Compliance and Audit Manager","executive","v"]]},
+  {id:"maha_al_kamil", n:"Maha Al-Kamil", t:2, p:46, s:"gov", roles:[
+    ["fuj_creative_city","Head of Strategic Relations and Partnerships","executive","v"]]},
+  {id:"nada_al_hamad", n:"Nada Al Hamad", t:2, p:58, s:"gov", roles:[
+    ["fuj_creative_city","Quality Assurance Manager","executive","v"]]},
+  {id:"abeer_al_ali", n:"Abeer Al Ali", t:2, p:58, s:"gov", roles:[
+    ["fuj_creative_city","Manager of Customer Happiness and Facilities Management","executive","v"]]},
+  {id:"erika_joy", n:"Erika Joy", t:2, p:58, s:"gov", roles:[
+    ["fuj_creative_city","Renewals Team Leader","executive","v"]]},
+  {id:"mahmoud_omar", n:"Mahmoud Omar", t:2, p:58, s:"gov", roles:[
+    ["fuj_creative_city","Legal Advisor","executive","v"]]},
+  {id:"rashid_khalfan_al", n:"Rashid Khalfan Al Nuaimi", t:2, p:58, s:"gov", roles:[
+    ["rak_chamber","Director-General","executive","v"]]},
+  {id:"waleed_mohamed_abdulkharim", n:"Waleed Mohamed Abdulkharim", t:2, p:62, s:"gov", roles:[
+    ["rak_chamber","Second Vice Chairman","board","v"]]},
+  {id:"rashed_abdullah_al", n:"Rashed Abdullah Al Nuaimi", t:2, p:52, s:"gov", roles:[
+    ["rak_chamber","Board Member","board","v"]]},
+  {id:"aisha_al_qatami", n:"Aisha Al Qatami", t:2, p:52, s:"gov", roles:[
+    ["rak_chamber","Board Member","board","v"]]},
+  {id:"ahmed_abdullah_al", n:"Ahmed Abdullah Al Amash", t:2, p:52, s:"gov", roles:[
+    ["rak_chamber","Board Member","board","v"]]},
+  {id:"aarefa_saleh_al", n:"Aarefa Saleh Al Falahi", t:2, p:52, s:"gov", roles:[
+    ["rak_chamber","Board Member","board","v"]]},
+  {id:"aaref_khalifa_almuzakki", n:"Aaref Khalifa Almuzakki", t:2, p:52, s:"gov", roles:[
+    ["rak_chamber","Board Member","board","v"]]},
 ];
 
 const OWNERSHIP = [

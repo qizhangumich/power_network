@@ -1328,6 +1328,7 @@ const PEOPLE = [
     ["adgm","Board Member","board","v"],
     ["adq","Board Member","board","v"],
     ["e_capital","Board Member","board","v"],
+    ["louis_dreyfus","Supervisory Board Member","board","v"],
     ]},
   {id:"rashed_abdulkarim_al", n:"Rashed Abdulkarim Al Blooshi", t:2, p:58, s:"finance", roles:[
     ["adgm","CEO, ADGM Registration Authority","executive","v"],
@@ -3809,6 +3810,7 @@ const PEOPLE = [
   {id:"svet_varadzhakov", n:"Svet Varadzhakov", t:2, p:52, s:"consumer_stap", roles:[
     ["agthia","Board Member","board","v"],
     ["aldahra","Board Member","board","v"],
+    ["louis_dreyfus","Supervisory Board Member","board","v"],
     ]},
   {id:"caitlin_nguyen", n:"Caitlin Nguyen", t:2, p:52, s:"consumer_stap", roles:[
     ["agthia","Board Member","board","v"],
@@ -4343,6 +4345,7 @@ const PEOPLE = [
     ]},
   {id:"samer_khalife", n:"Samer Khalife", t:2, p:52, s:"consumer_stap", roles:[
     ["aldahra","Board Member","board","v"],
+    ["louis_dreyfus","Supervisory Board Member","board","v"],
     ]},
   {id:"gianluca_elmosi", n:"Gianluca Elmosi", t:2, p:58, s:"consumer_stap", roles:[
     ["aldahra","Interim Chief Financial Officer","executive","v"],
@@ -4560,6 +4563,7 @@ const PEOPLE = [
     ]},
   {id:"dalia_hazem_gamil", n:"Dalia Hazem Gamil Khorshid", t:2, p:52, s:"finance", roles:[
     ["sammaan_capital","Non-Executive, Non-Independent Director","board","ns"],
+    ["first_women_bank","Nominee Non-Executive Director","board","v"],
     ]},
   {id:"mark_wilson", n:"Mark Wilson", t:2, p:60, s:"finance", roles:[
     ["riq","Chief Executive Officer","executive","ns"],
@@ -5343,6 +5347,7 @@ const PEOPLE = [
     ]},
   {id:"hamdan_al_dahmani", n:"Hamdan Al Dahmani", t:2, p:62, s:"finance", roles:[
     ["reem_finance","Chairman","board","v"],
+    ["first_women_bank","Independent Director","board","v"],
     ]},
   {id:"sara_al_binali", n:"Sara Al Binali", t:2, p:60, s:"finance", roles:[
     ["reem_finance","Chief Executive Officer","executive","v"],
@@ -5400,6 +5405,90 @@ const PEOPLE = [
     ]},
   {id:"hassan_el_houry", n:"Hassan El-Houry", t:2, p:60, s:"industry", roles:[
     ["menzies_aviation","Group Chief Executive Officer","executive","v"],
+    ]},
+  {id:"michael_sabel", n:"Michael Sabel", t:2, p:60, s:"energy", roles:[
+    ["venture_global_lng","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"robert_pender", n:"Robert Pender", t:2, p:62, s:"energy", roles:[
+    ["venture_global_lng","Executive Co-Chairman of the Board","executive","v"],
+    ]},
+  {id:"jonathan_thayer", n:"Jonathan Thayer", t:2, p:58, s:"energy", roles:[
+    ["venture_global_lng","Chief Financial Officer","executive","v"],
+    ]},
+  {id:"sari_granat", n:"Sari Granat", t:2, p:52, s:"energy", roles:[
+    ["venture_global_lng","Director","board","v"],
+    ]},
+  {id:"roderick_christie", n:"Roderick Christie", t:2, p:52, s:"energy", roles:[
+    ["venture_global_lng","Director","board","v"],
+    ]},
+  {id:"andrew_orekar", n:"Andrew Orekar", t:2, p:52, s:"energy", roles:[
+    ["venture_global_lng","Director","board","v"],
+    ]},
+  {id:"thomas_j_reid", n:"Thomas J. Reid", t:2, p:52, s:"energy", roles:[
+    ["venture_global_lng","Director","board","v"],
+    ]},
+  {id:"jimmy_staton", n:"Jimmy Staton", t:2, p:52, s:"energy", roles:[
+    ["venture_global_lng","Director","board","v"],
+    ]},
+  {id:"philip_clegg", n:"Philip Clegg", t:2, p:58, s:"materials", roles:[
+    ["orion_ad","Managing Partner Orion Abu Dhabi","executive","v"],
+    ]},
+  {id:"wade_davis", n:"Wade Davis", t:2, p:60, s:"comm", roles:[
+    ["clear_channel","Chief Executive Officer and Director","executive","v"],
+    ]},
+  {id:"lynn_feldman", n:"Lynn Feldman", t:2, p:58, s:"comm", roles:[
+    ["clear_channel","Chief Legal Officer and Director","executive","v"],
+    ]},
+  {id:"david_sailer", n:"David Sailer", t:2, p:58, s:"comm", roles:[
+    ["clear_channel","Chief Financial Officer and Director","executive","v"],
+    ]},
+  {id:"john_halley", n:"John Halley", t:2, p:58, s:"comm", roles:[
+    ["clear_channel","Chief Commercial Officer","executive","ns"],
+    ]},
+  {id:"margarita_louis_dreyfus", n:"Margarita Louis-Dreyfus", t:2, p:62, s:"consumer_stap", roles:[
+    ["louis_dreyfus","Chairperson","board","v"],
+    ]},
+  {id:"michel_demar", n:"Michel Demaré", t:2, p:52, s:"consumer_stap", roles:[
+    ["louis_dreyfus","Supervisory Board Member","board","v"],
+    ]},
+  {id:"victor_balli", n:"Victor Balli", t:2, p:52, s:"consumer_stap", roles:[
+    ["louis_dreyfus","Supervisory Board Member","board","v"],
+    ]},
+  {id:"mehdi_el_glaoui", n:"Mehdi El Glaoui", t:2, p:52, s:"consumer_stap", roles:[
+    ["louis_dreyfus","Supervisory Board Member","board","v"],
+    ]},
+  {id:"andreas_jacobs", n:"Andreas Jacobs", t:2, p:52, s:"consumer_stap", roles:[
+    ["louis_dreyfus","Supervisory Board Member","board","v"],
+    ]},
+  {id:"michael_gelchie", n:"Michael Gelchie", t:2, p:60, s:"consumer_stap", roles:[
+    ["louis_dreyfus","Group Chief Executive Officer","executive","v"],
+    ]},
+  {id:"s_bastien_landerretche", n:"Sébastien Landerretche", t:2, p:58, s:"consumer_stap", roles:[
+    ["louis_dreyfus","Chief Financial Officer","executive","v"],
+    ]},
+  {id:"juan_jos_blanchard", n:"Juan José Blanchard", t:2, p:58, s:"consumer_stap", roles:[
+    ["louis_dreyfus","Chief Operating Officer and Head of Latin America","executive","v"],
+    ]},
+  {id:"guy_laurent_arpino", n:"Guy-Laurent Arpino", t:2, p:60, s:"consumer_stap", roles:[
+    ["louis_dreyfus","China CEO","executive","v"],
+    ]},
+  {id:"sascha_benz", n:"Sascha Benz", t:2, p:58, s:"finance", roles:[
+    ["rothschildco","Country Head Wealth Management Middle East","executive","ns"],
+    ]},
+  {id:"hans_clement", n:"Hans Clement", t:2, p:60, s:"industry", roles:[
+    ["bcg","Managing Director & Senior Partner","executive","v"],
+    ]},
+  {id:"yahya_shaheen_alhammadi", n:"Yahya Shaheen Alhammadi", t:2, p:60, s:"industry", roles:[
+    ["raytheon_em","Managing Director","executive","v"],
+    ]},
+  {id:"taylor_lawrence", n:"Taylor Lawrence", t:2, p:62, s:"industry", roles:[
+    ["raytheon_em","Chairman Raytheon Emirates Board","board","v"],
+    ]},
+  {id:"ali_rashed_al", n:"Ali Rashed Al Rashedi", t:2, p:62, s:"finance", roles:[
+    ["first_women_bank","Chairperson","board","v"],
+    ]},
+  {id:"farrukh_iqbal_khan", n:"Farrukh Iqbal Khan", t:2, p:60, s:"finance", roles:[
+    ["first_women_bank","President & CEO","executive","v"],
     ]},
 ];
 
