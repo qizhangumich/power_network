@@ -124,11 +124,11 @@ const INSTITUTIONS = [
   {id:"lst_1322", n:"Amak International Holding Co.", s:"materials", t:2, p:50, short:"1322"},
   {id:"lst_1323", n:"United Carton Industries Co.", s:"materials", t:2, p:50, short:"1323"},
   {id:"lst_1324", n:"Saleh Abdulaziz Al Rashed and Sons Co.", s:"materials", t:2, p:50, short:"1324"},
-  {id:"lst_1212", n:"Astra Industrial Group", s:"industry", t:2, p:50, short:"1212"},
-  {id:"lst_1302", n:"Bawan Co.", s:"industry", t:2, p:50, short:"Bawan Co."},
+  {id:"lst_1212", n:"Astra Industrial Group", s:"industry", t:2, p:60, short:"1212"},
+  {id:"lst_1302", n:"Bawan Co.", s:"industry", t:2, p:56, short:"Bawan Co."},
   {id:"lst_1303", n:"Electrical Industries Co.", s:"industry", t:2, p:50, short:"1303"},
   {id:"lst_1214", n:"Shaker Group", s:"industry", t:2, p:50, short:"Shaker Group"},
-  {id:"lst_2040", n:"Saudi Ceramics Co.", s:"industry", t:2, p:50, short:"Saudi Ceramics Co."},
+  {id:"lst_2040", n:"Saudi Ceramics Co.", s:"industry", t:2, p:57, short:"Saudi Ceramics Co."},
   {id:"lst_2110", n:"Saudi Cable Co.", s:"industry", t:2, p:50, short:"Saudi Cable Co."},
   {id:"lst_2160", n:"Amiantit (Saudi Arabian Amiantit Co.)", s:"industry", t:2, p:50, short:"2160"},
   {id:"lst_2320", n:"Al Babtain Power and Telecommunication Co.", s:"industry", t:2, p:50, short:"2320"},
@@ -1070,7 +1070,7 @@ const PEOPLE = [
   {id:"samir_assaf", n:"Samir Assaf", t:2, p:52, s:"finance", roles:[
     ["sab","Board Member","board","ns"]]},
   {id:"khalid_bin_abdullah", n:"Khalid bin Abdullah Al-Molhem", t:2, p:52, s:"finance", roles:[
-    ["lst_3092","Vice Chairman of the Board","board","ns"],
+    ["lst_3092","Vice Chairman of the Board","board","v"],
     ["lst_4072","Director - Independent Non-Executive","board","v"],
     ["sab","Board Member","board","ns"]]},
   {id:"saad_abdulmuhsin_al", n:"Saad Abdulmuhsin Al-Fadly", t:2, p:62, s:"finance", roles:[
@@ -3464,7 +3464,7 @@ const PEOPLE = [
   {id:"hayfa_abuzabibah", n:"Hayfa Abuzabibah", t:2, p:58, s:"conglomerate", roles:[
     ["al_dabbagh","Chief Omnipreneurship Officer, People & Culture","executive","v"]]},
   {id:"salah_rashed_al", n:"Salah Rashed Al-Rashed", t:2, p:62, s:"finance", roles:[
-    ["lst_3092","Chairman of the Board","board","ns"],
+    ["lst_3092","Chairman of the Board","board","v"],
     ["lst_1080","Chairman","board","v"]]},
   {id:"abdulmohsen_ibrahim_altouq", n:"Abdulmohsen Ibrahim AlTouq", t:2, p:62, s:"finance", roles:[
     ["tdf","Board Member","board","v"],
@@ -4467,7 +4467,7 @@ const PEOPLE = [
   {id:"mazen_abdullah_abduljabbar", n:"Mazen Abdullah Abduljabbar", t:2, p:52, s:"finance", roles:[
     ["lst_8030","Non-Executive Board Member","board","v"]]},
   {id:"yousef_ali_zaid", n:"Yousef Ali Zaid Al Quraishi", t:2, p:62, s:"consumer_disc", roles:[
-    ["lst_1303","Chairman of the Board","board","ns"],
+    ["lst_1303","Chairman of the Board","board","v"],
     ["lst_4003","Chairman","board","v"]]},
   {id:"fozan_mohammed_ahmed", n:"Fozan Mohammed Ahmed AlFozan", t:2, p:62, s:"consumer_disc", roles:[
     ["lst_4003","Vice Chairman","board","v"]]},
@@ -4613,15 +4613,15 @@ const PEOPLE = [
   {id:"zeyad_al_barrak", n:"Zeyad Al Barrak", t:2, p:60, s:"industry", roles:[
     ["lst_1302","Acting Chief Executive Officer","executive","ns"]]},
   {id:"mahmoud_al_toukhi", n:"Mahmoud Al-Toukhi", t:2, p:62, s:"industry", roles:[
-    ["lst_1303","Vice Chairman of the Board","board","ns"]]},
+    ["lst_1303","Vice Chairman of the Board","board","v"]]},
   {id:"tariq_bin_mohammad", n:"Tariq bin Mohammad Al-Tahini", t:2, p:60, s:"industry", roles:[
     ["lst_1303","Chief Executive Officer","executive","ns"]]},
   {id:"abdulelah_abu_nayyan", n:"Abdulelah Abu Nayyan", t:2, p:62, s:"industry", roles:[
     ["lst_1214","Chairman of the Board","board","ns"]]},
   {id:"yousuf_saleh_aba", n:"Yousuf Saleh Aba Al-Khail", t:2, p:62, s:"industry", roles:[
-    ["lst_2040","Chairman of the Board","board","ns"]]},
+    ["lst_2040","Chairman of the Board","board","v"]]},
   {id:"abdulaziz_abdulkarim_al", n:"Abdulaziz Abdulkarim Al-Khereiji", t:2, p:62, s:"industry", roles:[
-    ["lst_2040","Vice Chairman of the Board","board","ns"]]},
+    ["lst_2040","Vice Chairman of the Board","board","v"]]},
   {id:"azzam_al_mudaihim", n:"Azzam Al-Mudaihim", t:2, p:60, s:"industry", roles:[
     ["lst_2040","Chief Executive Officer","executive","ns"]]},
   {id:"abdullah_alghabin", n:"Abdullah Alghabin", t:2, p:62, s:"industry", roles:[
