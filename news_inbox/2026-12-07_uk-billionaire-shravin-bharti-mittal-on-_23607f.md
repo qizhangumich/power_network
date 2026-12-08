@@ -1,0 +1,5 @@
+# UK billionaire Shravin Bharti Mittal on why his firm Unbound is bullish about UAE base
+source: The National
+url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRjE0LTVDTU1sUFBmMUFCdl9qS3lEd2Zxb08yZUdnckp0RzZwbWNBUWhTWEUtZWR5ZU5IaGpBM2wtRVpqYjI0VWpJYnRFeFdEblFidFU5M3hKamhvckM5TlBhR3BOR2VIUk5UMUZMT2trMzl5eTRlYTNKSVBOUkxDWV8xLXlqYngtd1NLemp6aHZpSDhxTTBEZGFZSTNRRnAyV3BHWkI1QTM3Wm16VkpMbzd6WTFKOU1Pc2czanA1dk5TYUptT3M2SWgxOC1nRW9ocnBtUGVvQzRyVjF4ZldvQQ?oc=5
+
+UK billionaire Shravin Bharti Mittal on why his firm Unbound is bullish about UAE base    The National

@@ -1,0 +1,5 @@
+# Mubadala-linked fund sweetens bid for part of Brazil silo maker Kepler Weber
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSk5jSV9WeXdZT000MDEyUjFCb1RFbVJOc0tUUy1wTS1oRXo5aW15UFFIUnJfUXBQa3VLQWlOcmE4M3hpSDZPYTlvT1VLTFVmaFVpc1NRZlR0b0VvTks4RDhPcVRFNEpZUHhVNHJNMlRxRDI5RDdaNVYzTmctQjl0YU9NdU5DaTlQcmE2aUliMHZucUxDQXltWlFDSnVIdTZMMVlZZ256RExaWFNDTWp4X1NiTkN3NTdfYUZzeXpKcTVSZlJYWXdVYlVDM1ZzUkFDbnY4bUlWUTc4NjNhQnFZ?oc=5
+
+Mubadala-linked fund sweetens bid for part of Brazil silo maker Kepler Weber    TradingView

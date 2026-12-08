@@ -1,0 +1,5 @@
+# Space42 Taps Amazon Leo for Major New Middle East LEO Partnership
+source: Via Satellite
+url: https://news.google.com/rss/articles/CBMivgFBVV95cUxOdzFOdkdLZ0EtTEszZk5VelVLNUhCVzFNVUpBYk9wdzA1cUl3b0dGLWNCX2UteVVTa3Y0cnhJd3AycnpYTzdGeHJkOXBfdXV3VFZzSWtKZnRNU3lPdUU1dk9wdGtMZVpvSmpwWGMweFNYdXBENF9obnl3OExISnpRbE42cTVfbjExNzhtZlhBUGVTQmk0Rzh6c21pZWJZdVg3RmoxcFVGRnZOemFrbUJEdkpzZWxkalZGU1RlYzRB?oc=5
+
+Space42 Taps Amazon Leo for Major New Middle East LEO Partnership    Via Satellite

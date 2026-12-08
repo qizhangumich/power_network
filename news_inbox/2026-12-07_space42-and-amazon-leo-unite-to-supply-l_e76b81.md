@@ -1,0 +1,5 @@
+# Space42 and Amazon Leo unite to supply LEO broadband in the UAE
+source: Developing Telecoms
+url: https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeXg0WXZqX2lRSXJIaTd5Qk1YYzdRNGtVMmdmQlBlQUNtYWg2bVlvRHAzeWhqRTJNSG15dGRBSWV5VFVIc0cybEM1ejNVQTR5c2FndGxSeEw3UC1mOEFCWGV0QjFOSVlqc2ZMLXpXeEcxYmlpdHBQT2E5QXlsMFIySS0xNXotaEh5V1k2QkF0c2hIU0VKLTJGSXM1THVXOWY4R1diMzQ0VVpiM1hXU1NGZWpnUU9EME1VQXRpTmh3bF9pYXJDdkVLZWNPY2Z6aEdhc2VTU3lteE9URDY4VDhFY1prd1owLUhHX3I1alVhNA?oc=5
+
+Space42 and Amazon Leo unite to supply LEO broadband in the UAE    Developing Telecoms

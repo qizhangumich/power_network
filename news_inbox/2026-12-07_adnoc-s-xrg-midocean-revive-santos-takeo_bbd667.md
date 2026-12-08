@@ -1,0 +1,5 @@
+# ADNOC's XRG, MidOcean Revive Santos Takeover Talks
+source: ChemAnalyst
+url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLWdTY3lLQTBJaFV3V0dTclNpajlQcTBVSWhPVVUwM3MzZWQ1WFdaVUswOWZUaWN5Mk5DdDBDN1ZjS2R2alFpSlNiQXIzZE1wODk0Nk9ycXFYaFRSb0Z1MHQ1d0VHLWNsNVpGQWN6WG42em9hci1nTWlfR3RPOFNZWmhCZFJPLWlOdVUyN3pyeUVNdFJSSkNYaUFsWkt6Zy1COHVJTEhPQnZVV0U?oc=5
+
+ADNOC's XRG, MidOcean Revive Santos Takeover Talks    ChemAnalyst

@@ -1,0 +1,5 @@
+# Erth Zayed Philanthropies lands $500M mandate with Mubadala Capital
+source: Dealroom
+url: https://news.google.com/rss/articles/CBMiogFBVV95cUxNLXFEQ2FSZ01BWTMydHplekRBUFVLNlA4RFpGVzFCcHBKMjFuQnVPdGpaTzl0TVVPenhSSVNxMFR3SUVuOXN3U1d5b2M2OTZwWVhHTlE0RlhQUXlCSWdhZVdqOEpQSkZlNXNfSU5WYmNqdVpZZDRIdUVwbzRnTjZrdm9PMDI5bENBc2haVlYxTFRneUJMbG1XaTFMLU9YZWFqcWc?oc=5
+
+Erth Zayed Philanthropies lands $500M mandate with Mubadala Capital    Dealroom

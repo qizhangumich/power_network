@@ -1,0 +1,5 @@
+# Manchester City ruling raises questions over future of club executives
+source: Sports Business Journal
+url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTko1TU9zN19yenlLaGppSkVJMWp2UGttY0FLRF9QSW5nZTdpRi1KZ0VhT05vMVVpVkUyYWdsU003NUJ2SXVxRG1sNHZ6UlEtc3VESDM5T0UwaGpCWDhZLWpsS18zd1ZQTk8zalN6alBRa2FfaVpEQ29nQUtYdXhTYTlKYkdUVzdMazM4eTMzR1lOMXVNTWJtWFlnbUpnSkpUQ3Zid0tVY0owUHc4SjZlM2dvRHN2bDhqVzN0S2VLT0pXdWdELUpKTA?oc=5
+
+Manchester City ruling raises questions over future of club executives    Sports Business Journal

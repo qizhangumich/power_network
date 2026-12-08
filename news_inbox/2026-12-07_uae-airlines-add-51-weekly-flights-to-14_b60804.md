@@ -1,0 +1,5 @@
+# UAE airlines add 51 weekly flights to 14 destinations ahead of the holiday season
+source: Arabian Business
+url: https://news.google.com/rss/articles/CBMizAFBVV95cUxNSXhfRTVtdk1VempTM3Z5N3plXzZ1SW81b21tRWItOG1hcXN0WDVGdkVHRWdPWi1zRTV0ekRpQU5wQVlSMF9Ib2RnVTRqbGFLY0k1MkF2bG5UUi1nQkswdGxEQnh0bWVsV3p4ZzZ4eThUekQzNV94Ujl6MGowMFhOVmdoNVJvZ2tHU2VaQndnY3VfajdybkJad3Z3N2xKU1MyNWhmNXdrRUlFelRRVG9FdVFYTmV5bnVnV2oydEtmeUdQei1lcERNMkVFdEs?oc=5
+
+UAE airlines add 51 weekly flights to 14 destinations ahead of the holiday season    Arabian Business

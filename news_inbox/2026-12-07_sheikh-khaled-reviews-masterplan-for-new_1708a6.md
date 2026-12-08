@@ -1,0 +1,5 @@
+# Sheikh Khaled reviews masterplan for new Abu Dhabi business district
+source: www.thenationalnews.com
+url: https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXR2S3FkVnRfZW1CVjlLV0RxYlZNSVU2b3BPYmJ1OHBCUEh2bzgtczd3cGRqVGMxTjdWTE1WUnpIbmtpUW4tVERpdF9fZ1NQQWNRc1VVVFdiRTBob3U1R3JRa3dMek1uREpPZkVza1BJaU92RkJiWDZUYkotWFFIc1lIMlE5eUx5ekdLRm96UjROb0Z1c0prZXl3SV9Td2lzbzFsSWljdTY5S0dGdjE4OGxCMjFwZUNTOXhiNjJR?oc=5
+
+Sheikh Khaled reviews masterplan for new Abu Dhabi business district    www.thenationalnews.com

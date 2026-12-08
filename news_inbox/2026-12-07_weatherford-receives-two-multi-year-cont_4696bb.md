@@ -1,0 +1,5 @@
+# Weatherford receives two multi-year contract extensions from ADNOC
+source: Drilling Contractor
+url: https://news.google.com/rss/articles/CBMipgFBVV95cUxNWDlaemg5Rm1CM09nMW43Nm1BVWtGRkE3NlJiS2MtUFlNd2FfZmZkczVBelRzLW5SM1YzZTlvMWdBQTk5MW9VMEZnMUx2QlpqbFFMbWw3TFNIank0NkZQdU9LYTA3T2V0Nmp3cU4yckw5VV9kMDE5LVpIQXRBVTVBQzFqNGk5eGZlRUVwdjhLSk50NUlEV0h6bW9RMmF5UjdhQmxXeFlR?oc=5
+
+Weatherford receives two multi-year contract extensions from ADNOC    Drilling Contractor

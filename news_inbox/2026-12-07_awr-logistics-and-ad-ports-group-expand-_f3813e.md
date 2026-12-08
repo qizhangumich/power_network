@@ -1,0 +1,5 @@
+# AWR Logistics and AD Ports Group expand automotive logistics capabilities in Fujairah
+source: Logistics Middle East
+url: https://news.google.com/rss/articles/CBMixAFBVV95cUxQT2o4UTRlUlh0aWlyNnl0NVRxUDhiRDdzc3RrZGY3MzNaYVM4V3pjcndfRTcwT29LR2NCMXhGb1FzWlFKX01WeWxCcGJjal94a2xZSzctNEMxM3oyTFp4dVFnRlNSM1IydG4zaHJUX2JtTTBBd2NTWjhQWDRmWG15RjRVU1hjWXdMNlFxMGM5cXo0TFg0cWJyOEF6WHZEM01BbDJVcHRRbFJZcWJvLUp6MzJZeEM5cEtuRU0zVkRJbjJrX3dy?oc=5
+
+AWR Logistics and AD Ports Group expand automotive logistics capabilities in Fujairah    Logistics Middle East

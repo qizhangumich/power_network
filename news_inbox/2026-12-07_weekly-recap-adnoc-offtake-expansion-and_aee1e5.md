@@ -1,0 +1,5 @@
+# Weekly Recap: ADNOC offtake expansion and 40% North Madura II Block stake
+source: TradingView
+url: https://news.google.com/rss/articles/CBMizgFBVV95cUxOTzI4VTVEcXlaeDFubWUxSkl5aG0tbDd4NFlGcVl1TlQwZDFDaUM1cmJzMEs1MUZQOF9TSXY4VVl1S2JfT3MxRG0zOTE4SDNybXB1akhIbGN5U01vMEpqY1VoTEt0VkQ2ay1jaHBrTHNvc09YWDNMaHJKb25OU19hZEVYOWl4V0tGeDhYZ2w2THFKcDZMMDBMS1U4MHpPUEJ1OWg4MFlHZGpFYWNCbk9LRkItYVlpSFZDX1MzU25VNTdsamk1SW15bEhfSWhlZw?oc=5
+
+Weekly Recap: ADNOC offtake expansion and 40% North Madura II Block stake    TradingView
