@@ -286,6 +286,8 @@ const INSTITUTIONS = [
   {id:"dgsm", n:"Directorate General for Standards and Metrology", s:"gov", t:3, p:52, short:"DGSM"},
   {id:"hp_sohar", n:"Hutchison Ports Sohar", s:"industry", t:2, p:58, short:"HP Sohar"},
   {id:"ligentia", n:"Ligentia Group", s:"industry", t:3, p:55, short:"Ligentia"},
+  {id:"oaaaqa", n:"Oman Authority for Academic Accreditation and Quality Assurance of Education", s:"education", t:2, p:60, short:"OAAAQA"},
+  {id:"ncfi_oman", n:"National Center for Financial Information", s:"finance", t:2, p:58, short:"NCFI Oman"},
 ];
 
 const PEOPLE = [
@@ -407,7 +409,7 @@ const PEOPLE = [
   {id:"antonio_gamez_munoz", n:"Antonio Gamez Munoz", t:2, p:58, s:"finance", roles:[
     ["bankmuscat","Chief Risk Officer","executive","v"]]},
   {id:"qais_al_zakwani", n:"Qais Al-Zakwani", t:2, p:62, s:"comm", roles:[
-    ["owwc","Chief Executive Officer","executive","ns"],
+    ["owwc","Chief Executive Officer","executive","v"],
     ["omantel","Chairman","board","v"],
     ["oq","Deputy Chairman","board","v"]]},
   {id:"eng_atif_al", n:"Eng. Atif Al Siyabi", t:2, p:62, s:"comm", roles:[
@@ -2421,6 +2423,8 @@ const PEOPLE = [
     ["ohrc","Chairman","board","v"]]},
   {id:"saud_saleh_al", n:"Saud Saleh Al Maawali", t:2, p:62, s:"gov", roles:[
     ["ohrc","Deputy Chairman","board","ns"]]},
+  {id:"salim_bin_ahmed", n:"Salim bin Ahmed Sabah Al-Kathiry", t:2, p:62, s:"consumer_stap", roles:[
+    ["national_feed","Chairman and Managing Director","board","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -2718,4 +2722,6 @@ const AKA = {
   royal_opera_house:["ROHM"],
   mod_oman:["MoD"],
   hp_sohar:["Oman International Container Terminal","OICT"],
+  oaaaqa:["Oman Academic Accreditation Authority","OAAA"],
+  ncfi_oman:["NCFI"],
 };

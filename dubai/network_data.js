@@ -297,6 +297,10 @@ const INSTITUTIONS = [
   {id:"gulf_extrusions", n:"Gulf Extrusions", s:"materials", t:3, p:54, short:"Gulf Extrusions"},
   {id:"vox_cinemas", n:"VOX Cinemas", s:"consumer_disc", t:3, p:55, short:"VOX Cinemas"},
   {id:"emirates_snack_foods", n:"Emirates Snack Foods LLC", s:"consumer_stap", t:2, p:54, short:"Emirates Snack Foods"},
+  {id:"dubai_prosecution", n:"Dubai Public Prosecution", s:"gov", t:2, p:66, short:"Dubai Prosecution"},
+  {id:"diac", n:"Dubai International Arbitration Centre", s:"gov", t:2, p:60, short:"DIAC"},
+  {id:"dubai_humanitarian", n:"Dubai Humanitarian (International Humanitarian City Authority)", s:"gov", t:2, p:56, short:"Dubai Humanitarian"},
+  {id:"dwtca", n:"Dubai World Trade Centre Authority", s:"gov", t:2, p:58, short:"DWTCA"},
 ];
 
 const PEOPLE = [
@@ -410,6 +414,7 @@ const PEOPLE = [
   {id:"ghaith", n:"Ghaith Al Ghaith", t:2, p:70, s:"industry", roles:[
     ["flydubai","CEO","executive","v"]]},
   {id:"abdulaziz_ghurair", n:"Abdul Aziz Al Ghurair", t:1, p:82, s:"finance", roles:[
+    ["al_ghurair_dev","Chairman of the Board, Al Ghurair Group","board","v"],
     ["mashreq","Chairman","board","v"],
     ["dubaichambers","Chairman","board","v"]]},
   {id:"khalaf_habtoor", n:"Khalaf Al Habtoor", t:2, p:76, s:"conglomerate", roles:[
@@ -730,6 +735,7 @@ const PEOPLE = [
   {id:"mariam_ghobash", n:"Mariam Ghobash", t:2, p:52, s:"finance", roles:[
     ["mashreq","Director (Board of Directors)","board","v"]]},
   {id:"john_iossifidis", n:"John Iossifidis", t:2, p:52, s:"finance", roles:[
+    ["al_ghurair_dev","Group Chief Executive Officer, Al Ghurair Group","executive","v"],
     ["mashreq","Director (Board of Directors)","board","v"]]},
   {id:"iyad_malas", n:"Iyad Malas", t:2, p:52, s:"finance", roles:[
     ["lst_ncc","Board Member","board","v"],
@@ -835,6 +841,7 @@ const PEOPLE = [
   {id:"robert_booth", n:"Robert Booth", t:2, p:52, s:"conglomerate", roles:[
     ["maf","Non-Executive Director","board","v"]]},
   {id:"khalid_al_malik", n:"Khalid Al Malik", t:2, p:60, s:"sovereign", roles:[
+    ["dubai_properties","CEO, Dubai Holding Real Estate (parent of Dubai Properties); Managing Director, Dubai Holding","executive","v"],
     ["dh_investments","Group Managing Director","executive","v"],
     ["dhre","Chief Executive Officer of Dubai Holding Real Estate","executive","v"],
     ["dubai_properties","Acting Group Chief Executive Officer (pre-DHRE role, 2014)","executive","ns","former:until 2015"],
@@ -1187,7 +1194,6 @@ const PEOPLE = [
   {id:"ahmed_saeed_al", n:"Ahmed Saeed Al Calily", t:2, p:62, s:"materials", roles:[
     ["ega","Board Member; Chair of the Human Capital Committee","board","v"]]},
   {id:"abdul_wahed_mohammad", n:"Abdul Wahed Mohammad Al Fahim", t:2, p:62, s:"materials", roles:[
-    ["borse_dubai","Chairman, Nasdaq Dubai","board","ns"],
     ["nasdaq_dubai","Chairman","board","v"],
     ["ega","Board Member; Chairman of the Audit and Risk Committee","board","v"]]},
   {id:"zouhir_regragui", n:"Zouhir Regragui", t:2, p:52, s:"materials", roles:[
@@ -2226,6 +2232,7 @@ const PEOPLE = [
   {id:"patrick_chalhoub", n:"Patrick Chalhoub", t:2, p:62, s:"consumer_disc", roles:[
     ["chalhoub","Executive Chairman","executive","v"]]},
   {id:"michael_chalhoub", n:"Michael Chalhoub", t:2, p:60, s:"consumer_disc", roles:[
+    ["faces","CEO, Chalhoub Group (parent company of Faces)","executive","v"],
     ["chalhoub","Chief Executive Officer","executive","v"]]},
   {id:"tracey_griffin", n:"Tracey Griffin", t:2, p:58, s:"consumer_disc", roles:[
     ["chalhoub","Chief Financial Officer","executive","v"]]},
@@ -3032,6 +3039,7 @@ const PEOPLE = [
   {id:"iqbal_hamzah", n:"Iqbal Hamzah", t:2, p:60, s:"consumer_stap", roles:[
     ["nfpc","Group Chief Executive Officer","executive","v"]]},
   {id:"rashid_saif_a", n:"Rashid Saif A. Al-Ghurair", t:2, p:62, s:"materials", roles:[
+    ["taghleef_ind","Chairman, Taghleef Industries","board","ns"],
     ["lst_ncc","Chairman","board","v"]]},
   {id:"mohamed_abdullah_a", n:"Mohamed Abdullah A. Al Ghurair", t:2, p:60, s:"materials", roles:[
     ["lst_ncc","General Manager and CEO","executive","v"]]},
@@ -3392,6 +3400,20 @@ const PEOPLE = [
     ["emaar_hospitality","Chief Operating Officer","executive","ns"]]},
   {id:"feda_saimua", n:"Feda Saimua", t:2, p:58, s:"consumer_stap", roles:[
     ["emirates_snack_foods","Managing Partner","executive","ns"]]},
+  {id:"nicole_nitschke", n:"Nicole Nitschke", t:2, p:60, s:"consumer_disc", roles:[
+    ["faces","Managing Director, Faces","executive","v"]]},
+  {id:"amin_baqer_habib", n:"Amin Baqer Habib", t:2, p:62, s:"materials", roles:[
+    ["taghleef_ind","Deputy Chairman, Taghleef Industries","board","ns"]]},
+  {id:"khalifa_al_reyami", n:"Khalifa Al Reyami", t:2, p:62, s:"industry", roles:[
+    ["al_reyami","Vice Chairman, Al Reyami Group","board","ns"]]},
+  {id:"abdelmonem_bin_eisa", n:"Abdelmonem Bin Eisa Alserkal", t:2, p:52, s:"conglomerate", roles:[
+    ["alserkal","Founder, Alserkal Group / Alserkal Avenue / Alserkal Initiatives","board","ns"]]},
+  {id:"basmah_el_bittar", n:"Basmah El-Bittar", t:2, p:58, s:"conglomerate", roles:[
+    ["alserkal","Director, Alserkal Avenue","executive","ns"]]},
+  {id:"pablo_londono", n:"Pablo Londono", t:2, p:58, s:"tech", roles:[
+    ["bayut","CFO, Dubizzle Group (Bayut's parent group)","executive","ns"]]},
+  {id:"mohammed_majid", n:"Mohammed Majid", t:2, p:52, s:"tech", roles:[
+    ["bayut","General Counsel and Board Member, Dubizzle Group","board","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3566,6 +3588,7 @@ const OWNERSHIP = [
   ["taghleef_ind","alghurair","subsidiary","v"],
   ["gulf_extrusions","alghurair","subsidiary","v"],
   ["vox_cinemas","maf","subsidiary","v"],
+  ["dubai_prosecution","dxbgov","reports to","v"],
 ];
 
 const FAMILY = [
@@ -3699,4 +3722,6 @@ const AKA = {
   p_o_maritime:["P&O Maritime"],
   taghleef_ind:["Ti Films"],
   emirates_snack_foods:["ESF"],
+  dubai_prosecution:["DPP"],
+  dubai_humanitarian:["IHC","International Humanitarian City","International Humanitarian City Authority"],
 };

@@ -365,6 +365,8 @@ const INSTITUTIONS = [
   {id:"vision_bank", n:"Vision Bank Limited", s:"finance", t:3, p:55, short:"Vision Bank"},
   {id:"menzies_aviation", n:"Menzies Aviation", s:"industry", t:2, p:62, short:"Menzies Aviation"},
   {id:"clear_channel", n:"Clear Channel Outdoor Holdings", s:"comm", t:2, p:68, short:"Clear Channel"},
+  {id:"kuec", n:"Khalifa University Enterprises Company", s:"education", t:1, p:68, short:"KUEC"},
+  {id:"ankabut", n:"Ankabut (UAE's Advanced National Research and Education Network)", s:"education", t:2, p:62, short:"Ankabut"},
 ];
 
 const PEOPLE = [
@@ -2668,6 +2670,7 @@ const PEOPLE = [
     ]},
   {id:"ali_nimer", n:"Ali Nimer", t:2, p:58, s:"tech", roles:[
     ["core42","Chief Client and Growth Officer","executive","v"],
+    ["ankabut","Chief Executive Officer","executive","ns"],
     ]},
   {id:"andrew_jackson", n:"Andrew Jackson", t:2, p:58, s:"tech", roles:[
     ["core42","Executive Vice President & Chief AI Officer","executive","v"],
@@ -5800,6 +5803,8 @@ const OWNERSHIP = [
   ["vision_bank","gii","subsidiary","v"],
   ["menzies_aviation","lst_agility","100% owned (completed 2026 acquisition; merged with Agility's National Aviation Services under the Menzies brand)","v"],
   ["clear_channel","mubadala_capital","co-owner with TWG Global; ~$6.2bn all-cash take-private acquisition completed 14 Oct 2026","v"],
+  ["kuec","khalifa_u","subsidiary (commercial/investment arm)","v"],
+  ["ankabut","kuec","subsidiary (new CEO appointed by KUEC, Dec 2026)","ns"],
 ];
 
 const FAMILY = [
@@ -5911,4 +5916,5 @@ const AKA = {
   borouge_intl:["Borouge International","BGI"],
   vision_bank:["Anglo-Gulf Trade Bank","AGTB"],
   menzies_aviation:["John Menzies","NAS"],
+  ankabut:["UAE NREN","National Research and Education Network"],
 };

@@ -136,13 +136,13 @@ const INSTITUTIONS = [
   {id:"lst_qigd", n:"Qatari Investors Group Q.P.S.C.", s:"conglomerate", t:2, p:58, short:"QIGD"},
   {id:"lst_qncd", n:"Qatar National Cement Company Q.P.S.C.", s:"materials", t:2, p:60, short:"QNCD"},
   {id:"lst_mcgs", n:"Medicare Group Q.P.S.C.", s:"health", t:2, p:57, short:"MCGS"},
-  {id:"lst_dohi", n:"Doha Insurance Group Q.P.S.C.", s:"finance", t:2, p:50, short:"DOHI"},
+  {id:"lst_dohi", n:"Doha Insurance Group Q.P.S.C.", s:"finance", t:2, p:56, short:"DOHI"},
   {id:"lst_gwcs", n:"Gulf Warehousing Company Q.P.S.C. (GWC)", s:"industry", t:2, p:58, short:"GWCS"},
-  {id:"lst_qisi", n:"Qatar Islamic Insurance Group Q.P.S.C.", s:"finance", t:2, p:50, short:"QISI"},
+  {id:"lst_qisi", n:"Qatar Islamic Insurance Group Q.P.S.C.", s:"finance", t:2, p:55, short:"QISI"},
   {id:"lst_bema", n:"Damaan Islamic Insurance Company (Beema) Q.P.S.C.", s:"finance", t:2, p:50, short:"BEMA"},
   {id:"lst_qimd", n:"Qatar Industrial Manufacturing Company Q.P.S.C.", s:"materials", t:2, p:50, short:"QIMD"},
   {id:"lst_siis", n:"Salam International Investment Limited Q.P.S.C.", s:"conglomerate", t:2, p:58, short:"SIIS"},
-  {id:"lst_akhi", n:"Al Khaleej Takaful Insurance Company Q.P.S.C.", s:"finance", t:2, p:50, short:"AKHI"},
+  {id:"lst_akhi", n:"Al Khaleej Takaful Insurance Company Q.P.S.C.", s:"finance", t:2, p:54, short:"AKHI"},
   {id:"lst_qlmi", n:"QLM Life & Medical Insurance Company Q.P.S.C.", s:"finance", t:2, p:50, short:"QLMI"},
   {id:"lst_mfms", n:"Mosanada Facility Management Services Q.P.S.C.", s:"industry", t:2, p:50, short:"MFMS"},
   {id:"lst_mrds", n:"Mazaya Real Estate Development Q.P.S.C.", s:"realestate", t:2, p:50, short:"MRDS"},
@@ -176,7 +176,6 @@ const INSTITUTIONS = [
   {id:"media_city_qatar", n:"Media City Qatar", s:"gov", t:3, p:52, short:"Media City Qatar"},
   {id:"darwish", n:"Darwish Holding", s:"conglomerate", t:3, p:63, short:"Darwish Holding"},
   {id:"abuissa", n:"AbuIssa Holding", s:"consumer_disc", t:3, p:56, short:"AbuIssa Holding"},
-  {id:"almuftah", n:"Almuftah Group", s:"conglomerate", t:3, p:55, short:"Almuftah Group"},
   {id:"mbhh", n:"Mohamed Bin Hamad Holding", s:"conglomerate", t:3, p:54, short:"MBHH"},
   {id:"gulf_helicopters", n:"Global Helicopter Company", s:"industry", t:3, p:54, short:"Global Helicopter Co."},
   {id:"cra_qatar", n:"Communications Regulatory Authority", s:"comm", t:2, p:58, short:"CRA Qatar"},
@@ -293,6 +292,7 @@ const INSTITUTIONS = [
   {id:"dandy", n:"Dandy Ltd Company Q.P.S.C.", s:"consumer_stap", t:2, p:52, short:"Dandy"},
   {id:"golden_pass_lng", n:"Golden Pass LNG", s:"energy", t:2, p:60, short:"Golden Pass LNG"},
   {id:"indosat_ooredoo", n:"Indosat Ooredoo Hutchison Tbk", s:"comm", t:2, p:66, short:"Indosat Ooredoo"},
+  {id:"food_safety_auth", n:"General Authority for Food Safety", s:"gov", t:2, p:58, short:"Food Safety Auth"},
 ];
 
 const PEOPLE = [
@@ -1714,10 +1714,8 @@ const PEOPLE = [
     ["abuissa","Group Chief Human Resources Officer","executive","v"]]},
   {id:"raj_salim", n:"Raj Salim", t:2, p:58, s:"consumer_disc", roles:[
     ["abuissa","Vice President Business Development","executive","v"]]},
-  {id:"abdulrehman_muftah_almuftah", n:"Abdulrehman Muftah Almuftah", t:2, p:62, s:"conglomerate", roles:[
-    ["almuftah","Founder and Chairman","board","v"]]},
   {id:"ibrahim_al_muftah", n:"Ibrahim Al-Muftah", t:2, p:60, s:"conglomerate", roles:[
-    ["almuftah","Managing Director","executive","v"]]},
+    ["al_muftah","Managing Director","executive","v"]]},
   {id:"sheikh_jassim_bin_b_b", n:"Sheikh Jassim bin Mohamed Al Thani", t:2, p:62, s:"conglomerate", roles:[
     ["lst_abqk","Vice Chairman","board","v"],
     ["mbhh","Chairman","board","v"]]},
@@ -2112,7 +2110,7 @@ const PEOPLE = [
   {id:"hatim_hussein", n:"Hatim Hussein", t:2, p:58, s:"consumer_disc", roles:[
     ["abu_issa","Group Chief Financial Officer","executive","v"]]},
   {id:"abdulrahman_bin_muftah", n:"Abdulrahman bin Muftah Al-Muftah", t:2, p:62, s:"conglomerate", roles:[
-    ["al_muftah","Chairman","board","v"]]},
+    ["al_muftah","Founder and Chairman","board","v"]]},
   {id:"khalid_al_khayareen", n:"Khalid Al-Khayareen", t:2, p:58, s:"gov", roles:[
     ["ashghal","Projects Affairs Director","executive","ns"]]},
   {id:"abdullah_mohammed_al", n:"Abdullah Mohammed Al Malki", t:2, p:58, s:"gov", roles:[
@@ -2540,6 +2538,7 @@ const PEOPLE = [
   {id:"khalid_abdulnoor_saifeldeen", n:"Khalid Abdulnoor Saifeldeen", t:2, p:52, s:"health", roles:[
     ["al_ahli_hospital","Independent Board Member","board","v"]]},
   {id:"jamal_abdulla_al", n:"Jamal Abdulla Al-Jamal", t:2, p:52, s:"health", roles:[
+    ["lst_qisi","Chairman of the Board","board","ns"],
     ["al_ahli_hospital","Independent Board Member","board","v"]]},
   {id:"hemayan_al_kawari", n:"Hemayan Al-Kawari", t:2, p:52, s:"health", roles:[
     ["al_ahli_hospital","Independent Board Member","board","v"]]},
@@ -2852,6 +2851,22 @@ const PEOPLE = [
     ["indosat_ooredoo","President Director & CEO","executive","v"]]},
   {id:"nezar_patria", n:"Nezar Patria", t:2, p:52, s:"comm", roles:[
     ["indosat_ooredoo","President Commissioner","board","v"]]},
+  {id:"ivan_bravo", n:"Ivan Bravo", t:2, p:58, s:"gov", roles:[
+    ["aspire_zone","Director General - Aspire Academy","executive","v"]]},
+  {id:"ali_salem_afifa", n:"Ali Salem Afifa", t:2, p:58, s:"gov", roles:[
+    ["aspire_zone","Deputy Director General - Aspire Academy","executive","v"]]},
+  {id:"badr_al_hay", n:"Badr Al-Hay", t:2, p:58, s:"gov", roles:[
+    ["aspire_zone","Director of Education and Student Affairs - Aspire Academy","executive","v"]]},
+  {id:"ali_sultan_fakhroo", n:"Ali Sultan Fakhroo", t:2, p:58, s:"gov", roles:[
+    ["aspire_zone","Chief Corporate Services Officer - Aspire Academy","executive","v"]]},
+  {id:"abdulla_nasser_al", n:"Abdulla Nasser Al Naemi", t:2, p:58, s:"gov", roles:[
+    ["aspire_zone","Director General - Aspire Logistics","executive","v"]]},
+  {id:"jassim_abdulrahman_al", n:"Jassim AbdulRahman Al Moftah", t:2, p:60, s:"finance", roles:[
+    ["lst_dohi","Chief Executive Officer","executive","ns"]]},
+  {id:"ali_al_abdul", n:"Ali Al Abdul Ghani", t:2, p:60, s:"finance", roles:[
+    ["lst_qisi","Chief Executive Officer","executive","ns"]]},
+  {id:"abdullah_bin_ali", n:"Abdullah bin Ali Al-Assiri", t:2, p:60, s:"finance", roles:[
+    ["lst_akhi","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3040,6 +3055,8 @@ const FAMILY = [
 
 const AKA = {
   qatar_holding:["Qatar Holding","QH"],
+  al_muftah:["Almuftah Group"],
+  abdulrahman_bin_muftah:["Abdulrehman Muftah Almuftah"],
   saoud_diwan:["Sheikh Saoud bin Abdulrahman bin Hassan bin Ali Al Thani"],
   mbhh:["Mohammed Bin Hamad Holding","MBH Holding"],
   ahmad_helal_al_b:["Eng. Ahmed Hilal Al Mohannadi","Ahmed Hilal Al Mohannadi"],
@@ -3152,4 +3169,5 @@ const AKA = {
   civil_defence:["GDCD","Civil Defence Qatar"],
   dandy:["DNDY"],
   indosat_ooredoo:["Indosat","IOH"],
+  food_safety_auth:["GAFS"],
 };

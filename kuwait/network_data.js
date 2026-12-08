@@ -302,6 +302,7 @@ const INSTITUTIONS = [
   {id:"kng", n:"Kuwait National Guard", s:"gov", t:1, p:68, short:"KNG"},
   {id:"jordan_kuwait_bk", n:"Jordan Kuwait Bank", s:"finance", t:3, p:54, short:"Jordan Kuwait Bk"},
   {id:"n_africa", n:"North Africa Holding Company", s:"finance", t:3, p:53, short:"N Africa Holding"},
+  {id:"kfsd", n:"Kuwait Fire Service Directorate", s:"gov", t:2, p:56, short:"KFSD"},
 ];
 
 const PEOPLE = [
@@ -2564,6 +2565,16 @@ const PEOPLE = [
     ["lst_ains","Chairman","board","ns"]]},
   {id:"sami_sharif", n:"Sami Sharif", t:2, p:60, s:"finance", roles:[
     ["lst_kins","Chief Executive Officer","executive","ns"]]},
+  {id:"anwar_al_tawari", n:"Anwar Al-Tawari", t:2, p:58, s:"gov", roles:[
+    ["capt","Acting Secretary General","executive","ns"]]},
+  {id:"abdullatif_al_mishari", n:"Abdullatif Al-Mishari", t:2, p:62, s:"finance", roles:[
+    ["kuwait_credit_bank","Chairman of the Board of Directors","board","ns"]]},
+  {id:"sultan_al_dabbous", n:"Sultan Al-Dabbous", t:2, p:46, s:"finance", roles:[
+    ["kuwait_credit_bank","Acting General Manager","executive","ns"]]},
+  {id:"abdullah_zayed_al", n:"Abdullah Zayed Al-Fahad", t:2, p:52, s:"finance", roles:[
+    ["iru_kuwait","Acting Deputy Head of the Insurance Regulatory Unit","board","ns"]]},
+  {id:"khaled_al_mashaan", n:"Khaled Al-Mashaan", t:2, p:62, s:"realestate", roles:[
+    ["lst_argan","Vice Chairman and Chief Executive Officer","board","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -2764,6 +2775,7 @@ const OWNERSHIP = [
   ["kng","kwgov","independent command under the Amir as Supreme Commander","ns"],
   ["jordan_kuwait_bk","kipco","subsidiary","v"],
   ["n_africa","kipco","subsidiary","v"],
+  ["kfsd","moi_kuwait","operates under","v"],
 ];
 
 const FAMILY = [
@@ -2848,4 +2860,5 @@ const AKA = {
   spc_kuwait:["SPC"],
   jordan_kuwait_bk:["JKB"],
   n_africa:["NAHC"],
+  kfsd:["Kuwait Fire Force","KFF"],
 };
