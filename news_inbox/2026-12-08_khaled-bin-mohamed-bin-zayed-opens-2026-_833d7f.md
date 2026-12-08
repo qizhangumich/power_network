@@ -1,0 +1,5 @@
+# Khaled bin Mohamed bin Zayed opens 2026 United Nations Water Conference in Abu Dhabi
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZDVqT0hkTEJPa2xubHd0dFEtSnRGbjRxOGpQTnBLRU1wWml6RUxKLU83ZzFRU3dxejhFbTJ3cU9jOEJuYmhVOGtiaUd3SDcxdzY2dFYxMGNXS1JJdGVPTGduOEJ4Ni1TcVdTdGloR0JLSHRuQmlfWmlfWUVOR3A3aEx3Mi1WQndSaFRXYWJhYUw4OTdDcVI5NDBlQ3ZmNnhhVUo1VU5pMG82QkhlOFJ4TlRZTjdhTGpjUHg1Q1lKSnFETktxSHJfd2RSQzhxLUN1WXpkQlZn?oc=5
+
+Khaled bin Mohamed bin Zayed opens 2026 United Nations Water Conference in Abu Dhabi    مكتب أبوظبي الإعلامي

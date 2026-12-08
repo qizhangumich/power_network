@@ -1,0 +1,5 @@
+# Aldar Capital secures $400m commitments for inaugural real estate fund
+source: The National
+url: https://news.google.com/rss/articles/CBMiywFBVV95cUxOSk9JN0Z5OUVfUlE3VTJtUnp2OGFTUjhVYU5maXZRM0pjRGIyczhQN2tjdV9ydVZWc1NmY0FuVURqMUFNNlJUR3ZlN2djazFXaUtCcnI1bFRvbVp6YzZRU084UGdKaTY3dFVHVk85WnlIeTRQaFBsZ2xoSGxVX2cxNEIyTlZXeWNRaUdIWHBoR2NpWjNGUVVqM2ZvWkRpOWxVazhrN2dzeFJEb2xaM0RKRERWTWhtc0E2Nl93RlhfWGZfZGdMMHV6SFV2dw?oc=5
+
+Aldar Capital secures $400m commitments for inaugural real estate fund    The National

@@ -1,0 +1,5 @@
+# Investigation shows that City fabricated explanations and misled the Premier League
+source: Sport Insider
+url: https://news.google.com/rss/articles/CBMixAFBVV95cUxOXzhMWU5BVWVRdnhCVWZOZlloWHJfWFJXcjBOc3l5VnB0MWVvN1JhVDlMZVpqODRvVGpuZEdsRzNaZEltZExsUEk1ZnRDbm1LaEJBdlpmNDhpLW5adl9zUHRJaTZRWnFZbFFfaVhlVGdKejVLT09YRGtybDZ3LWNuajdUX1Z5bS1WZlo4VVlnMGljYU1PeFE4a2JCTVBfcTdXVGQwV09NUjVKT3ZpY1A5b1hiZ1hfOXdhY3ZTelZSWDZxTlM5?oc=5
+
+Investigation shows that City fabricated explanations and misled the Premier League    Sport Insider

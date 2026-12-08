@@ -1,0 +1,5 @@
+# Space42, Amazon Leo partner to bring high-speed satellite broadband to UAE by Q4 2027
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPa0NfaHF0bHBqaWpXSkxrNUNFWHZ2Y2pNa1BLT3hXTnBEczZ3RWJsVE1PZ3JKZ051VnNSSkhyVUpyVHRDTk0tN19FT2ZlWFdyWlJGOXFTallCX2Y5cFA3TXU4T1RFRHRhMmotSEFDV0llQ1RSVmh0MnV6R3FfSE9aT0R2R19DMkJ0VWF6cGZlS2FVS0JSUEs1a09Bc3JpWk1NOVBxVVFJX2RjblBvS1ZLNVpZTXhxZURFX2dXcURXLVBLdmFlcWRlTFVoYWo5UXROcU5EOEtaUmZvWHprSkM2VA?oc=5
+
+Space42, Amazon Leo partner to bring high-speed satellite broadband to UAE by Q4 2027    TradingView

@@ -1,0 +1,5 @@
+# Space42 to bring Amazon Leo broadband services to UAE
+source: Telecompaper
+url: https://news.google.com/rss/articles/CBMinAFBVV95cUxOeTJRaVVLUld4UGpCcU5SUW43ejQtY0k5MHV1NmQ2WmZFelZBTmQ3WUw1MkpxSjlNTzdRUnhDLWpKa2dHWEt5R1lLTUx3cVdqZ1hwcElvY2RoNDAwdWZ6R1JucXp2TFVGclhVNi1xNWpYSXdDSFhZa2J0ZXZ3elQ5WEJnY3RDRk44VTNxRWI4SkRTTDhsZWlYQ0tMMG8?oc=5
+
+Space42 to bring Amazon Leo broadband services to UAE    Telecompaper

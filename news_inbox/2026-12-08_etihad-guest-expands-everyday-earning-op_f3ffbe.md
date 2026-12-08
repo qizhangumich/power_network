@@ -1,0 +1,5 @@
+# Etihad Guest expands everyday earning opportunities across key international markets
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZGdMOWgwcHF4S3pVMllsZDlfMjE5Q1NXVDVfbFdPMVoyN0tuREVTLWR6MzVtM0NOTWFtb0Jic3JnMmhRdVZBYS11dHFSdnhOSTlaR1RxWFR5WEZLalUweF9DYlE0SldEa3hGNlE5eHFDSWRaV19MemRZWDY2UUpqOFhYRXdnWEt4NHZCcnMxcVY0aGVLY2VGMWExUXAwZHo0a2hjdW0ySDZwenZsSjVhNDlDa2VEYXBpOUdteFRKcXVRdE4yc1pZR0hfSzhOX0ZTdUh3WDl0MkJQVnVmcWZF?oc=5
+
+Etihad Guest expands everyday earning opportunities across key international markets    Zawya

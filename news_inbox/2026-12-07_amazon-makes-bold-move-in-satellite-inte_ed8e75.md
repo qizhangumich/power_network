@@ -1,0 +1,5 @@
+# Amazon Makes Bold Move in Satellite Internet Race
+source: TradingView
+url: https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDZWWU4wUzh4dzlUWjRKQW5MT05PczVrczlnUnZMeGpmeTE5R01mQnh2SDE1c2dtQjBXTFBmLUNBbF80RGhiM3FGMVY5STBHdkJKMk85QVpMY3BvWVhpc1pfaVZaMlo5SXR5cnVMR19hSkZVMktWTmFaWG56WFlrSHE5a3dwaDlOQ3ViLS05V3VUbGNOODNqQ1Vyc0IybUxyRWEtcnJwZnlla0EyT0E?oc=5
+
+Amazon Makes Bold Move in Satellite Internet Race    TradingView

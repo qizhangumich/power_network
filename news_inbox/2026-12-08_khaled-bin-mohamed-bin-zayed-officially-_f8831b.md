@@ -1,0 +1,5 @@
+# Khaled bin Mohamed bin Zayed officially opens Guggenheim Abu Dhabi in Saadiyat Cultural District
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLU1nVVdWYmRsVHIyaHJvZTZiSjBTR1hNeVZsZVlMZE9nd2s3TURLRkFkLVdZakR4bGRxUHZJUjNKaWt1WFFUeWI0THZPU0VBUHhOUDIyakdmTDAtSGRQUkVqa3Z4U1BIb2NQb1RzdjZMd3VTUDJ2cTV0bG1OWHQ4UWMtNURHdnRTNEw0US1QbWxGOWZFRllrWEpJUmJOaFd4OHRpQ3ZZaTFaXzRKZGRSTXZ4WFJtZXU4cWo4bkJ0a1Uyb0FubHlRM29vWkRfbmo5ZVo0akhrYTgxcHJkTGZxb2JMNXJ4Zw?oc=5
+
+Khaled bin Mohamed bin Zayed officially opens Guggenheim Abu Dhabi in Saadiyat Cultural District    مكتب أبوظبي الإعلامي

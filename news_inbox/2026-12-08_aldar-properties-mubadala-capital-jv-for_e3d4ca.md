@@ -1,0 +1,5 @@
+# Aldar Properties, Mubadala Capital JV Forms Real Estate Fund
+source: www.marketscreener.com
+url: https://news.google.com/rss/articles/CBMisgFBVV95cUxOZFU5NGZ5ZWFLc3NqTUtDb2ZlY1NlbmhJdGlGTlB5WTg3LWdMc1E4QUhLczR5R3RpNWlXTnYxODVwUGVLSU5VSVI2X0tzdW5YaDAwN0FZWmM1UlJ3OUpCQzdYXzNFWENjLXhMaXptVll0YWRGNFZGb3VNaWxZLXc2M0plZW1NeFlWdGh5RW1sQkY5SktuWEJaTmxscXlOWkpFZnM1dTh4MHhVcEswOGVqUFBB?oc=5
+
+Aldar Properties, Mubadala Capital JV Forms Real Estate Fund    www.marketscreener.com

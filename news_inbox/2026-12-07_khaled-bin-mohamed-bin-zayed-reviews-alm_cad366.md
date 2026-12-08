@@ -1,0 +1,5 @@
+# Khaled bin Mohamed bin Zayed reviews AlMarkaz ADGM masterplan to support expansion of Abu Dhabi’s financial ecosystem
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMigAJBVV95cUxQVk1rWXF0QUFiTEhjRUJ1bGtPX0l3NWhPZzJFOWhmcFE1TTVHWDQ1WDBKYWhNVnNHaHlvY0xIa3gyNkF0c2NQeHRVQnNtc21haDZjR2R3SGxuUVlFY1Fmd0cycVFSblNuQkNNcl96NlMyOWpBam9ybWtUT0NGYW9NRGIybmdabTk4WVhWb3lrRE5wZkEyUXVhNlluZXhtcGVjdktWUUFscEdHMUtxQ2hXaWFUeUgtc2tqZnRNOEFIbEdTT3hBcGJZVjZIcWx3djRCRmRxRUQ3bjlWWFo2clZtaWt3Vm9vR3Z6LVpBYjhSQWxoYkZTMDNnV254d3hlQnIy?oc=5
+
+Khaled bin Mohamed bin Zayed reviews AlMarkaz ADGM masterplan to support expansion of Abu Dhabi’s financial ecosystem    مكتب أبوظبي الإعلامي
