@@ -1,0 +1,5 @@
+# Theyab bin Mohamed bin Zayed witnesses signing of investment partnership between Erth Zayed Philanthropies and Mubadala Capital
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMihAJBVV95cUxQT3h1YnBRVktOYjlteVJTUHVyYlJXSTZPMF9kUHhFUlNtUG8wYm9URUZKUG92eGZ5Y0pZWXNta0tGVVpVc2xMakJRWTQtaFU1N1N3Q1lGd2F1MFdWUEpnUWpJTy14MGV4ZmtrUm9FZWU3c2NRMVhvZjVnZl9CUnRRWkRXNUpjazFTZkVSQjJRSzhqeldSdGI1cFdiMVkwOTI0My1GeGVvRkh2Z05XblkxaW56VzZPMFNKeWhPNEtlcVUwYTRKSWpmMmIxZHNqektmMXY5cXZ5WlF2aGJEUGhJdl93aUpZTlgyT240aWc2ZWVaYzNCN0FJSkdGNnVLZFlWd2xEOA?oc=5
+
+Theyab bin Mohamed bin Zayed witnesses signing of investment partnership between Erth Zayed Philanthropies and Mubadala Capital    مكتب أبوظبي الإعلامي

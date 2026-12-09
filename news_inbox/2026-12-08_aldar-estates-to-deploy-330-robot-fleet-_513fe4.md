@@ -1,0 +1,5 @@
+# Aldar Estates to deploy 330-robot fleet across Abu Dhabi properties
+source: TradeArabia
+url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRHk5bjZtTHhSemh0NDZMeER4ZHJuM3lNdERsM1VWSDFxYkl0SmlocW1BajIzN2ROWFZpbGtXSUpxM3BacXlabmpJeEhGTFFKZ0l5dXNOSTRDRzJQa2g5djktOUNwMXB6aE1SNVFpeFNyZVdGUE5ZV3hXcW9BT3BGMDB2emNGU0J6MTV0c0s0NEc0OWFYTjB1Sks2eVhjYnFQLTZkLVBaUTY1R0k?oc=5
+
+Aldar Estates to deploy 330-robot fleet across Abu Dhabi properties    TradeArabia

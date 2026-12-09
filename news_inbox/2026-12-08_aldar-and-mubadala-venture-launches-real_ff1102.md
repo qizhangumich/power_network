@@ -1,0 +1,5 @@
+# Aldar and Mubadala venture launches real estate investment fund with $1 billion target
+source: Arabian Business
+url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1NzeklPOS1Kd2dYR3dxZFNqN3pNZmNQS0RqVi1TMUlVczhIeFdhR0lYZ0lERk1CdkdKdmpzdmdkenJRT0U2Q2RyX2wxbHg2T25fa0FRb3hhOU1DSGJ1WHJ2WjVQRFFNTzA5eUhfMjFjVjVtVEp5OHc5YnVGdVNVSjR6clg2SE8tbWZpNmFjWWZSb08tSXBtREU4WmRwNmV5Mm91YmJOUDhKRmY2Zm9tVk5rVk8tWEVUS1FzWmdyY0dmNldMUU9MVA?oc=5
+
+Aldar and Mubadala venture launches real estate investment fund with $1 billion target    Arabian Business

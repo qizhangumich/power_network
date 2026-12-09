@@ -1,0 +1,5 @@
+# Aldar Estates Expands Autonomous Technology Programme Across Abu Dhabi Assets
+source: IndexBox
+url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1gxZ256UlU5c3o1SHd0eG9pemxnZkFZWXUzTThFQzAwQW5OQ0tRM1hmYlg0Y3lVczFGYnZKMW1YLXh1S09pam9ET2lmd3prNkd3M1NISmZTSjY3X3dpekVEa3B6TGo4MXdVWmV5OGZHOUQ4QzBZd0VqQnlZT21BVDRnNkxGY0w5aWxJTDNfVmIzZ1VpeGhKSmRvX3hsbGdnWDNPam9aUFFmcE0?oc=5
+
+Aldar Estates Expands Autonomous Technology Programme Across Abu Dhabi Assets    IndexBox

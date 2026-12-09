@@ -1,0 +1,5 @@
+# Man City chief Ferran Soriano issues defiant response to damning report
+source: ESPN
+url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNUtGcWtjUXdtMlJYSFF5YmM0a1h1V0dxTWt2cnV4R2YxbjlMSzJUX21uQWtDSXd3OWNHbnM1NnlzOXhHWGhIdjVzRml1cmVhbjROWUc1Qmg5NkZicjZXWFhXLWtUTUNWZG9UZmR4dHhoaUFqYTJSbmxVazA0QmZaZEo3SlgxZ3RkRkU1dlNBSEQ2VWlQSVdUSFFKWTZ6dVFzOC14QW9RaVpScTg?oc=5
+
+Man City chief Ferran Soriano issues defiant response to damning report    ESPN

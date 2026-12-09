@@ -1,0 +1,5 @@
+# Guggenheim Abu Dhabi officially opened by Sheikh Khaled
+source: The National
+url: https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmhNbGR3Sm5PV21Sc18tNEFWZ2tpRGdKOXpPZXQ3UFdLS29xT1JUNzRXZ3dmTmk3Qk5FRTlOaFVYTUEtc3ZsWElxRXB3MjVWTUNkZllQYkRBVFJOcjRfaTY4OFU0ZV80NkdYb04yaFpmZzNscmVYd0lpQ2RLTE10bUhGUTh6RzRCa0p5aUoxbWxSMDFuQVVHVVhwWkpHaFY0Wk1HMDBRWW50Q1Jp?oc=5
+
+Guggenheim Abu Dhabi officially opened by Sheikh Khaled    The National
