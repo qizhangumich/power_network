@@ -325,6 +325,7 @@ const PEOPLE = [
     ["difc","President","political","v"]],
     note:"Dubai's financial-markets czar: DIFC, the IPO program and federal finance."},
   {id:"ahmed_saeed", n:"H.H. Sheikh Ahmed bin Saeed Al Maktoum", t:0, p:92, s:"industry", roles:[
+    ["dwtca","Chairman","board","ns"],
     ["dh_investments","Chairman","board","v"],
     ["dhre","Chairman","board","v"],
     ["dafza","Chairman, Dubai Integrated Economic Zones Authority (DIEZ)","board","v"],
@@ -383,6 +384,7 @@ const PEOPLE = [
     ["dpworld","Chairman","board","v"]],
     note:"Chaired DFM 2007–Nov 2021; succeeded as DFM chairman by Helal Saeed Al Marri (Dubai Media Office, 3 Nov 2021). Appointed Chairman of DP World in Feb 2026."},
   {id:"helal_marri", n:"Helal Saeed Almarri", t:1, p:78, s:"gov", roles:[
+    ["dwtca","Director General","executive","ns"],
     ["borse_dubai","Chairman, Dubai Financial Market","board","v"],
     ["dwtc","Director General, DWTC Authority","executive","v"],
     ["dubai_future_fdn","Board Member (Director General, Dubai Department of Economy and Tourism)","board","v"],
@@ -1367,6 +1369,7 @@ const PEOPLE = [
     ["dxbpolice","Deputy Chief of Police and General Security","executive","ns"],
     ["execco","Member (Deputy Chief of Police and Public Security)","board","v"]]},
   {id:"essam_issa_al", n:"Essam Issa Al Humaidan", t:2, p:52, s:"gov", roles:[
+    ["dubai_prosecution","Attorney General of Dubai","executive","ns"],
     ["execco","Member (Attorney General of Dubai)","board","v"]]},
   {id:"mohammed_ahmed_al", n:"Mohammed Ahmed Al Marri", t:2, p:52, s:"gov", roles:[
     ["gdrfa_dubai","Director General","executive","v"],
@@ -3415,6 +3418,8 @@ const PEOPLE = [
     ["bayut","CFO, Dubizzle Group (Bayut's parent group)","executive","ns"]]},
   {id:"mohammed_majid", n:"Mohammed Majid", t:2, p:52, s:"tech", roles:[
     ["bayut","General Counsel and Board Member, Dubizzle Group","board","ns"]]},
+  {id:"tarik_humaid_al", n:"Tarik Humaid Al Tayer", t:2, p:62, s:"gov", roles:[
+    ["diac","Chairman of the Board of Directors","board","ns"]]},
 ];
 
 const OWNERSHIP = [

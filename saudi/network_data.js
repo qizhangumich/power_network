@@ -1510,6 +1510,7 @@ const PEOPLE = [
     ["saudi_global_ports","Chairman of the Board","board","v"],
     ["lst_4030","Vice Chairman","board","v"]]},
   {id:"ahmed_ali_alsubaey", n:"Ahmed Ali Alsubaey", t:2, p:60, s:"energy", roles:[
+    ["hmmme","Chairman of the Board","board","v"],
     ["lst_4030","Chief Executive Officer & Board Member","executive","v"]]},
   {id:"saleh_abdullah_aldebasi", n:"Saleh Abdullah Aldebasi", t:2, p:52, s:"energy", roles:[
     ["lst_4030","Board Member","board","v"]]},
@@ -4473,6 +4474,7 @@ const PEOPLE = [
     ["lst_1303","Chairman of the Board","board","v"],
     ["lst_4003","Chairman","board","v"]]},
   {id:"fozan_mohammed_ahmed", n:"Fozan Mohammed Ahmed AlFozan", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_4322","Vice Chairman of the Board","board","v"],
     ["lst_4003","Vice Chairman","board","v"]]},
   {id:"ali_mansour", n:"Ali Mansour", t:2, p:60, s:"consumer_disc", roles:[
     ["lst_4003","CEO","executive","v"]]},
@@ -4573,6 +4575,7 @@ const PEOPLE = [
   {id:"khalid_n_abu", n:"Khalid N. Abu Theeb", t:2, p:60, s:"consumer_stap", roles:[
     ["saudi_coffee","Chief Executive Officer","executive","ns"]]},
   {id:"abdullah_bin_abdullatif", n:"Abdullah bin Abdullatif Al-Fozan", t:2, p:62, s:"conglomerate", roles:[
+    ["lst_4322","Chairman of the Board","board","v"],
     ["al_fozan","Chairman","board","ns"]]},
   {id:"abdullah_omar_k", n:"Abdullah Omar K. Alesayi", t:2, p:62, s:"conglomerate", roles:[
     ["alesayi","Chairman","board","ns"]]},
@@ -4655,6 +4658,20 @@ const PEOPLE = [
     ["sta","Chief Partnerships and Executive Affairs Officer","executive","ns"]]},
   {id:"omar_najjar", n:"Omar Najjar", t:2, p:60, s:"education", roles:[
     ["misk_foundation","Deputy Chief Executive Officer","executive","ns"]]},
+  {id:"kamal_bin_ahmed", n:"Kamal bin Ahmed Mohammed Ahmed", t:2, p:60, s:"realestate", roles:[
+    ["lst_4322","Chief Executive Officer (effective April 13 2026)","executive","ns"]]},
+  {id:"turki_bin_saud", n:"Turki bin Saud Al Saud", t:2, p:62, s:"tech", roles:[
+    ["taqnia","Chairman of the Board","board","ns"]]},
+  {id:"abdullah_al_habib", n:"Abdullah Al-Habib", t:2, p:60, s:"realestate", roles:[
+    ["al_habib_real","Chief Executive Officer","executive","ns"]]},
+  {id:"alwaleed_bin_talal", n:"Alwaleed bin Talal", t:2, p:62, s:"comm", roles:[
+    ["rotana_media","Chairman","board","v"]]},
+  {id:"philip_barnes", n:"Philip Barnes", t:2, p:60, s:"comm", roles:[
+    ["rotana_media","Chief Executive Officer (effective March 1 2024)","executive","v"]]},
+  {id:"khalid_ali_bugshan", n:"Khalid Ali Bugshan", t:2, p:62, s:"conglomerate", roles:[
+    ["saudi_bugshan","Chairman","board","v"]]},
+  {id:"ahmed_bin_salem", n:"Ahmed bin Salem Al-Amri", t:2, p:58, s:"education", roles:[
+    ["imam_islamic_univ","President/Rector","executive","v"]]},
 ];
 
 const OWNERSHIP = [

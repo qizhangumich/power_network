@@ -2425,6 +2425,10 @@ const PEOPLE = [
     ["ohrc","Deputy Chairman","board","ns"]]},
   {id:"salim_bin_ahmed", n:"Salim bin Ahmed Sabah Al-Kathiry", t:2, p:62, s:"consumer_stap", roles:[
     ["national_feed","Chairman and Managing Director","board","ns"]]},
+  {id:"jokha_abdullah_al", n:"Jokha Abdullah Al Shukaili", t:2, p:60, s:"education", roles:[
+    ["oaaaqa","CEO","executive","ns"]]},
+  {id:"rahma_ibrahim_al", n:"Rahma Ibrahim Al Mahrouqi", t:2, p:62, s:"education", roles:[
+    ["oaaaqa","Chairman of the Board (Minister of Higher Education, Research and Innovation)","board","ns"]]},
 ];
 
 const OWNERSHIP = [
