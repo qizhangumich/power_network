@@ -1224,12 +1224,12 @@ nodes.forEach(n => { n.deg = 0; n.adj = []; n.news = []; n.contacts = []; n.myDi
    panels and routes all stay consistent. The tier is cached in pm_tier and re-checked with
    the server on load (alumLoad); a change reloads the page. */
 const PREMIUM = (() => { try { return !!localStorage.getItem("pm2_token") && localStorage.getItem("pm_tier") === "premium"; } catch(e){ return false; } })();
-const MASKED = !PREMIUM;
+const MASKED = false;            // all names and data are public to everyone (Dec 2026); Premium = personal tools only
 const PT_I18N = {
   en: {
     nav:"My Premium", bView:"View", bLang:"Language", free:"Free", premium:"Premium",
     person:"Person", org:"Organization", hidden:"Name hidden",
-    upgradeMsg:"Upgrade to Premium to reveal people and organizations, access your dashboard, build your network, and create AI interview notes.",
+    upgradeMsg:"Upgrade to Premium to access your dashboard, build your network, find introduction paths, and create AI interview notes.",
     upgrade:"Upgrade to Premium", locked:"Premium", lockedName:"Names are hidden on a Free account.",
     lockedAct:"Routes, saving targets and adding people you know are Premium tools.",
     sigLocked:"{n} recent news signals — headlines are visible with Premium.",
@@ -1250,14 +1250,14 @@ const PT_I18N = {
     filtHd:"Filters", filtHint:"What is shown — combine freely.",
     modes:{network:"Everyone and every link, by power", sector:"Grouped into industry districts", institution:"Organizations at the centre, people around them", control:"Who owns or controls whom"},
     guideView:"Open View to switch display modes (Network, Industries, Focus, Ownership) and filters.",
-    tourPremT:"Premium step", tourPrem2:"Adding the people you know puts you on the map and connects you to them. This is part of Premium, with names revealed, your dashboard and AI interview notes.",
+    tourPremT:"Premium step", tourPrem2:"Adding the people you know puts you on the map and connects you to them. This is part of Premium, with your dashboard and AI interview notes.",
     tourPrem3:"With Premium, NavGCC finds the warmest introduction paths from you to anyone on the map, with evidence for every hop.",
     langHd:"Language",
   },
   zh: {
     nav:"我的高级版", bView:"视图", bLang:"语言", free:"免费版", premium:"高级版",
     person:"人物", org:"机构", hidden:"名称已隐藏",
-    upgradeMsg:"升级到高级版，即可查看人物与机构名称、使用仪表盘、建立你的人脉，并生成 AI 访谈记录。",
+    upgradeMsg:"升级到高级版，即可使用仪表盘、建立你的人脉、查找引荐路径，并生成 AI 访谈记录。",
     upgrade:"升级到高级版", locked:"高级版", lockedName:"免费账户不显示名称。",
     lockedAct:"路线、保存目标和添加你认识的人属于高级版功能。",
     sigLocked:"{n} 条最新动态——升级后可查看标题。",
@@ -1278,7 +1278,7 @@ const PT_I18N = {
     filtHd:"筛选", filtHint:"显示哪些内容——可自由组合。",
     modes:{network:"所有人物与关系，按影响力排布", sector:"按行业分区", institution:"机构居中，人物环绕", control:"谁拥有或控制谁"},
     guideView:"打开“视图”可切换显示模式（网络、行业、聚焦、控股链）与筛选。",
-    tourPremT:"高级版步骤", tourPrem2:"添加你认识的人，你就会出现在地图上并与他们相连。这属于高级版，同时可查看名称、使用仪表盘和 AI 访谈记录。",
+    tourPremT:"高级版步骤", tourPrem2:"添加你认识的人，你就会出现在地图上并与他们相连。这属于高级版，同时可使用仪表盘和 AI 访谈记录。",
     tourPrem3:"高级版会为你找到通往地图上任何人的最佳引荐路径，并给出每一步的依据。",
     langHd:"语言",
   },
@@ -3522,7 +3522,7 @@ function profileHtml(n){
      + (!n.demo ? `<a class="linkbtn" target="_blank" rel="noopener" href="https://www.linkedin.com/search/results/people/?keywords=${encodeURIComponent(liQuery(n))}">${T.liSearch} ${svgI("ext")}</a>` : "")
      + `</div>`;
   h += accessCallout(n);
-  if(window.NavNotes && !n.demo && !n.layer) h += NavNotes.profileHtml(n);     // meeting notes (Phase 6)
+  if(window.NavNotes && PREMIUM && !n.demo && !n.layer) h += NavNotes.profileHtml(n);     // meeting notes (Phase 6)
   h += `<div class="powerbar"><i style="width:${Math.max(4, Math.min(100, n.power))}%"></i></div>`
      + `<div class="plab">${T.power} ${n.power} / 100 · ${n.deg} ${T.conns}</div>`;
   const pv = (window.PROV || {})[n.id];
@@ -3770,6 +3770,7 @@ function onAction(act, el){
   const n = S.selected;
   const id = el.getAttribute("data-id");
   const node = id ? byId[id] : n;
+  if(!PREMIUM && ["path", "know", "unknow", "knowhere", "saveTarget", "arm", "armTo", "locate", "pickTarget"].includes(act)){ closeDetail(); openMyPanel(); return; }
   switch(act){
     case "path": if(n) showRoutes(n); break;
     case "know": if(n) knowPerson(n); break;
@@ -4299,7 +4300,7 @@ function premiumHomeHtml(st){
         + (Acct.on() ? `<span>${fmt(P.signedAs, {e:esc(Acct.email() || "")})}</span>` : "") + `</div>`;
   if(!PREMIUM){
     h += `<div class="pm-up">${P.upgradeMsg}</div>`;
-    h += `<div class="pm-cards">` + pmCard("eye", P.f1, P.f1d, "", true) + pmCard("grid", P.f2, P.f2d, "", true)
+    h += `<div class="pm-cards">` + pmCard("grid", P.f2, P.f2d, "", true)
        + pmCard("userplus", P.f3, P.f3d, "", true) + pmCard("mic", P.f4, P.f4d, "", true) + `</div>`;
     if(Acct.on()){
       h += `<div class="mp-acct" id="pm-verify"><span class="mp-lbl">${P.upgrade}</span><b style="font-size:13.5px">${P.verifyT}</b>`
@@ -4315,7 +4316,6 @@ function premiumHomeHtml(st){
   }
   const nc = notesCount();
   h += `<div class="pm-cards">`
-     + pmCard("eye", P.f1, P.f1d, `<span class="pm-st">${svgI("check")} ${P.namesOn}</span>`)
      + pmCard("grid", P.f2, P.f2d, `<div class="pm-go"><button class="btn sm primary" type="button" data-pm="dash">${P.open} ${svgI("chevR")}</button></div>`)
      + pmCard("userplus", P.f3, P.f3d, `<div class="pm-go"><button class="btn sm primary" type="button" data-pm="net">${P.open} ${svgI("chevR")}</button>`
              + `<button class="btn sm" type="button" data-pm="add">${svgI("plus")} ${P.addConn}</button>${hlBtnHtml()}</div>`)
@@ -4713,7 +4713,7 @@ const Tour = (() => {
   /* step 2: you appear and connect to the people you add */
   function playLocate(){
     S.hideMe = false; S.pulse = null; S.hl.clear(); Legend.refreshHl(); fadeEdges(1, 0);
-    S.dimGoal = ME || MASKED ? 1 : 0.32;                   // the network steps back; an empty starting point waits
+    S.dimGoal = ME || !PREMIUM ? 1 : 0.32;                   // the network steps back; an empty starting point waits
     computeVisible();
     if(ME){
       if(!RM) ME.born = performance.now();
@@ -4896,7 +4896,7 @@ const Tour = (() => {
       + `<div class="row"><button class="btn sm primary" type="button" data-t="premium">${svgI("sparkle")} ${P.upgrade}</button></div></div>`
       + `<p class="plab" style="margin-top:8px">${P.upgradeMsg}</p>`;
     const body = cur === 1 ? navHtml() + `<p class="plab" style="margin-top:8px">${svgI("sliders")} ${P.guideView}</p>`
-               : MASKED ? premStep(cur === 2 ? P.tourPrem2 : P.tourPrem3)
+               : !PREMIUM ? premStep(cur === 2 ? P.tourPrem2 : P.tourPrem3)
                : cur === 2 ? locHtml() : pathHtml();
     box.innerHTML = stepsHtml().replace(/<\/div>$/, `<button class="skip" type="button" data-t="skip">${T.skipTour}</button></div>`) + `<div class="tbody">${body}</div>`
       + `<div class="tfoot"><button class="btn sm ghost" type="button" data-t="replay" title="${T.replayHint}" aria-label="${T.replay}">${svgI("replay")}<span class="lbl"> ${T.replay}</span></button>`
@@ -4906,7 +4906,7 @@ const Tour = (() => {
       + `<button class="btn sm" type="button" data-t="back"${cur === 1 ? " disabled" : ""}>${svgI("chevL")} ${T.back}</button>`
       + `<button class="btn sm primary" type="button" data-t="next">${cur === 3 ? T.finish : T.next}${cur === 3 ? "" : " " + svgI("chevR")}</button></div>`;
     box.querySelector(".tbody").scrollTop = keep;
-    if(cur === 2 && !DEMO.on && !MASKED){
+    if(cur === 2 && !DEMO.on && PREMIUM){
       if(tab === "name") wireAddByName("tr", TQ);
       else wireLinkedIn("tr", r => { liRes = r; render(); });
     }
