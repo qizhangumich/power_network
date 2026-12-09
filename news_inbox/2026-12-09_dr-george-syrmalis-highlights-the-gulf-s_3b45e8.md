@@ -1,0 +1,5 @@
+# Dr. George Syrmalis Highlights the Gulf’s Growing Role in Global Biotech Financing
+source: StreetInsider
+url: https://news.google.com/rss/articles/CBMi4wFBVV95cUxObTBqc0swbGVIYV95YWFULXRTQWx3Y213NFhwTEUtcjBteVpDMHU3cldDaFBsblBXbjNmR0ZISmc0QzNUQ2lObHRrYnRKYTlWMTc5QkN2ZndfX09IVHdzdVVDYk5vV19kTUZzMjB2VTZWVkl3Umg0ZDlKWkM1OUljXzlMVG1xa0JYOWsyYWtRS0RHelVCeHc1WUJjbjV6NHJlLXBkemUtdUJUOXJTVmQ0dEtRcHRqUVVGczZuT1VNekJhdWtVV3k5aVlMbU1RUHM1c3BVbmFJN2I5dzdVSXRZcXhyNA?oc=5
+
+Dr. George Syrmalis Highlights the Gulf’s Growing Role in Global Biotech Financing    StreetInsider

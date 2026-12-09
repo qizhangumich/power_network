@@ -1,0 +1,5 @@
+# ROX and Etihad Airways bring 15,000km African Grand Tour to Ghana
+source: GhanaWeb
+url: https://news.google.com/rss/articles/CBMivgFBVV95cUxPejQxUEZPcEZZY1RaQTB5cmRLWkZ4X3hjWlRGRmRGa3pVd0FrQkZQRDFBcE1aQWhXX29raGotdG5mN3BlNjZMUFdsWVJxOUdiQ0wzLVBjMkk0amdyNzRuRnB3WVhrX2RIRWt3TzZMTVNPUGlyZXp5OTBWTEM0NGdkTXFSc1JDZWhob0swZDZSU1FtbFRpWm9wemw4NFZnSkh4Wk9lNUljTGFKUmxOUHV6UUROVFpIaF8yMGxxeVJn?oc=5
+
+ROX and Etihad Airways bring 15,000km African Grand Tour to Ghana    GhanaWeb

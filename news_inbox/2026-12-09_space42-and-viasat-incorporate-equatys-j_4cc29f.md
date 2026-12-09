@@ -1,0 +1,5 @@
+# Space42 and Viasat incorporate Equatys JV for direct-to-device push
+source: TradingView
+url: https://news.google.com/rss/articles/CBMiygFBVV95cUxQN0pmNXFKTUIwbkM5b2w5cTJHSHhPZ3ZmMndLam4wWkdaWGpmRnZiaXNXUVZPZHduUHcyWE8xLW50NTJuTFAwNnpoUVAzdDMxa3JRTGs4TzVwdmNOdUtyNG9XeEhXanZvdy1LLURmOXM1MVBQVFNUV3VyZnVYYjVtYmZKclptYVNxTUVocTFydTYybUR6N0EwMnZ2c0V3TEdzcURPNUh1YWFaQTdUYVU3VWlGam5EYUYzVUctanJiYzhqNjRMWW82bXVB?oc=5
+
+Space42 and Viasat incorporate Equatys JV for direct-to-device push    TradingView

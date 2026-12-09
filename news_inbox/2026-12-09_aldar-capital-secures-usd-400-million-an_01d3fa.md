@@ -1,0 +1,5 @@
+# Aldar Capital secures USD 400 million anchor commitments for inaugural USD 1 billion real estate fund
+source: PropNewsTime
+url: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVWhWTDhDcExFM1R4S2s4SUNvdXUtSFRMM0t5WkxQSzVYMS1HcFVYLTlFMnVoVHpUMHJXS3NTcnFoSlR0ZDJqREZfS1ZkTDRWY1J5cGx1VVl1ekJ4SS02dU5TSEc2MTFiQ2gzOUwtU29tN0dZQmhuOThMTS1KUGl0R1k0MlpNVVJwVUJ4S0NFT2NPYWhTYlltMmZmZVJZV1Z6NXFqOXlNNGI4ZnRGNUpHZ3RncS1KV19Fa0lDcURJclNNWVM5azgzaWhRaEdWSTFUTDVaOFRpbnllODJJWFBVdVlNc09KWXdN?oc=5
+
+Aldar Capital secures USD 400 million anchor commitments for inaugural USD 1 billion real estate fund    PropNewsTime

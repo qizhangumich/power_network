@@ -1,0 +1,5 @@
+# Space42 and Viasat Incorporate Equatys as Shared Satellite Infrastructure Platform
+source: IndexBox
+url: https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ3hXQ1otd2ZhcnVUX0tCU1pfSmo2cWltYUlOaklSLWVJcnpnUEd1dDJfWmpoeDhiTVFXd3AxYWlWSXNiVmhHNWh0UjVEVmlBZkd6WHVNNzk5ZE84cG5yWnhUT24wUXYxNERib0txVEx6cENWZ3BIczV3UXNOSzdfSmdRWFR0X0J1Qk96Mm84c3dUaXRDZzY5YVNfUmZzcG11amI4ZlNrUzV4djV6MGRMWDZ3?oc=5
+
+Space42 and Viasat Incorporate Equatys as Shared Satellite Infrastructure Platform    IndexBox

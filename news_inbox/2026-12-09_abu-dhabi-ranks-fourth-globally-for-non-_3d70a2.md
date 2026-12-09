@@ -1,0 +1,5 @@
+# Abu Dhabi ranks fourth globally for non-revenue water performance
+source: Zawya
+url: https://news.google.com/rss/articles/CBMixgFBVV95cUxQRGdPYzdTNzBqVzE3MmdqYkFZQTY0aGpXdmxCcmszdTY2eDk3MEhZcDh5RlB3NHNlcjQ5WlZ4VFo4YXVDN3hjOXIzNmh3VTdEU0xZSWVUOGRza3BGZEdRX1Y1TmRNaEFKTGR6UGNWV1ZKcUFxdlBwS2NIamJOOUlqWFJkVUNtQXlMOUJGT2w4QklLb3FRS0czLXVwR05HX001ckpVSFJEUWNXbkwzaWR0c01BcHM3TjN5RkZ4Z3JTeXR4N2hKLWc?oc=5
+
+Abu Dhabi ranks fourth globally for non-revenue water performance    Zawya

@@ -1,0 +1,5 @@
+# Khaled bin Mohamed bin Zayed attends Al Muhairi wedding reception
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTYxVm5VclZ1UEFhS1BIVWZrWVZYNVlmY1ZoZU5NX01DdUZfWkRjU24wY1BEYWFoTjVIYWtMRTU5aHd5VlpsYWFYUnFZOHpSdFk1VzlLQ19hZl9RR2hHR0xUb1V4MW8yUkRVRmlqUFpwVjdXaGQzajVwU1djNTVmbF9mTW41VEd3VjVtaHhaVTFkajdFVFd3LWZFcDNtMVBLOEZONXpsS1N5TDRtRFl6NE5HSGlBLWxDakNxVg?oc=5
+
+Khaled bin Mohamed bin Zayed attends Al Muhairi wedding reception    مكتب أبوظبي الإعلامي

@@ -1,0 +1,5 @@
+# Football regulator opens investigation into Man City executives
+source: The Independent
+url: https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGJHa1pQOHV2NUJoMWhCVUM1cloxeU9WS2o2b2FROElVa0pxaDhQakwxZVl3OGVtSUppNm9LTXJqSlFNY0Y3RUxhWlctR0h0UnUtOG5wOG1jUHNRbUlveG9Hdmp2SVhMSXB4Z1l5aFFxVWdNZnd5bEtZY1kyaFZYM3NERW9FZG9mcGpFalA5ZnY3SE9BNnJ3OVczTFVHLU1mRnV0aXY0T2hpU0xKYndXVE1PTU5kZ1NzaDV1TDdQdw?oc=5
+
+Football regulator opens investigation into Man City executives    The Independent

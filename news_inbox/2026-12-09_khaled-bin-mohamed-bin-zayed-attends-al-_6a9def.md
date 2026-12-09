@@ -1,0 +1,5 @@
+# Khaled bin Mohamed bin Zayed attends Al Mansouri and Al Kaabi wedding reception
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlIxXzlDTnJlY0xTY2g3ZlV2M2F1T0ZDbEZyVEpFbnpRQ0xmV2hPZHIwMHc0WnFZSXdxeXhrRmFjUmVtekdkN3BKa2t1UmdQUUI3aXdkMElNUUE0S1lORnozdE5jU0Z4RUdrakhDbzNEemd5VjMtcVB5RHhINGpkcEtjbzd4Y05Tb3hDbk0ydjRrRE9VeVNCbXhSSzhxRFE0YUI3bXc5ZFhBUXVjZHkxT19mZjBEZHFxeXFiUnNHb0l5UzZiOHQ1cGQ4am9FTG8?oc=5
+
+Khaled bin Mohamed bin Zayed attends Al Mansouri and Al Kaabi wedding reception    مكتب أبوظبي الإعلامي

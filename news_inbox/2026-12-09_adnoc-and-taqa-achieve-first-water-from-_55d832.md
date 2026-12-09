@@ -1,0 +1,5 @@
+# ADNOC and TAQA achieve first water from sustainable water supply project
+source: Energy Connects
+url: https://news.google.com/rss/articles/CBMizgFBVV95cUxQQ3J4OXhOam9EallyQlN5b2JaUDQ3N3ZHZHdINm5DUGVqV0oyWjlxRHBxWHktNkVNYXN5VDI1RUlJZ1pBVTF5em1STWdidV9yajdwb2VSNGZZX01BSjFfUWlDdWRRZkxtbXJPNjdYRnhYVFZrTllSTG10UzRRZkJDNnJhSnB4YW95OHNOQ2FITjgxZ1F4SGxVOVE2R3VEc1BnNWh6UzNvbGhOeGdhRlJRR2UyeXIyRU1ia3lIeU9peVdmX0pvWXJvZkJWSElDQQ?oc=5
+
+ADNOC and TAQA achieve first water from sustainable water supply project    Energy Connects

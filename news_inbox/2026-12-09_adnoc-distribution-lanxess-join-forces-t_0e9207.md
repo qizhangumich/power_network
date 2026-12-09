@@ -1,0 +1,5 @@
+# ADNOC Distribution, LANXESS Join Forces to Expand Specialty Lubricants Globally
+source: ChemAnalyst
+url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVDFtMEE0SmwwdXRTaGEtZ1o2ZzI1SDdfT0VYakt3Q2FPNHhoU0RRM2lyMjAzSXZxWUl5X1EyNEEtTF8teUg4UHB6elFwbEF0MF9UQjQ3d1BTUnI1MXFHLVpOYXhfUm9fN0VvYnp0d2E3NFN1VmhTdTBaM3ZGck9rSFdNbTY1ZVM2cTY0YW5rbTJpVGtHUEs0SVUtUmhYVUZNWkwxS1A3ZnlOT3BvLWl6eHZ2dVBOQThE?oc=5
+
+ADNOC Distribution, LANXESS Join Forces to Expand Specialty Lubricants Globally    ChemAnalyst

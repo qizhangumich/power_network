@@ -1,0 +1,5 @@
+# ATL Partners completes partial exit of Arrive Logistics to Mubadala Capital
+source: PEI Private Equity
+url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdDE2S0Vuc1dzQlZCMGYwaHM2RklSNDg4ZDE0aGw0dFZDS1UxTnBXd3pRTlVDbG1WelZqYTRpNWFOaXBZQmZXQUdXTzRMLVc1WDhnZW1GSkFtOElkOVRFZGJsMlpXTDNrcFM3c3oyU1dsS3ZXODRlWnVwU2lXRjFreW9MVHBZWVIzcmZFSEtidTREYjRsZ0plLWZaLUM5V2p4dEh2LXMycWRUckt6bElobG1vZ2hnVW5admdR?oc=5
+
+ATL Partners completes partial exit of Arrive Logistics to Mubadala Capital    PEI Private Equity

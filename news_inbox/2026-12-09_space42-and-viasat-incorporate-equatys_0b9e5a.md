@@ -1,0 +1,5 @@
+# Space42 and Viasat Incorporate Equatys
+source: Viasat
+url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNc2hlWXZrU0hrc0Y2Nkk3ZVkyMjBRTkxaSnFHZlowYS1ZLWRLODR4dlA4bGVQdU5uWGVlSkNaanV1Ymp5cDdMbzhMNmlKMDJtWlB6ckVpV3lyZ1BienZjbU0xeWtCR29DdnBTdmo1RlJHbmxZRlRJQlNVS0V2VVRpR2l0MnVvX0xqREgxOGUzeXREdlpVcnNnTmhB?oc=5
+
+Space42 and Viasat Incorporate Equatys    Viasat

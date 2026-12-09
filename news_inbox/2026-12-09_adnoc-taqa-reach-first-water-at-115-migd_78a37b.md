@@ -1,0 +1,5 @@
+# ADNOC, TAQA Reach First Water at 115 MIGD Seawater Treatment Plant
+source: SaudiGulf Projects
+url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbmE3UnlGa1cxWkRvOHMyQmNiSWJRaXpUWUd6eXNnbnE4blRWYWpSaU9MS1ZWYUgxb1BNUUZDZ0gxQUJ5SzhLYjRYLVJ1LWF3eThpTE11UzlQaDRoUXNHM2FWeFVWZS1kMnBaOVV6cjlORzNuTVcwbjZKblA2UDVuTmJLQXI4dWNRcUgzNjROeURvVU5CR2Q3cW9la09sSDllcElVWFBsMHhJZEVjUkZsdm9HVGNsdUFSZVNady1Wemg?oc=5
+
+ADNOC, TAQA Reach First Water at 115 MIGD Seawater Treatment Plant    SaudiGulf Projects

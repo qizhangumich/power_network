@@ -1,0 +1,5 @@
+# PureHealth and Dexcom partner to advance data-driven diabetes care through Pura in the UAE
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOFlxMU8zTVFKZXFNelRRWW9VR01uY1RTUTRtam1KcV9wd2RMaFI1Yk1tMDItLXZEcEhVVjJ1U1I3d2ptOXE3THV4Qkhrcy1hU3JzXzJNYjZ5enVCR0hwbGM2M0VuUEo1bFFyTllXSnNORkpCQUxlbUJaNTB0XzRjYUx2b1ZLN0V2dXdBdzNqWlFXS3JCVnhvMlJ6MzBKVHZtUlFIOG9Yc2hDQ29FTGZjV2JTSXlxN0QwaXVqWkowOEZpNlVMWkxKdk5TNGZKTzJhR1B6MURGSlVUVDJoLVBtVE1RZ2o5Tm8?oc=5
+
+PureHealth and Dexcom partner to advance data-driven diabetes care through Pura in the UAE    Zawya
