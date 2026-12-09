@@ -474,7 +474,7 @@ const PEOPLE = [
     ["scfea","Board Member","board","v"],
     ["fertiglobe","Chairman","board","v"],
     ["khalifa_u","Member, Board of Trustees","board","v"],
-    ["riq","Chairman","board","ns"],
+    ["riq","Chairman","board","v"],
     ["borouge_intl","Chairman, Supervisory Board (Managing Director & Group CEO, ADNOC; Executive Chairman, XRG)","board","v"],
     ], note:"Runs the hydrocarbon engine and its clean-energy / AI diversification arms; COP28 President."},
   {id:"jassem_zaabi", n:"Jassem Mohamed Bu Ataba Al Zaabi", t:1, p:95, s:"gov", roles:[
@@ -516,7 +516,7 @@ const PEOPLE = [
     ["adpf","Board Member","board","v"],
     ["kezad","Chairman","board","v"],
     ["judan_financial","Vice Chairman, Managing Director and CEO","executive","v"],
-    ["riq","Board Member","board","ns"],
+    ["riq","Board Member","board","v"],
     ["twopointzero","Board Member (UAE Minister of Investment; Managing Director and Group CEO, ADQ)","board","v"],
     ], note:"Founding MD & Group CEO of ADQ 2018-Jan 2026; concluded tenure to become Executive Chairman & Managing Partner of Lunate (announced 29 Jan 2026). ADQ successor not yet publicly named."},
   {id:"syed_basar", n:"Syed Basar Shueb", t:1, p:85, s:"sovereign", roles:[
@@ -525,7 +525,7 @@ const PEOPLE = [
     ["multiply","Board Member","board","v"],
     ["chimera","Chairman","board","v"],
     ["abu_dhabi_chamber","Board Member","board","v"],
-    ["riq","Board Member","board","ns"],
+    ["riq","Board Member","board","v"],
     ["twopointzero","Board Member (CEO and Managing Director, IHC)","board","v"],
     ["lst_invictus","Vice Chairman","board","ns"],
     ], note:"Operates Tahnoon's listed conglomerate (IHC), one of the largest listed companies in the Middle East."},
@@ -566,6 +566,7 @@ const PEOPLE = [
     ["e_and","Board Member","board","v"],
     ["presight","Chairman","board","v"],
     ["space42","Chairman of the Board","board","v"],
+    ["bayanat_ai","Chairman","board","v"],
     ]},
   {id:"sara_musallam", n:"Sara Awadh Musallam", t:1, p:84, s:"education", roles:[
     ["adek","Chairman","government","v"],
@@ -759,6 +760,7 @@ const PEOPLE = [
   {id:"karim", n:"Karim Michel Sabbagh", t:2, p:72, s:"tech", roles:[
     ["space42","Managing Director","executive","v"],
     ["yahsat","Board Member","board","v"],
+    ["bayanat_ai","Managing Director","executive","v"],
     ]},
   {id:"alnaqbi", n:"Hassan Alnaqbi", t:2, p:70, s:"tech", roles:[
     ["khazna","CEO","executive","v"],
@@ -863,7 +865,7 @@ const PEOPLE = [
     ["dasholding","Chairman","board","ns"],
     ]},
   {id:"obaid_aljaber", n:"Obaid Khaleefa Al Jaber", t:2, p:62, s:"conglomerate", roles:[
-    ["aljaber","Chairman","board","ns"],
+    ["aljaber","Founder & Chairman","board","ns"],
     ]},
   {id:"essam_tamimi", n:"Essam Al Tamimi", t:3, p:60, s:"industry", roles:[
     ["altamimi","Founder & Senior Partner","executive","v"],
@@ -997,6 +999,7 @@ const PEOPLE = [
   {id:"kiril_evtimov", n:"Kiril Evtimov", t:2, p:68, s:"tech", roles:[
     ["g42","Group Chief Technology Officer","executive","v"],
     ["space42","Director","board","v"],
+    ["bayanat_ai","Board Member","board","v"],
     ], note:"Also Chairman of G42 Cloud"},
   {id:"adrian_kershaw", n:"Adrian Kershaw", t:2, p:70, s:"utilities", roles:[
     ["taqa","Chief Financial Officer","executive","v"],
@@ -4132,9 +4135,6 @@ const PEOPLE = [
   {id:"mohamed_yahya_alseiari", n:"Mohamed Yahya Alseiari", t:2, p:58, s:"health", roles:[
     ["skmc_abu_dhabi","Chief Medical Officer","executive","v"],
     ]},
-  {id:"obaid_khaleefa_jaber", n:"Obaid Khaleefa Jaber Al Murri", t:2, p:62, s:"conglomerate", roles:[
-    ["aljaber","Founder & Chairman","board","ns"],
-    ]},
   {id:"sameer_al_maskari", n:"Sameer Al Maskari", t:2, p:58, s:"tech", roles:[
     ["astra_tech","Chief Human Resources Officer","executive","ns"],
     ]},
@@ -5493,6 +5493,9 @@ const PEOPLE = [
   {id:"farrukh_iqbal_khan", n:"Farrukh Iqbal Khan", t:2, p:60, s:"finance", roles:[
     ["first_women_bank","President & CEO","executive","v"],
     ]},
+  {id:"amal_nasser_al", n:"Amal Nasser Al Jaberi", t:2, p:60, s:"education", roles:[
+    ["kuec","Chief Executive Officer","executive","ns"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -5826,6 +5829,7 @@ const FAMILY = [
 ];
 
 const AKA = {
+  obaid_aljaber:["Obaid Khaleefa Jaber Al Murri"],
   mubadala_capital:["Mubadala-Linked Fund"],
   adairports:["Zayed International Airport"],
   tarek_sultan:["Tarek Abdulaziz Sultan Al Essa"],

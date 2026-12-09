@@ -301,6 +301,7 @@ const INSTITUTIONS = [
   {id:"diac", n:"Dubai International Arbitration Centre", s:"gov", t:2, p:60, short:"DIAC"},
   {id:"dubai_humanitarian", n:"Dubai Humanitarian (International Humanitarian City Authority)", s:"gov", t:2, p:56, short:"Dubai Humanitarian"},
   {id:"dwtca", n:"Dubai World Trade Centre Authority", s:"gov", t:2, p:58, short:"DWTCA"},
+  {id:"awr_logistics", n:"AWR Logistics", s:"industry", t:2, p:56, short:"AWR Logistics"},
 ];
 
 const PEOPLE = [
@@ -3589,6 +3590,7 @@ const OWNERSHIP = [
   ["gulf_extrusions","alghurair","subsidiary","v"],
   ["vox_cinemas","maf","subsidiary","v"],
   ["dubai_prosecution","dxbgov","reports to","v"],
+  ["awr_logistics","alrostamani","subsidiary","ns"],
 ];
 
 const FAMILY = [
@@ -3724,4 +3726,5 @@ const AKA = {
   emirates_snack_foods:["ESF"],
   dubai_prosecution:["DPP"],
   dubai_humanitarian:["IHC","International Humanitarian City","International Humanitarian City Authority"],
+  awr_logistics:["AWR"],
 };

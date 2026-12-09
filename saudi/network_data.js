@@ -191,7 +191,7 @@ const INSTITUTIONS = [
   {id:"lst_4190", n:"Jarir Marketing Co.", s:"consumer_disc", t:2, p:60, short:"Jarir"},
   {id:"lst_4191", n:"Abo Moati Bookstores Co.", s:"consumer_disc", t:2, p:50, short:"4191"},
   {id:"lst_4192", n:"Alsaif Gallery Co.", s:"consumer_disc", t:2, p:50, short:"Alsaif Gallery Co."},
-  {id:"lst_4193", n:"Nice One Beauty Digital Marketing Co.", s:"consumer_disc", t:2, p:50, short:"4193"},
+  {id:"lst_4193", n:"Nice One Beauty Digital Marketing Co.", s:"consumer_disc", t:2, p:62, short:"Nice One"},
   {id:"lst_4194", n:"Build Station Trading Co.", s:"consumer_disc", t:2, p:50, short:"4194"},
   {id:"lst_4200", n:"Aldrees Petroleum and Transport Services Co.", s:"consumer_disc", t:2, p:50, short:"4200"},
   {id:"lst_4240", n:"Cenomi Retail (Fawaz Abdulaziz Alhokair Co.)", s:"consumer_disc", t:2, p:63, short:"Cenomi Retail",
@@ -279,7 +279,7 @@ const INSTITUTIONS = [
   {id:"lst_7040", n:"GO Telecom (Etihad Atheeb Telecommunication Co.)", s:"comm", t:2, p:56, short:"GO Telecom"},
   {id:"lst_2081", n:"Alkhorayef Water and Power Technologies Co.", s:"utilities", t:2, p:50, short:"2081"},
   {id:"lst_2083", n:"Marafiq (Power and Water Utility Company for Jubail and Yanbu)", s:"utilities", t:2, p:65, short:"Marafiq"},
-  {id:"lst_2084", n:"Miahona Holding Co.", s:"utilities", t:2, p:50, short:"Miahona Holding Co."},
+  {id:"lst_2084", n:"Miahona Company Limited", s:"utilities", t:2, p:58, short:"Miahona"},
   {id:"lst_4020", n:"Saudi Real Estate Co. (Alakaria)", s:"realestate", t:2, p:50, short:"4020"},
   {id:"lst_4090", n:"Taiba Investments Co.", s:"realestate", t:2, p:50, short:"4090"},
   {id:"lst_4100", n:"Makkah Construction and Development Co. (MCDC)", s:"realestate", t:2, p:50, short:"4100"},
@@ -289,7 +289,7 @@ const INSTITUTIONS = [
   {id:"lst_4300", n:"Dar Al Arkan Real Estate Development Co.", s:"realestate", t:2, p:60, short:"Dar Al Arkan"},
   {id:"lst_4310", n:"Knowledge Economic City (KEC)", s:"realestate", t:2, p:50, short:"4310"},
   {id:"lst_4320", n:"Al Andalus Property Co.", s:"realestate", t:2, p:50, short:"4320"},
-  {id:"lst_4321", n:"Cenomi Centers (Arabian Centres Co.)", s:"realestate", t:2, p:50, short:"4321"},
+  {id:"lst_4321", n:"Cenomi Centers (Arabian Centres Company)", s:"realestate", t:2, p:64, short:"Cenomi Centers"},
   {id:"lst_4322", n:"Retal Urban Development Co.", s:"realestate", t:2, p:58, short:"4322"},
   {id:"lst_4323", n:"Sumou Real Estate Co.", s:"realestate", t:2, p:50, short:"4323"},
   {id:"lst_4324", n:"Banan Real Estate Co.", s:"realestate", t:2, p:50, short:"4324"},
@@ -780,6 +780,7 @@ const PEOPLE = [
     ["new_murabba","Board Member - Non Executive","board","v"],
     ["neom","Managing Director & CEO","executive","v"]]},
   {id:"waleed_ibrahim", n:"Waleed Al Ibrahim", t:2, p:72, s:"comm", roles:[
+    ["al_arabiya","Chairman of MBC Group and Al Arabiya Network","board","v"],
     ["lst_4072","Chairman","board","v"],
     ["mbcgroup","Founder & Chairman","board","v"]]},
   {id:"lubna", n:"Lubna Olayan", t:2, p:76, s:"finance", roles:[
@@ -1106,6 +1107,7 @@ const PEOPLE = [
     ["lst_2380","Chairman","board","v"],
     ["aramco","Business Line Executive Vice President, Global Manufacturing","executive","v"]]},
   {id:"yasser_m_mufti", n:"Yasser M. Mufti", t:2, p:58, s:"energy", roles:[
+    ["aramco_trading","Board Member","board","v"],
     ["aramco","Business Line Executive Vice President, Products & Customers","executive","v"]]},
   {id:"mohammed_k_al", n:"Mohammed K. Al-Mulhim", t:2, p:58, s:"energy", roles:[
     ["aramco_trading","President & CEO","executive","v"],
@@ -2088,6 +2090,7 @@ const PEOPLE = [
   {id:"fahad_alrasheed", n:"Fahad Alrasheed", t:2, p:52, s:"realestate", roles:[
     ["new_murabba","Board Member - Independent","board","v"]]},
   {id:"fawaz_alhokair", n:"Fawaz Alhokair", t:2, p:52, s:"realestate", roles:[
+    ["fas","Chairman","board","ns"],
     ["lst_4321","Chairman","board","v"],
     ["new_murabba","Board Member - Independent","board","v"]]},
   {id:"sabah_barakat", n:"Sabah Barakat", t:2, p:60, s:"realestate", roles:[
@@ -4640,6 +4643,18 @@ const PEOPLE = [
     ["lst_2320","Vice Chairman of the Board","board","ns"]]},
   {id:"khalid_johar", n:"Khalid Johar", t:2, p:62, s:"realestate", roles:[
     ["sarcc","Chairman","board","ns"]]},
+  {id:"mohammed_bin_fahd_b", n:"Mohammed bin Fahd Al-Khuraisi", t:2, p:58, s:"gov", roles:[
+    ["gaca_sa","Executive Vice President for Strategy and Business Intelligence","executive","v"]]},
+  {id:"awad_bin_atallah", n:"Awad bin Atallah Al-Salmi", t:2, p:58, s:"gov", roles:[
+    ["gaca_sa","Executive Vice President for Economic Policies and Logistics","executive","v"]]},
+  {id:"yousef_alhosan", n:"Yousef Alhosan", t:2, p:58, s:"gov", roles:[
+    ["mawani","Vice President for Policies and Legislation","executive","ns"]]},
+  {id:"muhammad_bassrawi", n:"Muhammad Bassrawi", t:2, p:58, s:"gov", roles:[
+    ["sta","Chief Domestic Officer","executive","ns"]]},
+  {id:"abdullah_al_hagbani", n:"Abdullah Al Hagbani", t:2, p:58, s:"gov", roles:[
+    ["sta","Chief Partnerships and Executive Affairs Officer","executive","ns"]]},
+  {id:"omar_najjar", n:"Omar Najjar", t:2, p:60, s:"education", roles:[
+    ["misk_foundation","Deputy Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

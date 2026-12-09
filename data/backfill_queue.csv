@@ -1,6 +1,6 @@
 ﻿region,institution_id,name,sector,power,people_linked,status
 kuwait,national_assembly,National Assembly,gov,72,0,skip
-abudhabi,kuec,Khalifa University Enterprises Company,education,68,0,pending
+abudhabi,kuec,Khalifa University Enterprises Company,education,68,1,pending
 bahrain,defence_affairs,Ministry of Defence Affairs,gov,66,1,done
 bahrain,national_guard,National Guard,gov,66,1,done
 dubai,dubai_prosecution,Dubai Public Prosecution,gov,66,0,pending
@@ -16,10 +16,10 @@ abudhabi,ankabut,Ankabut (UAE's Advanced National Research and Education Network
 kuwait,part_kuwait,Public Authority for Roads and Transportation (abolished Dec 2025 — departments transferred to Ministry of Public Works & Ministry of Interior per Amiri Decree),industry,62,0,skip
 qatar,psa_qatar,Planning and Statistics Authority,gov,62,0,skip
 qatar,qe_renewables,QatarEnergy Renewable Solutions,energy,62,0,skip
+saudi,lst_4193,Nice One Beauty Digital Marketing Co.,consumer_disc,62,0,pending
 saudi,lucid,"Lucid Group, Inc.",consumer_disc,62,1,skip
 abudhabi,cerebras,Cerebras Systems,tech,60,0,skip
 abudhabi,oxy,Occidental Petroleum,energy,60,0,skip
-abudhabi,bayanat_ai,Bayanat AI,tech,60,1,pending
 abudhabi,etimad,Etimad Holding,tech,60,1,skip
 bahrain,public_prosecution,Public Prosecution,gov,60,1,done
 dubai,aither,Aither,tech,60,0,skip
@@ -32,7 +32,7 @@ qatar,qatarenergy_trading,QatarEnergy Trading LLC,energy,60,1,skip
 qatar,katara_foundation,Katara Cultural Village Foundation,gov,60,1,skip
 qatar,qgosm,Qatar General Organization for Standards and Metrology,gov,60,1,skip
 qatar,mowasalat,Mowasalat (Karwa),industry,60,1,skip
-saudi,fas,Saudi FAS Holding Company,consumer_disc,60,0,skip
+saudi,fas,Saudi FAS Holding Company,consumer_disc,60,1,skip
 saudi,maaden_aluminium,Ma'aden Aluminium Company,materials,60,1,skip
 saudi,kkh_al_majmaah,King Khalid Hospital - Al Majma'ah,health,60,1,skip
 abudhabi,cnpc,CNPC,energy,58,0,skip
@@ -47,8 +47,10 @@ dubai,dwtca,Dubai World Trade Centre Authority,gov,58,0,pending
 kuwait,farwaniya_hosp,Farwaniya Hospital,health,58,1,pending
 kuwait,dhaman,Health Assurance Hospitals Company (Dhaman),health,58,1,pending
 kuwait,cait,Central Agency for Information Technology,tech,58,1,pending
+northern,rak_municipality,Ras Al Khaimah Municipality,gov,58,1,pending
 northern,uaq_ded,Umm Al Quwain Department of Economic Development,gov,58,1,skip
 northern,al_bahar,Mohamed Abdulrahman Al-Bahar Co.,industry,58,1,skip
+northern,sharjah_healthcare_city,Sharjah Healthcare City,health,58,1,pending
 northern,shj_family_council,Sharjah Family and Community Council,gov,58,1,skip
 northern,sharjah_taxi,Sharjah Taxi,industry,58,1,skip
 oman,lst_batp,Al Batinah Power Company SAOG,utilities,58,1,pending
@@ -62,6 +64,7 @@ qatar,qnbfs,QNB Financial Services,finance,58,1,pending
 qatar,cmc,Central Municipal Council,gov,58,1,pending
 qatar,competition_cmte,Competition Protection and Anti-Monopoly Committee,gov,58,1,pending
 qatar,food_safety_auth,General Authority for Food Safety,gov,58,0,pending
+saudi,lst_2084,Miahona Company Limited,utilities,58,0,pending
 saudi,lst_4322,Retal Urban Development Co.,realestate,58,0,pending
 saudi,iot_squared,iot squared,tech,58,1,pending
 saudi,taqnia,Saudi Technology Development and Investment Company,tech,58,0,pending
@@ -115,12 +118,13 @@ abudhabi,halcon,Halcon,industry,56,1,pending
 abudhabi,image_nation_ad,Image Nation Abu Dhabi,comm,56,1,pending
 bahrain,synergy_shared_svcs,Synergy Shared Services Company W.L.L.,industry,56,1,pending
 bahrain,bahrain_steel,Bahrain Steel,materials,56,1,pending
-bahrain,gbcorp,GBCORP B.S.C.(c),finance,56,0,skip
+bahrain,gbcorp,GBCORP B.S.C.(c),finance,56,1,skip
 dubai,al_nabooda,Khalifa Juma Al Nabooda Group,conglomerate,56,1,pending
 dubai,level_shoes,Level Shoes,consumer_disc,56,1,pending
 dubai,syncreon,Syncreon International Group,industry,56,0,skip
 dubai,dh_community_mgmt,Dubai Holding Community Management,realestate,56,1,pending
 dubai,dubai_humanitarian,Dubai Humanitarian (International Humanitarian City Authority),gov,56,0,pending
+dubai,awr_logistics,AWR Logistics,industry,56,0,pending
 kuwait,zakat_house,Kuwait Zakat House,sovereign,56,1,pending
 kuwait,nccal,National Council for Culture Arts and Letters,comm,56,1,pending
 kuwait,kfsd,Kuwait Fire Service Directorate,gov,56,0,pending
@@ -420,7 +424,7 @@ kuwait,lst_mena,Mena Real Estate,realestate,50,0,pending
 kuwait,lst_marakez,Marakez Real Estate Development Company K.P.S.C,realestate,50,0,pending
 kuwait,lst_kcem,Kuwait Cement K.P.S.C.,materials,50,0,skip
 kuwait,lst_pcem,Kuwait Portland Cement,materials,50,0,pending
-kuwait,lst_shuaiba,Shuaiba Industrial Co. K.S.P.C,materials,50,0,pending
+kuwait,lst_shuaiba,Shuaiba Industrial Co. K.S.P.C,materials,50,1,pending
 kuwait,lst_mrc,Metal and Recycling,materials,50,0,pending
 kuwait,lst_kfouc,Kuwait Foundry,materials,50,0,pending
 kuwait,lst_alkout,Al Kout Industrial Projects,materials,50,0,pending
@@ -549,7 +553,6 @@ saudi,lst_4050,Saudi Automotive Services Co. (SASCO),consumer_disc,50,0,pending
 saudi,lst_4051,Baazeem Trading Co.,consumer_disc,50,0,pending
 saudi,lst_4191,Abo Moati Bookstores Co.,consumer_disc,50,0,pending
 saudi,lst_4192,Alsaif Gallery Co.,consumer_disc,50,0,pending
-saudi,lst_4193,Nice One Beauty Digital Marketing Co.,consumer_disc,50,0,pending
 saudi,lst_4194,Build Station Trading Co.,consumer_disc,50,0,pending
 saudi,lst_4200,Aldrees Petroleum and Transport Services Co.,consumer_disc,50,0,pending
 saudi,lst_4001,Abdullah Al Othaim Markets Co.,consumer_stap,50,0,pending
@@ -610,7 +613,6 @@ saudi,lst_8300,Wataniya Insurance Co.,finance,50,0,pending
 saudi,lst_8310,Amana Cooperative Insurance Co.,finance,50,0,pending
 saudi,lst_8311,Enaya Cooperative Insurance Co.,finance,50,1,pending
 saudi,lst_2081,Alkhorayef Water and Power Technologies Co.,utilities,50,0,pending
-saudi,lst_2084,Miahona Holding Co.,utilities,50,0,pending
 saudi,lst_4020,Saudi Real Estate Co. (Alakaria),realestate,50,0,pending
 saudi,lst_4090,Taiba Investments Co.,realestate,50,0,pending
 saudi,lst_4100,Makkah Construction and Development Co. (MCDC),realestate,50,0,pending

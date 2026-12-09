@@ -3034,6 +3034,7 @@ const OWNERSHIP = [
   ["civil_defence","moi_q","operates under","v"],
   ["golden_pass_lng","qatarenergy","joint venture","v"],
   ["indosat_ooredoo","ooredoo","indirect stake held via the Ooredoo Hutchison Asia Pte Ltd joint-holding company (a 50/50 JV with CK Hutchison) which is not yet its own node in the map","ns"],
+  ["qewc","qatar_holding","major_shareholder_~28pct","ns"],
 ];
 
 const FAMILY = [

@@ -674,6 +674,7 @@ const PEOPLE = [
   {id:"ananthakrishnan_ganesan", n:"Ananthakrishnan Ganesan", t:2, p:58, s:"industry", roles:[
     ["fujport","Director - IT","executive","v"]]},
   {id:"craig_williams", n:"Craig Williams", t:2, p:58, s:"industry", roles:[
+    ["fujairah_ports","Director - HSE Department","executive","v"],
     ["fujport","Director - HSE","executive","v"]]},
   {id:"ali_al_marshoodi", n:"Ali Al Marshoodi", t:2, p:58, s:"industry", roles:[
     ["fujport","Director - Port Security","executive","v"]]},
@@ -942,8 +943,6 @@ const PEOPLE = [
   {id:"mohamed_ali_musabbeh", n:"Mohamed Ali Musabbeh Al Nuaimi", t:2, p:62, s:"gov", roles:[
     ["rak_properties","Deputy Chairman","board","v"],
     ["rak_chamber","Chairman","board","v"]]},
-  {id:"munther_mohammed_bin", n:"Munther Mohammed Bin Shaker", t:2, p:58, s:"gov", roles:[
-    ["rak_municipality","Director General","executive","v"]]},
   {id:"sheikh_saif_bin", n:"Sheikh Saif bin Hamad Al Sharqi", t:2, p:62, s:"gov", roles:[
     ["ffza","Chairman","board","ns"]]},
   {id:"sharief_habib_al", n:"Sharief Habib Al Awadhi", t:2, p:58, s:"gov", roles:[
@@ -1346,8 +1345,6 @@ const PEOPLE = [
     ["rak_ded","Director General of RAK Department of Economic Development","executive","v"]]},
   {id:"munther_bin_shekar", n:"Munther bin Shekar Al Zaabi", t:2, p:58, s:"gov", roles:[
     ["rak_municipality","Director General of Ras Al Khaimah Municipality","executive","v"]]},
-  {id:"abdulaziz_saeed_bin", n:"Abdulaziz Saeed bin Butti Al Muhairi", t:2, p:62, s:"health", roles:[
-    ["sharjah_health_auth","Chairman of Sharjah Health Authority","board","v"]]},
   {id:"amal_ahmed_al", n:"Amal Ahmed Al Qatari Al Suwaidi", t:2, p:58, s:"health", roles:[
     ["sharjah_health_auth","Director of Sharjah Health Authority (Vice President)","executive","v"]]},
   {id:"marwan_ahmed_al", n:"Marwan Ahmed Al Ali", t:2, p:58, s:"finance", roles:[
@@ -1483,8 +1480,6 @@ const PEOPLE = [
     ["fujairah_culture_media","Director-General","executive","v"]]},
   {id:"sheikh_faisal_bin_b", n:"Sheikh Faisal bin Saud Al Qasimi", t:2, p:58, s:"gov", roles:[
     ["sharjah_airport_auth","Director of the Sharjah Airport Authority","executive","v"]]},
-  {id:"abdulaziz_al_mheiri", n:"Abdulaziz Al Mheiri", t:2, p:62, s:"health", roles:[
-    ["sharjah_healthcare_city","Chairman","board","v"]]},
   {id:"sheikh_mohammed_bin_b_b_b_b", n:"Sheikh Mohammed bin Abdullah Al Nuaimi", t:2, p:62, s:"gov", roles:[
     ["city_univ_ajman","Vice Chairman of the Board of Trustees","board","ns"],
     ["ajman_ports_customs","Chairman","board","v"]]},
@@ -2125,6 +2120,8 @@ const FAMILY = [
 ];
 
 const AKA = {
+  munther_bin_shekar:["Munther Mohammed Bin Shaker"],
+  abdelaziz_saeed_obaid:["Abdulaziz Saeed bin Butti Al Muhairi","Abdulaziz Al Mheiri"],
   aisha_rashid_ali:["Aisha Rashid Ali Bin Dimas Al Suwaidi"],
   crescent:["Crescent Group"],
   sultan_qasimi:["Sultan Al Qasimi","Sultan bin Muhammad","Sultan bin Muhammad Al Qasimi","Sultan bin Mohammed Al Qasimi","Ruler of Sharjah"],

@@ -2575,6 +2575,8 @@ const PEOPLE = [
     ["iru_kuwait","Acting Deputy Head of the Insurance Regulatory Unit","board","ns"]]},
   {id:"khaled_al_mashaan", n:"Khaled Al-Mashaan", t:2, p:62, s:"realestate", roles:[
     ["lst_argan","Vice Chairman and Chief Executive Officer","board","ns"]]},
+  {id:"magdy_al_jubaili", n:"Magdy Al-Jubaili", t:2, p:60, s:"materials", roles:[
+    ["lst_shuaiba","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

@@ -4004,6 +4004,22 @@ const PEOPLE = [
     ["al_areen","Chief Executive Officer","executive","v"]]},
   {id:"mian_muhammad_younis", n:"Mian Muhammad Younis", t:2, p:62, s:"finance", roles:[
     ["faysal_bank","Chairman / Non-Executive Director","board","v"]]},
+  {id:"khaldoon_saeed_subhi", n:"Khaldoon Saeed Subhi Al Haj Hasan", t:2, p:60, s:"finance", roles:[
+    ["gbcorp","Chief Executive Officer (GFH Equities, formerly GBCORP B.S.C.(c))","executive","v"]]},
+  {id:"isa_sami_ahmed", n:"Isa Sami Ahmed Al Mannai", t:2, p:58, s:"gov", roles:[
+    ["moj","Undersecretary of Justice and Islamic Affairs and Waqf","executive","v"]]},
+  {id:"dana_khamees_abdulrahman", n:"Dana Khamees Abdulrahman Al Zayani", t:2, p:58, s:"gov", roles:[
+    ["moj","Undersecretary for Planning, Family Reconciliation and Alimony","executive","v"]]},
+  {id:"mohammed_taher_mohammed", n:"Mohammed Taher Mohammed Saleh Al Qattan", t:2, p:58, s:"gov", roles:[
+    ["moj","Assistant Undersecretary for Islamic Affairs","executive","v"]]},
+  {id:"khalil_abdulrasool_hassan", n:"Khalil Abdulrasool Hassan Bucheeri", t:2, p:58, s:"gov", roles:[
+    ["moj","Assistant Undersecretary for Research and Resources","executive","v"]]},
+  {id:"ahmed_mohammed_ahmed", n:"Ahmed Mohammed Ahmed Al Namrooti", t:2, p:58, s:"gov", roles:[
+    ["nbr","Director of the Tax Policies Directorate","executive","ns"]]},
+  {id:"marwan_elaraby", n:"Marwan Elaraby", t:2, p:58, s:"finance", roles:[
+    ["bluefive_capital","President - MENA","executive","ns"]]},
+  {id:"ashish_mehta", n:"Ashish Mehta", t:2, p:58, s:"finance", roles:[
+    ["bluefive_capital","Director (Head of Muscat Office)","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

@@ -151,7 +151,7 @@ rani,Rani Raad,imi,International Media Investments,CEO,executive,v,
 shaikha_dhaheri,Dr. Shaikha Salem Al Dhaheri,ead,Environment Agency – Abu Dhabi,Secretary-General,executive,v,
 ali_tadweer,Ali Al Dhaheri,tadweer,Tadweer Group,Managing Director & CEO,executive,v,
 mohamed_butti,Sheikh Mohamed bin Butti Al Hamed,dasholding,Das Holding,Chairman,board,ns,
-obaid_aljaber,Obaid Khaleefa Al Jaber,aljaber,Al Jaber Group,Chairman,board,ns,
+obaid_aljaber,Obaid Khaleefa Al Jaber,aljaber,Al Jaber Group,Founder & Chairman,board,ns,
 essam_tamimi,Essam Al Tamimi,altamimi,Al Tamimi & Company,Founder & Senior Partner,executive,v,
 nasser_nowais,Nasser Al Nowais,rotana,Rotana Hotels,Co-founder & Chairman,board,v,
 amr_menhali,Amr Al Menhali,waha,Waha Capital,CEO (2019–2020),executive,v,former:until Oct 2020
@@ -1417,7 +1417,6 @@ tariq_humaid_al,Tariq Humaid Al Tayer,federal_national_council,,First Deputy Spe
 fatema,Fatema Al Nuaimi,ruwais_lng,Ruwais LNG,CEO ADNOC Gas,executive,v,
 tariq_bin_hendi,Tariq bin Hendi,astra_tech,Astra Tech,Managing Director and Board Member,executive,ns,
 mohamed_yahya_alseiari,Mohamed Yahya Alseiari,skmc_abu_dhabi,,Chief Medical Officer,executive,v
-obaid_khaleefa_jaber,Obaid Khaleefa Jaber Al Murri,aljaber,,Founder & Chairman,board,ns
 sameer_al_maskari,Sameer Al Maskari,astra_tech,,Chief Human Resources Officer,executive,ns
 tareq_hosani,Tareq Abdul Raheem Al Hosani,calidus,Calidus Holding,Chairman of Calidus,board,ns,
 ahmed_al_shamsi,Ahmed Al Shamsi,trojan,Trojan Holding,Group Chief Executive Officer,executive,ns,
@@ -1630,9 +1629,9 @@ tahnoun,H.H. Sheikh Tahnoon bin Zayed Al Nahyan,judan_financial,Judan Financial 
 alsuwaidi_adq,Mohamed Hassan Alsuwaidi,judan_financial,Judan Financial Holding,"Vice Chairman, Managing Director and CEO",executive,v,
 tahnoun,H.H. Sheikh Tahnoon bin Zayed Al Nahyan,irh,International Resources Holding PJSC,Chairman,board,ns,
 ali_rashed_mohammed,Ali Rashed Mohammed Al Rashdi,irh,International Resources Holding PJSC,Chief Executive Officer,executive,ns,
-sultan_jaber,Dr. Sultan Ahmed Al Jaber,riq,RIQ (Reinsurance Intelligence Quotient),Chairman,board,ns,
-alsuwaidi_adq,Mohamed Hassan Alsuwaidi,riq,RIQ (Reinsurance Intelligence Quotient),Board Member,board,ns,
-syed_basar,Syed Basar Shueb,riq,RIQ (Reinsurance Intelligence Quotient),Board Member,board,ns,
+sultan_jaber,Dr. Sultan Ahmed Al Jaber,riq,RIQ (Reinsurance Intelligence Quotient),Chairman,board,v,
+alsuwaidi_adq,Mohamed Hassan Alsuwaidi,riq,RIQ (Reinsurance Intelligence Quotient),Board Member,board,v,
+syed_basar,Syed Basar Shueb,riq,RIQ (Reinsurance Intelligence Quotient),Board Member,board,v,
 sofia_abdellatif_lasky,Sofia Abdellatif Lasky,riq,RIQ (Reinsurance Intelligence Quotient),Board Member,board,ns,
 gagan_banga,Gagan Banga,sammaan_capital,,Vice-Chairman and Managing Director,executive,v
 dinabandhu_mohapatra,Dinabandhu Mohapatra,sammaan_capital,,Interim Chairman,board,ns
@@ -2022,3 +2021,7 @@ taylor_lawrence,Taylor Lawrence,raytheon_em,,Chairman Raytheon Emirates Board,bo
 ali_rashed_al,Ali Rashed Al Rashedi,first_women_bank,,Chairperson,board,v
 farrukh_iqbal_khan,Farrukh Iqbal Khan,first_women_bank,,President & CEO,executive,v
 ali_nimer,Ali Nimer,ankabut,Ankabut (UAE's Advanced National Research and Education Network),Chief Executive Officer,executive,ns,
+mansoori_doh,Mansoor Ibrahim Al Mansoori,bayanat_ai,Bayanat AI,Chairman,board,v,
+karim,Karim Michel Sabbagh,bayanat_ai,Bayanat AI,Managing Director,executive,v,
+kiril_evtimov,Kiril Evtimov,bayanat_ai,Bayanat AI,Board Member,board,v,
+amal_nasser_al,Amal Nasser Al Jaberi,kuec,,Chief Executive Officer,executive,ns
