@@ -367,6 +367,13 @@ const INSTITUTIONS = [
   {id:"clear_channel", n:"Clear Channel Outdoor Holdings", s:"comm", t:2, p:68, short:"Clear Channel"},
   {id:"kuec", n:"Khalifa University Enterprises Company", s:"education", t:1, p:68, short:"KUEC"},
   {id:"ankabut", n:"Ankabut (UAE's Advanced National Research and Education Network)", s:"education", t:2, p:62, short:"Ankabut"},
+  {id:"unifrutti", n:"Unifrutti Group", s:"consumer_stap", t:3, p:56, short:"Unifrutti"},
+  {id:"arcera", n:"Arcera", s:"health", t:2, p:60, short:"Arcera"},
+  {id:"plenary_me", n:"Plenary Middle East", s:"industry", t:2, p:58, short:"Plenary ME"},
+  {id:"tbx_nexxia", n:"TBX Nexxia", s:"industry", t:3, p:54, short:"TBX Nexxia"},
+  {id:"aircarbon_exch", n:"AirCarbon Exchange", s:"finance", t:3, p:54, short:"AirCarbon Exch."},
+  {id:"adcp", n:"Abu Dhabi Catalyst Partners", s:"finance", t:3, p:56, short:"ADCP"},
+  {id:"micad", n:"MICAD Credit JV", s:"finance", t:3, p:56, short:"MICAD"},
 ];
 
 const PEOPLE = [
@@ -1246,6 +1253,7 @@ const PEOPLE = [
     ]},
   {id:"ludovic_nobili", n:"Ludovic Nobili", t:2, p:58, s:"finance", roles:[
     ["adcb","Group Chief Corporate, Wealth & Investment Banking Officer","executive","v"],
+    ["nmc_healthcare","Chairman, Non-Executive Director","board","v"],
     ]},
   {id:"mohammed_al_jayyash", n:"Mohammed Al Jayyash", t:2, p:58, s:"finance", roles:[
     ["adcb","Group Chief Operating Officer","executive","v"],
@@ -2861,6 +2869,7 @@ const PEOPLE = [
   {id:"arif_al_hammadi", n:"Arif Al Hammadi", t:2, p:52, s:"industry", roles:[
     ["sanad","Board Member","board","v"],
     ["khalifa_u","Executive Vice President","executive","v"],
+    ["ankabut","Chairman, Ankabut Executive Board","board","v"],
     ]},
   {id:"ebraheem_budebs", n:"Ebraheem Budebs", t:2, p:58, s:"industry", roles:[
     ["sanad","Group Head, Human Resources","executive","v"],
@@ -3273,7 +3282,7 @@ const PEOPLE = [
     ["nmc_healthcare","Group Chief Executive Officer","executive","v"],
     ]},
   {id:"kevin_taylor", n:"Kevin Taylor", t:2, p:62, s:"health", roles:[
-    ["nmc_healthcare","Chairman","board","v"],
+    ["nmc_healthcare","Chairman (until 2026; succeeded by Ludovic Nobili)","board","v","former:until Dec 2026"],
     ]},
   {id:"ghassan_aouad", n:"Ghassan Aouad", t:2, p:58, s:"education", roles:[
     ["abu_dhabi_university","Chancellor","executive","v"],
@@ -4524,6 +4533,7 @@ const PEOPLE = [
   {id:"isabel_afonso", n:"Isabel Afonso", t:2, p:60, s:"health", roles:[
     ["acino","Chief Executive Officer, Arcera Life Sciences (ADQ's holding company for Acino)","executive","v"],
     ["birgi_mefar","Chief Executive Officer, Arcera Life Sciences (ADQ's holding company for Birgi Mefar)","executive","v"],
+    ["arcera","Chief Executive Officer","executive","ns"],
     ]},
   {id:"sunil_bhilotra", n:"Sunil Bhilotra", t:2, p:60, s:"health", roles:[
     ["acino","Managing Director & Interim CEO","executive","v"],
@@ -5496,6 +5506,12 @@ const PEOPLE = [
   {id:"amal_nasser_al", n:"Amal Nasser Al Jaberi", t:2, p:60, s:"education", roles:[
     ["kuec","Chief Executive Officer","executive","ns"],
     ]},
+  {id:"ray_misfeldt", n:"Ray Misfeldt", t:2, p:60, s:"industry", roles:[
+    ["guardian_fire_svcs","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"chris_carsten", n:"Chris Carsten", t:2, p:60, s:"industry", roles:[
+    ["kanawha_scales","Chief Executive Officer","executive","v"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -5808,6 +5824,13 @@ const OWNERSHIP = [
   ["clear_channel","mubadala_capital","co-owner with TWG Global; ~$6.2bn all-cash take-private acquisition completed 14 Oct 2026","v"],
   ["kuec","khalifa_u","subsidiary (commercial/investment arm)","v"],
   ["ankabut","kuec","subsidiary (new CEO appointed by KUEC, Dec 2026)","ns"],
+  ["unifrutti","adq","majority equity stake (2022)","v"],
+  ["arcera","adq","wholly owned life-sciences holding company","v"],
+  ["plenary_me","adq","co-development/investment platform; ADQ holds 49% of parent Plenary Group","v"],
+  ["tbx_nexxia","mubadala","49% JV with Tubacex Group (OCTG manufacturing)","v"],
+  ["aircarbon_exch","mubadala","strategic minority stake (~20%)","v"],
+  ["adcp","mubadala_capital","JV with Alpha Wave Global (ex-Falcon Edge), $1.65bn ADGM fund","v"],
+  ["micad","mubadala_capital","private-credit JV managed by Mubadala Capital; Alpha Dhabi Holding holds 40%","v"],
 ];
 
 const FAMILY = [
@@ -5921,4 +5944,5 @@ const AKA = {
   vision_bank:["Anglo-Gulf Trade Bank","AGTB"],
   menzies_aviation:["John Menzies","NAS"],
   ankabut:["UAE NREN","National Research and Education Network"],
+  aircarbon_exch:["ACX"],
 };

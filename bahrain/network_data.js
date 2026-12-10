@@ -41,7 +41,7 @@ const INSTITUTIONS = [
   {id:"beyon",     n:"Beyon (Batelco Group)",         s:"comm", t:1, p:70, short:"Beyon"},
   {id:"gulfair",   n:"Gulf Air Group",                s:"industry", t:1, p:70, short:"Gulf Air"},
   {id:"investcorp", n:"Investcorp",                   s:"finance", t:1, p:76, short:"Investcorp"},
-  {id:"gfh",       n:"GFH Financial Group",           s:"finance", t:2, p:64, short:"GFH"},
+  {id:"gfh",       n:"GFH Bank B.S.C.",           s:"finance", t:2, p:64, short:"GFH"},
   {id:"abc",       n:"Bank ABC",                      s:"finance", t:2, p:64, short:"Bank ABC"},
   {id:"nbb",       n:"National Bank of Bahrain",      s:"finance", t:2, p:64, short:"NBB"},
   {id:"bic",       n:"Bahrain International Circuit (F1)", s:"consumer_disc", t:2, p:64, short:"BIC"},
@@ -4169,6 +4169,7 @@ const FAMILY = [
 ];
 
 const AKA = {
+  gfh:["GFH Financial Group","GFH"],
   kinghamad:["King Hamad"],
   salman_cp:["Salman bin Hamad","Crown Prince Salman"],
   mumtalakat:["Mumtalakat"],

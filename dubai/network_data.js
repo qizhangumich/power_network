@@ -68,7 +68,7 @@ const INSTITUTIONS = [
   {id:"lst_airarabia", n:"Air Arabia PJSC", s:"industry", t:2, p:68, short:"Air Arabia"},
   {id:"lst_parkin", n:"Parkin Company P.J.S.C.", s:"industry", t:2, p:60, short:"Parkin"},
   {id:"lst_etihadenergy", n:"Etihad Energy Holding PJSC", s:"industry", t:2, p:58, short:"ETIHADENERGY"},
-  {id:"lst_gfh", n:"GFH Financial Group B.S.C.", s:"finance", t:2, p:60, short:"GFH Financial Group"},
+  {id:"lst_gfh", n:"GFH Bank B.S.C.", s:"finance", t:2, p:60, short:"GFH Bank B.S.C."},
   {id:"lst_alansari", n:"Al Ansari Financial Services PJSC", s:"finance", t:2, p:60, short:"Al Ansari Exchange"},
   {id:"lst_nind", n:"National Industries Group Holding K.P.S.C.", s:"conglomerate", t:2, p:50, short:"NIND"},
   {id:"lst_tabreed", n:"National Central Cooling Company PJSC (Tabreed)", s:"utilities", t:2, p:64, short:"Tabreed"},
@@ -2781,6 +2781,7 @@ const PEOPLE = [
   {id:"najeh_awad", n:"Najeh Awad", t:2, p:58, s:"industry", roles:[
     ["arabtec","Acting Group Chief Financial Officer","executive","ns","former:until Oct 2022"]]},
   {id:"yousuf_hamad_al", n:"Yousuf Hamad Al Shaibani", t:2, p:62, s:"tech", roles:[
+    ["desc","Chief Executive","executive","v"],
     ["mbrsc","Vice Chairman of the Board of Directors","board","ns"]]},
   {id:"humaid_ali_al", n:"Humaid Ali Al Mohsen", t:2, p:52, s:"tech", roles:[
     ["mbrsc","Board Member","board","ns"]]},
@@ -3420,6 +3421,12 @@ const PEOPLE = [
     ["bayut","General Counsel and Board Member, Dubizzle Group","board","ns"]]},
   {id:"tarik_humaid_al", n:"Tarik Humaid Al Tayer", t:2, p:62, s:"gov", roles:[
     ["diac","Chairman of the Board of Directors","board","ns"]]},
+  {id:"tamim_mohammed_al", n:"Tamim Mohammed Al Muhairi", t:2, p:62, s:"gov", roles:[
+    ["desc","Vice Chairman of the Board","board","v"]]},
+  {id:"youssef_hassan_al", n:"Youssef Hassan Al-Mutawa", t:2, p:58, s:"gov", roles:[
+    ["dubai_prosecution","Assistant Attorney General","executive","v"]]},
+  {id:"jehad_kazim", n:"Jehad Kazim", t:2, p:58, s:"gov", roles:[
+    ["diac","Executive Director","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -3611,7 +3618,7 @@ const AKA = {
   tecom:["Dubai Science Park"],
   tanfeeth:["Tanfeeth"],
   lst_etihadenergy:["Gulf Navigation Holding", "GULFNAV"],
-  lst_gfh:["GFH Bank"],
+  lst_gfh:["GFH Bank","GFH Financial Group","GFH Financial Group B.S.C."],
   dxbairports:["Dubai Airport"],
   emirates:["Emirates Airlines","Emirates Airline"],
   dh_entertainment:["Dubai Parks and Resorts","DXB Entertainments"],

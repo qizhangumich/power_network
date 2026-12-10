@@ -2867,6 +2867,12 @@ const PEOPLE = [
     ["lst_qisi","Chief Executive Officer","executive","ns"]]},
   {id:"abdullah_bin_ali", n:"Abdullah bin Ali Al-Assiri", t:2, p:60, s:"finance", roles:[
     ["lst_akhi","Chief Executive Officer","executive","ns"]]},
+  {id:"mubarak_bin_fraish", n:"Mubarak bin Fraish Al Salem", t:2, p:52, s:"gov", roles:[
+    ["cmc","Vice President","board","v"]]},
+  {id:"hamad_mohammed_al", n:"Hamad Mohammed Al Fahida", t:2, p:58, s:"comm", roles:[
+    ["q_post","Chief Operating Officer","executive","v"]]},
+  {id:"mohammed_al_hardan", n:"Mohammed Al-Hardan", t:2, p:62, s:"comm", roles:[
+    ["qnbn","Vice Chairman","board","v"]]},
 ];
 
 const OWNERSHIP = [

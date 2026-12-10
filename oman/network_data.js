@@ -2429,6 +2429,12 @@ const PEOPLE = [
     ["oaaaqa","CEO","executive","ns"]]},
   {id:"rahma_ibrahim_al", n:"Rahma Ibrahim Al Mahrouqi", t:2, p:62, s:"education", roles:[
     ["oaaaqa","Chairman of the Board (Minister of Higher Education, Research and Innovation)","board","ns"]]},
+  {id:"sreenath_hebbar", n:"Sreenath Hebbar", t:2, p:60, s:"utilities", roles:[
+    ["lst_shps","Chief Executive Officer","executive","v"]]},
+  {id:"fahad_khamis_al", n:"Fahad Khamis Al Bulushi", t:2, p:60, s:"finance", roles:[
+    ["lst_tfci","Acting Chief Executive Officer (former CFO)","executive","ns"]]},
+  {id:"tariq_sulaiman_al", n:"Tariq Sulaiman Al Farsi", t:2, p:60, s:"finance", roles:[
+    ["lst_nfci","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

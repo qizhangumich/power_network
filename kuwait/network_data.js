@@ -2577,6 +2577,16 @@ const PEOPLE = [
     ["lst_argan","Vice Chairman and Chief Executive Officer","board","ns"]]},
   {id:"magdy_al_jubaili", n:"Magdy Al-Jubaili", t:2, p:60, s:"materials", roles:[
     ["lst_shuaiba","Chief Executive Officer","executive","ns"]]},
+  {id:"mohammed_jassim_al", n:"Mohammed Jassim Al Marzouq", t:2, p:62, s:"realestate", roles:[
+    ["lst_tam","Chairman","board","v"]]},
+  {id:"abdulwahab_marzouq_al", n:"Abdulwahab Marzouq Al Marzouq", t:2, p:62, s:"realestate", roles:[
+    ["lst_tam","Vice Chairman","board","v"]]},
+  {id:"meshal_jassim_al", n:"Meshal Jassim Al Marzouq", t:2, p:62, s:"realestate", roles:[
+    ["lst_tam","Vice Chairman","board","v"]]},
+  {id:"mahmoud_dawood_al", n:"Mahmoud Dawood Al Marzouq", t:2, p:60, s:"realestate", roles:[
+    ["lst_tam","CEO - Real Estate","executive","v"]]},
+  {id:"talal_al_roumi", n:"Talal Al-Roumi", t:2, p:58, s:"gov", roles:[
+    ["kfsd","Director General","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
