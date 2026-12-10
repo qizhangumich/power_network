@@ -1,0 +1,5 @@
+# Finstreet Capital and Masdar announce strategic partnership to advance renewable energy financing
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQeTBVZEFmNzhLc2lXLWNiQmJQMVZLWlo3cF9iZ254WVhfc2syUU5zbE9iNllCb3p1WUZ5VWJ2MS1TWjhZRi1GblZydG8wSWN4QUV5TTdaMlotVDY2T1lRdGF6UlFYWEktRGhkR3pNYzRKVFhIUjdlV2hjblplamlGbFFtMG02YXBlaklzTXppUDVUU0R1N0FQVFYtSmkzdU1mbnVTZWo2ZmtiU2wyS1RSbHNheGRFYlJmbjBuNEQtN01LN2xMTmRYTFoxQ2FDcmt1RTBwUWlDZ2NoZTQ1Vk5YNXZmNFBuNjEyc2tQdGFPb3o?oc=5
+
+Finstreet Capital and Masdar announce strategic partnership to advance renewable energy financing    Zawya

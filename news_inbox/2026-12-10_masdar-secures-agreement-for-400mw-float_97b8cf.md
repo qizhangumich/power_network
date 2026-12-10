@@ -1,0 +1,5 @@
+# Masdar Secures Agreement For 400Mw Floating Solar Project In Malaysia
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYmlJVDBNUXJrQkwwX0JiQVR5NmNtYmhkVjlnQnFFYWZEcWlrbnBnMFQybklBOHRWYjJtcVVHLXp0NktKY200VnN4RW04NE12NFRRd1R0X1Rlek9ZczhFU3ItcXlkTVVqRmsxVDZMbDBaZTZqb3pwUEhPRzM1U3lXdXpXSURUNF83WG5fc19OUFBQdmRpYjFydTRsZWMwX0Rwa3pQTkpJclhqTUg0d3F2ME9VaVhYM1RSdVNlMHkzZ3NvdHZTUVd5WEdCdXM2OEp2cVUzLXFB?oc=5
+
+Masdar Secures Agreement For 400Mw Floating Solar Project In Malaysia    TradingView

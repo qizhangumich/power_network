@@ -1,0 +1,5 @@
+# Etihad Elevates Luxury Travel with New Collectable MEMO Paris Amenity Kits
+source: Travelling for Business
+url: https://news.google.com/rss/articles/CBMitwFBVV95cUxQWFk5Ym1RbzMyR1NQNGRzbjM0YjJoNGZnYkpZcWVrUnBkNHJlZUxUajQ3bjZFMmtQSFZ3Q0htZEFVdHFvZlp2dVMwRFlLQTZibEN6NW9BNVZLSmQyOVg5R25UQnd0T0FyaXRSNmlfZEhJcUw2R3VMN0owVlFzT2FtTjNuZmlHbURDQ2MxNkhqY1dpaG5wX3ZzY21rNnFjUHNqTVBMTHpZVFF2QUl3QU9YYjZuR2xaWlk?oc=5
+
+Etihad Elevates Luxury Travel with New Collectable MEMO Paris Amenity Kits    Travelling for Business

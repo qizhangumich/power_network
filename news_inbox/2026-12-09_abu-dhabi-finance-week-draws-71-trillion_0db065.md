@@ -1,0 +1,5 @@
+# Abu Dhabi Finance Week draws $71 trillion in global assets as emirate courts capital
+source: Fortune
+url: https://news.google.com/rss/articles/CBMizwFBVV95cUxQTHBtUXpOSzBpaTFyWEZ5cTM2bGdQakN5SFpDb2lmeHJsX0lHOGFwQkg5Wk5JRVZoMnJpcXU3a25icTVYUmdYbWs5SWREZGFJNmdQNWdpY0pPRjU1ZXJFNU1hbW9qb19wd0dETG9wdjU0QzM4c1R5YkpPUkJROGdEUnR4S2ttMnBneGhzR2pTNlRIZlUzQW85UFE5UHd4ZWlZMU50bXVLc0xLLTJIRmFuSklaSzQwZ3FjdXJjQ3JyZDZGUGpKNHhmTGM2cEhqYjg?oc=5
+
+Abu Dhabi Finance Week draws $71 trillion in global assets as emirate courts capital    Fortune

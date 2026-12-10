@@ -1,0 +1,5 @@
+# TAQA and NYU Abu Dhabi partner to take locally developed desalination membranes to industrial testing
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi9gFBVV95cUxPMEk1eVJoOTNhREdZcUstNnFINW9HMDFfanhYSnVudnZ0MmdRaDJUR3piM3lGdFRYamd0OWZIc1YxVVFHaHNLZlh4V0JWa2dOQWFWaXJwckRURk51N1ZVVEswOW50ZFRKdk1tQVN3Rm4tcktZYkxyMmVNWjFnWFFFdkRZMW9XVTFuMEF6bmxWNUNkYWFRdC1qSWpaS0lQX3pySEN3NkdvSkVCMzZCd0d5UWczOEIzSHB5UTdZaFlKMG5lX3lJbDFiYU9pMlhpS1dHZWxLUmgtWVdtY1FZSll3V1U5eU54d2VyLXV6YUtjbDl5TzIta1E?oc=5
+
+TAQA and NYU Abu Dhabi partner to take locally developed desalination membranes to industrial testing    Zawya

@@ -1,0 +1,5 @@
+# Etihad Airways to offer 800 first-class seats per day by 2035 on soaring premium travel demand
+source: Arabian Business
+url: https://news.google.com/rss/articles/CBMi3gFBVV95cUxOenJSLWwxMXZRQ1VEV1h5YXVWQlE4VjRxSldyRjVFQTRQdWxJQmh1Q1pWY0stNXNic3JOX1BpRVBlTVd3VEpDSV9RME1aY0pwWTZHRjJNemgzWHN4Rkl2TDJ6c2tYN2lCYTRUUmNNV0pkbndRMHdVTmVwdm91bWpoUVhTQWtudkhlbEg4SXZ0VVZMa1JSd0dXNEtuTm9GbE1uRjFVQWRablBQYlJVc1lPVUVsRHNNZ21VRWc5XzlvY3J3UnhqcVRYMHRTMVBydWFHRm45bHBpUGt0ZDRialE?oc=5
+
+Etihad Airways to offer 800 first-class seats per day by 2035 on soaring premium travel demand    Arabian Business

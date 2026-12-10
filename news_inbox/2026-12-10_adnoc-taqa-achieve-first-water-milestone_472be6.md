@@ -1,0 +1,5 @@
+# ADNOC, TAQA Achieve First Water Milestone at Major Seawater Project
+source: ChemAnalyst
+url: https://news.google.com/rss/articles/CBMirAFBVV95cUxQR0p3bGktTWp2U2xaOUhCeFM0Qy1wZUtFWnlhcmdONlNIaWUybGpDS19IN3g3eTJWaXl2dVh4X0tIanFsQy1YWFFvMndIRlZxZldzWDQ5Mi1aYjNyQUhUT1BXckR4TEZQa2QzdmhMbTh1UEVaZWVPblBXaUlqVGRiM1hRcFdqdmFrNnllYno4R0tEWi13Y2dDOURKcTZjVXFScWREZFVuRkJoWkJL?oc=5
+
+ADNOC, TAQA Achieve First Water Milestone at Major Seawater Project    ChemAnalyst

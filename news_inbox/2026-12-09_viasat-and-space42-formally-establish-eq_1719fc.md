@@ -1,0 +1,5 @@
+# Viasat and Space42 Formally Establish Equatys; Name Viasat Prime Contractor
+source: Via Satellite
+url: https://news.google.com/rss/articles/CBMiygFBVV95cUxNVzlSMC00OVVTUFVpTzk1N0JXSUxWOG5yWUlack1KaHZURldqSUR4M0NkOWtiaWkzX1k1M1FndEhPcFdSM0ZQOHFTVFZtNVo4Z3lvN2xVTjlfT3c3TXJpek1wUjh2dkNVMFNVMmczd3VlczZ3T0tYMEx6b21YVGxiREo0R01OdGhxdnA0bUNiYU5lREM5alJhQlItVDRXWjZjbWw5RzI0NUh3WndldDVZU3UtZ3FVX3ZYcjRPRDNKSjcyWGtlWW5ESGJ3?oc=5
+
+Viasat and Space42 Formally Establish Equatys; Name Viasat Prime Contractor    Via Satellite

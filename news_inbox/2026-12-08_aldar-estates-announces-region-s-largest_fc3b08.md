@@ -1,0 +1,5 @@
+# Aldar Estates announces region’s largest robotic fleet to lead new era in real estate services
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi6wFBVV95cUxObkJJUUVSMUtGWHpQajlzY1pjaGtWc2FFVTloa1JwcUF4bW9uTVVnLWpVOGxWN1EzOHpzcHVRYnBBS29aalV3NWZyU2E4OWgwcU1mckV5WUdBdHRFejJ2cGkwTVk1NFJVZlNpZkdFUHJkN2tVTlhoQkd2NlVsVVI1TDlRdGFPYW9Ua3hhTUlxeHBmdjAyLTdMZlUtclF4UDFDaVFPWmxQOVdXTExhZUJUV1gzUDNHUGtyaVF3NHpLLTg0UFhxaVVGdm1rM1NvWm1iUkZHVVp2MV94ZEhpM3dUeHltRmFMcXdraHRJ?oc=5
+
+Aldar Estates announces region’s largest robotic fleet to lead new era in real estate services    Zawya

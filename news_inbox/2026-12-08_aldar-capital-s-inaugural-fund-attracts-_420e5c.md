@@ -1,0 +1,5 @@
+# Aldar Capital's inaugural fund attracts $400m in anchor commitments
+source: TradeArabia
+url: https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpMOXFvUUxOVHRPT1BiNmRCUGJud2ZhRnl6b2hhRzJ3bHFHV3NrMXBIQjdpcDdob3VmdHJSNFFPeVo1azNjLVZ4cldLUWc5U012Zk41aHdocU5neFBsR2E2X0pZT2ZwUWNvVzhwc0VKT0V4YXg2OW9DVlU3OWN3aGx3ZnM5OE82bzhQajRDc2s2OG9qb2tDNGJfTjlfNVo0NE9VOE04S19rSWVsS1E?oc=5
+
+Aldar Capital's inaugural fund attracts $400m in anchor commitments    TradeArabia

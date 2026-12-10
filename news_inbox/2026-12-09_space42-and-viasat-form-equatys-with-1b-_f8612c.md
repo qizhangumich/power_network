@@ -1,0 +1,5 @@
+# Space42 and Viasat form Equatys with $1B in equity commitments
+source: StreetInsider
+url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbjd3cm5OWVRydV9ZX09RT19Ea1dkS3lOLXVZRjVWU1hLNVhvUEdNbjI0SHE3QWh6c1o0UmlqanA2SG5zcVp5SHpodTdRNnhuV2E2VlJzS0JHZGJEOEQ1SGE0VzBnTVJ4WFBhTmFsNnhYNVNORlNfb0dhYkE5V2hWNjBOaHJ3aWhpN3FsMUdjbGdXQWUtTmR0TWZHNV91NVhrX1BjeGVqazhrUFBLNkdKSk9WTmFrbWpwVHZsMGtvSUI?oc=5
+
+Space42 and Viasat form Equatys with $1B in equity commitments    StreetInsider
