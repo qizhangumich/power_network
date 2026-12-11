@@ -2873,6 +2873,10 @@ const PEOPLE = [
     ["q_post","Chief Operating Officer","executive","v"]]},
   {id:"mohammed_al_hardan", n:"Mohammed Al-Hardan", t:2, p:62, s:"comm", roles:[
     ["qnbn","Vice Chairman","board","v"]]},
+  {id:"nasser_rashid_al_b", n:"Nasser Rashid Al Misnad", t:2, p:60, s:"finance", roles:[
+    ["lst_bema","Chief Executive Officer","executive","ns"]]},
+  {id:"ghanim_al_ibrahim", n:"Ghanim Al-Ibrahim", t:2, p:62, s:"realestate", roles:[
+    ["lst_mrds","Chairman of the Board of Directors","board","ns"]]},
 ];
 
 const OWNERSHIP = [

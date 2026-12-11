@@ -294,6 +294,7 @@ const PEOPLE = [
     ["gulf_aviation_acad","Chairman","board","ns"],
     ["ewa_bh","President","executive","v"]]},
   {id:"alrayes_gfh", n:"Hisham Ahmed Al-Rayes", t:2, p:68, s:"finance", roles:[
+    ["al_areen","Chairman","board","v"],
     ["infracorp","Chairman","board","v"],
     ["gfh","Group Chief Executive Officer","executive","v"]]},
   {id:"jennings_abc", n:"Paul Jennings", t:2, p:66, s:"finance", roles:[
@@ -3940,6 +3941,8 @@ const PEOPLE = [
     ["foulath","Chairman of the Board","board","ns"],
     ["bahrain_steel","Chairman of the Board","board","ns"]]},
   {id:"dilip_george", n:"Dilip George", t:2, p:60, s:"materials", roles:[
+    ["usco","Group Chief Executive Officer (Foulath Holding)","executive","v"],
+    ["bahrain_steel","Group Chief Executive Officer (Foulath Holding)","executive","v"],
     ["foulath","Group Chief Executive Officer","executive","ns"]]},
   {id:"ebrahim_mohamed_sharif", n:"Ebrahim Mohamed Sharif Alrayes", t:2, p:62, s:"finance", roles:[
     ["takaful_intl","Chairman","board","v"]]},
@@ -4020,6 +4023,14 @@ const PEOPLE = [
     ["bluefive_capital","President - MENA","executive","ns"]]},
   {id:"ashish_mehta", n:"Ashish Mehta", t:2, p:58, s:"finance", roles:[
     ["bluefive_capital","Director (Head of Muscat Office)","executive","ns"]]},
+  {id:"noor_abdulla_alkooheji", n:"Noor Abdulla AlKooheji", t:2, p:58, s:"realestate", roles:[
+    ["al_areen","Chief Financial Officer","executive","ns"]]},
+  {id:"gabriela_da_silva", n:"Gabriela da Silva Ferrao", t:2, p:46, s:"materials", roles:[
+    ["bahrain_steel","General Manager, Raw Materials","executive","ns"]]},
+  {id:"eman_ebrahim", n:"Eman Ebrahim", t:2, p:46, s:"materials", roles:[
+    ["bahrain_steel","General Manager, Sales and Marketing","executive","ns"]]},
+  {id:"hind_jamal_alsabbagh", n:"Hind Jamal Alsabbagh", t:2, p:58, s:"materials", roles:[
+    ["bahrain_steel","Group Brand and Content Manager (Foulath Holding)","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

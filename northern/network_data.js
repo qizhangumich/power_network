@@ -467,6 +467,7 @@ const PEOPLE = [
   {id:"azza_salem_al", n:"Azza Salem Al Qaseer", t:2, p:58, s:"industry", roles:[
     ["beeah","Chief Marketing Officer","executive","v"]]},
   {id:"nasir_al_shamsi", n:"Nasir Al Shamsi", t:2, p:58, s:"industry", roles:[
+    ["beeah_energy","CEO - Energy Solutions","executive","ns"],
     ["beeah","Chief Transport Officer","executive","v"]]},
   {id:"mostafa_hassan", n:"Mostafa Hassan", t:2, p:58, s:"industry", roles:[
     ["beeah","Chief Audit Officer","executive","v"]]},
@@ -633,6 +634,7 @@ const PEOPLE = [
   {id:"sultan_mohamed_bin", n:"Sultan Mohamed Bin Huwaiden Al Ketbi", t:2, p:62, s:"gov", roles:[
     ["shj_execco","Member (Chairman of Social Services Department)","board","v"]]},
   {id:"maryam_majid_saeed", n:"Maryam Majid Saeed Mohamed Al Shamsi", t:2, p:52, s:"gov", roles:[
+    ["sharjah_social_svcs","Chairman of the Social Services Department","executive","v"],
     ["shj_execco","Member","board","v"]]},
   {id:"aisha_rashid_ali", n:"Aisha Rashid Ali Bin Deemas AlSuwaidi", t:2, p:62, s:"gov", roles:[
     ["epaa","Chairperson","board","v"],
@@ -644,7 +646,7 @@ const PEOPLE = [
   {id:"sheikh_saleh_bin", n:"Sheikh Saleh bin Mohammed bin Hamad Al Sharqi", t:2, p:62, s:"industry", roles:[
     ["fujairah_investment","Chairman, Fujairah National Group (parent of Fujairah Investment Company)","board","v"],
     ["fujairah_ports","Chairman","board","v"],
-    ["fujairah_petroleum","Chairman","board","ns"],
+    ["fujairah_petroleum","Chairman","board","v"],
     ["fujairah_die","Chairman","board","ns"],
     ["nbf","Chairman","board","v"],
     ["fujairah_national","Chairman and Chief Executive Officer","executive","v"],
@@ -1914,7 +1916,7 @@ const PEOPLE = [
   {id:"sager_bin_saud", n:"Sager bin Saud Al Mualla", t:2, p:62, s:"gov", roles:[
     ["uaq_blue_economy","Chairman, Executive Committee of the Sustainable Blue Economy Strategy","board","v"]]},
   {id:"daker_el_rabaya", n:"Daker El-Rabaya", t:2, p:60, s:"industry", roles:[
-    ["beeah_recycling","CEO - BEEAH Recycling","executive","ns"]]},
+    ["beeah_recycling","CEO - BEEAH Recycling","executive","v"]]},
   {id:"salim_al_owais", n:"Salim Al Owais", t:2, p:60, s:"tech", roles:[
     ["re_life","Chief Executive Officer","executive","v"]]},
   {id:"khalid_al_kindi", n:"Khalid Al Kindi", t:2, p:60, s:"industry", roles:[

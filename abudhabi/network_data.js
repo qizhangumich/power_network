@@ -374,6 +374,7 @@ const INSTITUTIONS = [
   {id:"aircarbon_exch", n:"AirCarbon Exchange", s:"finance", t:3, p:54, short:"AirCarbon Exch."},
   {id:"adcp", n:"Abu Dhabi Catalyst Partners", s:"finance", t:3, p:56, short:"ADCP"},
   {id:"micad", n:"MICAD Credit JV", s:"finance", t:3, p:56, short:"MICAD"},
+  {id:"nta", n:"National Telecommunications Authority", s:"gov", t:1, p:68, short:"NTA"},
 ];
 
 const PEOPLE = [
@@ -613,7 +614,7 @@ const PEOPLE = [
   {id:"ahmed_mazrouei", n:"Dr. Ahmed Mubarak Al Mazrouei", t:1, p:78, s:"gov", roles:[
     ["execcouncil","Member","political","v"],
     ["limad","Board Member","board","v"],
-    ["adq","Board Member","board","ns"],
+    ["adq","Board Member","board","v"],
     ["modon","Board Member","board","v"],
     ["scfea","Board Member","board","v"],
     ["xrg","Board Member","board","v"],
@@ -883,11 +884,14 @@ const PEOPLE = [
   {id:"amr_menhali", n:"Amr Al Menhali", t:2, p:52, s:"finance", roles:[
     ["waha","CEO (2019–2020)","executive","v","former:until Oct 2020"],
     ], note:"Former CEO of Waha Capital (2019–2020); succeeded by Ahmed Khalifa Al Mehairi."},
-  {id:"hamad_ameri", n:"Eng. Hamad Al Ameri", t:2, p:60, s:"industry", roles:[
-    ["trojan","CEO","executive","ns"],
+  {id:"hamad_ameri", n:"Eng. Hamad Al Ameri", t:2, p:62, s:"industry", roles:[
+    ["trojan","Chairman","board","ns"],
     ["alphadhabi","Managing Director and Group Chief Executive Officer","executive","v"],
     ["wio","Board Member","board","v"],
     ["uaeu","Member, Board of Trustees","board","v"],
+    ]},
+  {id:"ahmed_al_shamsi_b", n:"Eng. Ahmed Al Shamsi", t:2, p:60, s:"industry", roles:[
+    ["trojan","Group CEO","executive","ns"],
     ]},
   {id:"ahmed_elhoshy", n:"Ahmed El-Hoshy", t:2, p:64, s:"materials", roles:[
     ["fertiglobe","CEO","executive","v"],
@@ -1702,7 +1706,7 @@ const PEOPLE = [
     ["insead","Postgraduate Diploma, Consortium Executive Leadership & Organisation Design","alumni","v"],
     ]},
   {id:"rasha_mortada", n:"Rasha Mortada", t:2, p:58, s:"finance", roles:[
-    ["adcb","Group Chief Compliance Officer","executive","ns"],
+    ["adcb","Group Chief Compliance Officer","executive","v"],
     ]},
   {id:"jane_livingston", n:"Jane Livingston", t:2, p:58, s:"finance", roles:[
     ["adcb","Group General Counsel","executive","ns"],
@@ -5512,6 +5516,9 @@ const PEOPLE = [
   {id:"chris_carsten", n:"Chris Carsten", t:2, p:60, s:"industry", roles:[
     ["kanawha_scales","Chief Executive Officer","executive","v"],
     ]},
+  {id:"majed_sultan_al", n:"Majed Sultan Al Mesmar", t:2, p:58, s:"gov", roles:[
+    ["nta","Director General","executive","ns"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -5945,4 +5952,5 @@ const AKA = {
   menzies_aviation:["John Menzies","NAS"],
   ankabut:["UAE NREN","National Research and Education Network"],
   aircarbon_exch:["ACX"],
+  nta:["TDRA","Telecommunications and Digital Government Regulatory Authority","Telecommunications Regulatory Authority"],
 };

@@ -1,4 +1,6 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
+Zayed Military University,2,abudhabi,pending,2026-12-09,2026-12-09,Khaled bin Mohamed bin Zayed attends graduation of third cohort of Zayed Military University
+Envision Energy,2,bahrain,pending,2026-12-10,2026-12-10,Envision Energy nears 1GW of grid-connected wind capacity in Egypt
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Taweelah C Power,5,abudhabi,rejected,2026-11-23,2026-12-01,Linklaters advises TAQA on landmark US$2.1bn Taweelah C Power Project in Abu Dhabi
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
@@ -7,7 +9,7 @@ Than Financial,4,abudhabi,rejected,2026-09-26,2026-09-26,Man City chairman Khald
 Airport and King Khalid International Airport,4,saudi,rejected,2026-10-08,2026-10-08,text-parsing fragment of two headline-adjacent airport names
 Hamad University for Military and Technology,4,qatar,rejected,2026-09-29,2026-09-30,"HH the Amir Issues Amiri Decision Establishing, Organizing Tamim bin Hamad University for Military and Technology Sciences"
 ATL Partners,3,abudhabi,rejected,2026-11-23,2026-11-27,ATL Partners Completes Recapitalisation of Arrive Logistics Stake with Mubadala Capital
-Riyadh Financial,3,saudi,rejected,2026-11-19,2026-11-24,11 Injured in Houthi attack on Riyadh Financial District Tower
+Hutchison Ports,3,oman,added,2026-11-24,2026-12-10,Hutchison Ports Sohar plans US$235 million terminal investment
 Council of Asia,3,qatar,rejected,2026-11-20,2026-11-21,Acting President of Venezuela Meets President of Olympic Council of Asia
 Meteorology Department,3,qatar,rejected,2026-11-20,2026-12-08,Meteorology Department warns of poor horizontal visibility today
 AWR Logistics,3,dubai,added,2026-12-07,2026-12-07,AWR Logistics and AD Ports Group to Strengthen Automotive Logistics at Fujairah Terminals
@@ -25,16 +27,15 @@ Masdar City,3,abudhabi,added,2026-08-26,2026-09-03,"Masdar City Launches Emirati
 Dubai Healthcare City,3,dubai,added,2026-09-10,2026-09-11,"Dubai Healthcare City begins work on Dh3b Creek GardensMore than 1,400 homes planned in a 127,000-square-metre community overlooking Dubai C"
 SNB Capital,3,saudi,added,2026-09-03,2026-09-05,SNB Capital North America Index Fund
 Deputy Group,2,abudhabi,rejected,2026-11-24,2026-12-08,"Panel - Remarks by Deputy Group CEO, Mubadala Investment Company Waleed Al Mokarrab Al Muhairi"
-Rock Creek Tennis Center,2,abudhabi,rejected,2026-11-19,2026-11-19,Mubadala D.C. Open Chairman Secures 60-Year Lease on Rock Creek Tennis Center
 Canadian Finance,2,abudhabi,rejected,2026-11-25,2026-11-25,Canadian Finance Minister says his country and the UAE are 'open for business'
 Asian Power,2,abudhabi,rejected,2026-11-25,2026-11-27,Masdar triumphs at Asian Power Awards 2026
 Space42 Partners,2,abudhabi,rejected,2026-12-07,2026-12-07,Space42 Partners with Amazon Leo to Launch LEO Broadband Services in UAE by Q4 2027
 President of World Bank Group,2,abudhabi,rejected,2026-12-03,2026-12-03,Khaled bin Mohamed meets President of World Bank Group
-Hutchison Ports,2,oman,added,2026-11-24,2026-12-01,Hutchison Ports Sohar plans US$235 million terminal investment
 Coventry City,2,oman,rejected,2026-12-05,2026-12-06,Man United v Coventry ​City delayed after protest at Carrington training ground
 Zam Elect Properties,2,,rejected,2026-11-21,2026-11-22,4.Zam Elect Properties wins Top Property Seller Award 2026 from Shah Rukh Khan
 Two American Airlines,2,oman,rejected,2026-11-28,2026-11-28,Two American Airlines planes clip wings at airport
 York City,2,oman,rejected,2026-12-05,2026-12-07,New York City chef dies after being beaten by teens in subway station
+Riyadh Financial,2,saudi,rejected,2026-11-24,2026-11-24,11 Injured in Houthi attack on Riyadh Financial District Tower
 Volkswagen Group,2,qatar,rejected,2026-11-21,2026-11-21,"Volkswagen Group hails Qatar as trusted long-term partner, sees scope for deeper cooperation"
 Undersecretary of Ministry,2,qatar,rejected,2026-11-22,2026-11-23,Undersecretary of Ministry of Interior meets Cypriot Ambassador
 Gujarat Energy,2,qatar,rejected,2026-12-02,2026-12-02,QatarEnergy signs 10-year LNG supply agreement with India’s Gujarat Energy Limited
@@ -44,6 +45,7 @@ Chair of Siemens Energy,2,qatar,rejected,2026-12-03,2026-12-03,QFZ CEO meets wit
 RAK Water City,2,northern,rejected,2026-12-03,2026-12-03,Gotion signs MoU for RAK Water City unlocking Mena green value
 Siemens Energy,2,saudi,rejected,2026-12-01,2026-12-04,"Siemens Energy signs $1.5bn Saudi grid deal, expands Dammam factory"
 Oman Al-Thuraya City,2,oman,rejected,2026-12-08,2026-12-08,MEED EXCLUSIVE Lowest bidder emerges for Oman Al-Thuraya City works
+Rock Creek Tennis Center,2,abudhabi,rejected,2026-11-19,2026-11-19,Mubadala D.C. Open Chairman Secures 60-Year Lease on Rock Creek Tennis Center
 Centerbridge Partners,2,abudhabi,rejected,2026-11-16,2026-11-16,"Mubadala, Centerbridge Partners to acquire Canaccord Wealth for $1.54bln"
 Mubadala-Linked Fund,2,abudhabi,rejected,2026-11-28,2026-11-30,duplicate of existing mubadala_capital (Mubadala Capital); AKA added
 Dubai Science Park,2,dubai,rejected,2026-11-18,2026-11-29,"duplicate of existing tecom (TECOM Group) -- one of its business districts/free zones, not a separate entity; AKA added"
@@ -173,9 +175,7 @@ Arrive Logistics,1,abudhabi,rejected,2026-11-23,2026-11-23,ATL Partners complete
 Riyadh Airport,1,saudi,rejected,2026-11-22,2026-11-22,Riyadh Airport latest update: IndiGo extends flight cancellations
 SriLankan Airlines,1,abudhabi,rejected,2026-11-24,2026-11-24,"China to suspend Etihad Airways, SriLankan Airlines Shanghai route from Aug 17"
 Adnoc Logistics,1,abudhabi,rejected,2026-12-02,2026-12-02,Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze
-Deutsche Bank,1,,rejected,2026-11-19,2026-11-19,"Deutsche Bank leak: What was exposed, and who’s probing2h ago3m read"
 Transitional Sovereignty Council,1,oman,rejected,2026-12-03,2026-12-03,HM sends written message to Sudan’s Transitional Sovereignty Council Chairman
-Commerce Ministry,1,oman,rejected,2026-11-19,2026-11-19,"ROP, Commerce Ministry issue public and commercial guidelines ahead of National Day"
 Qatar Financial,1,qatar,rejected,2026-11-23,2026-11-23,Court affirms Qatar Financial Markets Authority's power to approve board candidate lists
 Bank of England,1,qatar,rejected,2026-11-29,2026-11-29,"Bank of England may not enter tightening cycle, says QNB"
 Social Development,1,qatar,rejected,2026-12-05,2026-12-05,Doha Forum 2026: Minister of Social Development and Family Calls for Greater Inclusion of Women and Girls with Disabilities
@@ -184,6 +184,8 @@ Ebara Elliott Energy,1,bahrain,rejected,2026-12-04,2026-12-04,Ebara Elliott Ener
 Egyptian Exchange,1,,rejected,2026-11-29,2026-11-29,Misr Life Insurance announces EGP 12.80 per share as the final offer price for its IPO on the Egyptian Exchange
 UAE Ministry,1,,rejected,2026-12-01,2026-12-01,UAE postpones new music-licensing fees for businesses due to start December 1
 OPEC Fund,1,kuwait,rejected,2026-12-05,2026-12-05,"Kuwait's ambassador to Austria, OPEC Fund chief discuss cooperation"
+Deutsche Bank,1,,rejected,2026-11-19,2026-11-19,"Deutsche Bank leak: What was exposed, and who’s probing2h ago3m read"
+Commerce Ministry,1,oman,rejected,2026-11-19,2026-11-19,"ROP, Commerce Ministry issue public and commercial guidelines ahead of National Day"
 Mexico City,1,qatar,rejected,2026-11-18,2026-11-18,Years of Culture and JEDARIART Bring Qatari Artist Huda Basahal to Mexico City for New Public Mural
 Mubadala and Centerbridge Partners,1,abudhabi,rejected,2026-11-17,2026-11-17,Mubadala and Centerbridge Partners Move to Acquire Canaccord Genuity Wealth Business in the UK and Crown World
 Space42 and IEC Telecom,1,abudhabi,rejected,2026-11-16,2026-11-16,Space42 and IEC Telecom open a new chapter for L-band

@@ -295,7 +295,6 @@ const INSTITUTIONS = [
   {id:"pama", n:"Public Authority for Minors Affairs", s:"gov", t:2, p:56, short:"PAMA"},
   {id:"kuwait_credit_bank", n:"Kuwait Credit Bank", s:"finance", t:2, p:56, short:"Kuwait Credit Bank"},
   {id:"paac", n:"Public Authority for Assessment of Compensation", s:"gov", t:2, p:54, short:"PAAC"},
-  {id:"pay_kuwait", n:"Public Authority for Youth", s:"gov", t:3, p:52, short:"PAY Kuwait"},
   {id:"pada", n:"Public Authority for Disability Affairs", s:"gov", t:2, p:54, short:"PADA"},
   {id:"iru_kuwait", n:"Insurance Regulatory Unit", s:"finance", t:2, p:58, short:"IRU Kuwait"},
   {id:"spc_kuwait", n:"Supreme Petroleum Council", s:"energy", t:1, p:72, short:"SPC Kuwait"},
@@ -472,6 +471,7 @@ const PEOPLE = [
   {id:"bader_abdullah_al", n:"Bader Abdullah Al-Kandari", t:2, p:62, s:"finance", roles:[
     ["boursa","Vice Chairman","board","v"]]},
   {id:"talal_jassim_al", n:"Talal Jassim Al-Bahar", t:2, p:52, s:"finance", roles:[
+    ["lst_aldeera","Chairman","board","v"],
     ["lst_ifahr","Vice Chairman","board","v"],
     ["lst_arzan","Chairman of the Board of Directors","board","v"],
     ["lst_kre","Vice Chairman & CEO","board","v"],
@@ -571,6 +571,7 @@ const PEOPLE = [
   {id:"adel_jasem_al", n:"Adel Jasem Al Waqayan", t:2, p:58, s:"sovereign", roles:[
     ["kipco","Group Treasurer","executive","v"]]},
   {id:"mohammad_abdullah_al", n:"Mohammad Abdullah Al Hubail", t:2, p:58, s:"sovereign", roles:[
+    ["n_africa","Vice Chairman & Chief Executive Officer","executive","ns"],
     ["kipco","Group Chief Corporate Affairs and Government Relations Officer","executive","ns"]]},
   {id:"eman_mohammad_al", n:"Eman Mohammad Al Awadhi", t:2, p:46, s:"sovereign", roles:[
     ["kipco","Group SVP - Corporate Communications & Investor Relations","executive","v"]]},
@@ -2273,6 +2274,7 @@ const PEOPLE = [
   {id:"fatima_hamza_al", n:"Fatima Hamza Al-Qallaf", t:2, p:58, s:"gov", roles:[
     ["kuwait_customs","Deputy Director General for Administrative Affairs","executive","ns"]]},
   {id:"mohammad_al_wasmi", n:"Mohammad Al-Wasmi", t:2, p:62, s:"sovereign", roles:[
+    ["zakat_house","Minister of Awqaf and Islamic Affairs / Chairman of the Board of Directors","board","v"],
     ["min_awqaf_affairs","Minister of Awqaf and Islamic Affairs","board","v"],
     ["awqaf_kuwait","Minister of Awqaf and Islamic Affairs, Chairman of the Awqaf Affairs Board","board","ns"]]},
   {id:"ahmed_al_jinahi", n:"Ahmed Al-Jinahi", t:2, p:58, s:"gov", roles:[
@@ -2330,6 +2332,7 @@ const PEOPLE = [
   {id:"muhammad_alloughani", n:"Muhammad Alloughani", t:2, p:58, s:"education", roles:[
     ["arab_open_univ","Dean of Business Studies, Kuwait Branch","executive","v"]]},
   {id:"bader_al_qattan", n:"Bader Al-Qattan", t:2, p:60, s:"materials", roles:[
+    ["lst_alola","Chairman","board","v"],
     ["lst_acico","Chief Executive Officer (Acico Industries)","executive","ns"]]},
   {id:"hussain_al_halabi", n:"Hussain Al-Halabi", t:2, p:52, s:"realestate", roles:[
     ["st_martins_prop","Director","board","v"]]},
@@ -2518,7 +2521,7 @@ const PEOPLE = [
   {id:"alia_al_saqer", n:"Alia Al-Saqer", t:2, p:58, s:"gov", roles:[
     ["pama","Acting Director General","executive","ns"]]},
   {id:"nasser_al_sheikh", n:"Nasser Al-Sheikh", t:2, p:58, s:"gov", roles:[
-    ["pay_kuwait","Acting Director General","executive","ns"]]},
+    ["public_auth_sport","Acting Director General (until ~Oct 2025)","executive","ns","former:until Oct 2025"]]},
   {id:"dalal_al_othman", n:"Dalal Al-Othman", t:2, p:58, s:"gov", roles:[
     ["pada","Director General","executive","ns"]]},
   {id:"mohammad_suleiman_al", n:"Mohammad Suleiman Al-Otaibi", t:2, p:46, s:"finance", roles:[
@@ -2587,6 +2590,48 @@ const PEOPLE = [
     ["lst_tam","CEO - Real Estate","executive","v"]]},
   {id:"talal_al_roumi", n:"Talal Al-Roumi", t:2, p:58, s:"gov", roles:[
     ["kfsd","Director General","executive","ns"]]},
+  {id:"khaled_ali_al_b_b_b", n:"Khaled Ali Al-Kandari", t:2, p:52, s:"sovereign", roles:[
+    ["zakat_house","Board Member","board","v"]]},
+  {id:"hanan_al_sayed", n:"Hanan Al-Sayed Taleb Al-Rifai", t:2, p:52, s:"sovereign", roles:[
+    ["zakat_house","Board Member","board","v"]]},
+  {id:"maj_gen_talal", n:"Maj. Gen. Talal Al-Roumi", t:2, p:58, s:"gov", roles:[
+    ["kfsd","Chief of Kuwait Fire Force (Kuwait Fire Service Directorate)","executive","v"]]},
+  {id:"fuad_abdel_rahim", n:"Fuad Abdel Rahim Akbar", t:2, p:62, s:"finance", roles:[
+    ["n_africa","Chairman","board","ns"]]},
+  {id:"mohammad_g_al", n:"Mohammad G. Al-Tayyar", t:2, p:62, s:"finance", roles:[
+    ["lst_alola","Vice Chairman","board","v"]]},
+  {id:"mohammad_a_al", n:"Mohammad A. Al-Kanderi", t:2, p:52, s:"finance", roles:[
+    ["lst_alola","Board Member","board","v"]]},
+  {id:"noura_b_al", n:"Noura B. Al-Ghanim", t:2, p:52, s:"finance", roles:[
+    ["lst_alola","Board Member","board","v"]]},
+  {id:"abdulmohsen_s_al", n:"Abdulmohsen S. Al-Tukhaim", t:2, p:52, s:"finance", roles:[
+    ["lst_alola","Board Member","board","v"]]},
+  {id:"mohammed_z_al", n:"Mohammed Z. Al-Alyaan", t:2, p:52, s:"finance", roles:[
+    ["lst_alola","Board Member","board","v"]]},
+  {id:"hamad_a_al", n:"Hamad A. Al-Asfour", t:2, p:52, s:"finance", roles:[
+    ["lst_alola","Board Member","board","v"]]},
+  {id:"mohammad_hamad_al", n:"Mohammad Hamad Al-Mutawa", t:2, p:62, s:"finance", roles:[
+    ["lst_bayaninv","Vice Chairman","board","v"]]},
+  {id:"yousef_mohammad_al", n:"Yousef Mohammad Al-Essa", t:2, p:60, s:"finance", roles:[
+    ["lst_bayaninv","Board Member & Chief Executive Officer","executive","v"]]},
+  {id:"fawaz_ali_a", n:"Fawaz Ali A. Al-Mutawa", t:2, p:52, s:"finance", roles:[
+    ["lst_bayaninv","Board Member","board","v"]]},
+  {id:"abdulaziz_nader_al", n:"Abdulaziz Nader Al-Essa", t:2, p:52, s:"finance", roles:[
+    ["lst_bayaninv","Independent Board Member","board","v"]]},
+  {id:"bader_jassim_abdullah", n:"Bader Jassim Abdullah Al-Hajri", t:2, p:62, s:"finance", roles:[
+    ["lst_aldeera","Vice Chairman","board","v"]]},
+  {id:"rami_habli", n:"Rami Habli", t:2, p:60, s:"finance", roles:[
+    ["lst_aldeera","Chief Executive Officer and Board Member","executive","v"]]},
+  {id:"khaled_essam_al", n:"Khaled Essam Al-Marzouq", t:2, p:62, s:"finance", roles:[
+    ["lst_taminv","Chairman","board","v"]]},
+  {id:"abdulaziz_abdullah_al_b", n:"Abdulaziz Abdullah Al-Ghanim", t:2, p:62, s:"finance", roles:[
+    ["lst_taminv","Vice Chairman","board","v"]]},
+  {id:"abdulaziz_saud_al_b_b", n:"Abdulaziz Saud Al-Mutawa", t:2, p:52, s:"finance", roles:[
+    ["lst_taminv","Independent Board Member","board","v"]]},
+  {id:"marzouq_abdulwahab_al", n:"Marzouq Abdulwahab Al-Marzouq", t:2, p:52, s:"finance", roles:[
+    ["lst_taminv","Board Member","board","v"]]},
+  {id:"khaled_mishal_al", n:"Khaled Mishal Al-Marzouq", t:2, p:52, s:"finance", roles:[
+    ["lst_taminv","Board Member","board","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2863,11 +2908,10 @@ const AKA = {
   boubyan_takaful:["Boubyan Takaful Insurance Co. KSC"],
   min_social_affairs:["MOSAL","Ministry of Social Affairs and Labour"],
   min_awqaf_affairs:["MOIAI"],
-  public_auth_sport:["PAS","Public Authority for Youth and Sport"],
+  public_auth_sport:["PAS","Public Authority for Youth and Sport","Public Authority for Youth"],
   dhaman:["DHAMAN"],
   sab_kuwait:["SAB"],
   kuwait_credit_bank:["KCB","Credit and Savings Bank"],
-  pay_kuwait:["PAY","Kuwait Youth Public Authority"],
   iru_kuwait:["IRU"],
   spc_kuwait:["SPC"],
   jordan_kuwait_bk:["JKB"],

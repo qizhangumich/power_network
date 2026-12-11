@@ -327,6 +327,7 @@ const PEOPLE = [
     ["oia","President","executive","v"]],
     note:"Controls the consolidated sovereign portfolio — OQ, Asyad, Omantel and most state companies sit under OIA."},
   {id:"mamari_oq", n:"Ashraf Hamed Al Mamari", t:2, p:66, s:"energy", roles:[
+    ["mawarid_green","Chairman","board","ns"],
     ["lst_abrj","Board Member","board","v"],
     ["oq_rpi","Chairman of the Board of Directors","board","v"],
     ["oq","Group Chief Executive Officer","executive","v"]]},
@@ -1477,6 +1478,7 @@ const PEOPLE = [
   {id:"mohamed_musa_al", n:"Mohamed Musa Al-Yousef", t:2, p:62, s:"conglomerate", roles:[
     ["al_yousef","Chairman","board","v"]]},
   {id:"faisal_mohamed_al", n:"Faisal Mohamed Al-Yousef", t:2, p:58, s:"conglomerate", roles:[
+    ["lst_nbii","Vice Chairman","board","ns"],
     ["lst_aaic","Director","board","ns"],
     ["al_yousef","Chief Operating Officer and Director","executive","v"]]},
   {id:"saeed_bin_mohammed", n:"Saeed bin Mohammed Al-Saqri", t:2, p:58, s:"gov", roles:[
@@ -2435,6 +2437,14 @@ const PEOPLE = [
     ["lst_tfci","Acting Chief Executive Officer (former CFO)","executive","ns"]]},
   {id:"tariq_sulaiman_al", n:"Tariq Sulaiman Al Farsi", t:2, p:60, s:"finance", roles:[
     ["lst_nfci","Chief Executive Officer","executive","ns"]]},
+  {id:"saleh_ahmed_mohammed", n:"Saleh Ahmed Mohammed Al-Harthy", t:2, p:62, s:"finance", roles:[
+    ["lst_sihc","Vice Chairman","board","ns"]]},
+  {id:"abdullah_humaid_said", n:"Abdullah Humaid Said Al Mamary", t:2, p:62, s:"industry", roles:[
+    ["lst_afai","Deputy Chairman","board","ns"]]},
+  {id:"mohamed_talal_omar", n:"Mohamed Talal Omar", t:2, p:60, s:"industry", roles:[
+    ["lst_afai","Group Chief Executive Officer","executive","ns"]]},
+  {id:"sheikh_khalil_al", n:"Sheikh Khalil Al Harthy", t:2, p:60, s:"finance", roles:[
+    ["lst_tfci","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
