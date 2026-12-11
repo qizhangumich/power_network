@@ -114,19 +114,19 @@ dubai,dubai_humanitarian,Dubai Humanitarian (International Humanitarian City Aut
 dubai,awr_logistics,AWR Logistics,industry,56,0,pending
 kuwait,nccal,National Council for Culture Arts and Letters,comm,56,1,pending
 northern,sharjah_sust_city,Sharjah Sustainable City,realestate,56,0,skip
-northern,air_arabia_egypt,Air Arabia Egypt,industry,56,1,pending
+northern,air_arabia_egypt,Air Arabia Egypt,industry,56,1,skip
 northern,planet_pharmacies,Planet Pharmacies,health,56,0,skip
 northern,skhf,Sheikh Khalifa Hospital Fujairah,health,56,1,skip
 northern,obaidullah_hosp,Ibrahim Bin Hamad Obaidullah Hospital,health,56,0,skip
 northern,arab_heavy_industries,Arab Heavy Industries PJSC,industry,56,0,skip
 northern,momentum_logistics,Momentum Logistics,industry,56,1,skip
 oman,armed_forces_hosp,Armed Forces Hospital,health,56,0,skip
-qatar,qas,Qatar Aviation Services,industry,56,1,pending
+qatar,qas,Qatar Aviation Services,industry,56,1,skip
 qatar,laffan_refinery,Laffan Refinery Company,energy,56,1,pending
 qatar,lusail_real_estate,Lusail Real Estate Development Company,realestate,56,0,pending
-qatar,ras_bufontas_fz,Ras Bufontas Free Zone,gov,56,1,pending
-qatar,umm_alhoul_fz,Umm Alhoul Free Zone,gov,56,1,pending
-qatar,gbi,Gulf Bridge International,comm,56,1,pending
+qatar,ras_bufontas_fz,Ras Bufontas Free Zone,gov,56,1,skip
+qatar,umm_alhoul_fz,Umm Alhoul Free Zone,gov,56,1,skip
+qatar,gbi,Gulf Bridge International,comm,56,1,skip
 qatar,qnrf,Qatar National Research Fund,education,56,0,skip
 saudi,lst_7040,GO Telecom (Etihad Atheeb Telecommunication Co.),comm,56,0,pending
 saudi,tahakom,Tahakom Investments Company,tech,56,1,pending
@@ -204,27 +204,27 @@ dubai,beyond_developments,BEYOND Developments,realestate,54,1,pending
 dubai,p_o_maritime,P&O Maritime Logistics,industry,54,1,pending
 dubai,gulf_extrusions,Gulf Extrusions,materials,54,1,pending
 dubai,emirates_snack_foods,Emirates Snack Foods LLC,consumer_stap,54,1,pending
-kuwait,al_sagar,Al Sagar Group,conglomerate,54,1,pending
+kuwait,al_sagar,Al Sagar Group,conglomerate,54,1,skip
 kuwait,enertech,EnerTech Holding Company,energy,54,1,pending
 kuwait,insead,INSEAD,education,54,0,pending
 kuwait,dar_al_seyassah,Dar Al-Seyassah,comm,54,1,pending
-kuwait,al_thekair,Al-Thekair General Trading Co.,finance,54,1,pending
+kuwait,al_thekair,Al-Thekair General Trading Co.,finance,54,1,skip
 kuwait,paac,Public Authority for Assessment of Compensation,gov,54,0,skip
 kuwait,pada,Public Authority for Disability Affairs,gov,54,1,pending
 northern,fujairah_tourism,Fujairah Tourism & Antiquities Authority,gov,54,1,pending
 northern,sharjah_awqaf,Sharjah Department of Endowments (Awqaf),gov,54,1,pending
-northern,snh,Sharjah National Hotels,consumer_disc,54,1,pending
+northern,snh,Sharjah National Hotels,consumer_disc,54,1,skip
 northern,fujairah_petroleum,Fujairah Petroleum Company,energy,54,1,pending
 northern,ajman_statistics_ctr,Ajman Statistics Centre,gov,54,1,skip
 northern,rak_petroleum,RAK Petroleum plc,energy,54,0,skip
 northern,fujairah_gold,Fujairah Gold FZC,materials,54,0,skip
 northern,fujairah_refining,Fujairah Refining Company,energy,54,0,skip
 northern,sharjah_op,Sharjah Cooperative Society,consumer_stap,54,1,pending
-northern,beeah_tandeef,BEEAH Tandeef,industry,54,1,pending
+northern,beeah_tandeef,BEEAH Tandeef,industry,54,1,skip
 northern,omran_properties,Omran Properties,realestate,54,1,pending
 northern,gulf_today,Gulf Today,comm,54,0,pending
 northern,beeah_recycling,BEEAH Recycling,industry,54,1,pending
-northern,rafid,Rafid Automotive Solutions,consumer_disc,54,1,pending
+northern,rafid,Rafid Automotive Solutions,consumer_disc,54,1,skip
 northern,souq_al_jubail,Souq Al Jubail,consumer_stap,54,1,pending
 oman,marsa_lng,Marsa LNG,energy,54,1,pending
 oman,insead,INSEAD,education,54,0,pending
@@ -293,7 +293,7 @@ dubai,mahe_dubai,Manipal Academy of Higher Education Dubai,education,52,1,pendin
 dubai,dubai_national_ins,Dubai National Insurance & Reinsurance Co. P.S.C.,finance,52,1,pending
 dubai,trudoc,TruDoc Healthcare,health,52,1,pending
 kuwait,ekuity,Ekuity Holding,finance,52,0,skip
-kuwait,odc,Oil Development Company,energy,52,0,pending
+kuwait,odc,Oil Development Company,energy,52,0,skip
 kuwait,al_mulla_exchange,Al Mulla Exchange Company,finance,52,1,pending
 kuwait,al_mulla_behbehani,Al Mulla & Behbehani Motor Company,consumer_disc,52,1,pending
 northern,uaq_municipality,Umm Al Quwain Municipality,gov,52,1,skip
@@ -321,8 +321,8 @@ oman,omani_econ_assoc,Omani Economic Association,gov,52,1,pending
 oman,al_wadi_al,Al Wadi Al Kabir Industrial City,industry,52,1,pending
 oman,natl_training_fund,National Training Fund (abolished 2020 — merged into Ministry of Labour),education,52,0,skip
 qatar,al_maha_services,Al Maha Services,industry,52,0,pending
-qatar,discover_qatar,Discover Qatar,consumer_disc,52,1,pending
-qatar,al_attiya_motors,Al Attiya Motors & Trading Company,consumer_disc,52,1,pending
+qatar,discover_qatar,Discover Qatar,consumer_disc,52,1,skip
+qatar,al_attiya_motors,Al Attiya Motors & Trading Company,consumer_disc,52,1,skip
 qatar,positron_ai,Positron AI,tech,52,0,pending
 qatar,dandy,Dandy Ltd Company Q.P.S.C.,consumer_stap,52,1,pending
 saudi,axelerated_sol,Axelerated Solutions,tech,52,0,pending
