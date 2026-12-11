@@ -1,0 +1,5 @@
+# To improve the efficiency of desalination processes.. New York Abu Dhabi and Taqa collaborate to test new desalination membranes
+source: صوت الإمارات
+url: https://news.google.com/rss/articles/CBMijwJBVV95cUxQOVdJVHh1U1RWWjQyTWxXMXZsYTlmUWlOMkFtRk1LeFdweHd2YTZqbTR4bEJWMnI1NUV3OW1pdllaT0Y4X0JoMlR3ZDE2czkzZjhXZWZBM0I1Uko2ajJhQ0E5U05UVnJGci1DWjdvdlMtM2dXXzVLVGJPVElsYVNQaU16amlRdUZBTzFrS3A0ajdGWG1qeTFRcmJFbFdkRmVtb1I5QmtLaEZsZEYtYXN5SW9WV0dCc1F2ZUN1a0NrNjdkU1QyMC13WWNuMHJ1TlVoQnJGMk0zZkIxZDRNdGhXMDlRX1piYU0xLUxjRmxud1d1eENtY2tBVExJckdwSkhtajhKRHZRZzFGbUZQcGNR?oc=5
+
+To improve the efficiency of desalination processes.. New York Abu Dhabi and Taqa collaborate to test new desalination membranes    صوت الإمارات

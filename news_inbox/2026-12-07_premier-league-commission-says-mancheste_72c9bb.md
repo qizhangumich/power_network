@@ -1,0 +1,5 @@
+# Premier League Commission says Manchester City Chairman Al Mubarak approved £830m funding scheme
+source: Citi Sports Online
+url: https://news.google.com/rss/articles/CBMizgFBVV95cUxQNkpsT3hwMlBOOTcxQ0U5R2tQdmVveGRJUE9uLUFVUTA0RHJlVDkzNE02VFZRX0VTVmtpcURJQ0dVZlJoS1Z4U3otYjZBTWNYWXlUNU5NMHpHVkxjM196UmRtTXhjenBKZ3ZhcDBWVUxMZWpmM2lHTldhSDdKREFTU2hQQXlEQ0ZYMmxaTDhkVnlacXJCUVhYVjVpeElmRUhOelhxSEZXcjlMbnJrQjNzeEdMR1pCNnc3WDhWYWdBaVZuQWg5UTJ0ZFJnUEFBUQ?oc=5
+
+Premier League Commission says Manchester City Chairman Al Mubarak approved £830m funding scheme    Citi Sports Online

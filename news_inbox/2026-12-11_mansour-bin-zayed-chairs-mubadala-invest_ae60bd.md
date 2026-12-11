@@ -1,0 +1,5 @@
+# Mansour bin Zayed chairs Mubadala Investment Company Board meeting
+source: برق الإمارات
+url: https://news.google.com/rss/articles/CBMipwFBVV95cUxPUXdYLTg1YUJOT3RTdGY1eXpZTlJleHJKT01mX1VFbkQ1T1BXVjZoODB4VG1mOC11c1ZXSVRzRlJpaXcyMFBtN2k1ZGd0azZpeGVsU0Y5X3VZNDVEYTY4TWVjSDhRLUtZVGZmWnREWFlPbXVEemVDM2YwM2VJSTZRVTdqTmE3VGZaVTB5WEFUNnQ1alZrRUNiaWZtS1NvcnpDMmVNYUg0NA?oc=5
+
+Mansour bin Zayed chairs Mubadala Investment Company Board meeting    برق الإمارات

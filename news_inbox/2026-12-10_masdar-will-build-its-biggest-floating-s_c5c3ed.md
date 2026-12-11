@@ -1,0 +1,5 @@
+# Masdar will build its biggest floating solar plant yet on a Malaysian hydro reservoir
+source: EnterpriseAM
+url: https://news.google.com/rss/articles/CBMixAFBVV95cUxNZnBZdG5acy05V2NkNXhOMlRkUml5aEd1M3Z1QXdFdmUyZHJlb1NDVWI5Z01PcVUwNFJVNEZZVHFoLUJNUGdRZ0tOUVNDc0tMcHhjMFpneDJheHNFVjl1UTJBaFQxSGlFaUFZMk9VcGJ2ZzVNOGFSdkRyWXJkMUh0dlZ5ZzV6MjJBVUhmdnBPT1QwTWNETTZBTzNQeFVhd0FHOTdQLWlPVmVFcTMtY2M5M3ROYWRlNW5WT0tOMlI1U2s1aGJh?oc=5
+
+Masdar will build its biggest floating solar plant yet on a Malaysian hydro reservoir    EnterpriseAM

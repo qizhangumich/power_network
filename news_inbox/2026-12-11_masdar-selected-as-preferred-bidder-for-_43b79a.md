@@ -1,0 +1,5 @@
+# Masdar selected as preferred bidder for Dubai solar-plus-storage project at $0.02485/kWh
+source: Shanghai Metals Market
+url: https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNVo5cWRpR25Ta1BtdkxJRUswdnBjT1llREpMcWV0aHVPbF9nTXhHUDYtVHZoRjVxVUVHaGhsbVVmM0VVVlNrOF9PVVhzMTdoNzdPcXZ3am55dTVuODdBaG81X1NJR1lZU3p5Vm9SYVVsWXRjMTdmRm9sQllZUG5Sdmx4T3dmd2tEcks2T254MjE5RkNqMllDQ25teGw1MmlFOUVrSGJFZk9DLUVMMk0wVXFHYktpb3NKTGZOQ1M2LVdBY01TU216VThhZXRKRXFRdm4tdGpVZFNPSjZwNE5ZU202WXVFbmh6ZXlrSHRUcFgyZw?oc=5
+
+Masdar selected as preferred bidder for Dubai solar-plus-storage project at $0.02485/kWh    Shanghai Metals Market

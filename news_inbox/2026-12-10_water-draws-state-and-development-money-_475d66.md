@@ -1,0 +1,5 @@
+# Water draws state and development money as the UAE plans to add a third more desalination capacity
+source: EnterpriseAM
+url: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYnhPc2hucTZBdFRxaXlFNEs5QUtjZFhselpYa0pQUzR2b1h4V2FvWUEzemFnN1kwbng5UlprelBoaF9HZVBIVDNZZFZTZmp3ZXNGdDZTeTI0NzBRbjMwZGJRTEtfTGNRUDlhT2Y1dDRtN2dwd0tTOFo0RDIxVDcwWkpscllodmR4cEE0akV2T3dkcXl1UXdRbXBpWVhtaC1JdjJiOGl0cG5wU0kwdElYOXhRTk1GS0VGUUdueXVqeDNfZUtSRENqRGw1MVRtRUJhVTdFRXhXalBjVnl6?oc=5
+
+Water draws state and development money as the UAE plans to add a third more desalination capacity    EnterpriseAM
