@@ -302,6 +302,9 @@ const INSTITUTIONS = [
   {id:"jordan_kuwait_bk", n:"Jordan Kuwait Bank", s:"finance", t:3, p:54, short:"Jordan Kuwait Bk"},
   {id:"n_africa", n:"North Africa Holding Company", s:"finance", t:3, p:53, short:"N Africa Holding"},
   {id:"kfsd", n:"Kuwait Fire Service Directorate", s:"gov", t:2, p:56, short:"KFSD"},
+  {id:"gulf_cryo", n:"Gulf Cryo Holding Co. K.S.C.C.", s:"materials", t:3, p:56, short:"Gulf Cryo"},
+  {id:"al_mulla_exchange", n:"Al Mulla Exchange Company", s:"finance", t:3, p:52, short:"Al Mulla Exchange"},
+  {id:"al_mulla_behbehani", n:"Al Mulla & Behbehani Motor Company", s:"consumer_disc", t:3, p:52, short:"Al Mulla&Behbehani Mtr"},
 ];
 
 const PEOPLE = [
@@ -1266,8 +1269,10 @@ const PEOPLE = [
   {id:"anwar_abdulla_al", n:"Anwar Abdulla Al Mulla", t:2, p:62, s:"conglomerate", roles:[
     ["al_mulla","Chairman","board","v"]]},
   {id:"talal_anwar_al", n:"Talal Anwar Al Mulla", t:2, p:60, s:"conglomerate", roles:[
+    ["al_mulla_behbehani","Chairman","board","v"],
     ["al_mulla","Chief Executive Officer","executive","v"]]},
   {id:"abdulla_najeeb_almulla", n:"Abdulla Najeeb Almulla", t:2, p:58, s:"conglomerate", roles:[
+    ["al_mulla_exchange","Chairman","board","v"],
     ["al_mulla","Chief Administrative Officer","executive","v"]]},
   {id:"rohit_bhasin", n:"Rohit Bhasin", t:2, p:58, s:"conglomerate", roles:[
     ["al_mulla","Chief Financial Officer","executive","v"]]},
@@ -2632,6 +2637,10 @@ const PEOPLE = [
     ["lst_taminv","Board Member","board","v"]]},
   {id:"khaled_mishal_al", n:"Khaled Mishal Al-Marzouq", t:2, p:52, s:"finance", roles:[
     ["lst_taminv","Board Member","board","v"]]},
+  {id:"amer_huneidi", n:"Amer Huneidi", t:2, p:62, s:"materials", roles:[
+    ["gulf_cryo","Executive Chairman","board","v"]]},
+  {id:"ranjith_nair", n:"Ranjith Nair", t:2, p:60, s:"materials", roles:[
+    ["gulf_cryo","Chief Executive Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2833,6 +2842,8 @@ const OWNERSHIP = [
   ["jordan_kuwait_bk","kipco","subsidiary","v"],
   ["n_africa","kipco","subsidiary","v"],
   ["kfsd","moi_kuwait","operates under","v"],
+  ["al_mulla_exchange","al_mulla","subsidiary","v"],
+  ["al_mulla_behbehani","al_mulla","joint venture subsidiary (with Behbehani family)","v"],
 ];
 
 const FAMILY = [
@@ -2917,4 +2928,5 @@ const AKA = {
   jordan_kuwait_bk:["JKB"],
   n_africa:["NAHC"],
   kfsd:["Kuwait Fire Force","KFF"],
+  gulf_cryo:["Kuwait Oxygen & Acetylene Company","KOAC"],
 };

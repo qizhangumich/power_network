@@ -187,6 +187,7 @@ bahrain,aleastur,"Aleastur (Asturiana de Aleaciones, S.A.)",materials,54,1,pendi
 bahrain,insead,INSEAD,education,54,0,pending
 bahrain,blboc,Bahrain Lube Base Oil Company,energy,54,0,skip
 bahrain,sulb,United Steel Company (SULB),materials,54,0,skip
+bahrain,euro_motors,Euro Motors Co. W.L.L.,consumer_disc,54,1,pending
 dubai,dubai_asset_mgmt,Dubai Holding Asset Management,realestate,54,1,pending
 dubai,dh_entertainment,Dubai Holding Entertainment,consumer_disc,54,1,pending
 dubai,driven_properties,Driven Properties,realestate,54,1,pending
@@ -284,6 +285,7 @@ bahrain,al_dana_theatre,Beyon Al Dana Amphitheatre,consumer_disc,52,1,pending
 bahrain,al_jishi,Al-Jishi Corporation,health,52,1,pending
 bahrain,hala_bahrain,Hala Bahrain,consumer_disc,52,0,pending
 bahrain,invita,Invita W.L.L.,industry,52,1,pending
+bahrain,first_motors,First Motors W.L.L.,consumer_disc,52,1,pending
 dubai,gdrfa_dubai,General Directorate of Residency and Foreigners Affairs Dubai,gov,52,1,pending
 dubai,index,INDEX Holding,conglomerate,52,1,pending
 dubai,diamondlease,Diamondlease LLC,consumer_disc,52,1,pending
@@ -292,6 +294,8 @@ dubai,dubai_national_ins,Dubai National Insurance & Reinsurance Co. P.S.C.,finan
 dubai,trudoc,TruDoc Healthcare,health,52,1,pending
 kuwait,ekuity,Ekuity Holding,finance,52,0,skip
 kuwait,odc,Oil Development Company,energy,52,0,pending
+kuwait,al_mulla_exchange,Al Mulla Exchange Company,finance,52,1,pending
+kuwait,al_mulla_behbehani,Al Mulla & Behbehani Motor Company,consumer_disc,52,1,pending
 northern,uaq_municipality,Umm Al Quwain Municipality,gov,52,1,skip
 northern,rak_awqaf_authority,General Authority of Islamic Affairs and Endowments (Ras Al Khaimah),gov,52,1,pending
 northern,air_arabia_holidays,Air Arabia Holidays,consumer_disc,52,0,skip

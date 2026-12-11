@@ -241,6 +241,9 @@ const INSTITUTIONS = [
   {id:"faysal_bank", n:"Faysal Bank Limited", s:"finance", t:2, p:62, short:"Faysal Bank"},
   {id:"gbcorp", n:"GBCORP B.S.C.(c)", s:"finance", t:2, p:56, short:"GBCORP"},
   {id:"al_areen", n:"Al Areen Holding Company B.S.C.", s:"realestate", t:2, p:54, short:"Al Areen Holding"},
+  {id:"euro_motors", n:"Euro Motors Co. W.L.L.", s:"consumer_disc", t:3, p:54, short:"Euro Motors"},
+  {id:"first_motors", n:"First Motors W.L.L.", s:"consumer_disc", t:3, p:52, short:"First Motors"},
+  {id:"zayani_motors", n:"Zayani Motors", s:"consumer_disc", t:3, p:52, short:"Zayani Motors"},
 ];
 
 const PEOPLE = [
@@ -2698,6 +2701,7 @@ const PEOPLE = [
     ["bahrain_spec_hosp","Chairman","board","ns"],
     ["alzayani","Founder & Partner","board","v"]]},
   {id:"nawaf_khalid_alzayani", n:"Nawaf Khalid Alzayani", t:2, p:62, s:"conglomerate", roles:[
+    ["first_motors","Managing Director","executive","ns"],
     ["bcci","Second Vice Chairman","board","v"],
     ["alzayani","Vice Chairman of the Board","board","v"]]},
   {id:"majid_alzayani", n:"Majid Alzayani", t:2, p:60, s:"conglomerate", roles:[
@@ -4031,6 +4035,12 @@ const PEOPLE = [
     ["bahrain_steel","General Manager, Sales and Marketing","executive","ns"]]},
   {id:"hind_jamal_alsabbagh", n:"Hind Jamal Alsabbagh", t:2, p:58, s:"materials", roles:[
     ["bahrain_steel","Group Brand and Content Manager (Foulath Holding)","executive","ns"]]},
+  {id:"rashid_zayed_alzayani", n:"Rashid Zayed Alzayani", t:2, p:60, s:"consumer_disc", roles:[
+    ["euro_motors","Managing Director","executive","ns"]]},
+  {id:"rashed_zayed_alzayani", n:"Rashed Zayed Alzayani", t:2, p:60, s:"consumer_disc", roles:[
+    ["zayani_motors","Managing Director","executive","ns"]]},
+  {id:"rizwan_tariq", n:"Rizwan Tariq", t:2, p:46, s:"consumer_disc", roles:[
+    ["zayani_motors","General Manager","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -4170,6 +4180,9 @@ const OWNERSHIP = [
   ["faysal_bank","lst_ithmr","indirect majority shareholder (~66.7% stake, held via wholly-owned Ithmaar Bank, itself not yet its own node)","v"],
   ["gbcorp","gfh","majority shareholder (stake raised from 50.41% to 62.91% via share swaps, Mar 2022)","v"],
   ["al_areen","gfh","subsidiary of GFH Financial Group, develops the ~2m sqm Al Areen masterplan","v"],
+  ["euro_motors","alzayani","automotive dealership subsidiary","v"],
+  ["first_motors","alzayani","automotive dealership subsidiary","v"],
+  ["zayani_motors","alzayani","automotive dealership subsidiary","ns"],
 ];
 
 const FAMILY = [
@@ -4269,4 +4282,6 @@ const AKA = {
   foulath:["Foulath","c"],
   faysal_bank:["FBL"],
   gbcorp:["Global Banking Corporation","GB Corp","c"],
+  euro_motors:["BMW Bahrain"],
+  zayani_motors:["Z Motors","ZMotors"],
 };

@@ -288,6 +288,8 @@ const INSTITUTIONS = [
   {id:"ligentia", n:"Ligentia Group", s:"industry", t:3, p:55, short:"Ligentia"},
   {id:"oaaaqa", n:"Oman Authority for Academic Accreditation and Quality Assurance of Education", s:"education", t:2, p:60, short:"OAAAQA"},
   {id:"ncfi_oman", n:"National Center for Financial Information", s:"finance", t:2, p:58, short:"NCFI Oman"},
+  {id:"zubair_automotive", n:"Zubair Automotive Group LLC", s:"consumer_disc", t:3, p:58, short:"Zubair Automotive"},
+  {id:"bahwan_cybertek", n:"Bahwan CyberTek", s:"tech", t:3, p:58, short:"Bahwan CyberTek"},
 ];
 
 const PEOPLE = [
@@ -2300,6 +2302,7 @@ const PEOPLE = [
   {id:"sheikh_ghuson_bin", n:"Sheikh Ghuson bin Hilal Al Alawi", t:2, p:62, s:"gov", roles:[
     ["state_audit_inst","Chairman of the State Audit Institution","board","v"]]},
   {id:"hani_mohammed_al", n:"Hani Mohammed Al Zubair", t:2, p:62, s:"finance", roles:[
+    ["zubair_automotive","Executive Chairman","board","ns"],
     ["sharakah","Chairman of the Board","board","v"]]},
   {id:"maryam_al_balushi", n:"Maryam Al Balushi", t:2, p:62, s:"finance", roles:[
     ["sharakah","Vice Chair of the Board","board","v"]]},
@@ -2445,6 +2448,12 @@ const PEOPLE = [
     ["lst_afai","Group Chief Executive Officer","executive","ns"]]},
   {id:"sheikh_khalil_al", n:"Sheikh Khalil Al Harthy", t:2, p:60, s:"finance", roles:[
     ["lst_tfci","Chief Executive Officer","executive","ns"]]},
+  {id:"mohammad_yahya_al", n:"Mohammad Yahya Al Farei", t:2, p:58, s:"consumer_disc", roles:[
+    ["zubair_automotive","Chief Operating Officer","executive","ns"]]},
+  {id:"sheikha_hind_bahwan", n:"Sheikha Hind Bahwan", t:2, p:62, s:"tech", roles:[
+    ["bahwan_cybertek","Founder & Chairperson","board","ns"]]},
+  {id:"amrinder_singh", n:"Amrinder Singh", t:2, p:60, s:"tech", roles:[
+    ["bahwan_cybertek","Managing Director & CEO","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -2636,6 +2645,7 @@ const OWNERSHIP = [
   ["dgsm","moci_om","directorate of","v"],
   ["hp_sohar","asyad","JV, Rakiza/OIA ~31%","v"],
   ["ligentia","asyad","subsidiary","v"],
+  ["zubair_automotive","zubair","flagship operating company","ns"],
 ];
 
 const FAMILY = [
@@ -2744,4 +2754,6 @@ const AKA = {
   hp_sohar:["Oman International Container Terminal","OICT"],
   oaaaqa:["Oman Academic Accreditation Authority","OAAA"],
   ncfi_oman:["NCFI"],
+  zubair_automotive:["ZAG"],
+  bahwan_cybertek:["BCT","BCT Digital"],
 };
