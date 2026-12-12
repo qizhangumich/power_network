@@ -442,9 +442,9 @@ const PEOPLE = [
     ["lst_bknz","Chairman","board","v"],
     ["ominvest","Deputy Chairman","board","v"]]},
   {id:"najat_ali_al", n:"Najat Ali Al Lawati", t:2, p:52, s:"finance", roles:[
-    ["ominvest","Director","board","ns"]]},
+    ["ominvest","Director","board","v"]]},
   {id:"khaula_hamood_al", n:"Khaula Hamood Al Harthi", t:2, p:52, s:"finance", roles:[
-    ["ominvest","Director","board","ns"]]},
+    ["ominvest","Director","board","v"]]},
   {id:"abdulaziz_mohammed_al", n:"Abdulaziz Mohammed Al-Balushi", t:2, p:58, s:"finance", roles:[
     ["ominvest","Group Chief Executive Officer","executive","v"]]},
   {id:"badar_bin_awadh", n:"Badar bin Awadh Al Shanfari", t:2, p:58, s:"finance", roles:[

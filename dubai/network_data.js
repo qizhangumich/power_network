@@ -64,7 +64,7 @@ const INSTITUTIONS = [
   {id:"alrostamani", n:"AW Rostamani Group",          s:"conglomerate", t:3, p:62, short:"AW Rostamani"},
   {id:"jumaalmajid", n:"Juma Al Majid Group",         s:"conglomerate", t:3, p:60, short:"Juma Al Majid"},
   {id:"lst_salik", n:"Salik Company P.J.S.C.", s:"industry", t:2, p:64, short:"Salik"},
-  {id:"lst_talabat", n:"Talabat Holding plc", s:"consumer_disc", t:2, p:62, short:"talabat"},
+  {id:"lst_talabat", n:"Talabat Holding plc", s:"consumer_disc", t:2, p:70, short:"talabat"},
   {id:"lst_airarabia", n:"Air Arabia PJSC", s:"industry", t:2, p:68, short:"Air Arabia"},
   {id:"lst_parkin", n:"Parkin Company P.J.S.C.", s:"industry", t:2, p:60, short:"Parkin"},
   {id:"lst_etihadenergy", n:"Etihad Energy Holding PJSC", s:"industry", t:2, p:58, short:"ETIHADENERGY"},
@@ -302,6 +302,7 @@ const INSTITUTIONS = [
   {id:"dubai_humanitarian", n:"Dubai Humanitarian (International Humanitarian City Authority)", s:"gov", t:2, p:56, short:"Dubai Humanitarian"},
   {id:"dwtca", n:"Dubai World Trade Centre Authority", s:"gov", t:2, p:58, short:"DWTCA"},
   {id:"awr_logistics", n:"AWR Logistics", s:"industry", t:2, p:56, short:"AWR Logistics"},
+  {id:"gulf_news", n:"Al Nisr Publishing LLC (Gulf News)", s:"comm", t:3, p:54, short:"Gulf News"},
 ];
 
 const PEOPLE = [
@@ -469,6 +470,7 @@ const PEOPLE = [
   {id:"white_vara", n:"Matthew White", t:2, p:62, s:"finance", roles:[
     ["vara","Chief Executive Officer","executive","v"]]},
   {id:"marwan_ghalita", n:"Marwan Ahmed bin Ghalita", t:1, p:76, s:"gov", roles:[
+    ["dubai_humanitarian","Chairman of the Board","board","ns"],
     ["execco","Member (Director General of Dubai Municipality)","board","v"],
     ["dxbmun","Director-General","government","v"]],
     note:"Also Director-General of DLD until May 2025, when he moved to head Dubai Municipality."},
@@ -534,7 +536,7 @@ const PEOPLE = [
     ["jumaalmajid","Vice Chairman","board","v"],
     ["enbd","Board Member","board","v"]]},
   {id:"shayne_nelson", n:"Shayne Nelson", t:2, p:58, s:"finance", roles:[
-    ["tanfeeth","Board Member (also Group CEO","executive","ns"],
+    ["tanfeeth","Board Member (also Group CEO, Emirates NBD)","executive","v"],
     ["denizbank","Vice Chairman of the Board of Directors","board","v"],
     ["emirates_islamic","Director","board","v"],
     ["enbd","Group Chief Executive Officer","executive","v"]]},
@@ -574,6 +576,7 @@ const PEOPLE = [
     ["digitaldubai","Chief Executive Officer of Digital Dubai Government Establishment","executive","v"],
     ["emaar","Board Member","board","v"]]},
   {id:"omar_karim", n:"Omar Karim", t:2, p:52, s:"realestate", roles:[
+    ["merex_investment","Chairman","board","v"],
     ["dh_investments","Chief Executive Officer, Dubai Holding Investments; Group Chief Investment Officer","executive","v"],
     ["dhre","Group Chief Investment Officer","executive","ns"],
     ["tecom","Director","board","ns"],
@@ -1721,12 +1724,14 @@ const PEOPLE = [
     ["american_hospital","Group Chief Executive Officer","executive","v"],
     ["almulla","Group Chief Executive Officer","executive","v"]]},
   {id:"khalid_abdul_wahid", n:"Khalid Abdul Wahid Al Rostamani", t:2, p:62, s:"conglomerate", roles:[
+    ["awr_logistics","Chairman and Group CEO","board","v"],
     ["dubai_insurance","Board Member","board","v"],
     ["awr_properties","Chairman & Group CEO","board","v"],
     ["alrostamani","Chairman","board","v"]]},
   {id:"amina_al_rustamani", n:"Amina Al Rustamani", t:2, p:52, s:"conglomerate", roles:[
     ["alrostamani","Director and Chief Operating Officer","board","v"]]},
   {id:"huda_al_rostamani", n:"Huda Al Rostamani", t:2, p:52, s:"conglomerate", roles:[
+    ["awr_logistics","CEO AWR Logistics","executive","v"],
     ["alrostamani","Executive Board Member","board","v"]]},
   {id:"michel_ayat", n:"Michel Ayat", t:2, p:46, s:"conglomerate", roles:[
     ["alrostamani","Head of Automotive Division","executive","v"]]},
@@ -3427,6 +3432,30 @@ const PEOPLE = [
     ["dubai_prosecution","Assistant Attorney General","executive","v"]]},
   {id:"jehad_kazim", n:"Jehad Kazim", t:2, p:58, s:"gov", roles:[
     ["diac","Executive Director","executive","v"]]},
+  {id:"giuseppe_saba", n:"Giuseppe Saba", t:2, p:60, s:"gov", roles:[
+    ["dubai_humanitarian","CEO","executive","v"]]},
+  {id:"k_rajaram", n:"K. Rajaram", t:2, p:60, s:"conglomerate", roles:[
+    ["al_nabooda","CEO Al Nabooda Automobiles","executive","ns"]]},
+  {id:"abdullah_alajaji", n:"Abdullah Alajaji", t:2, p:60, s:"realestate", roles:[
+    ["driven_properties","Founder and CEO","executive","v"]]},
+  {id:"hadi_hamra", n:"Hadi Hamra", t:2, p:58, s:"realestate", roles:[
+    ["driven_properties","Managing Partner","executive","ns"]]},
+  {id:"abhishek_pal", n:"Abhishek Pal", t:2, p:58, s:"realestate", roles:[
+    ["driven_properties","Partner","executive","v"]]},
+  {id:"ahmed_elsheikh", n:"Ahmed Elsheikh", t:2, p:58, s:"realestate", roles:[
+    ["driven_properties","Partner","executive","v"]]},
+  {id:"ali_awada", n:"Ali Awada", t:2, p:58, s:"realestate", roles:[
+    ["driven_properties","Partner","executive","v"]]},
+  {id:"dillip_rajakarier", n:"Dillip Rajakarier", t:2, p:60, s:"consumer_disc", roles:[
+    ["minor_hotels_mea","CEO Minor Hotels","executive","v"]]},
+  {id:"anas_al_madani", n:"Anas Al Madani", t:2, p:62, s:"conglomerate", roles:[
+    ["index","Vice Chairman and Group CEO","executive","ns"]]},
+  {id:"shaker_alowainati", n:"Shaker AlOwainati", t:2, p:58, s:"conglomerate", roles:[
+    ["index","Chief Technology Officer","executive","ns"]]},
+  {id:"ben_bailey", n:"Ben Bailey", t:2, p:58, s:"education", roles:[
+    ["birmingham_dubai","Chief Operating Officer","executive","v"]]},
+  {id:"chris_collins", n:"Chris Collins", t:2, p:58, s:"education", roles:[
+    ["birmingham_dubai","Deputy Provost","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -3739,4 +3768,5 @@ const AKA = {
   dubai_prosecution:["DPP"],
   dubai_humanitarian:["IHC","International Humanitarian City","International Humanitarian City Authority"],
   awr_logistics:["AWR"],
+  gulf_news:["Al Nisr Publishing"],
 };

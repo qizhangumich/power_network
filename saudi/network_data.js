@@ -200,7 +200,7 @@ const INSTITUTIONS = [
   {id:"lst_4006", n:"Farm Superstores Co.", s:"consumer_stap", t:2, p:50, short:"Farm Superstores Co."},
   {id:"lst_4061", n:"Anaam International Holding Group", s:"consumer_stap", t:2, p:50, short:"4061"},
   {id:"lst_4160", n:"Thimar Development Holding Co.", s:"consumer_stap", t:2, p:50, short:"4160"},
-  {id:"lst_4161", n:"Bindawood Holding Co.", s:"consumer_stap", t:2, p:50, short:"4161"},
+  {id:"lst_4161", n:"BinDawood Holding Company", s:"consumer_stap", t:2, p:60, short:"BinDawood"},
   {id:"lst_4162", n:"Almunajem Foods Co.", s:"consumer_stap", t:2, p:50, short:"Almunajem Foods Co."},
   {id:"lst_4163", n:"Aldawaa Medical Services Co.", s:"consumer_stap", t:2, p:50, short:"4163"},
   {id:"lst_4164", n:"Nahdi Medical Co.", s:"consumer_stap", t:2, p:58, short:"Nahdi Medical"},
@@ -887,7 +887,7 @@ const PEOPLE = [
   {id:"arndt_rautenberg", n:"Arndt Rautenberg", t:2, p:52, s:"comm", roles:[
     ["stc","Board Member","board","v"]]},
   {id:"sarah_j_al", n:"Sarah J. Al-Suhaimi", t:2, p:52, s:"comm", roles:[
-    ["saudia","Board Member","board","ns"],
+    ["saudia","Board Member","board","v"],
     ["stc","Board Member","board","v"]]},
   {id:"jameel_a_al", n:"Jameel A. Al-Molhem", t:2, p:52, s:"comm", roles:[
     ["stc","Board Member","board","v"]]},
@@ -905,11 +905,11 @@ const PEOPLE = [
     ["alfaisaliah","Group Chief Executive Officer","executive","ns"],
     ["snb","Board Member","board","ns"]]},
   {id:"huda_ghoson", n:"Huda Ghoson", t:2, p:52, s:"finance", roles:[
-    ["snb","Board Member","board","ns"]]},
+    ["snb","Board Member","board","v"]]},
   {id:"ibrahim_almojel", n:"Ibrahim Almojel", t:2, p:52, s:"finance", roles:[
     ["snb","Board Member","board","ns"]]},
   {id:"abdullah_al_rowais", n:"Abdullah Al-Rowais", t:2, p:52, s:"finance", roles:[
-    ["snb","Board Member","board","ns"]]},
+    ["snb","Board Member","board","v"]]},
   {id:"faisal_al_sakkaf", n:"Faisal Al-Sakkaf", t:2, p:52, s:"finance", roles:[
     ["snb","Board Member","board","ns"]]},
   {id:"deemah_yahya_al", n:"Deemah Yahya Al-Yahya", t:2, p:52, s:"finance", roles:[
@@ -4726,6 +4726,14 @@ const PEOPLE = [
     ["riyad_capital","Board Member and Chairman of the Risk Committee","board","v"]]},
   {id:"mohammed_bin_nasser", n:"Mohammed bin Nasser Al-Jasser", t:2, p:60, s:"industry", roles:[
     ["tasama","Chief Executive Officer","executive","ns"]]},
+  {id:"adel_bin_mohammed", n:"Adel bin Mohammed Abu Zenada", t:2, p:58, s:"education", roles:[
+    ["king_faisal_univ","University President (Rector)","executive","v"]]},
+  {id:"falleh_bin_rajaallah", n:"Falleh bin Rajaallah Al-Solamy", t:2, p:58, s:"education", roles:[
+    ["king_khalid_univ","Rector","executive","v"]]},
+  {id:"saad_bin_matlig", n:"Saad Bin Matlig", t:2, p:60, s:"energy", roles:[
+    ["yasref","President and CEO","executive","v"]]},
+  {id:"amr_banaja", n:"Amr Banaja", t:2, p:60, s:"realestate", roles:[
+    ["gulf_coast_dev","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -5182,6 +5190,7 @@ const FAMILY = [
 ];
 
 const AKA = {
+  lst_4161:["Bindawood Holding Co."],
   lst_3005:["United Arab Cement Co.","UACC"],
   lst_3007:["Oasis Trading and Marketing Co."],
   solutions_by_stc:["solutions by stc","SBS"],

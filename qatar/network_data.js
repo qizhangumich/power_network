@@ -126,7 +126,7 @@ const INSTITUTIONS = [
   {id:"lst_qfls", n:"Qatar Fuel Company Q.P.S.C. (WOQOD)", s:"energy", t:2, p:64, short:"WOQOD"},
   {id:"lst_abqk", n:"Ahli Bank Q.P.S.C.", s:"finance", t:2, p:58, short:"Ahli Bank Q.P.S.C."},
   {id:"lst_qamc", n:"Qatar Aluminium Manufacturing Company Q.P.S.C.", s:"materials", t:2, p:60, short:"QAMC"},
-  {id:"lst_qati", n:"Qatar Insurance Company Q.S.P.C.", s:"finance", t:2, p:62, short:"QIC Group"},
+  {id:"lst_qati", n:"Qatar Insurance Company Q.S.P.C.", s:"finance", t:2, p:68, short:"QIC Group"},
   {id:"lst_zhcd", n:"Zad Holding Company Q.P.S.C.", s:"consumer_stap", t:2, p:56, short:"ZHCD"},
   {id:"lst_giss", n:"Gulf International Services Q.P.S.C.", s:"energy", t:2, p:64, short:"GISS"},
   {id:"lst_qfbq", n:"Lesha Bank LLC (formerly Qatar First Bank)", s:"finance", t:2, p:60, short:"Lesha Bank"},
@@ -502,7 +502,9 @@ const PEOPLE = [
   {id:"hasnah_hbku", n:"Dr. Ahmad M. Hasnah", t:2, p:64, s:"education", roles:[
     ["hbku","President","executive","v"]]},
   {id:"almana_sidra", n:"Mohammed Khalid Al Mana", t:2, p:62, s:"health", roles:[
-    ["sidra","Acting Chief Executive Officer","executive","v"]]},
+    ["sidra","Acting Chief Executive Officer (2022, succeeded by Iyabo Tinubu-Karch)","executive","former:until Dec 2022"]]},
+  {id:"tinubu_karch_sidra", n:"Dr. Iyabo Tinubu-Karch", t:2, p:62, s:"health", roles:[
+    ["sidra","Chief Executive Officer","executive","v"]]},
   {id:"alkuwari_msheireb", n:"Eng. Ali Al Kuwari", t:2, p:68, s:"realestate", roles:[
     ["msheireb","Chief Executive Officer","executive","v"]],
     note:"Named Global/GCC Real Estate CEO of the Year in 2026 for Msheireb's integrated downtown-Doha development."},

@@ -375,6 +375,7 @@ const INSTITUTIONS = [
   {id:"adcp", n:"Abu Dhabi Catalyst Partners", s:"finance", t:3, p:56, short:"ADCP"},
   {id:"micad", n:"MICAD Credit JV", s:"finance", t:3, p:56, short:"MICAD"},
   {id:"nta", n:"National Telecommunications Authority", s:"gov", t:1, p:68, short:"NTA"},
+  {id:"zayed_military_univ", n:"Zayed Military University", s:"education", t:2, p:62, short:"Zayed Military Univ"},
 ];
 
 const PEOPLE = [
@@ -5953,4 +5954,5 @@ const AKA = {
   ankabut:["UAE NREN","National Research and Education Network"],
   aircarbon_exch:["ACX"],
   nta:["TDRA","Telecommunications and Digital Government Regulatory Authority","Telecommunications Regulatory Authority"],
+  zayed_military_univ:["ZMU"],
 };

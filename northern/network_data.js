@@ -260,7 +260,7 @@ const PEOPLE = [
   {id:"sultan_ahmed_q", n:"H.H. Sheikh Sultan bin Ahmed Al Qasimi", t:0, p:84, s:"gov", roles:[
     ["sgmb","Chairman","board","v"],
     ["invest_bank","Chairman","board","v"],
-    ["sharjah_broadcasting","Chairman - Sharjah Media Council (SBA oversight body)","board","ns"],
+    ["sharjah_broadcasting","Chairman - Sharjah Media Council (SBA oversight body)","board","v"],
     ["university_of_sharjah","President and Chairman of the Board of Trustees","board","v"],
     ["shj_execco","Deputy Chairman (Chairman of Sharjah Media Council)","board","v"],
     ["shjgov","Deputy Ruler of Sharjah","political","v"],
@@ -1063,6 +1063,7 @@ const PEOPLE = [
   {id:"hamody_a_h", n:"Hamody A.H. Al Limy", t:2, p:52, s:"health", roles:[
     ["julphar","Board Member","board","v"]]},
   {id:"basel_ziyadeh", n:"Basel Ziyadeh", t:2, p:60, s:"health", roles:[
+    ["julphar_life","Chief Executive Officer","executive","ns"],
     ["julphar","Chief Executive Officer","executive","v"]]},
   {id:"khalid_malkawi", n:"Khalid Malkawi", t:2, p:58, s:"health", roles:[
     ["julphar","Chief Financial Officer","executive","v"]]},
@@ -1973,6 +1974,16 @@ const PEOPLE = [
     ["rak_chamber","Board Member","board","v"]]},
   {id:"aaref_khalifa_almuzakki", n:"Aaref Khalifa Almuzakki", t:2, p:52, s:"gov", roles:[
     ["rak_chamber","Board Member","board","v"]]},
+  {id:"bijan_mossavar_rahmani", n:"Bijan Mossavar-Rahmani", t:2, p:62, s:"energy", roles:[
+    ["rak_petroleum","Executive Chairman","board","v"]]},
+  {id:"kevin_toner", n:"Kevin Toner", t:2, p:60, s:"energy", roles:[
+    ["rak_petroleum","Managing Director","executive","v"]]},
+  {id:"aysha_taryam", n:"Aysha Taryam", t:2, p:58, s:"comm", roles:[
+    ["gulf_today","Editor-in-Chief","executive","ns"]]},
+  {id:"shaadaab_s_bakht", n:"Shaadaab S. Bakht", t:2, p:58, s:"comm", roles:[
+    ["gulf_today","Executive Editor","executive","v"]]},
+  {id:"yousef_el_tayer", n:"Yousef El Tayer", t:2, p:58, s:"health", roles:[
+    ["obaidullah_hosp","Hospital Manager","executive","v"]]},
 ];
 
 const OWNERSHIP = [
