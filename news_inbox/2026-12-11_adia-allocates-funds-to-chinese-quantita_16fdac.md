@@ -1,0 +1,5 @@
+# ADIA allocates funds to Chinese quantitative investment managers: Report
+source: Zawya
+url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQlpoTDRRdjBzaGtWakR3eGpyRHFLaXVSRVpScngybVZxbjNlVFM4OEJtdlVpN2IweUdveEt5cDB6b2IwblM1cjJzZ3N5VlpFVFE0X2JIQU8tWGF0RHdPNlpEd1V0OU82aVNHQjRGSTFXcV95Y0xFOS1JcU1xNTZDS2VrcXphbEx1V2VNWXJXUTJ3ZTBqTFdPQk9VS29wTGZxcW9rbzBfYWwyeU9YT3lZZ3dCbGRPTlRfSFhaMWZQb1dvdw?oc=5
+
+ADIA allocates funds to Chinese quantitative investment managers: Report    Zawya

@@ -1,0 +1,5 @@
+# Andy Burnham publishes record of Manchester City meetings
+source: www.the-independent.com
+url: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUms4TjBjRnVVU0VPZmJaUmx2NUhhdVk4WGdmQXd3S29YbG50RTFaNVBNbjlQNXI1cWxUYVh0Qlo3S19ra3pqM1JINUFhenNOTVRrSk1RSmNvUUFCYmVtY3dNalljZkZiWDE5Q3dZYXlITTJRM1dqZm5oX2psaW5fOUhfRFdvMGV5RFpralh3RnpyUWp1dlY1dVdNRFlaTkFCNENTUXNXM0R0UDBqblk2TEQ0WGt2WWdVbV9PQXd2eE5QOWpObWRqZzJsM0Jkcm9FVDRXVUZsUFYwSWxSaGtr?oc=5
+
+Andy Burnham publishes record of Manchester City meetings    www.the-independent.com

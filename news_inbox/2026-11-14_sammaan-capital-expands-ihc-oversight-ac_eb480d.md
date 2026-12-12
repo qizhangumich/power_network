@@ -1,0 +1,5 @@
+# Sammaan Capital expands IHC oversight across four controls
+source: Multibagg AI
+url: https://news.google.com/rss/articles/CBMitAFBVV95cUxNazVwdUhqaGxDNTZYbkhlR1pNRjRFMWFkY0NPYmRrTGdTM0xmbDY1ZmZkbXNJM2lKMUR0QU1IZE9zRHJ4dzVzMkpOOHdXZXJQa29WdDZraEpORjR3MHRYYm9fdWQ4QlhfZkE0bzU0OVBkbGZzd042dEhCVHh1enlNdVdTVThmSEVINDFWVy1EeFNNQ092S3Z4VjVKdDVOSndIcS1zSHlrNzhUM0FyWHJlUlhpdWo?oc=5
+
+Sammaan Capital expands IHC oversight across four controls    Multibagg AI

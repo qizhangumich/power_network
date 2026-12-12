@@ -1,0 +1,5 @@
+# Edge develops SkyLight missile to counter Iranian drones
+source: Asian Military Review
+url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcndtdzJPZEFBNVhoakdxME1qOENJdWNlY0plMHRCUld5SVEtM0RSVHhYTEtLc2JoR1lfeUFvMFE5dmkyVXR6MG5TMDBjbTJiZVBlTkxYMmtPVEd3c2xfVW03UGdRVXNvVnFzQ3NmeFRFRGliTnVBWWxRWDFUcGIwUTJ3dEJOWGQ1Q09yeFh0YzJOTERYUlpRTUlzOHVTSk11aEk0OXg5NGg?oc=5
+
+Edge develops SkyLight missile to counter Iranian drones    Asian Military Review

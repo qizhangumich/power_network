@@ -1,0 +1,5 @@
+# Masdar secures 400MW Malaysian floating solar deal at Murum hydropower project
+source: International Water Power
+url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcUhLLWZVY1psOEQzdGhKam0xRVlxdzc5bnNzX3dMeERTY0NnMG5KUk9sVm1JWWJPN2hEb1VVd2RlOGVtNEpaNGJTSGpGLWpkMGdVTXJDZkpsOFQwQVdZX0ptWDgtUWxucVJVTVJzNXMzWTQ4SC1BdXRVbUQtZnZpa0xtWmxKNlBWaGJ5cW9jSjY2X0VIcXdBdE5KT1VoR1Z3c1pRbzBLcXVvdGkxUjBWeWU1bURLTmc2ejNF?oc=5
+
+Masdar secures 400MW Malaysian floating solar deal at Murum hydropower project    International Water Power

@@ -1,0 +1,5 @@
+# Khaled bin Mohamed bin Zayed attends Abu Dhabi Water & Power Week, held alongside 2026 United Nations Water Conference
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYi0zUkpTZVp1dzE5dk9lX1h3RzNuWUVIZlBLbldFZXdPYzVCQWViV00zRjBMMTZhNk1OVTlyYzE5eGwwTFFpUXF2TTA0VU5RRFg4SGN1Ri1KRVNTWC1sRTVobkhJYmJmbnY2a3RyM3k5Rnc4WW1UeHV1OEE1WjNlSzFNZlB2c0d6a01LLV9Wbng3bU9GdTczeThkTWlsbmlIemExVTViNVFZc3UyM18xN2Q5Qk5oVEI3OVF3dmE2cjZQRTNnWk82SGNNendQXzRpeS1iQ2NmSnFuMzhDbVVKNnU1b2VPRFl5ejhiNUYtQkg5SWUxVG9BSi00b3FFZFk?oc=5
+
+Khaled bin Mohamed bin Zayed attends Abu Dhabi Water & Power Week, held alongside 2026 United Nations Water Conference    مكتب أبوظبي الإعلامي

@@ -1,0 +1,5 @@
+# Aldar Capital Limited Announces Inaugural Real Estate Fund
+source: www.marketscreener.com
+url: https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1LdVRBS2JPd0czY0JkQy1IcVBTVTV5NGM0SkE0NklhMDczc1NkSmtBTnQ1M1RFd0Z3cnNUeTB4ck9lSHFTazB3U1dlQUNXSXRWUzZsbWRNZEszcjlIRnYxZkplUno0SWllWmJwNzBMYVlqOGhvN0dFTkROaWdUclF2T1NGVldlV2hsLU1tcUxBQWFjMlhJbnVFLXNxQ0pBdGFvVC1CZUF2cDBBM204WA?oc=5
+
+Aldar Capital Limited Announces Inaugural Real Estate Fund    www.marketscreener.com

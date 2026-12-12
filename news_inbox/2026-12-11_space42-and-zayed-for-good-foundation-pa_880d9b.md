@@ -1,0 +1,5 @@
+# Space42 And Zayed For Good Foundation Partner To Advance Water And Food Security With AI-Powered Geospatial Intelligence
+source: MENAFN.com
+url: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdnl5a1Bjb0RBaDJXZ1Zsai10ak1IU2pZLVZRWU1QZFliM1BkcHp6ODhYYUVRMVR1bXZoSzFVSGFUNlczcVRqVFhMd0tHcXMtMzJCRnBOeTJ4dGhycE1QR3VUbHU3UFVFRnhaYmpPblFNRUpsYnN6OVQzeVFLYXhWZjZKOG9lZ0Vya2hwUEFEdDFJMHllT0lsM29hZ2xyZ2szeV93WkJnU2gteUhmTHphZDVVREtwTVc1WHNoTHN0ZUJBemg2d2t3QjRYeE52ZGx5YkVIcGdzX1JpUUNtQ19mSEN1Wno?oc=5
+
+Space42 And Zayed For Good Foundation Partner To Advance Water And Food Security With AI-Powered Geospatial Intelligence    MENAFN.com

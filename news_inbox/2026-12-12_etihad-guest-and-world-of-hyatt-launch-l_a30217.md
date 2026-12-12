@@ -1,0 +1,5 @@
+# Etihad Guest and World of Hyatt launch loyalty collaboration
+source: Breaking Travel News
+url: https://news.google.com/rss/articles/CBMirgFBVV95cUxONlNGV0l1M1hicFg1UFE5bXkwY2VVTncwek1GSGhaMTQ2bTZ2Q1lyelpTRXlGY0QxLTFiVFZfN1Z1RGRHM0dXMGNzbklibm5aVmJpZFU4cXhWNVQyc1B0WUhlOVBFVUJnNkFWTDFQR3VXbmtoMGdlU1JXYUkxZHhjZFZsakEwQVNrUWF5MHc4Q2p0dVYzc0YyT0cxSi1WNU5fUzhDeWdiankwYkJMQlE?oc=5
+
+Etihad Guest and World of Hyatt launch loyalty collaboration    Breaking Travel News

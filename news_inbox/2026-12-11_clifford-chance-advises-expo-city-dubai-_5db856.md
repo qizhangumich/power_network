@@ -1,0 +1,5 @@
+# Clifford Chance advises Expo City Dubai on AED1.75 billion development joint venture with Aldar
+source: Clifford Chance
+url: https://news.google.com/rss/articles/CBMizgFBVV95cUxNajZwcEhGQ2Nxc2hBaGVEbXV6Y3RCYTUxamlaMmE3WDBFWlJVQmNVQUFsUjNJRE13UlBHNGpJaWMzQVVHNV9TSXBZVUprXzJSQUtDUDdmZ3pYT0NWRWFqMnBld2hQd2Z0N2p1WDVEcWZJdWJObzVsUU9tcUtFaU1SVjNVMk1tN2gwZGMyTllTYmtNdXBGQU9hQnJHbWNWQUtLejBBc05lc0tEQUtzRkJoSHFXX1RHVFMtUjljcEk1dk03M05LTHoyejMtMktvUQ?oc=5
+
+Clifford Chance advises Expo City Dubai on AED1.75 billion development joint venture with Aldar    Clifford Chance

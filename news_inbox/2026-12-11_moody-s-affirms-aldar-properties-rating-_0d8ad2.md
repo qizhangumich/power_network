@@ -1,0 +1,5 @@
+# Moody's Affirms Aldar Properties' Rating on Strong Credit Metrics
+source: www.marketscreener.com
+url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNENEMnNIZ3lCdWMwU1dfejFtaFRXTV9lNEdNcmRhaEt1aUNKOTdLWHBuNWxLNGhMT2FybDZxZXlxWHVhdmVBdnJNUlVKS01LVzc1TkFyaXVQaEozSlF0aEpzenhZZHN1dzhsQ0V1NWV0T0Zvbk9BbGhGWHFPS2VqbnB0Yks3b05iUU9DMEpxV3hmZXA2eW5GM2ZSa1BlbzM5ZUNRLUVvaFh3bEc2MU9UMGZRZ281N096?oc=5
+
+Moody's Affirms Aldar Properties' Rating on Strong Credit Metrics    www.marketscreener.com
