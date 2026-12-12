@@ -1,0 +1,5 @@
+# Quadria Capital Secures Partial Exit in Encube Ethicals IPO Amid Strong Investor Demand
+source: The Malaysian Reserve
+url: https://news.google.com/rss/articles/CBMiywFBVV95cUxQWGJ6STk2dGpDTkF4RG9kdHV2LXN3S3ZaOF8wLUJyWWF6Vl9lUWNmLVVDVzliMHJ6NmNNOTNHQ21lTEhHWWRzbExtZ1ZDMTlaYndURkJCLXY3cUVTV2wxWFl0XzRyeXdBcGxVTkt2Q2dnRTRoWEdiUjBKYk1XUFNyekdKbGxudmZyN2tGbG5MenpFTTBFMjlwMjZ0WTlGZTBOb2V6T2NYX2xEOThJUzE4SGVmVjFVMXdGNm5EMGtaQk1LOHcxOTdicHR6Zw?oc=5
+
+Quadria Capital Secures Partial Exit in Encube Ethicals IPO Amid Strong Investor Demand    The Malaysian Reserve

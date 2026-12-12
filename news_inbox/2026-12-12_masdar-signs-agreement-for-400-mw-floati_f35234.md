@@ -1,0 +1,5 @@
+# Masdar signs agreement for 400 MW floating solar project in Malaysia
+source: PropNewsTime
+url: https://news.google.com/rss/articles/CBMivAFBVV95cUxQSUZ3R0tiMG1xSmJFWGtwek9YdGN6ZWdlckI3VXZIRFRyR1lLcGJSSWJ5aHUxMU94Q2V5UmxkZ1JqS3JWa2JOc1JaUVRGRWl3bDM3RHVZbmZKdFh5c1RyTEI4d19mcVF4MUw2LWdzRVpDTER3ZWd1Vms5ODRNME95dU5sX0g2NFYwTVlRUDVxdF9tdFJXM1lna2hSbGh6OURMRThqTG5SZ1RQSzhIU3YxZ1Fib2FXd0pRVGFIYQ?oc=5
+
+Masdar signs agreement for 400 MW floating solar project in Malaysia    PropNewsTime

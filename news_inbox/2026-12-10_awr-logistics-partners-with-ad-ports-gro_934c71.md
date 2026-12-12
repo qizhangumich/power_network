@@ -1,0 +1,5 @@
+# AWR Logistics Partners with AD Ports Group to Strengthen UAE Automotive Supply Chain
+source: Construction Business News Middle East
+url: https://news.google.com/rss/articles/CBMivwFBVV95cUxOMEJITUtwcWVQREZIai1KamtOa3NYSm05bk4xV00yVnVxaXpFWjBXTzZRYUxfVEtsRldMM0ZmSThwaUk5UlpyNy1SS1dDUFg1blBoa1k3X2NhWWNmaGt4LVJiNlYtY05McWppVnlhdGRsaVh0RThVNzhUSDlUMEpiSGZNVjFYQXNGcGVHV0tNc2ZCOGw4c2h0MndLUVJ4MWYtYmdBZzhkMTJySTM3NjY1WHE3eGNCMlVHU2VBVnJEMA?oc=5
+
+AWR Logistics Partners with AD Ports Group to Strengthen UAE Automotive Supply Chain    Construction Business News Middle East

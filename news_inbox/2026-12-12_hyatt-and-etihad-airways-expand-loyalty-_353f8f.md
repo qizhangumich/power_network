@@ -1,0 +1,5 @@
+# Hyatt and Etihad Airways expand loyalty partnership
+source: Hotelier Middle East
+url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPM3JKN3hzbGtRcExGam1hak4ybnVNRzBTUlF2LVhWZ0o4M09MQW1IRlNkRFQwNVhhMV8zVlVhcHZ6UGE5VS05SGNQMWFFZXI1dml2NkVmOGJ6SXA5Q1NHc2tscHZrUk5aaF9xdU9PNXJ0SGlnRk5kbXhObUVDOHZQSW90OF9Ld2ZCbnQyeWVNQjYwcm9PMkxzWg?oc=5
+
+Hyatt and Etihad Airways expand loyalty partnership    Hotelier Middle East
