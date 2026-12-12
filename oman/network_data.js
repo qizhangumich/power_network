@@ -339,6 +339,7 @@ const PEOPLE = [
     ["asyad","Group CEO (acting)","executive","v","former:until Sep 2026"]],
     note:"ASYAD Group's own executive-team page (asyad.om/who-we-are/executive-team) names Abdulrahman Salim Al Hatmi as Group CEO (non-acting, in the role continuously since 2016); no official source found confirming this person ever held an acting Group CEO role. Marked former pending a corrected source for this person's actual ASYAD role."},
   {id:"alhatmi_asyad", n:"Abdulrahman Salim Al Hatmi", t:2, p:60, s:"industry", roles:[
+    ["ligentia","Group Chief Executive Officer of ASYAD Group (which acquired Ligentia)","executive","v"],
     ["asyad_ports","Group Chief Executive Officer (ASYAD Group)","executive","v"],
     ["asyad","Group CEO","executive","v"]]},
   {id:"suhail_bahwan", n:"Suhail Bahwan", t:2, p:70, s:"conglomerate", roles:[
@@ -500,6 +501,7 @@ const PEOPLE = [
   {id:"srinivasaraghava_giridhar", n:"Srinivasaraghava Giridhar", t:2, p:58, s:"finance", roles:[
     ["lst_nbob","Chief Financial Officer","executive","v"]]},
   {id:"mulham_basheer_al", n:"Mulham Basheer Al Jarf", t:2, p:62, s:"energy", roles:[
+    ["marsa_lng","Chairman of OQ (the Oman National Oil Company)","board","v"],
     ["ifc_oman","Board Director","board","v"],
     ["future_fund_oman","Deputy President for Investment, Oman Investment Authority","executive","v"],
     ["edo","Non-Executive Director","board","v"],
@@ -1721,6 +1723,7 @@ const PEOPLE = [
   {id:"nujayma_al_maqbali", n:"Nujayma Al Maqbali", t:2, p:52, s:"utilities", roles:[
     ["lst_smnp","Board Member","board","v"]]},
   {id:"ahmed_al_azkawi", n:"Ahmed Al Azkawi", t:2, p:52, s:"energy", roles:[
+    ["marsa_lng","Chief Executive Officer of OQ Exploration & Production (OQEP)","executive","v"],
     ["lst_abrj","Board Member","board","v"]]},
   {id:"khamis_al_saadi", n:"Khamis Al Saadi", t:2, p:52, s:"energy", roles:[
     ["lst_abrj","Board Member","board","v"]]},
@@ -2454,6 +2457,12 @@ const PEOPLE = [
     ["bahwan_cybertek","Founder & Chairperson","board","ns"]]},
   {id:"amrinder_singh", n:"Amrinder Singh", t:2, p:60, s:"tech", roles:[
     ["bahwan_cybertek","Managing Director & CEO","executive","ns"]]},
+  {id:"badr_ali_al", n:"Badr Ali Al Habsi", t:2, p:58, s:"health", roles:[
+    ["al_masarra_hospital","Director of Al Masarra Hospital","executive","ns"]]},
+  {id:"khalid_bin_saeed", n:"Khalid bin Saeed Al Amri", t:2, p:62, s:"gov", roles:[
+    ["omani_econ_assoc","Executive Chairman of the Oman Economic Association","board","v"]]},
+  {id:"ali_bin_salim_b_b", n:"Ali bin Salim Al Maashani", t:2, p:58, s:"industry", roles:[
+    ["al_wadi_al","Director General of Al Wadi Al Kabir Industrial City","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

@@ -4041,6 +4041,14 @@ const PEOPLE = [
     ["zayani_motors","Managing Director","executive","ns"]]},
   {id:"rizwan_tariq", n:"Rizwan Tariq", t:2, p:46, s:"consumer_disc", roles:[
     ["zayani_motors","General Manager","executive","ns"]]},
+  {id:"enrique_sela", n:"Enrique Sela", t:2, p:46, s:"materials", roles:[
+    ["aleastur","Country Manager of Aleastur Middle East W.L.L.","executive","ns"]]},
+  {id:"leopoldo_galan", n:"Leopoldo Galan", t:2, p:60, s:"materials", roles:[
+    ["aleastur","Managing Director of Aleastur Aluminium Business Unit and COO","executive","ns"]]},
+  {id:"richard_gough", n:"Richard Gough", t:2, p:46, s:"consumer_disc", roles:[
+    ["euro_motors","General Manager of Euro Motors","executive","ns"]]},
+  {id:"mohammed_zaki", n:"Mohammed Zaki", t:2, p:46, s:"consumer_disc", roles:[
+    ["first_motors","General Manager of First Motors","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

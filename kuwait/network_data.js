@@ -2641,6 +2641,18 @@ const PEOPLE = [
     ["gulf_cryo","Executive Chairman","board","v"]]},
   {id:"ranjith_nair", n:"Ranjith Nair", t:2, p:60, s:"materials", roles:[
     ["gulf_cryo","Chief Executive Officer","executive","v"]]},
+  {id:"abdulrahman_al_mutairi", n:"Abdulrahman Al-Mutairi", t:2, p:62, s:"comm", roles:[
+    ["nccal","Minister of Information and Culture, Minister of State for Youth Affairs, and Chairman of the National Council for Culture Arts and Letters","board","ns"]]},
+  {id:"issa_al_ansari", n:"Issa Al-Ansari", t:2, p:58, s:"comm", roles:[
+    ["nccal","Assistant Secretary General for the Culture Sector","executive","ns"]]},
+  {id:"suleiman_al_jarallah", n:"Suleiman Al-Jarallah", t:2, p:58, s:"comm", roles:[
+    ["dar_al_seyassah","Deputy Editor-in-Chief","executive","ns"]]},
+  {id:"philip_koshy", n:"Philip Koshy", t:2, p:46, s:"finance", roles:[
+    ["al_mulla_exchange","General Manager - Al Mulla Exchange","executive","v"]]},
+  {id:"joseph_newton", n:"Joseph Newton", t:2, p:46, s:"finance", roles:[
+    ["al_mulla_exchange","Assistant General Manager - Al Mulla Exchange","executive","v"]]},
+  {id:"georges_fouad_moussa", n:"Georges Fouad Moussa", t:2, p:58, s:"consumer_disc", roles:[
+    ["al_mulla_behbehani","Director - Automotive (Stellantis) at Al Mulla & Behbehani Motor Company","executive","v"]]},
 ];
 
 const OWNERSHIP = [

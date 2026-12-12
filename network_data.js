@@ -501,6 +501,7 @@ const PEOPLE = [
     ["gridora","Chairman","board","v"],
     ["modon_properties","Chairman","board","v"],
     ["aldahra","Board Member","board","v"],
+    ["q_2","Chairman","board","v"],
     ], note:"Controls the emirate's treasury and chairs the telecom giant."},
   {id:"ahmed_jasim_zaabi", n:"Ahmed Jasim Al Zaabi", t:1, p:90, s:"finance", roles:[
     ["added","Chairman","government","v"],
@@ -806,6 +807,7 @@ const PEOPLE = [
     ["modon","Group CEO","executive","v"],
     ["q","Group Chief Executive Officer","executive","v"],
     ["modon_properties","Group Chief Executive Officer","executive","v"],
+    ["q_2","Group Chief Executive Officer","executive","v"],
     ]},
   {id:"shamisi_ports", n:"Capt. Mohamed Juma Al Shamisi", t:2, p:80, s:"industry", roles:[
     ["adports","Managing Director & Group CEO (2014-Nov 2026)","executive","v","former:until Nov 2026"],
@@ -2175,6 +2177,7 @@ const PEOPLE = [
   {id:"dr_jaap_kalkman", n:"Dr. Jaap Kalkman", t:2, p:58, s:"sovereign", roles:[
     ["adq","Group Chief Investment Officer – Energy & Utilities","executive","ns"],
     ["wio","Board Member","board","v"],
+    ["arcera","Chairman of the Board","board","ns"],
     ]},
   {id:"gil_adotevi", n:"Gil Adotevi", t:2, p:58, s:"sovereign", roles:[
     ["adq","Group Chief Investment Officer – Transport & Logistics","executive","ns"],
@@ -5519,6 +5522,24 @@ const PEOPLE = [
     ]},
   {id:"majed_sultan_al", n:"Majed Sultan Al Mesmar", t:2, p:58, s:"gov", roles:[
     ["nta","Director General","executive","ns"],
+    ]},
+  {id:"oliver_barbagallo", n:"Oliver Barbagallo", t:2, p:60, s:"industry", roles:[
+    ["plenary_me","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"mohamed_seghir", n:"Mohamed Seghir", t:2, p:60, s:"finance", roles:[
+    ["lst_hayah","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"david_tao", n:"David Tao", t:2, p:60, s:"tech", roles:[
+    ["huawei","Chief Executive Officer Huawei UAE","executive","v"],
+    ]},
+  {id:"rajesh_nagpal", n:"Rajesh Nagpal", t:2, p:58, s:"tech", roles:[
+    ["huawei","Vice President of Enterprise Business UAE","executive","v"],
+    ]},
+  {id:"omar_boulos", n:"Omar Boulos", t:2, p:60, s:"industry", roles:[
+    ["accenture","Chief Executive Officer and Market Unit Lead Accenture Middle East","executive","v"],
+    ]},
+  {id:"nadya_abdulla_kamali", n:"Nadya Abdulla Kamali", t:2, p:60, s:"industry", roles:[
+    ["accenture","Country Managing Director UAE","executive","v"],
     ]},
 ];
 

@@ -1984,6 +1984,12 @@ const PEOPLE = [
     ["gulf_today","Executive Editor","executive","v"]]},
   {id:"yousef_el_tayer", n:"Yousef El Tayer", t:2, p:58, s:"health", roles:[
     ["obaidullah_hosp","Hospital Manager","executive","v"]]},
+  {id:"majid_al_junaid", n:"Majid Al Junaid", t:2, p:60, s:"consumer_stap", roles:[
+    ["sharjah_op","Chief Executive Officer","executive","v"]]},
+  {id:"talal_mohamed", n:"Talal Mohamed", t:2, p:58, s:"consumer_stap", roles:[
+    ["souq_al_jubail","Director","executive","v"]]},
+  {id:"anthony_cheetham", n:"Anthony Cheetham", t:2, p:62, s:"education", roles:[
+    ["rakcam","Chairman","board","v"]]},
 ];
 
 const OWNERSHIP = [

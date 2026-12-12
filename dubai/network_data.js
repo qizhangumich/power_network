@@ -439,6 +439,7 @@ const PEOPLE = [
     ["dfsa","Chairman","board","v"],
     ["maf","Chairman, Holding Board","board","v"]]},
   {id:"alsaleh_dof", n:"Abdulrahman Saleh Al Saleh", t:1, p:72, s:"gov", roles:[
+    ["rit_dubai","Chairman of the Board of Directors","board","v"],
     ["dubai_world","Board Member","board","v"],
     ["execco","Member (Director General of Department of Finance)","board","v"],
     ["icd","Board Member","board","v"],
@@ -3456,6 +3457,10 @@ const PEOPLE = [
     ["birmingham_dubai","Chief Operating Officer","executive","v"]]},
   {id:"chris_collins", n:"Chris Collins", t:2, p:58, s:"education", roles:[
     ["birmingham_dubai","Deputy Provost","executive","v"]]},
+  {id:"saleh_yammout", n:"Saleh Yammout", t:2, p:58, s:"education", roles:[
+    ["rit_dubai","Vice President of Finance and Administration","executive","v"]]},
+  {id:"sheikha_najla_al", n:"Sheikha Najla Al Qassimi", t:2, p:58, s:"gov", roles:[
+    ["b_huth","Director of the Global Affairs Division","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
