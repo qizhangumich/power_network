@@ -382,6 +382,7 @@ const PEOPLE = [
   {id:"abdulaziz_abdulhamid_albassa", n:"Abdulaziz Abdulhamid AlBassam", t:2, p:52, s:"finance", roles:[
     ["gfh","Board Member","board","v"]]},
   {id:"salah_sharif", n:"Salah Sharif", t:2, p:58, s:"finance", roles:[
+    ["infracorp","Director","board","v"],
     ["gfh","Chief Operating Officer","executive","v"]]},
   {id:"bhaskar_mehta", n:"Bhaskar Mehta", t:2, p:58, s:"finance", roles:[
     ["gfh","Chief Risk Officer and Acting CFO","executive","v"]]},
@@ -1612,6 +1613,7 @@ const PEOPLE = [
   {id:"fatema_kamal", n:"Fatema Kamal", t:2, p:60, s:"finance", roles:[
     ["gfh","Managing Director","executive","v"]]},
   {id:"talal_nabeel_al", n:"Talal Nabeel Al Mahroos", t:2, p:58, s:"finance", roles:[
+    ["infracorp","Chief Executive Officer (succeeding Majed Al Khan)","executive","v"],
     ["gfh","Chief of Development Infrastructure Investments","executive","v"]]},
   {id:"bashar_ali_al", n:"Bashar Ali Al Shaikh", t:2, p:52, s:"finance", roles:[
     ["gfh","Executive Director","board","v"]]},
@@ -2160,7 +2162,8 @@ const PEOPLE = [
   {id:"sattam_suleiman_abdulmohsen", n:"Sattam Suleiman Abdulmohsen Al Gosaibi", t:2, p:52, s:"realestate", roles:[
     ["lst_seef","Director","board","v"]]},
   {id:"majed_abdulla_mohamed", n:"Majed Abdulla Mohamed Al Khan", t:2, p:52, s:"realestate", roles:[
-    ["infracorp","Board Member and Chief Executive Officer","executive","v"],
+    ["infracorp","Board Member","board","v"],
+    ["infracorp","Chief Executive Officer (–Dec 2026)","executive","v","former:until Dec 2026"],
     ["lst_seef","Director","board","v"]]},
   {id:"zayed_ali_rashed", n:"Zayed Ali Rashed Alamin", t:2, p:52, s:"realestate", roles:[
     ["lst_seef","Director","board","v"]]},
@@ -4049,6 +4052,40 @@ const PEOPLE = [
     ["euro_motors","General Manager of Euro Motors","executive","ns"]]},
   {id:"mohammed_zaki", n:"Mohammed Zaki", t:2, p:46, s:"consumer_disc", roles:[
     ["first_motors","General Manager of First Motors","executive","ns"]]},
+  {id:"ahmed_abdulrahim_mohamed", n:"Ahmed Abdulrahim Mohamed Abdulla Bucheery", t:2, p:62, s:"finance", roles:[
+    ["faysal_bank","Vice Chairman/Non-Executive Director","board","v"]]},
+  {id:"imtiaz_ahmad_pervez", n:"Imtiaz Ahmad Pervez", t:2, p:52, s:"finance", roles:[
+    ["faysal_bank","Non-Executive Director","board","v"]]},
+  {id:"ali_munir", n:"Ali Munir", t:2, p:52, s:"finance", roles:[
+    ["faysal_bank","Independent Director","board","v"]]},
+  {id:"juma_hasan_ali", n:"Juma Hasan Ali Abul", t:2, p:52, s:"finance", roles:[
+    ["faysal_bank","Non-Executive Director","board","v"]]},
+  {id:"abdulelah_ebrahim_mohamed", n:"Abdulelah Ebrahim Mohamed AlQasimi", t:2, p:52, s:"finance", roles:[
+    ["faysal_bank","Non-Executive Director","board","v"]]},
+  {id:"fatima_asad_khan", n:"Fatima Asad Khan", t:2, p:52, s:"finance", roles:[
+    ["faysal_bank","Non-Executive Director","board","v"]]},
+  {id:"mohsin_tariq", n:"Mohsin Tariq", t:2, p:52, s:"finance", roles:[
+    ["faysal_bank","Independent Director","board","v"]]},
+  {id:"sadia_khan", n:"Sadia Khan", t:2, p:52, s:"finance", roles:[
+    ["faysal_bank","Independent Director","board","v"]]},
+  {id:"muhammad_mohib_ul", n:"Muhammad Mohib-ul-Haq Siddiqui", t:2, p:62, s:"finance", roles:[
+    ["faysal_bank","Chairman of the Shariah Board","board","v"]]},
+  {id:"khalil_ahmad_aazami", n:"Khalil Ahmad Aazami", t:2, p:52, s:"finance", roles:[
+    ["faysal_bank","Shariah Board Member","board","v"]]},
+  {id:"muhammad_najeeb_khan", n:"Muhammad Najeeb Khan", t:2, p:52, s:"finance", roles:[
+    ["faysal_bank","Shariah Board Member","board","v"]]},
+  {id:"alaa_ghaith", n:"Alaa Ghaith", t:2, p:58, s:"realestate", roles:[
+    ["infracorp","Director of Compliance & Risk Management","executive","v"]]},
+  {id:"mahmood_al_kamel", n:"Mahmood Al Kamel", t:2, p:58, s:"realestate", roles:[
+    ["infracorp","Senior Director of Property Management","executive","v"]]},
+  {id:"mohammad_alabed", n:"Mohammad Alabed", t:2, p:46, s:"realestate", roles:[
+    ["infracorp","Head of Project Management","executive","v"]]},
+  {id:"abdulaziz_tawfeeqi", n:"Abdulaziz Tawfeeqi", t:2, p:58, s:"realestate", roles:[
+    ["infracorp","Executive Director of Development","executive","v"]]},
+  {id:"husain_alshaikh", n:"Husain AlShaikh", t:2, p:58, s:"realestate", roles:[
+    ["infracorp","Senior Director of Information Technology","executive","v"]]},
+  {id:"abdulaziz_bin_saud", n:"Abdulaziz bin Saud Al Khalifa", t:2, p:52, s:"gov", roles:[
+    ["national_guard","Staff Director of the National Guard","board","ns"]]},
 ];
 
 const OWNERSHIP = [

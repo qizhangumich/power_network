@@ -2879,6 +2879,12 @@ const PEOPLE = [
     ["lst_bema","Chief Executive Officer","executive","ns"]]},
   {id:"ghanim_al_ibrahim", n:"Ghanim Al-Ibrahim", t:2, p:62, s:"realestate", roles:[
     ["lst_mrds","Chairman of the Board of Directors","board","ns"]]},
+  {id:"mohammed_bin_sultan", n:"Mohammed bin Sultan bin Mohammed Al Salmeen Al Suwaidi", t:2, p:58, s:"gov", roles:[
+    ["mod_q","Commander of the Amiri Guard","executive","v"]]},
+  {id:"mohammed_mubarak_al", n:"Mohammed Mubarak Al-Shahwani", t:2, p:58, s:"gov", roles:[
+    ["mod_q","Commander of the Qatar Amiri Air Defence Forces","executive","ns"]]},
+  {id:"abdullah_bin_hassan", n:"Abdullah bin Hassan Al-Sulaiti", t:2, p:58, s:"gov", roles:[
+    ["mod_q","Commander of the Qatar Emiri Naval Forces","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

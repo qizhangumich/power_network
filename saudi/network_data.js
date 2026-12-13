@@ -840,6 +840,7 @@ const PEOPLE = [
   {id:"stuart_t_gulliver", n:"Stuart T. Gulliver", t:2, p:52, s:"energy", roles:[
     ["aramco","Director","board","v"]]},
   {id:"andrew_n_liveris", n:"Andrew N. Liveris", t:2, p:52, s:"energy", roles:[
+    ["lucid","Board Member","board","v"],
     ["alat","Board Member","board","v"],
     ["aramco","Director","board","v"]]},
   {id:"mark_a_weinberger", n:"Mark A. Weinberger", t:2, p:52, s:"energy", roles:[
@@ -1245,6 +1246,7 @@ const PEOPLE = [
   {id:"mohammed_saleh_m", n:"Mohammed Saleh M Alotaibi", t:2, p:58, s:"utilities", roles:[
     ["sec","Vice President, Network Operation (National Grid SA)","executive","v"]]},
   {id:"turqi_a_al", n:"Turqi A. Al-Nowaiser", t:2, p:58, s:"sovereign", roles:[
+    ["lucid","Chairman of the Board","board","v"],
     ["site","Board Member (representing PIF)","board","v"],
     ["manara_minerals","Chairman of the Board","board","v"],
     ["pif","Deputy Governor, Head of International Investments Division and Acting Head of Shared Services Division","executive","v"]]},
@@ -2071,6 +2073,7 @@ const PEOPLE = [
   {id:"hasan_mert", n:"Hasan Mert", t:2, p:58, s:"conglomerate", roles:[
     ["abdul_latif_jameel","CFO & Acting CEO, ALJ Finans","executive","v"]]},
   {id:"abdullah_bin_saleh", n:"Abdullah bin Saleh Al-Othaim", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_4001","Chairman of the Board","board","v"],
     ["al_othaim","Chairman of the Board of Directors","board","v"]]},
   {id:"abdulaziz_bin_mohammed", n:"Abdulaziz bin Mohammed bin Ayyaf", t:2, p:58, s:"gov", roles:[
     ["roshn","Board Member","board","v"],
@@ -2516,6 +2519,7 @@ const PEOPLE = [
   {id:"sultan_bin_abdullah", n:"Sultan bin Abdullah Al Othaim", t:2, p:52, s:"consumer_stap", roles:[
     ["al_othaim","Board Member","board","v"]]},
   {id:"abdulmalik_bin_abdullah", n:"Abdulmalik bin Abdullah Al Othaim", t:2, p:52, s:"consumer_stap", roles:[
+    ["lst_4001","Acting Chief Executive Officer (effective Aug 2026)","executive","ns"],
     ["al_othaim","Board Member","board","v"]]},
   {id:"bandar_bin_sulaiman", n:"Bandar bin Sulaiman AlBuhairi", t:2, p:52, s:"consumer_stap", roles:[
     ["al_othaim","Board Member","board","v"]]},
@@ -4734,9 +4738,56 @@ const PEOPLE = [
     ["yasref","President and CEO","executive","v"]]},
   {id:"amr_banaja", n:"Amr Banaja", t:2, p:60, s:"realestate", roles:[
     ["gulf_coast_dev","Chief Executive Officer","executive","ns"]]},
+  {id:"silvio_napoli", n:"Silvio Napoli", t:2, p:60, s:"consumer_disc", roles:[
+    ["lucid","Chief Executive Officer","executive","v"]]},
+  {id:"marc_winterhoff", n:"Marc Winterhoff", t:2, p:58, s:"consumer_disc", roles:[
+    ["lucid","Chief Operating Officer","executive","v"]]},
+  {id:"lisa_m_lambert", n:"Lisa M. Lambert", t:2, p:52, s:"consumer_disc", roles:[
+    ["lucid","Board Member","board","v"]]},
+  {id:"douglas_grimm", n:"Douglas Grimm", t:2, p:52, s:"consumer_disc", roles:[
+    ["lucid","Board Member","board","v"]]},
+  {id:"nichelle_maynard_elliott", n:"Nichelle Maynard-Elliott", t:2, p:52, s:"consumer_disc", roles:[
+    ["lucid","Board Member","board","v"]]},
+  {id:"chabi_nouri", n:"Chabi Nouri", t:2, p:52, s:"consumer_disc", roles:[
+    ["lucid","Board Member","board","v"]]},
+  {id:"ori_winitzer", n:"Ori Winitzer", t:2, p:52, s:"consumer_disc", roles:[
+    ["lucid","Board Member","board","v"]]},
+  {id:"janet_s_wong", n:"Janet S. Wong", t:2, p:52, s:"consumer_disc", roles:[
+    ["lucid","Board Member","board","v"]]},
+  {id:"alexander_de_bock", n:"Alexander De Bock", t:2, p:58, s:"consumer_disc", roles:[
+    ["lucid","Chief Financial Officer","executive","v"]]},
+  {id:"raja_ramana_macha", n:"Raja Ramana Macha", t:2, p:58, s:"consumer_disc", roles:[
+    ["lucid","Chief Technology Officer","executive","v"]]},
+  {id:"billy_hayes", n:"Billy Hayes", t:2, p:58, s:"consumer_disc", roles:[
+    ["lucid","Chief Customer Officer","executive","v"]]},
+  {id:"hugo_martinho", n:"Hugo Martinho", t:2, p:58, s:"consumer_disc", roles:[
+    ["lucid","Chief Transformation Officer","executive","v"]]},
+  {id:"kay_stepper", n:"Kay Stepper", t:2, p:58, s:"consumer_disc", roles:[
+    ["lucid","President, Lucid Technologies and Chief Digital Officer","executive","v"]]},
+  {id:"shawn_mirabal", n:"Shawn Mirabal", t:2, p:58, s:"consumer_disc", roles:[
+    ["lucid","President of North America Commercial","executive","v"]]},
+  {id:"mike_molino", n:"Mike Molino", t:2, p:58, s:"consumer_disc", roles:[
+    ["lucid","Vice President of Finance","executive","v"]]},
+  {id:"angela_zepeda", n:"Angela Zepeda", t:2, p:58, s:"consumer_disc", roles:[
+    ["lucid","Vice President, Global Marketing","executive","v"]]},
+  {id:"bader_alaujan", n:"Bader Alaujan", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_4001","Vice Chairman of the Board","board","v"]]},
+  {id:"hamad_mohammed_al", n:"Hamad Mohammed Al-Drees", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_4200","Chairman of the Board","board","ns"]]},
+  {id:"abdulmohsen_mohammed_al", n:"Abdulmohsen Mohammed Al-Drees", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_4200","Vice Chairman of the Board","board","ns"]]},
+  {id:"abdulelah_saad_al", n:"Abdulelah Saad Al-Drees", t:2, p:60, s:"consumer_disc", roles:[
+    ["lst_4200","Managing Director and Chief Executive Officer","executive","ns"]]},
+  {id:"khalid_al_drees", n:"Khalid Al-Drees", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_4200","Secretary of the Board","board","ns"]]},
+  {id:"abdulrahman_bin_issa", n:"Abdulrahman bin Issa Al-Lail", t:2, p:58, s:"education", roles:[
+    ["king_faisal_univ","Vice Rector for Postgraduate Studies and Scientific Research","executive","ns"]]},
+  {id:"saad_du_ajim", n:"Saad Du'ajim", t:2, p:58, s:"education", roles:[
+    ["king_khalid_univ","Vice Rector for Academic Affairs","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
+  ["lst_4001","al_othaim","~27.6% stake, largest single shareholder (per business-media profiles; official confirmation pending)","ns"],
   ["humain","aramco","49% stake acquired Nov 2026 (alongside existing PIF ownership)","ns"],
   ["lst_6015","adeptio","~66% direct stake (Adeptio AD Holdings Ltd, equally owned by Mohamed Alabbar and a PIF subsidiary, Saudi Company for Gulf Food Investments)","v"],
   ["lst_4332","jadwa_investment","fund manager","v"],

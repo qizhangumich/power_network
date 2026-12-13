@@ -1314,12 +1314,16 @@ const PEOPLE = [
   {id:"abdulaziz_said_mohamed", n:"Abdulaziz Said Mohamed Al-Marzuqi", t:2, p:62, s:"consumer_stap", roles:[
     ["fdo","Vice Chairman of the Board","board","v"]]},
   {id:"ramzi_schumann", n:"Ramzi Schumann", t:2, p:52, s:"consumer_stap", roles:[
+    ["nitaj","Board Member","board","v"],
     ["fdo","Board Member","board","v"]]},
   {id:"abdulla_said_sulaiman", n:"Abdulla Said Sulaiman Al-Hoqani", t:2, p:52, s:"consumer_stap", roles:[
+    ["nitaj","Board Member","board","v"],
     ["fdo","Board Member","board","v"]]},
   {id:"masoud_bin_sulaiman", n:"Masoud bin Sulaiman Al-Azri", t:2, p:52, s:"consumer_stap", roles:[
+    ["nitaj","Board Member","board","v"],
     ["fdo","Board Member","board","v"]]},
   {id:"mustafa_mohammed_al", n:"Mustafa Mohammed Al-Hinai", t:2, p:52, s:"consumer_stap", roles:[
+    ["nitaj","Vice Chairman of the Board","board","v"],
     ["fdo","Board Member","board","v"]]},
   {id:"dawood_al_wahaibi", n:"Dawood Al Wahaibi", t:2, p:60, s:"consumer_stap", roles:[
     ["fdo","Chief Executive Officer of Oman Pelagic (FDO subsidiary) and FDO Board Member","executive","ns"]]},
@@ -2281,6 +2285,7 @@ const PEOPLE = [
   {id:"mustafa_bin_mohammed", n:"Mustafa bin Mohammed Al Hinai", t:2, p:60, s:"industry", roles:[
     ["mawarid_green","Chief Executive Officer","executive","v"]]},
   {id:"ali_al_shihhi", n:"Ali al Shihhi", t:2, p:62, s:"health", roles:[
+    ["nitaj","Acting Chief Financial Officer","executive","v"],
     ["natl_vet_vaccines","Chairman","board","ns"]]},
   {id:"nasser_bin_hamoud", n:"Nasser bin Hamoud Al Mabsali", t:2, p:58, s:"industry", roles:[
     ["sur_industrial_city","Director General","executive","ns"]]},
@@ -2463,6 +2468,12 @@ const PEOPLE = [
     ["omani_econ_assoc","Executive Chairman of the Oman Economic Association","board","v"]]},
   {id:"ali_bin_salim_b_b", n:"Ali bin Salim Al Maashani", t:2, p:58, s:"industry", roles:[
     ["al_wadi_al","Director General of Al Wadi Al Kabir Industrial City","executive","ns"]]},
+  {id:"tariq_bin_moosa", n:"Tariq bin Moosa Al Zidjali", t:2, p:62, s:"consumer_stap", roles:[
+    ["nitaj","Deputy Chairman of the Board","board","v"]]},
+  {id:"bashair_bint_abdullah", n:"Bashair bint Abdullah Al Riyami", t:2, p:52, s:"consumer_stap", roles:[
+    ["nitaj","Board Member","board","v"]]},
+  {id:"hamood_alrushaidi", n:"Hamood AlRushaidi", t:2, p:58, s:"consumer_stap", roles:[
+    ["nitaj","Chief Strategy Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [

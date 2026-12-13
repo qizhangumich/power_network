@@ -5541,6 +5541,30 @@ const PEOPLE = [
   {id:"nadya_abdulla_kamali", n:"Nadya Abdulla Kamali", t:2, p:60, s:"industry", roles:[
     ["accenture","Country Managing Director UAE","executive","v"],
     ]},
+  {id:"talal_humaid_belhoul", n:"Talal Humaid Belhoul", t:2, p:62, s:"gov", roles:[
+    ["nta","Chairman of the Board of Directors","board","v"],
+    ]},
+  {id:"sultan_mohammed_juma", n:"Sultan Mohammed Juma Al Mheiri", t:2, p:52, s:"gov", roles:[
+    ["nta","Board Member","board","v"],
+    ]},
+  {id:"rashed_mohamed_al", n:"Rashed Mohamed Al Mutawaa", t:2, p:52, s:"gov", roles:[
+    ["nta","Board Member","board","v"],
+    ]},
+  {id:"saeed_bin_abid", n:"Saeed bin Abid Al Muhairi", t:2, p:52, s:"gov", roles:[
+    ["nta","Board Member","board","v"],
+    ]},
+  {id:"noura_mohammad_al", n:"Noura Mohammad Al Marzouqi", t:2, p:52, s:"gov", roles:[
+    ["nta","Board Member","board","v"],
+    ]},
+  {id:"moustafa_fahour", n:"Moustafa Fahour", t:2, p:58, s:"industry", roles:[
+    ["plenary_me","Strategic Adviser, Middle East","executive","v"],
+    ]},
+  {id:"warwick_taylor", n:"Warwick Taylor", t:2, p:58, s:"industry", roles:[
+    ["plenary_me","Executive Director","executive","v"],
+    ]},
+  {id:"yaser_al_nuaimi", n:"Yaser Al Nuaimi", t:2, p:46, s:"industry", roles:[
+    ["plenary_me","General Manager, UAE","executive","v"],
+    ]},
 ];
 
 const OWNERSHIP = [
