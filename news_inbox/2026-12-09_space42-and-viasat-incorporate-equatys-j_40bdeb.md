@@ -1,0 +1,5 @@
+# Space42 and Viasat incorporate Equatys JV for global direct-to-device connectivity
+source: Telecompaper
+url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSEZkV0l4MEhIRWJMbkNZdWhKRmVsQmhTaEZZcE00ZENOTld5WG90dkFHSUFRT0V0WWJKRXFUR3NXVTA4QlM2RmlGUGJxZXNra2FFcldnbVQtRXZXc3lFc2gzR1JXNmJ1TUZwMDJFVF9LTUhmcU41YXRsYnRuOTNmMzJTSE1aNzFOaHRvSmVCcGl4Z0xLQVFuM1I3QXI3ZVFXSEJQNTVQc3YzQlZEX191VTJ3VnlickJYZHNGYl9HYlA4Vkk?oc=5
+
+Space42 and Viasat incorporate Equatys JV for global direct-to-device connectivity    Telecompaper

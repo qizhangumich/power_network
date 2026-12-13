@@ -1,0 +1,5 @@
+# Masdar secures deal for 400MW floating solar project in Malaysia
+source: Gulf Today
+url: https://news.google.com/rss/articles/CBMirgFBVV95cUxQWE1MTlBsUDlUVlJHbkdaSWd1QS1CNUNGelpQM1FSNXdTUTNEMjZmb2NDQTBYR1luWFNZTXVVTmlhUkJPX0RuSHlVdWRaaWxYS0RiVzcxQnFpd0QyXy1LdERWanVHNGdqWHN2V1RDWjFrS3RmSy1aQTJlMGxaZ2p3TUg1cFNZbTBiZFJKM3BDYnFMU2sxbDdCT3F2SEYzWDVScGt5TTZQWU5CWnJpSVE?oc=5
+
+Masdar secures deal for 400MW floating solar project in Malaysia    Gulf Today

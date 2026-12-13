@@ -1,0 +1,5 @@
+# Mubadala Capital-backed TruFood Manufacturing appoints Buick as CEO
+source: PEI Private Equity
+url: https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnBUeVZmcl9UYXoxMzMxZDBFRUVfeXpXN2g5SnFZeXVrLWZPOTIzNDZ2azAxVHNaMEs4bGsxeGVVc1dlOFRqWDFfckkyOEZQMzY1WVFnc3c0c2hDYTBVamRFNnhBMzAzOVgwRnpucXJfak53STFoYk5vUXpJa1lITW96UC1tR0NlVXZ5X0RoNE50YXEwQjJqVWNyb2s1Q2w4TGpDUGhBemJwamt4Rld1dw?oc=5
+
+Mubadala Capital-backed TruFood Manufacturing appoints Buick as CEO    PEI Private Equity

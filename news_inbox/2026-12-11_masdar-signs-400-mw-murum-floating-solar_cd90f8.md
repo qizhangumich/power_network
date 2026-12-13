@@ -1,0 +1,5 @@
+# Masdar signs 400 MW Murum floating solar agreement in Malaysia
+source: Solarbytes
+url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdzJkM1FyazR0WTlDb2ZscndGYy1nSlVSaVlXYVF5b25zdVI0UkQyelRYZEV6Q0lOWkg4WVRNVWNwNkdubEc2QV9NcDdTZ3hJS3BySGhaWkVzY1pTSGU2aF9pVWxtRDlHX20wN0UycEFPTUttNmZOb1pTZXpHcGoyMjJQQ0o3Zm5EOGpmd0xjVE1nT2ltTVAydGEtYW15Q1RoQzF2R0E5R1huVVltUzFVblRJVUNKSXp3OVRJ?oc=5
+
+Masdar signs 400 MW Murum floating solar agreement in Malaysia    Solarbytes
