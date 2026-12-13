@@ -29,6 +29,7 @@ qatar,qatarenergy_trading,QatarEnergy Trading LLC,energy,60,1,skip
 qatar,katara_foundation,Katara Cultural Village Foundation,gov,60,1,skip
 qatar,qgosm,Qatar General Organization for Standards and Metrology,gov,60,1,skip
 qatar,mowasalat,Mowasalat (Karwa),industry,60,1,skip
+saudi,lst_4001,Abdullah Al Othaim Markets Co.,consumer_stap,60,0,pending
 saudi,fas,Saudi FAS Holding Company,consumer_disc,60,1,skip
 saudi,maaden_aluminium,Ma'aden Aluminium Company,materials,60,1,skip
 saudi,kkh_al_majmaah,King Khalid Hospital - Al Majma'ah,health,60,1,skip
@@ -60,6 +61,7 @@ qatar,qna,Qatar News Agency,comm,58,1,skip
 qatar,qnbfs,QNB Financial Services,finance,58,1,skip
 qatar,competition_cmte,Competition Protection and Anti-Monopoly Committee,gov,58,1,skip
 qatar,food_safety_auth,General Authority for Food Safety,gov,58,0,skip
+saudi,lst_4200,Aldrees Petroleum and Transport Services Co.,consumer_disc,58,0,pending
 saudi,iot_squared,iot squared,tech,58,1,pending
 saudi,taqnia,Saudi Technology Development and Investment Company,tech,58,1,skip
 saudi,tarshid,National Energy Services Company,energy,58,1,skip
@@ -498,8 +500,6 @@ saudi,lst_4051,Baazeem Trading Co.,consumer_disc,50,0,pending
 saudi,lst_4191,Abo Moati Bookstores Co.,consumer_disc,50,0,pending
 saudi,lst_4192,Alsaif Gallery Co.,consumer_disc,50,0,pending
 saudi,lst_4194,Build Station Trading Co.,consumer_disc,50,0,pending
-saudi,lst_4200,Aldrees Petroleum and Transport Services Co.,consumer_disc,50,0,pending
-saudi,lst_4001,Abdullah Al Othaim Markets Co.,consumer_stap,50,0,pending
 saudi,lst_4006,Farm Superstores Co.,consumer_stap,50,0,pending
 saudi,lst_4061,Anaam International Holding Group,consumer_stap,50,0,pending
 saudi,lst_4160,Thimar Development Holding Co.,consumer_stap,50,0,pending

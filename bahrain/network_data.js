@@ -80,7 +80,7 @@ const INSTITUTIONS = [
   {id:"lst_cineco", n:"Bahrain Cinema Company B.S.C.", s:"consumer_disc", t:2, p:50, short:"CINECO"},
   {id:"lst_bfm", n:"Bahrain Flour Mills Company B.S.C.", s:"consumer_stap", t:2, p:50, short:"BFM"},
   {id:"lst_silah", n:"Silah Gulf B.S.C. Closed", s:"industry", t:2, p:50, short:"SILAH"},
-  {id:"lst_ugic", n:"United Gulf Investment Corporation B.S.C.", s:"finance", t:2, p:50, short:"UGIC"},
+  {id:"lst_ugic", n:"United Gulf Investment Corporation B.S.C.", s:"finance", t:2, p:55, short:"UGIC"},
   {id:"lst_poltry", n:"Delmon Poultry Company B.S.C.", s:"consumer_stap", t:2, p:50, short:"POLTRY"},
   {id:"lst_family", n:"Bahrain Family Leisure Company B.S.C.", s:"consumer_disc", t:2, p:50, short:"FAMILY"},
   {id:"lst_nass", n:"Nass Corporation B.S.C.", s:"industry", t:2, p:58, short:"NASS"},
