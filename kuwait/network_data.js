@@ -305,6 +305,11 @@ const INSTITUTIONS = [
   {id:"gulf_cryo", n:"Gulf Cryo Holding Co. K.S.C.C.", s:"materials", t:3, p:56, short:"Gulf Cryo"},
   {id:"al_mulla_exchange", n:"Al Mulla Exchange Company", s:"finance", t:3, p:52, short:"Al Mulla Exchange"},
   {id:"al_mulla_behbehani", n:"Al Mulla & Behbehani Motor Company", s:"consumer_disc", t:3, p:52, short:"Al Mulla&Behbehani Mtr"},
+  {id:"kfh_capital", n:"KFH Capital Investment Company", s:"finance", t:2, p:58, short:"KFH Capital"},
+  {id:"gulf_invest", n:"Gulf Investment Corporation", s:"finance", t:2, p:62, short:"Gulf Invest Corp"},
+  {id:"wafra_inc", n:"Wafra Inc.", s:"finance", t:3, p:53, short:"Wafra Inc"},
+  {id:"jahra_hospital", n:"Jahra Hospital", s:"health", t:3, p:53, short:"Jahra Hospital"},
+  {id:"nbk_capital", n:"NBK Capital", s:"finance", t:2, p:57, short:"NBK Capital"},
 ];
 
 const PEOPLE = [
@@ -2653,6 +2658,10 @@ const PEOPLE = [
     ["al_mulla_exchange","Assistant General Manager - Al Mulla Exchange","executive","v"]]},
   {id:"georges_fouad_moussa", n:"Georges Fouad Moussa", t:2, p:58, s:"consumer_disc", roles:[
     ["al_mulla_behbehani","Director - Automotive (Stellantis) at Al Mulla & Behbehani Motor Company","executive","v"]]},
+  {id:"abdullah_sulaiman_al", n:"Abdullah Sulaiman Al-Haddad", t:2, p:60, s:"finance", roles:[
+    ["kfh_capital","Chief Executive Officer","executive","v"]]},
+  {id:"fawaz_al_mubaraki", n:"Fawaz Al-Mubaraki", t:2, p:60, s:"finance", roles:[
+    ["wafra_inc","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -2856,6 +2865,9 @@ const OWNERSHIP = [
   ["kfsd","moi_kuwait","operates under","v"],
   ["al_mulla_exchange","al_mulla","subsidiary","v"],
   ["al_mulla_behbehani","al_mulla","joint venture subsidiary (with Behbehani family)","v"],
+  ["kfh_capital","kfh","subsidiary","v"],
+  ["wafra_inc","wafra","subsidiary","ns"],
+  ["nbk_capital","nbk","subsidiary","ns"],
 ];
 
 const FAMILY = [
@@ -2941,4 +2953,9 @@ const AKA = {
   n_africa:["NAHC"],
   kfsd:["Kuwait Fire Force","KFF"],
   gulf_cryo:["Kuwait Oxygen & Acetylene Company","KOAC"],
+  kfh_capital:["KFH-Capital"],
+  gulf_invest:["GIC"],
+  wafra_inc:["Wafra Investment Advisory Group"],
+  jahra_hospital:["Al-Jahra Hospital","New Jahra Hospital Medical City"],
+  nbk_capital:["NBK Capital Investment Co"],
 };

@@ -616,6 +616,16 @@ const INSTITUTIONS = [
   {id:"red_sea_aluminium", n:"Red Sea Aluminium Industrial Company", s:"materials", t:2, p:54, short:"Red Sea Aluminium"},
   {id:"al_waha", n:"Al Waha Duty-Free Company", s:"consumer_disc", t:2, p:56, short:"Al Waha"},
   {id:"tasama", n:"Tasama", s:"industry", t:2, p:56, short:"Tasama"},
+  {id:"samref", n:"Saudi Aramco Mobil Refinery Company Ltd.", s:"energy", t:2, p:56, short:"SAMREF"},
+  {id:"aramco_digital", n:"Aramco Digital Company", s:"tech", t:2, p:60, short:"Aramco Digital"},
+  {id:"tonomus", n:"NEOM Tech & Digital Holding Company", s:"tech", t:2, p:64, short:"Tonomus"},
+  {id:"nif", n:"NEOM Investment Fund", s:"finance", t:2, p:56, short:"NIF"},
+  {id:"sports_boulevard", n:"Sports Boulevard Foundation", s:"realestate", t:1, p:66, short:"Sports Boulevard"},
+  {id:"ma_aden_phosphate", n:"Ma'aden Phosphate Company", s:"materials", t:2, p:56, short:"Ma'aden Phosphate"},
+  {id:"united_jubail", n:"Jubail United Petrochemical Company", s:"materials", t:2, p:54, short:"UNITED (Jubail)"},
+  {id:"ibn_zahr", n:"Saudi European Petrochemical Company", s:"materials", t:3, p:52, short:"Ibn Zahr"},
+  {id:"motiva", n:"Motiva Enterprises LLC", s:"energy", t:2, p:58, short:"Motiva"},
+  {id:"s_oil", n:"S-Oil Corporation", s:"energy", t:2, p:60, short:"S-Oil"},
 ];
 
 const PEOPLE = [
@@ -5230,6 +5240,15 @@ const OWNERSHIP = [
   ["red_sea_aluminium","pif","25% stake via wholly-owned SPV (binding agreement","ns"],
   ["al_waha","pif","wholly owned subsidiary","v"],
   ["tasama","pif","wholly owned subsidiary (merger of BIAC, ex-Taqnia, with PIF Shared Services Center)","v"],
+  ["samref","aramco","JV","ns"],
+  ["aramco_digital","aramco","subsidiary","ns"],
+  ["tonomus","neom","subsidiary","ns"],
+  ["nif","neom","subsidiary","ns"],
+  ["ma_aden_phosphate","maaden","JV","ns"],
+  ["united_jubail","sabic","subsidiary","ns"],
+  ["ibn_zahr","sabic","subsidiary","ns"],
+  ["motiva","aramco","subsidiary","ns"],
+  ["s_oil","aramco","subsidiary","ns"],
 ];
 
 const FAMILY = [
@@ -5420,4 +5439,9 @@ const AKA = {
   gulf_coast_gv:["GCGV"],
   sarcc:["sarcc"],
   red_sea_aluminium:["https://thenationalnews.com/business/economy/2026/12/02/saudi-arabias-pif-to-take-25-stake-in-red-sea-aluminium"],
+  samref:["Samref"],
+  tonomus:["NEOM Tech and Digital Company"],
+  ma_aden_phosphate:["MPC","Ma'aden Phosphate Co"],
+  united_jubail:["UNITED","Jubail United Petrochemical"],
+  s_oil:["S-OIL"],
 };

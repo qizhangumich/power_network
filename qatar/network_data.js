@@ -293,6 +293,11 @@ const INSTITUTIONS = [
   {id:"golden_pass_lng", n:"Golden Pass LNG", s:"energy", t:2, p:60, short:"Golden Pass LNG"},
   {id:"indosat_ooredoo", n:"Indosat Ooredoo Hutchison Tbk", s:"comm", t:2, p:66, short:"Indosat Ooredoo"},
   {id:"food_safety_auth", n:"General Authority for Food Safety", s:"gov", t:2, p:58, short:"Food Safety Auth"},
+  {id:"qatar_charity", n:"Qatar Charity", s:"gov", t:3, p:57, short:"Qatar Charity"},
+  {id:"education_above_all", n:"Education Above All Foundation", s:"gov", t:2, p:60, short:"Education Above All"},
+  {id:"silatech", n:"Silatech", s:"gov", t:3, p:53, short:"Silatech"},
+  {id:"qatar_red_crescent", n:"Qatar Red Crescent Society", s:"health", t:3, p:56, short:"Qatar Red Crescent"},
+  {id:"qnb_finansbank", n:"QNB Finansbank A.S.", s:"finance", t:2, p:62, short:"QNB Finansbank"},
 ];
 
 const PEOPLE = [
@@ -306,6 +311,7 @@ const PEOPLE = [
     ["qgov","Father Emir (Emir 1995–2013)","political","v"]],
     note:"Architect of modern Qatar: LNG expansion, Al Jazeera, QIA and Qatar Foundation all date to his reign."},
   {id:"moza", n:"H.H. Sheikha Moza bint Nasser", t:0, p:92, s:"education", roles:[
+    ["education_above_all","Chairperson and Founder","board","v"],
     ["qf","Chairperson","board","v"]],
     note:"Co-founder and chair of Qatar Foundation; the education, science and social-development pillar of the state."},
   {id:"abdullah_dep", n:"H.H. Sheikh Abdullah bin Hamad Al Thani", t:0, p:90, s:"gov", roles:[
@@ -2885,6 +2891,12 @@ const PEOPLE = [
     ["mod_q","Commander of the Qatar Amiri Air Defence Forces","executive","ns"]]},
   {id:"abdullah_bin_hassan", n:"Abdullah bin Hassan Al-Sulaiti", t:2, p:58, s:"gov", roles:[
     ["mod_q","Commander of the Qatar Emiri Naval Forces","executive","ns"]]},
+  {id:"hamad_bin_nasser_b", n:"Hamad bin Nasser bin Jassim Al Thani", t:2, p:62, s:"gov", roles:[
+    ["qatar_charity","Chairman of the Board of Trustees","board","v"]]},
+  {id:"yousef_al_kuwari", n:"Yousef Al-Kuwari", t:2, p:60, s:"gov", roles:[
+    ["qatar_charity","Chief Executive Officer","executive","v"]]},
+  {id:"mohammed_saad_al", n:"Mohammed Saad Al Kubaisi", t:2, p:60, s:"gov", roles:[
+    ["education_above_all","Chief Executive Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -3053,6 +3065,7 @@ const OWNERSHIP = [
   ["golden_pass_lng","qatarenergy","joint venture","v"],
   ["indosat_ooredoo","ooredoo","indirect stake held via the Ooredoo Hutchison Asia Pte Ltd joint-holding company (a 50/50 JV with CK Hutchison) which is not yet its own node in the map","ns"],
   ["qewc","qatar_holding","major_shareholder_~28pct","ns"],
+  ["qnb_finansbank","qnb","subsidiary","v"],
 ];
 
 const FAMILY = [
@@ -3189,4 +3202,8 @@ const AKA = {
   dandy:["DNDY"],
   indosat_ooredoo:["Indosat","IOH"],
   food_safety_auth:["GAFS"],
+  qatar_charity:["Qatar Charitable Society"],
+  education_above_all:["EAA","EAA Foundation"],
+  qatar_red_crescent:["QRCS"],
+  qnb_finansbank:["Finansbank","QNBFB"],
 };

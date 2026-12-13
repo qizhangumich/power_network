@@ -3,17 +3,21 @@ kuwait,national_assembly,National Assembly,gov,72,0,skip
 abudhabi,kuec,Khalifa University Enterprises Company,education,68,1,skip
 bahrain,defence_affairs,Ministry of Defence Affairs,gov,66,1,done
 qatar,sjc,Supreme Judiciary Council,gov,66,1,skip
+saudi,sports_boulevard,Sports Boulevard Foundation,realestate,66,0,pending
 bahrain,judicial_council,Supreme Judicial Council,gov,64,1,done
 kuwait,paaet,Public Authority for Applied Education and Training,education,64,1,skip
 kuwait,sab_kuwait,State Audit Bureau,gov,64,1,skip
 qatar,eni,Eni,energy,64,0,skip
 saudi,psmmc,Prince Sultan Military Medical City,health,64,0,skip
+saudi,tonomus,NEOM Tech & Digital Holding Company,tech,64,0,pending
 abudhabi,omv,OMV,energy,62,0,skip
 abudhabi,moelis,Moelis & Company,finance,62,0,skip
 abudhabi,zayed_military_univ,Zayed Military University,education,62,0,pending
 kuwait,part_kuwait,Public Authority for Roads and Transportation (abolished Dec 2025 — departments transferred to Ministry of Public Works & Ministry of Interior per Amiri Decree),industry,62,0,skip
+kuwait,gulf_invest,Gulf Investment Corporation,finance,62,0,pending
 qatar,psa_qatar,Planning and Statistics Authority,gov,62,0,skip
 qatar,qe_renewables,QatarEnergy Renewable Solutions,energy,62,0,skip
+qatar,qnb_finansbank,QNB Finansbank A.S.,finance,62,0,pending
 abudhabi,cerebras,Cerebras Systems,tech,60,0,skip
 abudhabi,oxy,Occidental Petroleum,energy,60,0,skip
 abudhabi,etimad,Etimad Holding,tech,60,1,skip
@@ -29,6 +33,8 @@ qatar,mowasalat,Mowasalat (Karwa),industry,60,1,skip
 saudi,fas,Saudi FAS Holding Company,consumer_disc,60,1,skip
 saudi,maaden_aluminium,Ma'aden Aluminium Company,materials,60,1,skip
 saudi,kkh_al_majmaah,King Khalid Hospital - Al Majma'ah,health,60,1,skip
+saudi,aramco_digital,Aramco Digital Company,tech,60,0,pending
+saudi,s_oil,S-Oil Corporation,energy,60,0,pending
 abudhabi,cnpc,CNPC,energy,58,0,skip
 abudhabi,kepco,KEPCO,utilities,58,0,skip
 abudhabi,gridora,Gridora,industry,58,1,skip
@@ -40,6 +46,7 @@ dubai,arab_media,Arab Media Group,comm,58,1,skip
 kuwait,farwaniya_hosp,Farwaniya Hospital,health,58,1,skip
 kuwait,dhaman,Health Assurance Hospitals Company (Dhaman),health,58,1,skip
 kuwait,cait,Central Agency for Information Technology,tech,58,1,skip
+kuwait,kfh_capital,KFH Capital Investment Company,finance,58,1,pending
 northern,rak_municipality,Ras Al Khaimah Municipality,gov,58,1,skip
 northern,uaq_ded,Umm Al Quwain Department of Economic Development,gov,58,1,skip
 northern,al_bahar,Mohamed Abdulrahman Al-Bahar Co.,industry,58,1,skip
@@ -78,9 +85,11 @@ saudi,psau,Prince Sattam bin Abdulaziz University,education,58,1,pending
 saudi,neom_green_h2,NEOM Green Hydrogen Company,energy,58,0,pending
 saudi,gulf_coast_gv,Gulf Coast Growth Ventures,materials,58,0,pending
 saudi,sarcc,Smart Accommodation for Residential Complexes Company,realestate,58,1,pending
+saudi,motiva,Motiva Enterprises LLC,energy,58,0,pending
 abudhabi,lst_emobility,Emirates Mobility Company PJSC,industry,57,1,pending
 abudhabi,lst_hayah,Hayah Insurance Company PJSC,finance,57,1,pending
 bahrain,sbpc,Saudi Bahrain Pipeline Company,energy,57,0,skip
+kuwait,nbk_capital,NBK Capital,finance,57,0,pending
 saudi,alturki,Alturki Holding,conglomerate,57,0,pending
 saudi,alesayi,Alesayi Holding,conglomerate,57,1,pending
 saudi,maaden_bauxite,Ma'aden Bauxite and Alumina Company,materials,57,0,pending
@@ -115,6 +124,7 @@ qatar,ras_bufontas_fz,Ras Bufontas Free Zone,gov,56,1,skip
 qatar,umm_alhoul_fz,Umm Alhoul Free Zone,gov,56,1,skip
 qatar,gbi,Gulf Bridge International,comm,56,1,skip
 qatar,qnrf,Qatar National Research Fund,education,56,0,skip
+qatar,qatar_red_crescent,Qatar Red Crescent Society,health,56,0,pending
 saudi,lst_7040,GO Telecom (Etihad Atheeb Telecommunication Co.),comm,56,0,pending
 saudi,tahakom,Tahakom Investments Company,tech,56,1,pending
 saudi,hpdc,Halal Products Development Company,consumer_stap,56,1,pending
@@ -138,6 +148,9 @@ saudi,aljomaih_energy_and,Aljomaih Energy and Water Company,energy,56,0,pending
 saudi,magrabi_hospitals,Magrabi Hospitals and Centers,health,56,1,pending
 saudi,al_waha,Al Waha Duty-Free Company,consumer_disc,56,0,pending
 saudi,tasama,Tasama,industry,56,1,pending
+saudi,samref,Saudi Aramco Mobil Refinery Company Ltd.,energy,56,0,pending
+saudi,nif,NEOM Investment Fund,finance,56,0,pending
+saudi,ma_aden_phosphate,Ma'aden Phosphate Company,materials,56,0,pending
 abudhabi,birgi_mefar,Birgi Mefar Group,health,55,1,pending
 abudhabi,nimr_automotive,Nimr Automotive,industry,55,1,pending
 abudhabi,adi_foundation,ADI Foundation,tech,55,1,pending
@@ -240,9 +253,13 @@ saudi,bahamdan,Bahamdan Group,conglomerate,54,0,pending
 saudi,andalusia_hosp,Andalusia Hospitals Group,health,54,1,pending
 saudi,ar_razi,Saudi Methanol Company (Ar-Razi),materials,54,0,pending
 saudi,red_sea_aluminium,Red Sea Aluminium Industrial Company,materials,54,0,pending
+saudi,united_jubail,Jubail United Petrochemical Company,materials,54,0,pending
+kuwait,wafra_inc,Wafra Inc.,finance,53,1,pending
+kuwait,jahra_hospital,Jahra Hospital,health,53,0,pending
 northern,cim_steel_industry,CIM Steel Industry LLC,materials,53,0,pending
 northern,beam_education,Bukhatir Education Advancement and Management International,education,53,1,pending
 qatar,qsalt,Qatar Salt Products Company,materials,53,0,pending
+qatar,silatech,Silatech,gov,53,0,pending
 saudi,united_sugar,United Sugar Company,consumer_stap,53,0,pending
 saudi,advanced_metals,Advanced Metals Company,materials,53,0,pending
 abudhabi,cliffordchance,Clifford Chance,industry,52,0,pending
@@ -302,6 +319,7 @@ saudi,lean_technologies,Lean Technologies,tech,52,0,pending
 saudi,floward,Floward,consumer_disc,52,0,pending
 saudi,alireza,Haji Abdullah Alireza & Co. Ltd.,conglomerate,52,0,pending
 saudi,alinma_capital,Alinma Capital Company,finance,52,0,pending
+saudi,ibn_zahr,Saudi European Petrochemical Company,materials,52,0,pending
 abudhabi,foodco,Foodco National Foodstuff PJSC,consumer_stap,51,1,pending
 bahrain,ibn_al_nafees,Ibn Al-Nafees Hospital,health,51,0,pending
 abudhabi,lst_2pointzero,Two Point Zero Group PJSC,tech,50,0,pending
