@@ -197,7 +197,7 @@ const INSTITUTIONS = [
   {id:"lst_invictus", n:"Invictus Investment Company PLC", s:"finance", t:2, p:50, short:"INVICTUS"},
   {id:"lst_e7", n:"E7 Group PJSC", s:"industry", t:2, p:50, short:"E7 Group PJSC"},
   {id:"lst_eshraq", n:"Eshraq Investments PJSC", s:"realestate", t:2, p:55, short:"ESHRAQ"},
-  {id:"lst_adsb", n:"Abu Dhabi Ship Building PJSC", s:"industry", t:2, p:50, short:"ADSB"},
+  {id:"lst_adsb", n:"Abu Dhabi Ship Building PJSC", s:"industry", t:2, p:60, short:"ADSB"},
   {id:"lst_gmpc", n:"Gulf Medical Projects Company PJSC", s:"health", t:2, p:50, short:"GMPC"},
   {id:"lst_alphadata", n:"Alpha Data PJSC", s:"tech", t:2, p:60, short:"Alpha Data"},
   {id:"lst_eic", n:"Emirates Insurance Company PJSC", s:"finance", t:2, p:50, short:"EIC"},
@@ -1715,7 +1715,7 @@ const PEOPLE = [
     ["adcb","Group General Counsel","executive","ns"],
     ]},
   {id:"abdirizak_mohamed", n:"Abdirizak Mohamed", t:2, p:58, s:"finance", roles:[
-    ["adcb","Group Chief Internal Auditor","executive","ns"],
+    ["adcb","Group Chief Internal Auditor","executive","v"],
     ]},
   {id:"abdulaziz_almoosa", n:"Abdulaziz Almoosa", t:2, p:58, s:"finance", roles:[
     ["adcb","Group Chief Human Resources Officer","executive","ns"],
@@ -2862,7 +2862,7 @@ const PEOPLE = [
   {id:"amal_al_ameri", n:"Amal Al Ameri", t:2, p:52, s:"industry", roles:[
     ["sanad","Board Member","board","v"],
     ["strata","Board Member (Chair, Audit and Risk Committee)","board","v"],
-    ["mubadala","Chief Financial Officer, Real Assets","executive","ns"],
+    ["mubadala","Senior Vice President, Group Finance","executive","ns"],
     ]},
   {id:"james_hogan", n:"James Hogan", t:2, p:52, s:"industry", roles:[
     ["sanad","Board Member","board","v"],
@@ -5734,6 +5734,7 @@ const OWNERSHIP = [
   ["lst_e7","adx","listed on ADX","ns"],
   ["lst_eshraq","adx","listed on ADX","ns"],
   ["lst_adsb","adx","listed on ADX","ns"],
+  ["lst_adsb","edge_grp","majority shareholder (~50%)","ns"],
   ["lst_gmpc","adx","listed on ADX","ns"],
   ["lst_alphadata","adx","listed on ADX","ns"],
   ["lst_eic","adx","listed on ADX","ns"],

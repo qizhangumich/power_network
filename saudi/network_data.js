@@ -88,7 +88,7 @@ const INSTITUTIONS = [
   {id:"lst_1304", n:"Al Yamamah Steel Industries Co.", s:"materials", t:2, p:58, short:"Al Yamamah Steel"},
   {id:"lst_1320", n:"Saudi Steel Pipe Co.", s:"materials", t:2, p:56, short:"Saudi Steel Pipe Co."},
   {id:"lst_2001", n:"Chemanol (National Methanol Co.)", s:"materials", t:2, p:50, short:"2001"},
-  {id:"lst_2090", n:"National Gas and Industrialization Co.", s:"materials", t:2, p:50, short:"2090"},
+  {id:"lst_2090", n:"National Gas and Industrialization Company (GASCO)", s:"materials", t:2, p:62, short:"GASCO"},
   {id:"lst_2150", n:"Zoujaj Industrial Co.", s:"materials", t:2, p:50, short:"2150"},
   {id:"lst_2170", n:"Alujain Corporation", s:"materials", t:2, p:56, short:"Alujain Corp."},
   {id:"lst_2180", n:"Filling and Packing Materials Manufacturing Co. (FIPCO)", s:"materials", t:2, p:50, short:"2180"},
@@ -235,7 +235,7 @@ const INSTITUTIONS = [
   {id:"lst_4018", n:"Almoosa Health Co.", s:"health", t:2, p:50, short:"Almoosa Health Co."},
   {id:"lst_4019", n:"SMC Healthcare Co.", s:"health", t:2, p:50, short:"SMC Healthcare Co."},
   {id:"lst_4021", n:"Canadian Medical Center Co. (CMCER)", s:"health", t:2, p:50, short:"4021"},
-  {id:"lst_2070", n:"Saudi Pharmaceutical Industries and Medical Appliances Corp. (SPIMACO)", s:"health", t:2, p:50, short:"2070"},
+  {id:"lst_2070", n:"Saudi Pharmaceutical Industries and Medical Appliances Corp. (SPIMACO)", s:"health", t:2, p:60, short:"SPIMACO"},
   {id:"lst_4015", n:"Jamjoom Pharmaceuticals Factory Co.", s:"health", t:2, p:58, short:"Jamjoom Pharma"},
   {id:"lst_4016", n:"Avalon Pharma (Middle East Pharmaceutical Industries Co.)", s:"health", t:2, p:50, short:"4016"},
   {id:"lst_1010", n:"Riyad Bank", s:"finance", t:2, p:70, short:"Riyad Bank"},
@@ -1160,7 +1160,7 @@ const PEOPLE = [
     ["sabic_agri_nutr","Chief Executive Officer","executive","ns"],
     ["sabic","Chief Executive Officer, SABIC Agri-Nutrients Company","executive","v"]]},
   {id:"olivier_gerard_thorel", n:"Olivier Gerard Thorel", t:2, p:58, s:"materials", roles:[
-    ["sabic","Executive Vice President, Chemicals SBU","executive","ns"]]},
+    ["sabic","Executive Vice President, Chemicals SBU","executive","v"]]},
   {id:"nader_ibrahim_al", n:"Nader Ibrahim Al-Wehibi", t:2, p:62, s:"materials", roles:[
     ["sabic","Member of the Board of Directors; Chairman, Audit Committee","board","v"]]},
   {id:"ameen_fahad_alshiddi", n:"Ameen Fahad Alshiddi", t:2, p:58, s:"comm", roles:[

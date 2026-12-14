@@ -26,6 +26,7 @@ qatar,qatarenergy_trading,QatarEnergy Trading LLC,energy,60,1,skip
 qatar,katara_foundation,Katara Cultural Village Foundation,gov,60,1,skip
 qatar,qgosm,Qatar General Organization for Standards and Metrology,gov,60,1,skip
 qatar,mowasalat,Mowasalat (Karwa),industry,60,1,skip
+saudi,lst_2070,Saudi Pharmaceutical Industries and Medical Appliances Corp. (SPIMACO),health,60,0,pending
 saudi,fas,Saudi FAS Holding Company,consumer_disc,60,1,skip
 saudi,maaden_aluminium,Ma'aden Aluminium Company,materials,60,1,skip
 saudi,kkh_al_majmaah,King Khalid Hospital - Al Majma'ah,health,60,1,skip
@@ -529,7 +530,6 @@ saudi,lst_4014,Middle East Healthcare Co. (Equipment House),health,50,0,pending
 saudi,lst_4018,Almoosa Health Co.,health,50,0,pending
 saudi,lst_4019,SMC Healthcare Co.,health,50,0,pending
 saudi,lst_4021,Canadian Medical Center Co. (CMCER),health,50,0,pending
-saudi,lst_2070,Saudi Pharmaceutical Industries and Medical Appliances Corp. (SPIMACO),health,50,0,pending
 saudi,lst_4016,Avalon Pharma (Middle East Pharmaceutical Industries Co.),health,50,0,pending
 saudi,lst_1182,Amlak International Finance Co.,finance,50,0,pending
 saudi,lst_1183,SHL Finance Co.,finance,50,0,pending
