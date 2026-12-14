@@ -244,6 +244,7 @@ const INSTITUTIONS = [
   {id:"euro_motors", n:"Euro Motors Co. W.L.L.", s:"consumer_disc", t:3, p:54, short:"Euro Motors"},
   {id:"first_motors", n:"First Motors W.L.L.", s:"consumer_disc", t:3, p:52, short:"First Motors"},
   {id:"zayani_motors", n:"Zayani Motors", s:"consumer_disc", t:3, p:52, short:"Zayani Motors"},
+  {id:"doo", n:"DOO", s:"tech", t:3, p:52, short:"DOO"},
 ];
 
 const PEOPLE = [
@@ -4228,6 +4229,7 @@ const OWNERSHIP = [
   ["euro_motors","alzayani","automotive dealership subsidiary","v"],
   ["first_motors","alzayani","automotive dealership subsidiary","v"],
   ["zayani_motors","alzayani","automotive dealership subsidiary","ns"],
+  ["doo","mumtalakat","portfolio company (strategic investment in Bahraini Arabic-first AI customer-experience startup)","ns"],
 ];
 
 const FAMILY = [

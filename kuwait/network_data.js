@@ -310,6 +310,7 @@ const INSTITUTIONS = [
   {id:"wafra_inc", n:"Wafra Inc.", s:"finance", t:3, p:53, short:"Wafra Inc"},
   {id:"jahra_hospital", n:"Jahra Hospital", s:"health", t:3, p:53, short:"Jahra Hospital"},
   {id:"nbk_capital", n:"NBK Capital", s:"finance", t:2, p:57, short:"NBK Capital"},
+  {id:"kio", n:"Kuwait Investment Office", s:"finance", t:2, p:58, short:"KIO"},
 ];
 
 const PEOPLE = [
@@ -2342,6 +2343,7 @@ const PEOPLE = [
   {id:"muhammad_alloughani", n:"Muhammad Alloughani", t:2, p:58, s:"education", roles:[
     ["arab_open_univ","Dean of Business Studies, Kuwait Branch","executive","v"]]},
   {id:"bader_al_qattan", n:"Bader Al-Qattan", t:2, p:60, s:"materials", roles:[
+    ["gulf_invest","Board Member (Kuwait; Chair","board","ns"],
     ["lst_alola","Chairman","board","v"],
     ["lst_acico","Chief Executive Officer (Acico Industries)","executive","ns"]]},
   {id:"hussain_al_halabi", n:"Hussain Al-Halabi", t:2, p:52, s:"realestate", roles:[
@@ -2662,6 +2664,32 @@ const PEOPLE = [
     ["kfh_capital","Chief Executive Officer","executive","v"]]},
   {id:"fawaz_al_mubaraki", n:"Fawaz Al-Mubaraki", t:2, p:60, s:"finance", roles:[
     ["wafra_inc","Chief Executive Officer","executive","ns"]]},
+  {id:"turki_bin_ibrahim", n:"Turki bin Ibrahim Al-Malik", t:2, p:62, s:"finance", roles:[
+    ["gulf_invest","Chairman of the Board","board","v"]]},
+  {id:"abdulsalam_mohammed_al", n:"Abdulsalam Mohammed Al-Murshidi", t:2, p:62, s:"finance", roles:[
+    ["gulf_invest","Deputy Chairman of the Board & Chairman of the Executive Committee (also President","executive","ns"]]},
+  {id:"mazen_ibrahim_abdulkarim", n:"Mazen Ibrahim Abdulkarim", t:2, p:52, s:"finance", roles:[
+    ["gulf_invest","Board Member (Bahrain)","board","v"]]},
+  {id:"thuraiya_ahmed_al", n:"Thuraiya Ahmed Al-Balushi", t:2, p:52, s:"finance", roles:[
+    ["gulf_invest","Board Member (Oman)","board","v"]]},
+  {id:"manaf_al_hajeri", n:"Manaf Al-Hajeri", t:2, p:52, s:"finance", roles:[
+    ["gulf_invest","Board Member (Kuwait)","board","v"]]},
+  {id:"saeed_al_yateem", n:"Saeed Al-Yateem", t:2, p:62, s:"finance", roles:[
+    ["gulf_invest","Board Member (UAE; Chair","board","ns"]]},
+  {id:"younis_al_khoori", n:"Younis Al-Khoori", t:2, p:52, s:"finance", roles:[
+    ["gulf_invest","Board Member (UAE)","board","v"]]},
+  {id:"hesham_khonji", n:"Hesham Khonji", t:2, p:52, s:"finance", roles:[
+    ["gulf_invest","Board Member (Bahrain)","board","v"]]},
+  {id:"waleed_al_humaid", n:"Waleed Al-Humaid", t:2, p:52, s:"finance", roles:[
+    ["gulf_invest","Board Member (Saudi Arabia)","board","v"]]},
+  {id:"ibrahim_a_alqadhi", n:"Ibrahim A. AlQadhi", t:2, p:60, s:"finance", roles:[
+    ["gulf_invest","Chief Executive Officer","executive","v"]]},
+  {id:"meshary_m_al", n:"Meshary M. Al-Judaimi", t:2, p:46, s:"finance", roles:[
+    ["gulf_invest","Group Head of Principal Investment","executive","v"]]},
+  {id:"talal_al_tawari", n:"Talal Al-Tawari", t:2, p:46, s:"finance", roles:[
+    ["gulf_invest","Group Head of Global Markets","executive","v"]]},
+  {id:"hani_al_shakhs", n:"Hani Al-Shakhs", t:2, p:46, s:"finance", roles:[
+    ["gulf_invest","Group Head of Support","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2868,6 +2896,8 @@ const OWNERSHIP = [
   ["kfh_capital","kfh","subsidiary","v"],
   ["wafra_inc","wafra","subsidiary","ns"],
   ["nbk_capital","nbk","subsidiary","ns"],
+  ["kio","kia","subsidiary (London-based overseas investment office)","v"],
+  ["shamalazzour","kia","portfolio company (5% anchor shareholder alongside PIFSS at IPO)","ns"],
 ];
 
 const FAMILY = [
@@ -2958,4 +2988,5 @@ const AKA = {
   wafra_inc:["Wafra Investment Advisory Group"],
   jahra_hospital:["Al-Jahra Hospital","New Jahra Hospital Medical City"],
   nbk_capital:["NBK Capital Investment Co"],
+  kio:["Kuwait Investment Office - London"],
 };

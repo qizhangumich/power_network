@@ -1990,6 +1990,22 @@ const PEOPLE = [
     ["souq_al_jubail","Director","executive","v"]]},
   {id:"anthony_cheetham", n:"Anthony Cheetham", t:2, p:62, s:"education", roles:[
     ["rakcam","Chairman","board","v"]]},
+  {id:"ahmed_khalifa_al", n:"Ahmed Khalifa Al Shamsi", t:2, p:62, s:"gov", roles:[
+    ["fujairah_tourism","Chairman","executive","ns"]]},
+  {id:"ahmed_ibrahim_al", n:"Ahmed Ibrahim Al-Mail", t:2, p:46, s:"gov", roles:[
+    ["sharjah_awqaf","Head of Social Services Department","executive","ns"]]},
+  {id:"abdullah_bin_yarouf", n:"Abdullah Bin Yarouf Al Sebousi", t:2, p:46, s:"gov", roles:[
+    ["sharjah_awqaf","Head of Islamic Affairs Department","executive","ns"]]},
+  {id:"adil_arif", n:"Adil Arif", t:2, p:60, s:"realestate", roles:[
+    ["arif_developments","Managing Director","executive","v"]]},
+  {id:"abdullah_arif", n:"Abdullah Arif", t:2, p:58, s:"realestate", roles:[
+    ["arif_developments","Executive Director","executive","v"]]},
+  {id:"raj_nambiar", n:"Raj Nambiar", t:2, p:58, s:"education", roles:[
+    ["univ_of_bolton","Campus Director","executive","ns"]]},
+  {id:"mohammed_ibrahim_al", n:"Mohammed Ibrahim Al Raisi", t:2, p:58, s:"gov", roles:[
+    ["shj_seaports_customs","Director of Ports and Border Points Affairs","executive","v"]]},
+  {id:"amal_ahmed_al_b", n:"Amal Ahmed Al Qatari", t:2, p:58, s:"health", roles:[
+    ["sharjah_health_auth","Director of the Sharjah Health Authority","executive","v"]]},
 ];
 
 const OWNERSHIP = [

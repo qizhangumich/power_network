@@ -632,6 +632,7 @@ const PEOPLE = [
   {id:"kingsalman", n:"King Salman bin Abdulaziz Al Saud", t:0, p:94, s:"gov", roles:[
     ["royalcourt","King of Saudi Arabia · Custodian of the Two Holy Mosques","political","v"]]},
   {id:"mbs", n:"Crown Prince Mohammed bin Salman Al Saud", t:0, p:100, s:"gov", roles:[
+    ["sports_boulevard","Chairman","board","v"],
     ["royalcourt","Crown Prince","political","v"],
     ["com","Prime Minister","political","v"],
     ["pif","Chairman","board","v"],
@@ -655,6 +656,7 @@ const PEOPLE = [
     ["moi_sa","Minister of Interior","political","v"]],
     note:"Minister of Interior since June 2017; also chairs the Higher Hajj Committee."},
   {id:"abdulaziz_turki_faisal", n:"Prince Abdulaziz bin Turki Al-Faisal Al Saud", t:0, p:74, s:"gov", roles:[
+    ["sports_boulevard","Board Member (Minister of Sports)","board","v"],
     ["qiddiya","Board Member","board","v"],
     ["mos_sa","Minister of Sport","political","v"]],
     note:"Grandson of King Faisal; also chairs the Saudi Olympic & Paralympic Committee."},
@@ -693,6 +695,7 @@ const PEOPLE = [
     ["misa","Minister of Investment","political","v"]],
     note:"Appointed 12 Feb 2026, succeeding Khalid Al-Falih; ex-PIF Investment Strategy head."},
   {id:"alswaha", n:"Abdullah Alswaha", t:1, p:78, s:"tech", roles:[
+    ["tonomus","Chairman of the Board (also Minister of Communications & IT, Chairman of CST)","board","v"],
     ["ssa","Chairman of the Board","board","v"],
     ["cst","Minister of Communications and Information Technology / Chairman of the Board","board","v"],
     ["savvy_games","Non-Executive Board Member","board","v"],
@@ -1582,6 +1585,7 @@ const PEOPLE = [
   {id:"khaled_omran_al", n:"Khaled Omran Al Omran", t:2, p:52, s:"finance", roles:[
     ["lst_1050","Board Member","board","v"]]},
   {id:"rayan_mohammad_fayez", n:"Rayan Mohammad Fayez", t:2, p:52, s:"finance", roles:[
+    ["sports_boulevard","Board Member (Deputy CEO of NEOM)","board","v"],
     ["lst_1050","Board Member","board","v"]]},
   {id:"khalid_malik_al", n:"Khalid Malik Al Sharif", t:2, p:52, s:"finance", roles:[
     ["abdul_latif_jameel","CEO, Abdul Latif Jameel Finance","executive","v"],
@@ -4263,6 +4267,7 @@ const PEOPLE = [
   {id:"fawaz_bin_abdulrahman", n:"Fawaz bin Abdulrahman Al-Hijji", t:2, p:60, s:"finance", roles:[
     ["malath_insurance","Chief Executive Officer & Managing Director","executive","ns"]]},
   {id:"amro_abdolrazzaq_al", n:"Amro Abdolrazzaq Al Nemari", t:2, p:62, s:"finance", roles:[
+    ["sports_boulevard","Chief Finance Officer","executive","ns"],
     ["malath_insurance","Vice Chairman of the Board (Independent Member)","board","ns"]]},
   {id:"salman_bin_nasser", n:"Salman bin Nasser Alhawawi", t:2, p:52, s:"finance", roles:[
     ["malath_insurance","Board Member","board","ns"]]},
@@ -4794,6 +4799,22 @@ const PEOPLE = [
     ["king_faisal_univ","Vice Rector for Postgraduate Studies and Scientific Research","executive","ns"]]},
   {id:"saad_du_ajim", n:"Saad Du'ajim", t:2, p:58, s:"education", roles:[
     ["king_khalid_univ","Vice Rector for Academic Affairs","executive","ns"]]},
+  {id:"jayne_mcgivern", n:"Jayne McGivern", t:2, p:60, s:"realestate", roles:[
+    ["sports_boulevard","Chief Executive Officer","executive","v"]]},
+  {id:"richard_evans", n:"Richard Evans", t:2, p:58, s:"realestate", roles:[
+    ["sports_boulevard","Chief Operating Officer","executive","ns"]]},
+  {id:"omar_alsheikh", n:"Omar Alsheikh", t:2, p:58, s:"realestate", roles:[
+    ["sports_boulevard","Chief Governance, Risk & Compliance and Legal Officer","executive","ns"]]},
+  {id:"anthony_aikenhead", n:"Anthony Aikenhead", t:2, p:58, s:"realestate", roles:[
+    ["sports_boulevard","Chief Development Officer","executive","ns"]]},
+  {id:"tarik_al_saad", n:"Tarik Al-Saad", t:2, p:58, s:"realestate", roles:[
+    ["sports_boulevard","Chief Internal Audit Officer","executive","ns"]]},
+  {id:"joseph_bradley", n:"Joseph Bradley", t:2, p:60, s:"tech", roles:[
+    ["tonomus","Chief Executive Officer","executive","v"]]},
+  {id:"naif_al_rabeah", n:"Naif Al Rabeah", t:2, p:60, s:"tech", roles:[
+    ["tonomus","Acting Chief Executive Officer (reported","executive","ns"]]},
+  {id:"yousef_khalili", n:"Yousef Khalili", t:2, p:60, s:"tech", roles:[
+    ["tonomus","CEO & President, Professional Services Unit","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

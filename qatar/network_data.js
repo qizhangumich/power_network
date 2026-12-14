@@ -456,6 +456,7 @@ const PEOPLE = [
 
   // ===== TIER 2 — OPERATING EXECUTIVES =====
   {id:"qnb_ceo", n:"Abdulla Mubarak Al-Khalifa", t:2, p:74, s:"finance", roles:[
+    ["qnb_finansbank","Chairman of the Board","board","v"],
     ["qfba","Board Member","board","v"],
     ["qse","Board Member","board","v"],
     ["qnb_capital","Chairman of the Board","board","v"],["qnb","Group CEO","executive","v"]]},
@@ -2036,6 +2037,7 @@ const PEOPLE = [
   {id:"ahmed_mohammed_issa", n:"Ahmed Mohammed Issa Al Hassan Al Mohannadi", t:2, p:52, s:"gov", roles:[
     ["qfma","Board Member","board","v"]]},
   {id:"yousef_al_neama", n:"Yousef Al Neama", t:2, p:52, s:"finance", roles:[
+    ["qnb_finansbank","Vice Chairperson of the Board","board","v"],
     ["qnb_capital","Board Member","board","v"]]},
   {id:"ali_rashid_al", n:"Ali Rashid Al-Mohannadi", t:2, p:52, s:"finance", roles:[
     ["qnb_capital","Board Member","board","v"]]},
@@ -2897,6 +2899,12 @@ const PEOPLE = [
     ["qatar_charity","Chief Executive Officer","executive","v"]]},
   {id:"mohammed_saad_al", n:"Mohammed Saad Al Kubaisi", t:2, p:60, s:"gov", roles:[
     ["education_above_all","Chief Executive Officer","executive","v"]]},
+  {id:"osman_m_r", n:"Osman Ömür Tan", t:2, p:62, s:"finance", roles:[
+    ["qnb_finansbank","General Manager (CEO) & Deputy Chairman of the Board","executive","v"]]},
+  {id:"saleh_nofal", n:"Saleh Nofal", t:2, p:52, s:"finance", roles:[
+    ["qnb_finansbank","Board Member","board","v"]]},
+  {id:"ye_im_g", n:"Yeşim Güra", t:2, p:52, s:"finance", roles:[
+    ["qnb_finansbank","Board Member","board","v"]]},
 ];
 
 const OWNERSHIP = [

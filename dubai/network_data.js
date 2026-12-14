@@ -3461,6 +3461,18 @@ const PEOPLE = [
     ["rit_dubai","Vice President of Finance and Administration","executive","v"]]},
   {id:"sheikha_najla_al", n:"Sheikha Najla Al Qassimi", t:2, p:58, s:"gov", roles:[
     ["b_huth","Director of the Global Affairs Division","executive","ns"]]},
+  {id:"mark_thompson", n:"Mark Thompson", t:2, p:58, s:"comm", roles:[
+    ["gulf_news","Editor-in-Chief","executive","v"]]},
+  {id:"ashfaq_ahmed", n:"Ashfaq Ahmed", t:2, p:58, s:"comm", roles:[
+    ["gulf_news","Managing Editor","executive","v"]]},
+  {id:"mohammad_ali_meraj", n:"Mohammad Ali Meraj", t:2, p:58, s:"education", roles:[
+    ["middlesex_dubai","Senior Management Team - Academic Professional Services and Quality","executive","v"]]},
+  {id:"nikhil_ahluwalia", n:"Nikhil Ahluwalia", t:2, p:58, s:"industry", roles:[
+    ["p_o_maritime","Chief Operating Officer - Port Services & Bulk Modalities","executive","v"]]},
+  {id:"sudhindra_shamanna", n:"Sudhindra Shamanna", t:2, p:58, s:"education", roles:[
+    ["mahe_dubai","Pro Vice Chancellor - MAHE Dubai Campus","executive","v"]]},
+  {id:"elsa_mathew", n:"Elsa Mathew", t:2, p:58, s:"education", roles:[
+    ["mahe_dubai","Dean - Manipal Institute of Liberal Arts (MILA)","executive","v"]]},
 ];
 
 const OWNERSHIP = [

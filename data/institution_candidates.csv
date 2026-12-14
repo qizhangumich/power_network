@@ -1,4 +1,5 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
+UAE Cyber Security Council,2,,pending,2026-12-12,2026-12-13,The UAE Cyber Security Council and Proofpoint announce strategic collaboration to advance cyber resilience and AI innovation
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Taweelah C Power,5,abudhabi,rejected,2026-11-23,2026-12-01,Linklaters advises TAQA on landmark US$2.1bn Taweelah C Power Project in Abu Dhabi
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
@@ -33,7 +34,6 @@ Two American Airlines,2,oman,rejected,2026-11-28,2026-11-28,Two American Airline
 York City,2,oman,rejected,2026-12-05,2026-12-07,New York City chef dies after being beaten by teens in subway station
 Riyadh Financial,2,saudi,rejected,2026-11-24,2026-11-24,11 Injured in Houthi attack on Riyadh Financial District Tower
 Liberty Strategic Capital,2,qatar,rejected,2026-12-10,2026-12-11,QCB governor meets Liberty Strategic Capital founder
-Undersecretary of Ministry,2,qatar,rejected,2026-11-22,2026-11-23,Undersecretary of Ministry of Interior meets Cypriot Ambassador
 Gujarat Energy,2,qatar,rejected,2026-12-02,2026-12-02,QatarEnergy signs 10-year LNG supply agreement with India’s Gujarat Energy Limited
 Qatar-Uzbekistan Joint Business Council,2,qatar,rejected,2026-12-06,2026-12-07,Qatar-Uzbekistan Joint Business Council focuses on expanding trade opportunities
 Meteorology Department,2,qatar,rejected,2026-12-02,2026-12-08,Meteorology Department forecasts start of winter season in December
@@ -171,20 +171,22 @@ Fakhruddin Properties,2,dubai,added,2026-09-08,2026-09-10,Fakhruddin Properties 
 Saudi Investment Bank,2,saudi,rejected,2026-09-03,2026-09-04,Saudi Investment Bank to exit AmEx Saudi Arabia via $381mln stake sale
 BlueFive Capital,2,abudhabi,added,2026-09-11,2026-09-12,Abu Dhabi’s BlueFive Capital acquires 30% stake in supercar producer Bugatti Rimac
 Arrive Logistics,1,abudhabi,rejected,2026-11-23,2026-11-23,ATL Partners completes partial exit of Arrive Logistics to Mubadala Capital
-Riyadh Airport,1,saudi,rejected,2026-11-22,2026-11-22,Riyadh Airport latest update: IndiGo extends flight cancellations
 SriLankan Airlines,1,abudhabi,rejected,2026-11-24,2026-11-24,"China to suspend Etihad Airways, SriLankan Airlines Shanghai route from Aug 17"
 Adnoc Logistics,1,abudhabi,rejected,2026-12-02,2026-12-02,Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze
-Zam Elect Properties,1,,rejected,2026-11-22,2026-11-22,5.Zam Elect Properties wins Top Property Seller Award 2026 from Shah Rukh Khan
 Transitional Sovereignty Council,1,oman,rejected,2026-12-03,2026-12-03,HM sends written message to Sudan’s Transitional Sovereignty Council Chairman
 Qatar Financial,1,qatar,rejected,2026-11-23,2026-11-23,Court affirms Qatar Financial Markets Authority's power to approve board candidate lists
 Bank of England,1,qatar,rejected,2026-11-29,2026-11-29,"Bank of England may not enter tightening cycle, says QNB"
+Undersecretary of Ministry,1,qatar,rejected,2026-11-23,2026-11-23,"Undersecretary of Ministry of Sports and Youth, Minister of Sports of Cote d'Ivoire Discuss Cooperation"
 Social Development,1,qatar,rejected,2026-12-05,2026-12-05,Doha Forum 2026: Minister of Social Development and Family Calls for Greater Inclusion of Women and Girls with Disabilities
 Communications and Information Technology,1,qatar,rejected,2026-12-01,2026-12-01,Minister of Communications and Information Technology Discusses PP-26 Outcomes with ITU Secretary-General
 Houthi Group,1,saudi,rejected,2026-12-11,2026-12-11,"Coalition Announces Interception, Destruction of Two Drones Launched by Houthi Group Toward Riyadh Region, South of the Kingdom."
 Ebara Elliott Energy,1,bahrain,rejected,2026-12-04,2026-12-04,Ebara Elliott Energy secures compressor order for Brazil renewable fuels project
+Moon World Resorts,1,bahrain,rejected,2026-12-13,2026-12-13,Moon World Resorts picks SmartPixel as exclusive 3D tech partner
 Egyptian Exchange,1,,rejected,2026-11-29,2026-11-29,Misr Life Insurance announces EGP 12.80 per share as the final offer price for its IPO on the Egyptian Exchange
 UAE Ministry,1,,rejected,2026-12-01,2026-12-01,UAE postpones new music-licensing fees for businesses due to start December 1
 OPEC Fund,1,kuwait,rejected,2026-12-05,2026-12-05,"Kuwait's ambassador to Austria, OPEC Fund chief discuss cooperation"
+Riyadh Airport,1,saudi,rejected,2026-11-22,2026-11-22,Riyadh Airport latest update: IndiGo extends flight cancellations
+Zam Elect Properties,1,,rejected,2026-11-22,2026-11-22,5.Zam Elect Properties wins Top Property Seller Award 2026 from Shah Rukh Khan
 President of Olympic Council,1,qatar,rejected,2026-11-21,2026-11-21,Acting President of Venezuela Meets President of Olympic Council of Asia
 Council of Asia,1,qatar,rejected,2026-11-21,2026-11-21,Acting President of Venezuela Meets President of Olympic Council of Asia
 Deutsche Bank,1,,rejected,2026-11-19,2026-11-19,"Deutsche Bank leak: What was exposed, and who’s probing2h ago3m read"
@@ -285,7 +287,6 @@ Liveability and Investment,1,abudhabi,rejected,2026-10-01,2026-10-01,Sheikh Khal
 Leadership Development,1,oman,rejected,2026-09-30,2026-09-30,ABRAJ launches Leadership Development Program with 40 participants
 Indian Finance,1,qatar,rejected,2026-09-30,2026-09-30,Minister of State for Foreign Trade Affairs Meets Indian Finance and Corporate Affairs Minister
 Hamad University,1,qatar,rejected,2026-09-30,2026-09-30,"HH the Amir Issues Amiri Decision Establishing, Organizing Tamim bin Hamad University for Military and Technology Sciences"
-Moon World Resorts,1,bahrain,rejected,2026-09-30,2026-09-30,Moon World Resorts appoints BDP Quadrangle as Lead Architects
 Port City,1,qatar,rejected,2026-09-29,2026-09-29,"QC briefed on investment opportunities in Port City Colombo, Sri Lanka"
 Abu Dhabi Construction,1,abudhabi,rejected,2026-10-01,2026-10-01,"Mubadala, TARAF Partner With Kerzner For One&Only Private Residences In Abu Dhabi"
 US Energy,1,oman,rejected,2026-09-27,2026-09-27,"Only way to a better America is more energy addition, says US Energy Secretary"

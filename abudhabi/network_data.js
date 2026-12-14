@@ -5565,6 +5565,12 @@ const PEOPLE = [
   {id:"yaser_al_nuaimi", n:"Yaser Al Nuaimi", t:2, p:46, s:"industry", roles:[
     ["plenary_me","General Manager, UAE","executive","v"],
     ]},
+  {id:"mike_hindmarsh", n:"Mike Hindmarsh", t:2, p:58, s:"education", roles:[
+    ["zayed_military_univ","Commandant (Lieutenant General; current, as of Dec 2025 - May 2026 coverage)","executive","v"],
+    ]},
+  {id:"michael_simon_john", n:"Michael Simon John", t:2, p:58, s:"education", roles:[
+    ["zayed_military_univ","President (Major General) (2024–2025)","executive","ns","former:until Dec 2025"],
+    ]},
 ];
 
 const OWNERSHIP = [
