@@ -1,0 +1,5 @@
+# Hyatt and Etihad expand loyalty collaboration
+source: Business Travel News Europe
+url: https://news.google.com/rss/articles/CBMingFBVV95cUxQUVNTQXVjcjlXWFowRXdsbTgxdW9zVWJ1VEx1MW5SalFlZnpybVlxWHphbVRzZkt3V3FydjlCYjZUUy1TUXp3Q01UV2UyU0lISDNEU1laVHBpQlkyVWJjWTVaRHJhcV9XQ1VtbC11cl9NRzRDNUp2cWFESVg3QmtucnE2SFFvc0ZYNkZFQ0p4X0xlWUY3STYwLWdzN3F2dw?oc=5
+
+Hyatt and Etihad expand loyalty collaboration    Business Travel News Europe

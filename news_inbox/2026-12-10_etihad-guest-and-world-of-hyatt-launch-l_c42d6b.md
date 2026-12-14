@@ -1,0 +1,5 @@
+# Etihad Guest and World of Hyatt Launch Loyalty Collaboration, Unlocking More Ways for Members to Be Rewarded Across Flights and Stays
+source: Business Wire
+url: https://news.google.com/rss/articles/CBMimAJBVV95cUxNZkpJR1Q1S0ZwdjN2Um43TXZaM2ZCZmpEZG9heU5nNG9ONkFnNjg1ZnZvYUQ2ZEh2QllZMkpWSzFPcDlNdWpQTl9vWUhPLUdEcldjR2E0MmJBZWlPVjhDUTl4U2gweWJUTHBBOTJUR2tSWTgtWVM1YjV5RTU3NHpWNDZCT2dUVTlQT3ljd21HNk9BaEdRYmpTcFJUTjdfLXJnVG9mX0tXTm9yVDZXd00wZllRZTh4V0R6YURRQ1hncldjd2lIeXJ5azRZVFdTaC1ZY1p3TFpiU3FhdG5aaEQyVUJfSkRXVGJCUWo5Rkt5d0J1djI0RzVPc0c2eHd3UjlXR1dQaGh0VU1xdlZEaDRaNDJfclMyRHVF?oc=5
+
+Etihad Guest and World of Hyatt Launch Loyalty Collaboration, Unlocking More Ways for Members to Be Rewarded Across Flights and Stays    Business Wire
