@@ -1,0 +1,5 @@
+# Khaldoon Al Mubarak
+source: Manchester Evening News
+url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVpSN2Y0eENYcG5qOUZCaVZNZU9XRnFmNFRlLXlUVFpSTUQyMzF2Yml5bDNzLWNtS3J6Y1o3VGp3TXhrZ3FydjRsVXNEdUFUTzVrYmZNQnpDMll4WTJ0cDRQUG1ZaVhIb1hEMWpYZWpkbjAtTDJkX2NsRUlhSkQ2WW81ZTdrcnpEMm9F?oc=5
+
+Khaldoon Al Mubarak    Manchester Evening News

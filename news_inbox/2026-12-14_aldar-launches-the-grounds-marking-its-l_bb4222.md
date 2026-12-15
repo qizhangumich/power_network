@@ -1,0 +1,5 @@
+# Aldar launches The Grounds, marking its largest Dubai masterplan
+source: Zawya
+url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcjhnT0ZJN0JmQTFIQmlOQVdVc3RoaTVlRndWRTVrblB1bDdHTzBWa2tFV042X3RfNFRYc2Y2NTFxRXF0SkJoaGpHYmJER2RLd29rOXU5YkVLek9wV3Zkc1d5OHROZC1uTDlrUzJmZWdCc3VtTVBuSTJzdzlDQUJXUVNyd21TQmhVX05XeFZIYS1oYmpXY1BNZUxscUFGMGVuaWFfQ0V2UGQyQ2kxbER6TWVnRlBUMnhEWE1Lc19OakFtOWs?oc=5
+
+Aldar launches The Grounds, marking its largest Dubai masterplan    Zawya

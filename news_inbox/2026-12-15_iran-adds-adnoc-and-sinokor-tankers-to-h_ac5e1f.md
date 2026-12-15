@@ -1,0 +1,5 @@
+# Iran adds ADNOC and Sinokor tankers to Hormuz blacklist as total reaches 294
+source: Baird Maritime
+url: https://news.google.com/rss/articles/CBMijgFBVV95cUxPUzdRV0haLXZaMllpcEtQVllOSDRKMXVKZ2FEVEZDOWxLX3hmZmlJb1Q0YVBwTXR4cjA0YWxVZm90d0FPQmVMdWhCUnBEU2ZTek1mUXpzNGx3dWxhSndTMEJIUjhXNUdBWFotZjFjTlRnN2lKb0VsVXFLZU1oTEZlN25kU3hka2tHWXFFeVZ30gGbAUFVX3lxTE5naGZnWHVqdTlrTTB3MDdWSlVlU3ByOWZfMkpyT2daOVpad3NYb203S3JtaXNsY255X2dlbTlkbWdQSjBRQzZJTUJOdXVNYVM5WEE5Z0ZfRklESW9jYmdBb1pkTXhjclpaM0pyTDZqRWdyTzZ1S3dwWHppT1hRSkRHY2xVRnRCR0tSYWVSQTI4NTE5MHcycmFLZVlv?oc=5
+
+Iran adds ADNOC and Sinokor tankers to Hormuz blacklist as total reaches 294    Baird Maritime

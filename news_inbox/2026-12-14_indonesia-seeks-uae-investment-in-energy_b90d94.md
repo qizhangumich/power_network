@@ -1,0 +1,5 @@
+# Indonesia seeks UAE investment in energy and EV batteries
+source: IDNFinancials
+url: https://news.google.com/rss/articles/CBMinwFBVV95cUxOTm9zb1dkcUZaSTFrSkp2UDJzb2ZBdHNxMHlOT2x6UUJtb1Y2ZktnaHNyOHZLRWhEbUxUUzlYa2dfS0V0S3ZmQWpYelVzMlpsZUN4OWdMaUxpeDRCZFYtbFBpMHdfVk9wNnY3aUdGSTVOZ0dGMXI5REdnMTNqVFBVQ2piNlV4WDBDVlRSUDZ4WGJHdkh0cEtEWTVIZFd2UGs?oc=5
+
+Indonesia seeks UAE investment in energy and EV batteries    IDNFinancials

@@ -1,0 +1,5 @@
+# Aldar Properties Launches Grounds, Marking Its Largest Dubai Masterplan
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxQX3paelozNTNiNzRjNkJYb0RLSU9Mb25veVQzUTRtV0RnOGl1WW9QTDhyTG9BSTEtNHNZVGYwdzJna0RNSUlqaS1kS1IwcE9vVzEwbzEycmpfUDA0Rkc4dWFFN3Z0Sk5LdVBBZEx6LVVrVHhYcmhyMlNsbnBjSXdEbGljWEE5bjFFQnlkc2p3TGg3U09zLWR0QUYzYW5pSHpfbmt2QWNvU3NOUXV0OU43TXBxaFFxMld4MTk0SGlBNDdaVGYwdk9Ba1EyMEdZamhEV0ZtVHhBOA?oc=5
+
+Aldar Properties Launches Grounds, Marking Its Largest Dubai Masterplan    TradingView

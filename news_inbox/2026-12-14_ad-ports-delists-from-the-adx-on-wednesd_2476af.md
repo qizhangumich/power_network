@@ -1,0 +1,5 @@
+# AD Ports delists from the ADX on Wednesday following its full acquisition by ADQ
+source: EnterpriseAM
+url: https://news.google.com/rss/articles/CBMizAFBVV95cUxQN1dHcDRjeExERm1VZEtpZFBZV2dpTFFTYnUySjZNRC1Td2tLNmdLbkIxVkZTU1JTZHVSdFZkV0tTRm13WUNqVGVqT0w2VVJMQW9wWGtDa0phZWVKMS0wVHRHbW04SWRtc3ZvRmdpeGxoWUY4X1h5U0NNYUpoemJfajJEZlFYcFdNZUpCS3MxYjJ6aEc5ZlRrUWNPUXA0Um1hN0ZfRnhJanNDNDljYWlGYmFCcnFIZm1GeHhsckMxRnp4d2xrb3pzQXByUEM?oc=5
+
+AD Ports delists from the ADX on Wednesday following its full acquisition by ADQ    EnterpriseAM

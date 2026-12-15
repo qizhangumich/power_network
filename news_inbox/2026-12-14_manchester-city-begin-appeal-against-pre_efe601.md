@@ -1,0 +1,5 @@
+# Manchester City begin appeal against Premier League financial rules verdict
+source: Daily Dispatch
+url: https://news.google.com/rss/articles/CBMixgFBVV95cUxPUmlGbkFJVEI5RHZxM1NiOWdDLXM4dHhrZVV1VC1NeDE2ejhKSWwwa3N1M2ktRDFncVJ4YlVyZFpBLUhRbWxNMTc3cGpZMENBUTc1VmVmWGI0Vm5Lano2S3NNNDM5OXN1eGlwX054ODlGSzVNSkFGUUlJaWVQNGJlN0o0R0hpaHdSaWIzSVlqaGl1cEF0X2l3V1VBaWJvSktiUEM1QldZcVpFc1l0MUcxY2U1ck5pTzdZZlBILVlQdkdBbXlHRGc?oc=5
+
+Manchester City begin appeal against Premier League financial rules verdict    Daily Dispatch

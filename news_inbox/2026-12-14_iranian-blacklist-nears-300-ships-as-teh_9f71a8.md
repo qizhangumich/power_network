@@ -1,0 +1,5 @@
+# Iranian blacklist nears 300 ships as Tehran adds Adnoc and Sinokor tankers
+source: TradeWinds News
+url: https://news.google.com/rss/articles/CBMixwFBVV95cUxOckZOZ3NKYWduc2FwUVFaYmVOZU1BMmc3a0ViRmItcmxKa24xS2FJSG5FWHoxcG84MGFfV1lfNlBZYUUwWk5sWnNzaWlvRk52V3RrQ0hXMUpWQzcwaWh5TkhzSG4zN1dTb1NFUF9fZ1hsYzNqckFSQW9zcnA0YXZFYkJpVWlDQWIwbmdOWlhEOFozeWtiUnBSNkZ2LVhtZXVVc0JXc0x4RnB0a2I3U0NLNzBKSC1iZXRzc3JDQ18zdWgtVnNuWk5Z?oc=5
+
+Iranian blacklist nears 300 ships as Tehran adds Adnoc and Sinokor tankers    TradeWinds News

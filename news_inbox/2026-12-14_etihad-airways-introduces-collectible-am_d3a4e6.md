@@ -1,0 +1,5 @@
+# Etihad Airways Introduces Collectible Amenity Kits in Partnership With MEMO Paris
+source: APEX Media
+url: https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlZ3bWdjTjFoUkQ3X2NBam5iR3JNdF9melg3azczUU5VczBaRFk5ZDNob3dLT3BjQlhUMGpaZDRjV05rRkJ0TmlfaXhubGxXeldHTkpKTGNBQlBsMi02R1doc25vQkVXVWFFUVY4S1Zsc0xNMWdwTVItalNHaTIyRmpoM3BXMjJ1NnFUOHp2empXc2hrdTY4dUlZQl9XYzFsbkRvUTVOQUFjVG9HVkE?oc=5
+
+Etihad Airways Introduces Collectible Amenity Kits in Partnership With MEMO Paris    APEX Media

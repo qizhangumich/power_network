@@ -1,0 +1,5 @@
+# ADNOC, TAQA achieve first water from Sustainable Water Supply Project
+source: Zawya
+url: https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXBJNEpUUVMyV2luUTFxbHpfWlpWb1M1bDh5Zm5xVFNRQUJSX3VIZ0hPWWNudnFIUDVWY2hheWNzU3ZVelVrb3RrNkZxWWk2cXZsamwxU21faHVYMmlqN1N6QnJ3Z1Q2UWJGenRyV0FQbWdrS0s4RnFsRXJRdi1NaDRRNzB1dG1QUmdpM2p5Z0VmemFxWkxjelBKcUFIUGx4azNVZXBPeFlYalFhS3gtb1VlMmF6UzZEcm9Yb0ZPdw?oc=5
+
+ADNOC, TAQA achieve first water from Sustainable Water Supply Project    Zawya

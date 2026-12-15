@@ -1,0 +1,5 @@
+# Aldar unveils Dh30bn Dubai megaproject with nearly 12,000 homes and Metro links
+source: The National
+url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdHVLczRhUzM3RWVNSFpYMlYxVkROQnYyWE53bDBxWXdrWHY4ejAtaHI2NVBVRnJvZk1tUVVOV2M5V25yR2xuLU0wSF8wYm5wVG04MzkwbjFoNVVwWVF6blJ3VG9CT29GRklYVlFoOHJrVzlVYTRKWkRCNnZBUG5WOWFadGJBbXdYYUNHZFR3Rm9UZDNPRXRqb2FIc2o1OUJSMGJ6WVc1ZXBqU2hBZ2tVWDVVWW1qc0EzZWRma08tMGdzVHdXWnpLRnlLMFFHWWNGa0d2VDdkVQ?oc=5
+
+Aldar unveils Dh30bn Dubai megaproject with nearly 12,000 homes and Metro links    The National

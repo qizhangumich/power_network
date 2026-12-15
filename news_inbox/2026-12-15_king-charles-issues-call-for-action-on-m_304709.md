@@ -1,0 +1,5 @@
+# King Charles issues call for action on methane emissions
+source: The National
+url: https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDNFVVNHRzU1R3o5MkUtTVNTRl9VNFphUGt3OFY2X1oyTzNCX0FJbHFuaWVpZ3JuRmZHWDdoYWdYUTJlLV8ySHdEVkswUW54ak5YOVN1UWp2cVRqRExsSHJOZElNR3AyVUJ6UzI2U1BxVW1tSVd0Y2tNSWd3LXFRdmNaRUpPNFFsN2lRZmUzdU16YUlhVENtTG80T3RrWXluaHlFbF9lSlFvR003?oc=5
+
+King Charles issues call for action on methane emissions    The National
