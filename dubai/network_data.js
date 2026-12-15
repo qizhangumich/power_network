@@ -70,7 +70,7 @@ const INSTITUTIONS = [
   {id:"lst_etihadenergy", n:"Etihad Energy Holding PJSC", s:"industry", t:2, p:58, short:"ETIHADENERGY"},
   {id:"lst_gfh", n:"GFH Bank B.S.C.", s:"finance", t:2, p:60, short:"GFH Bank B.S.C."},
   {id:"lst_alansari", n:"Al Ansari Financial Services PJSC", s:"finance", t:2, p:60, short:"Al Ansari Exchange"},
-  {id:"lst_nind", n:"National Industries Group Holding K.P.S.C.", s:"conglomerate", t:2, p:50, short:"NIND"},
+  {id:"lst_nind", n:"National Industries Group Holding K.P.S.C.", s:"conglomerate", t:2, p:60, short:"NIG"},
   {id:"lst_tabreed", n:"National Central Cooling Company PJSC (Tabreed)", s:"utilities", t:2, p:64, short:"Tabreed"},
   {id:"lst_alec", n:"ALEC Holdings PJSC", s:"industry", t:2, p:60, short:"ALEC Holdings"},
   {id:"lst_salambah", n:"Al Salam Bank B.S.C.", s:"finance", t:2, p:62, short:"Al Salam Bank"},
@@ -96,7 +96,7 @@ const INSTITUTIONS = [
   {id:"lst_bhmcapital", n:"BHM Capital Financial Services PSC", s:"finance", t:2, p:50, short:"BHMCAPITAL"},
   {id:"lst_ufc", n:"United Foods Company PSC", s:"consumer_stap", t:2, p:50, short:"UFC"},
   {id:"lst_sukoontakafl", n:"Sukoon Takaful PJSC", s:"finance", t:2, p:50, short:"Sukoon Takaful PJSC"},
-  {id:"lst_ithmr", n:"Ithmaar Holding B.S.C.", s:"finance", t:2, p:50, short:"ITHMR"},
+  {id:"lst_ithmr", n:"Ithmaar Holding B.S.C.", s:"finance", t:2, p:58, short:"Ithmaar Holding"},
   {id:"lst_unikai", n:"Unikai Foods P.J.S.C.", s:"consumer_stap", t:2, p:50, short:"UNIKAI"},
   {id:"lst_naho", n:"Naeem Holding Company For Investments", s:"finance", t:2, p:50, short:"NAHO"},
   {id:"lst_alfirdous", n:"Al Firdous Holdings P.J.S.C.", s:"consumer_disc", t:2, p:50, short:"ALFIRDOUS"},
@@ -1702,7 +1702,7 @@ const PEOPLE = [
   {id:"ahmed_binghatti", n:"Ahmed Binghatti", t:2, p:62, s:"realestate", roles:[
     ["binghatti","Vice Chairman","board","ns"]]},
   {id:"katralnada_binghatti", n:"Katralnada Binghatti", t:2, p:60, s:"realestate", roles:[
-    ["binghatti","Chief Executive Officer","executive","ns"]]},
+    ["binghatti","CEO and Managing Director","executive","v"]]},
   {id:"faraz_khalid", n:"Faraz Khalid", t:2, p:60, s:"tech", roles:[
     ["noon","Chief Executive Officer","executive","ns"]]},
   {id:"saad_al_khayyat", n:"Saad Al Khayyat", t:2, p:62, s:"conglomerate", roles:[

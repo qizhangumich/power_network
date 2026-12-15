@@ -63,13 +63,13 @@ saudi,taqnia,Saudi Technology Development and Investment Company,tech,58,1,skip
 saudi,tarshid,National Energy Services Company,energy,58,1,skip
 saudi,ppa,Public Pension Agency,gov,58,1,pending
 saudi,gulf_coast_dev,Gulf Coast Development Company,realestate,58,1,pending
-saudi,kemya,Al-Jubail Petrochemical Company,materials,58,0,pending
-saudi,sadaf,Saudi Petrochemical Company,materials,58,0,pending
+saudi,kemya,Al-Jubail Petrochemical Company,materials,58,0,skip
+saudi,sadaf,Saudi Petrochemical Company,materials,58,0,skip
 saudi,saudi_bugshan,Saudi Bugshan Company,conglomerate,58,1,skip
 saudi,yasref,Yanbu Aramco Sinopec Refining Company,energy,58,1,pending
 saudi,riyadh_airports,Riyadh Airports Company,industry,58,1,pending
-saudi,hadco,Hail Agricultural Development Company,consumer_stap,58,0,pending
-saudi,maaden_gold_base,Ma'aden Gold and Base Metals Company,materials,58,0,pending
+saudi,hadco,Hail Agricultural Development Company,consumer_stap,58,0,skip
+saudi,maaden_gold_base,Ma'aden Gold and Base Metals Company,materials,58,0,skip
 saudi,gulf_research_ctr,Gulf Research Center,education,58,0,pending
 saudi,al_nassr_fc,Al Nassr Saudi Club,consumer_disc,58,1,pending
 saudi,esl_faceit,ESL FACEIT Group,tech,58,0,pending
@@ -238,7 +238,7 @@ saudi,ar_razi,Saudi Methanol Company (Ar-Razi),materials,54,0,pending
 saudi,red_sea_aluminium,Red Sea Aluminium Industrial Company,materials,54,0,pending
 saudi,united_jubail,Jubail United Petrochemical Company,materials,54,0,pending
 kuwait,wafra_inc,Wafra Inc.,finance,53,1,pending
-northern,cim_steel_industry,CIM Steel Industry LLC,materials,53,0,pending
+northern,cim_steel_industry,CIM Steel Industry LLC,materials,53,0,skip
 northern,beam_education,Bukhatir Education Advancement and Management International,education,53,1,pending
 qatar,qsalt,Qatar Salt Products Company,materials,53,0,pending
 qatar,silatech,Silatech,gov,53,0,pending
@@ -254,9 +254,9 @@ abudhabi,guardian_fire_svcs,Guardian Fire Services,industry,52,1,pending
 abudhabi,kanawha_scales,Kanawha Scales & Systems,industry,52,1,pending
 bahrain,al_dana_theatre,Beyon Al Dana Amphitheatre,consumer_disc,52,1,pending
 bahrain,al_jishi,Al-Jishi Corporation,health,52,1,pending
-bahrain,hala_bahrain,Hala Bahrain,consumer_disc,52,0,pending
+bahrain,hala_bahrain,Hala Bahrain,consumer_disc,52,0,skip
 bahrain,invita,Invita W.L.L.,industry,52,1,pending
-bahrain,doo,DOO,tech,52,0,pending
+bahrain,doo,DOO,tech,52,0,skip
 dubai,gdrfa_dubai,General Directorate of Residency and Foreigners Affairs Dubai,gov,52,1,pending
 dubai,diamondlease,Diamondlease LLC,consumer_disc,52,1,pending
 dubai,dubai_national_ins,Dubai National Insurance & Reinsurance Co. P.S.C.,finance,52,1,pending
@@ -302,7 +302,7 @@ saudi,alireza,Haji Abdullah Alireza & Co. Ltd.,conglomerate,52,0,pending
 saudi,alinma_capital,Alinma Capital Company,finance,52,0,pending
 saudi,ibn_zahr,Saudi European Petrochemical Company,materials,52,0,pending
 abudhabi,foodco,Foodco National Foodstuff PJSC,consumer_stap,51,1,pending
-bahrain,ibn_al_nafees,Ibn Al-Nafees Hospital,health,51,0,pending
+bahrain,ibn_al_nafees,Ibn Al-Nafees Hospital,health,51,0,skip
 abudhabi,lst_2pointzero,Two Point Zero Group PJSC,tech,50,0,pending
 abudhabi,lst_saga,Sagasse Investment Company Plc,finance,50,0,pending
 abudhabi,lst_e7,E7 Group PJSC,industry,50,1,pending

@@ -119,7 +119,7 @@ const INSTITUTIONS = [
   {id:"lst_ubar", n:"Ubar Hotels & Resorts SAOG", s:"consumer_disc", t:2, p:50, short:"UBAR"},
   {id:"lst_tfci", n:"Taageer Finance Company SAOG", s:"finance", t:2, p:50, short:"TFCI"},
   {id:"lst_taoi", n:"Takaful Oman Insurance SAOG", s:"finance", t:2, p:52, short:"TAOI"},
-  {id:"lst_spsi", n:"Salalah Port Services Company SAOG", s:"industry", t:2, p:50, short:"SPSI"},
+  {id:"lst_spsi", n:"Salalah Port Services Company SAOG", s:"industry", t:2, p:58, short:"SPSI"},
   {id:"lst_shrq", n:"Sharqiyah Desalination Company SAOG", s:"utilities", t:2, p:50, short:"SHRQ"},
   {id:"lst_shps", n:"Sohar Power Company SAOG", s:"utilities", t:2, p:50, short:"SHPS"},
   {id:"lst_sfmi", n:"Salalah Mills Company SAOG", s:"consumer_stap", t:2, p:50, short:"SFMI"},
