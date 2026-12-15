@@ -1,14 +1,12 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
-UAE Cyber Security Council,2,,pending,2026-12-12,2026-12-13,The UAE Cyber Security Council and Proofpoint announce strategic collaboration to advance cyber resilience and AI innovation
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
-Taweelah C Power,5,abudhabi,rejected,2026-11-23,2026-12-01,Linklaters advises TAQA on landmark US$2.1bn Taweelah C Power Project in Abu Dhabi
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
+Hutchison Ports,4,oman,added,2026-11-24,2026-12-13,Hutchison Ports Sohar plans US$235 million terminal investment
 Abu Dhabi Investment,4,abudhabi,rejected,2026-09-28,2026-10-11,A subsidiary holds the shares behind Abu Dhabi Investment Authority’s Eikon Therapeutics (EIKN) stake.
 Than Financial,4,abudhabi,rejected,2026-09-26,2026-09-26,Man City chairman Khaldoon Al Mubarak responds to reports surrounding 115 charges in Premier League financial probe
 Airport and King Khalid International Airport,4,saudi,rejected,2026-10-08,2026-10-08,text-parsing fragment of two headline-adjacent airport names
 Hamad University for Military and Technology,4,qatar,rejected,2026-09-29,2026-09-30,"HH the Amir Issues Amiri Decision Establishing, Organizing Tamim bin Hamad University for Military and Technology Sciences"
-ATL Partners,3,abudhabi,rejected,2026-11-23,2026-11-27,ATL Partners Completes Recapitalisation of Arrive Logistics Stake with Mubadala Capital
-Hutchison Ports,3,oman,added,2026-11-24,2026-12-10,Hutchison Ports Sohar plans US$235 million terminal investment
+Taweelah C Power,3,abudhabi,rejected,2026-11-24,2026-12-01,Linklaters advises TAQA on landmark US$2.1bn Taweelah C Power Project in Abu Dhabi
 AWR Logistics,3,dubai,added,2026-12-07,2026-12-07,AWR Logistics and AD Ports Group to Strengthen Automotive Logistics at Fujairah Terminals
 Abha International Airport,3,saudi,rejected,2026-10-08,2026-10-08,Saudi Arabia: Attacks target facilities at Abha International Airport and King Khalid International Airport
 Civil Defence and Ambulance Authority,3,oman,added,2026-10-14,2026-10-14,HM inaugurates new identity of Civil Defence and Ambulance Authority
@@ -170,13 +168,11 @@ Axelerated Solutions,2,saudi,added,2026-09-03,2026-09-03,Axelerated Solutions to
 Fakhruddin Properties,2,dubai,added,2026-09-08,2026-09-10,Fakhruddin Properties unveils 463-unit premier mixed-use project in Dubai
 Saudi Investment Bank,2,saudi,rejected,2026-09-03,2026-09-04,Saudi Investment Bank to exit AmEx Saudi Arabia via $381mln stake sale
 BlueFive Capital,2,abudhabi,added,2026-09-11,2026-09-12,Abu Dhabi’s BlueFive Capital acquires 30% stake in supercar producer Bugatti Rimac
-Arrive Logistics,1,abudhabi,rejected,2026-11-23,2026-11-23,ATL Partners completes partial exit of Arrive Logistics to Mubadala Capital
+ATL Partners,1,abudhabi,rejected,2026-11-27,2026-11-27,ATL Partners Completes Recapitalisation of Arrive Logistics Stake with Mubadala Capital
 SriLankan Airlines,1,abudhabi,rejected,2026-11-24,2026-11-24,"China to suspend Etihad Airways, SriLankan Airlines Shanghai route from Aug 17"
 Adnoc Logistics,1,abudhabi,rejected,2026-12-02,2026-12-02,Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze
 Transitional Sovereignty Council,1,oman,rejected,2026-12-03,2026-12-03,HM sends written message to Sudan’s Transitional Sovereignty Council Chairman
-Qatar Financial,1,qatar,rejected,2026-11-23,2026-11-23,Court affirms Qatar Financial Markets Authority's power to approve board candidate lists
 Bank of England,1,qatar,rejected,2026-11-29,2026-11-29,"Bank of England may not enter tightening cycle, says QNB"
-Undersecretary of Ministry,1,qatar,rejected,2026-11-23,2026-11-23,"Undersecretary of Ministry of Sports and Youth, Minister of Sports of Cote d'Ivoire Discuss Cooperation"
 Social Development,1,qatar,rejected,2026-12-05,2026-12-05,Doha Forum 2026: Minister of Social Development and Family Calls for Greater Inclusion of Women and Girls with Disabilities
 Communications and Information Technology,1,qatar,rejected,2026-12-01,2026-12-01,Minister of Communications and Information Technology Discusses PP-26 Outcomes with ITU Secretary-General
 Houthi Group,1,saudi,rejected,2026-12-11,2026-12-11,"Coalition Announces Interception, Destruction of Two Drones Launched by Houthi Group Toward Riyadh Region, South of the Kingdom."
@@ -185,6 +181,9 @@ Moon World Resorts,1,bahrain,rejected,2026-12-13,2026-12-13,Moon World Resorts p
 Egyptian Exchange,1,,rejected,2026-11-29,2026-11-29,Misr Life Insurance announces EGP 12.80 per share as the final offer price for its IPO on the Egyptian Exchange
 UAE Ministry,1,,rejected,2026-12-01,2026-12-01,UAE postpones new music-licensing fees for businesses due to start December 1
 OPEC Fund,1,kuwait,rejected,2026-12-05,2026-12-05,"Kuwait's ambassador to Austria, OPEC Fund chief discuss cooperation"
+Arrive Logistics,1,abudhabi,rejected,2026-11-23,2026-11-23,ATL Partners completes partial exit of Arrive Logistics to Mubadala Capital
+Qatar Financial,1,qatar,rejected,2026-11-23,2026-11-23,Court affirms Qatar Financial Markets Authority's power to approve board candidate lists
+Undersecretary of Ministry,1,qatar,rejected,2026-11-23,2026-11-23,"Undersecretary of Ministry of Sports and Youth, Minister of Sports of Cote d'Ivoire Discuss Cooperation"
 Riyadh Airport,1,saudi,rejected,2026-11-22,2026-11-22,Riyadh Airport latest update: IndiGo extends flight cancellations
 Zam Elect Properties,1,,rejected,2026-11-22,2026-11-22,5.Zam Elect Properties wins Top Property Seller Award 2026 from Shah Rukh Khan
 President of Olympic Council,1,qatar,rejected,2026-11-21,2026-11-21,Acting President of Venezuela Meets President of Olympic Council of Asia

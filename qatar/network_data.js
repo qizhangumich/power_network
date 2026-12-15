@@ -399,6 +399,7 @@ const PEOPLE = [
     ["qia","Member of the Board","board","v"]],
     note:"Runs the hydrocarbon engine — the single most consequential operator in Qatar's economy."},
   {id:"alkuwari_fin", n:"H.E. Ali bin Ahmed Al Kuwari", t:1, p:86, s:"finance", roles:[
+    ["qdb","Chairman","board","v"],
     ["cabinet","Minister of Finance","executive","v"],
     ["grsia_daman","Chairman of the Board","board","v"],
     ["mofin","Minister of Finance","political","v"],
@@ -2905,6 +2906,12 @@ const PEOPLE = [
     ["qnb_finansbank","Board Member","board","v"]]},
   {id:"ye_im_g", n:"Yeşim Güra", t:2, p:52, s:"finance", roles:[
     ["qnb_finansbank","Board Member","board","v"]]},
+  {id:"essa_al_kaldari", n:"Essa Al Kaldari", t:2, p:60, s:"realestate", roles:[
+    ["lusail_real_estate","Chief Executive Officer of Lusail Real Estate Development Company","executive","ns"]]},
+  {id:"yousef_bin_ali", n:"Yousef bin Ali Al-Khater", t:2, p:62, s:"health", roles:[
+    ["qatar_red_crescent","President and Chairman of the Board of Directors","board","ns"]]},
+  {id:"ibrahim_bin_hashim", n:"Ibrahim bin Hashim Al-Sada", t:2, p:60, s:"health", roles:[
+    ["qatar_red_crescent","Managing Director - Secretary-General","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

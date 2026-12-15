@@ -376,6 +376,7 @@ const INSTITUTIONS = [
   {id:"micad", n:"MICAD Credit JV", s:"finance", t:3, p:56, short:"MICAD"},
   {id:"nta", n:"National Telecommunications Authority", s:"gov", t:1, p:68, short:"NTA"},
   {id:"zayed_military_univ", n:"Zayed Military University", s:"education", t:2, p:62, short:"Zayed Military Univ"},
+  {id:"uae_csc", n:"UAE Cyber Security Council", s:"gov", t:2, p:66, short:"UAE CSC"},
 ];
 
 const PEOPLE = [
@@ -808,6 +809,7 @@ const PEOPLE = [
     ["q","Group Chief Executive Officer","executive","v"],
     ["modon_properties","Group Chief Executive Officer","executive","v"],
     ["q_2","Group Chief Executive Officer","executive","v"],
+    ["q_3","Group Chief Executive Officer","executive","v"],
     ]},
   {id:"shamisi_ports", n:"Capt. Mohamed Juma Al Shamisi", t:2, p:80, s:"industry", roles:[
     ["adports","Managing Director & Group CEO (2014-Nov 2026)","executive","v","former:until Nov 2026"],
@@ -892,6 +894,7 @@ const PEOPLE = [
     ["alphadhabi","Managing Director and Group Chief Executive Officer","executive","v"],
     ["wio","Board Member","board","v"],
     ["uaeu","Member, Board of Trustees","board","v"],
+    ["micad","Managing Director and Group CEO of Alpha Dhabi Holding","executive","v"],
     ]},
   {id:"ahmed_al_shamsi_b", n:"Eng. Ahmed Al Shamsi", t:2, p:60, s:"industry", roles:[
     ["trojan","Group CEO","executive","ns"],
@@ -2183,6 +2186,7 @@ const PEOPLE = [
     ["adq","Group Chief Investment Officer – Transport & Logistics","executive","ns"],
     ["kezad","Board Member","board","v"],
     ["agthia","Board Member","board","v"],
+    ["unifrutti","Chairman of the Board of Directors","board","ns"],
     ]},
   {id:"anas_albarguthi", n:"Anas Albarguthi", t:2, p:58, s:"sovereign", roles:[
     ["adq","Group Chief Operating Officer","executive","ns"],
@@ -2584,6 +2588,7 @@ const PEOPLE = [
     ]},
   {id:"jassem_mohammed_buatabh", n:"Jassem Mohammed Buatabh Al Zaabi", t:2, p:52, s:"gov", roles:[
     ["scfea","Board Member","board","v"],
+    ["q_3","Chairman of the Board","board","v"],
     ]},
   {id:"jasem_al_zaabi", n:"Jasem Al Zaabi", t:2, p:52, s:"energy", roles:[
     ["xrg","Board Member","board","v"],
@@ -3834,6 +3839,7 @@ const PEOPLE = [
     ["agthia","Board Member","board","v"],
     ["aldahra","Board Member","board","v"],
     ["louis_dreyfus","Supervisory Board Member","board","v"],
+    ["unifrutti","Board Member (former Interim Group CEO)","board","v"],
     ]},
   {id:"caitlin_nguyen", n:"Caitlin Nguyen", t:2, p:52, s:"consumer_stap", roles:[
     ["agthia","Board Member","board","v"],
@@ -4260,6 +4266,7 @@ const PEOPLE = [
     ]},
   {id:"fatima_al_noaimi", n:"Fatima Al Noaimi", t:2, p:58, s:"finance", roles:[
     ["mubadala_cap_sol","Co-Head, Mubadala Capital Solutions","executive","v"],
+    ["adcp","Co-Head of Mubadala Capital Solutions (oversees Abu Dhabi Catalyst Partners)","executive","v"],
     ]},
   {id:"essam_mohamed", n:"Essam Mohamed", t:2, p:60, s:"health", roles:[
     ["mubadala_bio","Chief Executive Officer (CEO)","executive","v"],
@@ -5571,6 +5578,30 @@ const PEOPLE = [
   {id:"michael_simon_john", n:"Michael Simon John", t:2, p:58, s:"education", roles:[
     ["zayed_military_univ","President (Major General) (2024–2025)","executive","ns","former:until Dec 2025"],
     ]},
+  {id:"hiroshi_hagiwara", n:"Hiroshi Hagiwara", t:2, p:58, s:"energy", roles:[
+    ["inpex","Chief Technical Representative of JODCO Abu Dhabi Office","executive","ns"],
+    ]},
+  {id:"jose_antonio_gomez", n:"Jose Antonio Gomez Bazan", t:2, p:60, s:"consumer_stap", roles:[
+    ["unifrutti","Group Chief Executive Officer","executive","v"],
+    ]},
+  {id:"guy_hurley", n:"Guy Hurley", t:2, p:60, s:"finance", roles:[
+    ["adcp","Chief Executive Officer, Abu Dhabi Catalyst Partners","executive","ns"],
+    ]},
+  {id:"omar_eraiqat", n:"Omar Eraiqat", t:2, p:58, s:"finance", roles:[
+    ["micad","President and Chief Investment Officer, Credit and Solutions, Mubadala Capital","executive","v"],
+    ]},
+  {id:"hamdullah_mohib", n:"Hamdullah Mohib", t:2, p:60, s:"tech", roles:[
+    ["marlan_space","Chief Executive Officer of Marlan Space","executive","v"],
+    ]},
+  {id:"abdulla_abdul_hamid", n:"Abdulla Abdul Hamid Al Sahi", t:2, p:60, s:"conglomerate", roles:[
+    ["q_3","Group Managing Director","executive","v"],
+    ]},
+  {id:"kashif_khan", n:"Kashif Khan", t:2, p:60, s:"tech", roles:[
+    ["peko","Founder and Chief Executive Officer","executive","v"],
+    ]},
+  {id:"mohamed_hamad_al", n:"Mohamed Hamad Al Kuwaiti", t:2, p:62, s:"gov", roles:[
+    ["uae_csc","Chairman (Head of Cyber Security for the UAE Government)","board","v"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -6007,4 +6038,5 @@ const AKA = {
   aircarbon_exch:["ACX"],
   nta:["TDRA","Telecommunications and Digital Government Regulatory Authority","Telecommunications Regulatory Authority"],
   zayed_military_univ:["ZMU"],
+  uae_csc:["UAE Cybersecurity Council","CSC"],
 };

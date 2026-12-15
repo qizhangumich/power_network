@@ -976,6 +976,7 @@ const PEOPLE = [
   {id:"ganesh_kishore", n:"Ganesh Kishore", t:2, p:52, s:"materials", roles:[
     ["maaden","Board Member","board","v"]]},
   {id:"mohammed_al_qahtani", n:"Mohammed Al-Qahtani", t:2, p:52, s:"materials", roles:[
+    ["s_oil","Non-standing Director","board","v"],
     ["aramco_trading","Chairman","board","v"],
     ["maaden","Board Member","board","v"]]},
   {id:"robert_wilt", n:"Robert Wilt", t:2, p:60, s:"materials", roles:[
@@ -1104,6 +1105,7 @@ const PEOPLE = [
   {id:"mohammed_y_al", n:"Mohammed Y. Al Qahtani", t:2, p:58, s:"energy", roles:[
     ["aramco","Downstream President","executive","v"]]},
   {id:"ziad_t_al", n:"Ziad T. Al-Murshed", t:2, p:58, s:"energy", roles:[
+    ["aramco_digital","Board Director","board","v"],
     ["aramco","Executive Vice President & Chief Financial Officer","executive","v"]]},
   {id:"wail_a_al", n:"Wail A. Al Jaafari", t:2, p:58, s:"energy", roles:[
     ["aramco","Executive Vice President, Technical Services","executive","v"]]},
@@ -1318,6 +1320,7 @@ const PEOPLE = [
   {id:"gilberto_antoniazzi", n:"Gilberto Antoniazzi", t:2, p:58, s:"materials", roles:[
     ["maaden","Executive Vice President and Chief Financial Officer","executive","v"]]},
   {id:"hassan_madani_m", n:"Hassan Madani M. AlAli", t:2, p:58, s:"materials", roles:[
+    ["mwspc","Chairman, Board of Managers","board","v"],
     ["maaden","Executive Vice President, Phosphate Business Unit","executive","v"]]},
   {id:"ahmad_al_alshaikh", n:"Ahmad Al-AlShaikh", t:2, p:58, s:"materials", roles:[
     ["lst_3040","Vice Chairman","board","v"],
@@ -1331,6 +1334,7 @@ const PEOPLE = [
   {id:"donovan_waller", n:"Donovan Waller", t:2, p:58, s:"materials", roles:[
     ["maaden","Chief Technology Officer (Technology & Innovation)","executive","v"]]},
   {id:"mohammed_marwahi", n:"Mohammed Marwahi", t:2, p:58, s:"materials", roles:[
+    ["mwspc","Board Member, Board of Managers","board","v"],
     ["maaden","Chief Strategy & Corporate Affairs Officer","executive","v"]]},
   {id:"assaf_alquraishi", n:"Assaf AlQuraishi", t:2, p:58, s:"materials", roles:[
     ["maaden","Chief Human Resources Officer","executive","v"]]},
@@ -3365,6 +3369,7 @@ const PEOPLE = [
   {id:"john_sampson", n:"John Sampson", t:2, p:62, s:"materials", roles:[
     ["sadara","Deputy Chairman","board","v"]]},
   {id:"khalid_y_al", n:"Khalid Y. Al Qahtani", t:2, p:52, s:"materials", roles:[
+    ["aramco_digital","Board Director","board","v"],
     ["sadara","Board Member","board","v"]]},
   {id:"nawaf_k_al", n:"Nawaf K. Al Dabal", t:2, p:52, s:"materials", roles:[
     ["sadara","Board Member","board","v"]]},
@@ -4815,6 +4820,83 @@ const PEOPLE = [
     ["tonomus","Acting Chief Executive Officer (reported","executive","ns"]]},
   {id:"yousef_khalili", n:"Yousef Khalili", t:2, p:60, s:"tech", roles:[
     ["tonomus","CEO & President, Professional Services Unit","executive","ns"]]},
+  {id:"khalid_abdulrahman_alqwaiz", n:"Khalid Abdulrahman Alqwaiz", t:2, p:62, s:"health", roles:[
+    ["lst_2070","Chairman of the Board of Directors and Chairman of the Executive Committee","board","v"]]},
+  {id:"ahmad_hamdan_aljedai", n:"Ahmad Hamdan Aljedai", t:2, p:62, s:"health", roles:[
+    ["lst_2070","Deputy Chairman and Managing Director","board","v"]]},
+  {id:"ibrahim_abdulrahman_aljaffal", n:"Ibrahim Abdulrahman Aljaffali", t:2, p:52, s:"health", roles:[
+    ["lst_2070","Board Member","board","v"]]},
+  {id:"khalid_ibrahim_alrabiah", n:"Khalid Ibrahim Alrabiah", t:2, p:52, s:"health", roles:[
+    ["lst_2070","Board Member","board","v"]]},
+  {id:"khaldoon_abdullah_alfakhri", n:"Khaldoon Abdullah Alfakhri", t:2, p:52, s:"health", roles:[
+    ["lst_2070","Board Member","board","v"]]},
+  {id:"farhan_waleed_albuainain", n:"Farhan Waleed Albuainain", t:2, p:62, s:"health", roles:[
+    ["lst_2070","Board Member, Chairman of the Audit Committee","board","v"]]},
+  {id:"fahad_abdulaziz_alrabiah", n:"Fahad Abdulaziz Alrabiah", t:2, p:52, s:"health", roles:[
+    ["lst_2070","Board Member","board","v"]]},
+  {id:"faisal_marzooq_alfahhadi", n:"Faisal Marzooq Alfahhadi", t:2, p:52, s:"health", roles:[
+    ["lst_2070","Board Member","board","v"]]},
+  {id:"mai_abdullah_alajjaji", n:"Mai Abdullah Alajjaji", t:2, p:62, s:"health", roles:[
+    ["lst_2070","Board Member, Chair of the Nomination and Remuneration Committee","board","v"]]},
+  {id:"mohammed_alassmari", n:"Mohammed Alassmari", t:2, p:58, s:"health", roles:[
+    ["lst_2070","Chief Corporate Officer","executive","v"]]},
+  {id:"abdullah_alrashidi", n:"Abdullah Alrashidi", t:2, p:58, s:"health", roles:[
+    ["lst_2070","Chief Operating Officer","executive","v"]]},
+  {id:"abdulaziz_aloud", n:"Abdulaziz Aloud", t:2, p:58, s:"health", roles:[
+    ["lst_2070","Chief Financial Officer","executive","v"]]},
+  {id:"amjad_muhammad_ali", n:"Amjad Muhammad Ali", t:2, p:58, s:"health", roles:[
+    ["lst_2070","Chief Internal Audit Officer","executive","v"]]},
+  {id:"faisal_alfadley", n:"Faisal Alfadley", t:2, p:58, s:"health", roles:[
+    ["lst_2070","Executive Director, Investment and Subsidiaries","executive","v"]]},
+  {id:"hajed_bin_hajed", n:"Hajed bin Hajed", t:2, p:58, s:"health", roles:[
+    ["lst_2070","Executive Director, Business Development and Scientific Affairs","executive","v"]]},
+  {id:"fahad_alharbi", n:"Fahad Alharbi", t:2, p:58, s:"health", roles:[
+    ["lst_2070","Executive Director, Commercial","executive","v"]]},
+  {id:"leena_alnowairan", n:"Leena Alnowairan", t:2, p:58, s:"health", roles:[
+    ["lst_2070","Executive Director, Governance, Risk and Compliance","executive","v"]]},
+  {id:"yves_el_hage", n:"Yves El Hage", t:2, p:58, s:"health", roles:[
+    ["lst_2070","Executive Director, Excellence and Performance","executive","v"]]},
+  {id:"tami_al_tami", n:"Tami Al Tami", t:2, p:58, s:"health", roles:[
+    ["lst_2070","Executive Manager","executive","v"]]},
+  {id:"ahmad_o_khowaiter", n:"Ahmad O. Khowaiter", t:2, p:62, s:"tech", roles:[
+    ["aramco_digital","Chairman of the Board","board","v"]]},
+  {id:"margarete_schramboeck", n:"Margarete Schramboeck", t:2, p:52, s:"tech", roles:[
+    ["aramco_digital","Board Director","board","v"]]},
+  {id:"yousef_alulyan", n:"Yousef AlUlyan", t:2, p:52, s:"tech", roles:[
+    ["aramco_digital","Board Director","board","v"]]},
+  {id:"sami_ajmi", n:"Sami Ajmi", t:2, p:52, s:"tech", roles:[
+    ["aramco_digital","Board Director","board","v"]]},
+  {id:"ashraf_al_tahini", n:"Ashraf Al-Tahini", t:2, p:60, s:"tech", roles:[
+    ["aramco_digital","Board Director","board","v"],
+    ["aramco_digital","Chief Executive Officer","executive","v"]]},
+  {id:"eid_alharbi", n:"Eid AlHarbi", t:2, p:58, s:"tech", roles:[
+    ["aramco_digital","Division President","executive","v"]]},
+  {id:"mohammed_makhdoum", n:"Mohammed Makhdoum", t:2, p:58, s:"tech", roles:[
+    ["aramco_digital","Division President","executive","v"]]},
+  {id:"yasser_alarfaj", n:"Yasser AlArfaj", t:2, p:58, s:"tech", roles:[
+    ["aramco_digital","Division President","executive","v"]]},
+  {id:"salem_alelwi", n:"Salem AlElwi", t:2, p:58, s:"tech", roles:[
+    ["aramco_digital","Division President","executive","v"]]},
+  {id:"khalid_alsuhaibani", n:"Khalid AlSuhaibani", t:2, p:58, s:"tech", roles:[
+    ["aramco_digital","Chief Financial Officer","executive","v"]]},
+  {id:"sherif_zaidan", n:"Sherif Zaidan", t:2, p:58, s:"tech", roles:[
+    ["aramco_digital","Chief Technology and Products Officer","executive","v"]]},
+  {id:"anwar_a_al", n:"Anwar A. Al-Hejazi", t:2, p:60, s:"energy", roles:[
+    ["s_oil","Representative Director & CEO","executive","v"]]},
+  {id:"o_kyu_kwon", n:"O-Kyu Kwon", t:2, p:62, s:"energy", roles:[
+    ["s_oil","Chairman of the Board (Independent Director)","board","v"]]},
+  {id:"jae_hoon_lee", n:"Jae Hoon Lee", t:2, p:52, s:"energy", roles:[
+    ["s_oil","Director","board","v"]]},
+  {id:"jeon_hwan_lee", n:"Jeon Hwan Lee", t:2, p:52, s:"energy", roles:[
+    ["s_oil","Director","board","v"]]},
+  {id:"seung_beom_koh", n:"Seung Beom Koh", t:2, p:52, s:"energy", roles:[
+    ["s_oil","Director","board","v"]]},
+  {id:"eun_hyung_lee", n:"Eun Hyung Lee", t:2, p:52, s:"energy", roles:[
+    ["s_oil","Director","board","v"]]},
+  {id:"s_m_al", n:"S. M. Al-Hereagi", t:2, p:52, s:"energy", roles:[
+    ["s_oil","Non-standing Director","board","v"]]},
+  {id:"anas_m_al", n:"Anas M. Al-Bassam", t:2, p:52, s:"materials", roles:[
+    ["mwspc","Board Member, Board of Managers","board","v"]]},
 ];
 
 const OWNERSHIP = [

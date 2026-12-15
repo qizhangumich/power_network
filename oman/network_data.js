@@ -457,6 +457,7 @@ const PEOPLE = [
   {id:"salim_mohamed_al", n:"Salim Mohamed Al Mashaikhi", t:2, p:52, s:"finance", roles:[
     ["sohar_bank","Director","board","v"]]},
   {id:"said_ahmed_safrar", n:"Said Ahmed Safrar", t:2, p:52, s:"finance", roles:[
+    ["lst_dfin","Chairman","board","ns"],
     ["lst_dgen","Director","board","v"],
     ["lst_didi","Chief Executive Officer","executive","ns"],
     ["sohar_bank","Director","board","v"]]},
@@ -1796,6 +1797,7 @@ const PEOPLE = [
   {id:"ahmed_bin_saleh", n:"Ahmed bin Saleh Al Rashidi", t:2, p:58, s:"gov", roles:[
     ["mara_oman","Undersecretary of the Ministry of Endowments and Religious Affairs","executive","ns"]]},
   {id:"musaveer_ahmed", n:"Musaveer Ahmed", t:2, p:58, s:"conglomerate", roles:[
+    ["lst_ubar","Independent Non-Executive Director","board","ns"],
     ["mb","Chief Finance Officer - MB LLC","executive","v"]]},
   {id:"vinod", n:"Vinod", t:2, p:58, s:"conglomerate", roles:[
     ["mb","Chief Treasury Officer - MB LLC","executive","v"]]},
@@ -2474,6 +2476,49 @@ const PEOPLE = [
     ["nitaj","Board Member","board","v"]]},
   {id:"hamood_alrushaidi", n:"Hamood AlRushaidi", t:2, p:58, s:"consumer_stap", roles:[
     ["nitaj","Chief Strategy Officer","executive","v"]]},
+  {id:"sayyidah_al_said", n:"Sayyidah Al-Said", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_hmci","Chairman","board","ns"]]},
+  {id:"mosabah_saif_al", n:"Mosabah Saif Al-Mutairi", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_hmci","Independent Non-Executive Director","board","ns"]]},
+  {id:"karim_bizid", n:"Karim Bizid", t:2, p:60, s:"consumer_disc", roles:[
+    ["lst_hmci","Chief Executive Officer","executive","ns"]]},
+  {id:"muhannad_hijazi", n:"Muhannad Hijazi", t:2, p:60, s:"realestate", roles:[
+    ["lst_nred","Chief Executive Officer","executive","ns"]]},
+  {id:"mohammed_bin_aufit", n:"Mohammed bin Aufit Abdullah Al Shanfari", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_dbci","Chairman","board","ns"]]},
+  {id:"ahmed_bin_ali_b_b_b", n:"Ahmed bin Ali Salem Qatan", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_dbci","Vice Chairman","board","ns"]]},
+  {id:"omar_bin_salem", n:"Omar bin Salem Abdullah Al Dhahab", t:2, p:52, s:"consumer_stap", roles:[
+    ["lst_dbci","Secretary of the Board","board","ns"]]},
+  {id:"ashraf_jumaa", n:"Ashraf Jumaa", t:2, p:46, s:"consumer_stap", roles:[
+    ["lst_dbci","General Manager","executive","ns"]]},
+  {id:"vipul_bahl", n:"Vipul Bahl", t:2, p:60, s:"consumer_stap", roles:[
+    ["lst_dfin","Acting Chief Executive Officer","executive","ns"]]},
+  {id:"tariq_mohammed_ali", n:"Tariq Mohammed Ali Al-Barwani", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_ubar","Chairman","board","ns"],
+    ["lst_ubar","Chief Executive Officer","executive","ns"]]},
+  {id:"faisal_said_al", n:"Faisal Said Al Omairi", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_ubar","Non-Independent Non-Executive Director","board","ns"]]},
+  {id:"braik_musallam_al", n:"Braik Musallam Al Amri", t:2, p:62, s:"industry", roles:[
+    ["lst_spsi","Chairman","board","v"]]},
+  {id:"steven_yoogalingam", n:"Steven Yoogalingam", t:2, p:60, s:"industry", roles:[
+    ["lst_spsi","Chief Executive Officer","executive","v"]]},
+  {id:"bart_van_de", n:"Bart van de Graaf", t:2, p:58, s:"industry", roles:[
+    ["lst_spsi","Chief Financial Officer","executive","v"]]},
+  {id:"ahmed_aubad_qatan", n:"Ahmed Aubad Qatan", t:2, p:58, s:"industry", roles:[
+    ["lst_spsi","Chief Commercial Officer","executive","v"]]},
+  {id:"denis_le_mout", n:"Denis Le Mout", t:2, p:62, s:"utilities", roles:[
+    ["lst_shrq","Chairman","board","ns"]]},
+  {id:"philippe_paulissen", n:"Philippe Paulissen", t:2, p:60, s:"utilities", roles:[
+    ["lst_shrq","Chief Executive Officer","executive","ns"]]},
+  {id:"ahmed_abdullah_said", n:"Ahmed Abdullah Said Al Rawas", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_sfmi","Chairman","board","ns"]]},
+  {id:"ahmed_said_mustahil", n:"Ahmed Said Mustahil Al Mashani", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_sfmi","Vice Chairman","board","ns"]]},
+  {id:"ali_kashoob", n:"Ali Kashoob", t:2, p:60, s:"consumer_stap", roles:[
+    ["lst_sfmi","Group Chief Executive Officer","executive","ns"]]},
+  {id:"ahmed_amer_al", n:"Ahmed Amer Al Shanfari", t:2, p:58, s:"consumer_stap", roles:[
+    ["lst_sfmi","Chief Operations Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

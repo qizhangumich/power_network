@@ -3473,6 +3473,52 @@ const PEOPLE = [
     ["mahe_dubai","Pro Vice Chancellor - MAHE Dubai Campus","executive","v"]]},
   {id:"elsa_mathew", n:"Elsa Mathew", t:2, p:58, s:"education", roles:[
     ["mahe_dubai","Dean - Manipal Institute of Liberal Arts (MILA)","executive","v"]]},
+  {id:"saad_mohammed_abdullah", n:"Saad Mohammed Abdullah Al-Saad", t:2, p:62, s:"conglomerate", roles:[
+    ["lst_nind","Chairman","board","v"]]},
+  {id:"sulaiman_hamad_al", n:"Sulaiman Hamad Al-Dalali", t:2, p:62, s:"conglomerate", roles:[
+    ["lst_nind","Vice Chairman","board","v"]]},
+  {id:"abdul_aziz_al", n:"Abdul Aziz Al-Rabiaah", t:2, p:52, s:"conglomerate", roles:[
+    ["lst_nind","Board Member","board","v"]]},
+  {id:"ali_behbehani", n:"Ali Behbehani", t:2, p:52, s:"conglomerate", roles:[
+    ["lst_nind","Board Member","board","v"]]},
+  {id:"hussam_fawzi_al", n:"Hussam Fawzi Al-Kharafi", t:2, p:52, s:"conglomerate", roles:[
+    ["lst_nind","Board Member","board","v"]]},
+  {id:"abdulaziz_al_rashed", n:"Abdulaziz Al-Rashed", t:2, p:52, s:"conglomerate", roles:[
+    ["lst_nind","Board Member","board","v"]]},
+  {id:"mohammed_a_al", n:"Mohammed A. Al-Asfour", t:2, p:52, s:"conglomerate", roles:[
+    ["lst_nind","Board Member","board","v"]]},
+  {id:"ahmed_hassan", n:"Ahmed Hassan", t:2, p:60, s:"conglomerate", roles:[
+    ["lst_nind","Chief Executive Officer National Industries Group Holding","executive","ns"]]},
+  {id:"prince_amr_mohammed", n:"Prince Amr Mohammed Al-Faisal", t:2, p:62, s:"finance", roles:[
+    ["lst_ithmr","Chairman Ithmaar Holding B.S.C.","board","v"]]},
+  {id:"tunku_yaacob_khyra", n:"Tunku Yaacob Khyra", t:2, p:52, s:"finance", roles:[
+    ["lst_ithmr","Director Ithmaar Holding B.S.C.","board","v"]]},
+  {id:"amani_khaled_bouresli", n:"Amani Khaled Bouresli", t:2, p:52, s:"finance", roles:[
+    ["lst_ithmr","Director Ithmaar Holding B.S.C.","board","v"]]},
+  {id:"sheikh_mohamed_abdullah", n:"Sheikh Mohamed Abdullah El Khereiji", t:2, p:52, s:"finance", roles:[
+    ["lst_ithmr","Director Ithmaar Holding B.S.C.","board","v"]]},
+  {id:"elham_ebrahim_hasan", n:"Elham Ebrahim Hasan", t:2, p:52, s:"finance", roles:[
+    ["lst_ithmr","Director Ithmaar Holding B.S.C.","board","v"]]},
+  {id:"maysan_faisal_almaskati", n:"Maysan Faisal Almaskati", t:2, p:60, s:"finance", roles:[
+    ["lst_ithmr","Chief Executive Officer Ithmaar Holding","executive","ns"]]},
+  {id:"neeraj_vohra", n:"Neeraj Vohra", t:2, p:60, s:"consumer_stap", roles:[
+    ["lst_unikai","Chief Executive Officer Unikai Foods P.J.S.C.","executive","ns"]]},
+  {id:"emad_hussein_neama", n:"Emad Hussein Neama Abdulrahman", t:2, p:62, s:"finance", roles:[
+    ["lst_ekttitab","Chairman Ekttitab Holding Company","board","ns"]]},
+  {id:"saleh_naser_saleh", n:"Saleh Naser Saleh Al-Saleh", t:2, p:62, s:"finance", roles:[
+    ["lst_ekttitab","Vice Chairman and Chief Executive Officer Ekttitab Holding Company","executive","ns"]]},
+  {id:"mohammed_bin_omair", n:"Mohammed bin Omair Al-Muhairi", t:2, p:62, s:"finance", roles:[
+    ["lst_alsalamsudan","Chairman Al Salam Bank - Sudan","board","ns"]]},
+  {id:"mohammed_ali_khamis", n:"Mohammed Ali Khamis Al-Hosani", t:2, p:52, s:"finance", roles:[
+    ["lst_alsalamsudan","Board Member Al Salam Bank - Sudan","board","ns"]]},
+  {id:"abdulrahman_ahmed_abdullah", n:"Abdulrahman Ahmed Abdullah Sinan", t:2, p:52, s:"finance", roles:[
+    ["lst_alsalamsudan","Board Member Al Salam Bank - Sudan","board","ns"]]},
+  {id:"abdullah_saad_salem", n:"Abdullah Saad Salem Omar Al-Khanbashi", t:2, p:52, s:"finance", roles:[
+    ["lst_alsalamsudan","Board Member Al Salam Bank - Sudan","board","ns"]]},
+  {id:"abbas_al_bakheet", n:"Abbas Al Bakheet Musa Mudawi", t:2, p:52, s:"finance", roles:[
+    ["lst_alsalamsudan","Board Member Al Salam Bank - Sudan","board","ns"]]},
+  {id:"mohammed_el_amin", n:"Mohammed El Amin", t:2, p:60, s:"finance", roles:[
+    ["lst_alsalamsudan","Chief Executive Officer Al Salam Bank - Sudan","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

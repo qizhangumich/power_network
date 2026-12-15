@@ -309,6 +309,7 @@ const PEOPLE = [
   {id:"adel_ali", n:"Adel Al Ali", t:2, p:76, s:"industry", roles:[
     ["airarabia","Group CEO","executive","v"]]},
   {id:"huraimel", n:"Khaled Al Huraimel", t:2, p:70, s:"industry", roles:[
+    ["beeah_recycling","Group CEO and Vice Chairman","executive","v"],
     ["ewec","Chairman","board","v"],
     ["evoteq","Chairman","board","v"],
     ["beeah","Group CEO","executive","v"]]},

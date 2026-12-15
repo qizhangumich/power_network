@@ -744,6 +744,7 @@ const PEOPLE = [
     ["kdipa","Director General","executive","v"],
     ["kia","Board Member","board","v"]]},
   {id:"sheikh_saoud_salem", n:"Sheikh Saoud Salem Abdulaziz Al-Sabah", t:2, p:60, s:"sovereign", roles:[
+    ["kio","Managing Director Kuwait Investment Authority","executive","v"],
     ["kia","Board Member and Managing Director","board","v"]]},
   {id:"mahmoud_al_marzouq", n:"Mahmoud Al-Marzouq", t:2, p:52, s:"sovereign", roles:[
     ["kia","Board Member","board","v"]]},
@@ -754,6 +755,7 @@ const PEOPLE = [
   {id:"salah_al_fouzan", n:"Salah Al-Fouzan", t:2, p:52, s:"sovereign", roles:[
     ["kia","Board Member","board","v"]]},
   {id:"abdulmohsen_almukhaizeem", n:"Abdulmohsen Almukhaizeem", t:2, p:60, s:"sovereign", roles:[
+    ["kio","President and CEO Kuwait Investment Office - London","executive","v"],
     ["kuwaitairways","Vice Chairman of the Board (former)","board","ns","former:until 2026"],
     ["kia","President and CEO Kuwait Investment Office London","executive","v"]]},
   {id:"abdulaziz_alhudaib", n:"Abdulaziz Alhudaib", t:2, p:58, s:"sovereign", roles:[
@@ -2690,6 +2692,22 @@ const PEOPLE = [
     ["gulf_invest","Group Head of Global Markets","executive","v"]]},
   {id:"hani_al_shakhs", n:"Hani Al-Shakhs", t:2, p:46, s:"finance", roles:[
     ["gulf_invest","Group Head of Support","executive","v"]]},
+  {id:"nabil_maroof", n:"Nabil Maroof", t:2, p:60, s:"finance", roles:[
+    ["nbk_capital","Chief Executive Officer NBK Capital","executive","ns"]]},
+  {id:"abdulrahman_al_shammari", n:"Abdulrahman Al-Shammari", t:2, p:46, s:"health", roles:[
+    ["jahra_hospital","Head of Medical Staff Al-Jahra Hospital","executive","ns"]]},
+  {id:"ghaleb_al_busais", n:"Ghaleb Al-Busais", t:2, p:58, s:"health", roles:[
+    ["jahra_hospital","Director Jahra Hospital","executive","ns"]]},
+  {id:"abdulrahman_mohamed_al", n:"Abdulrahman Mohamed Al-Koheji", t:2, p:62, s:"finance", roles:[
+    ["lst_unicap","Chairman Unicap Investment and Finance Company","board","ns"]]},
+  {id:"mohammed_moneim", n:"Mohammed Moneim", t:2, p:60, s:"finance", roles:[
+    ["lst_unicap","Chief Executive Officer Unicap Investment and Finance Company","executive","ns"]]},
+  {id:"emad_hussein_neama", n:"Emad Hussein Neama Abdulrahman", t:2, p:62, s:"finance", roles:[
+    ["lst_ekttitab","Chairman Ekttitab Holding Company","board","ns"]]},
+  {id:"saleh_naser_saleh", n:"Saleh Naser Saleh Al-Saleh", t:2, p:62, s:"finance", roles:[
+    ["lst_ekttitab","Vice Chairman and Chief Executive Officer Ekttitab Holding Company","executive","ns"]]},
+  {id:"ahmad_mohammad_al_b_b", n:"Ahmad Mohammad Al-Qraishi", t:2, p:60, s:"realestate", roles:[
+    ["lst_sokouk","Chief Executive Officer Sokouk Holding Company","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
