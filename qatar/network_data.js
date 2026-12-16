@@ -438,7 +438,7 @@ const PEOPLE = [
     ["qfz","Chairman (until Apr 2025)","government","v","former:until Apr 2025"]],
     note:"Former QIA CEO. QFZ's board was fully reconstituted by Amiri Decision No. 13/2025 (Apr 2025) with Sheikh Faisal bin Thani bin Faisal Al-Thani as the new Chairperson."},
   {id:"sowaidi", n:"Mohammed Saif Al Sowaidi", t:1, p:86, s:"sovereign", roles:[
-    ["qnb","Board Member (QIA-appointed)","board","ns"],
+    ["qnb","Board Member (QIA-appointed)","board","v"],
     ["qfcra","Board Member","board","v"],
     ["qse","Vice Chairman","board","v"],
     ["qia","Chief Executive Officer","executive","v"],

@@ -917,7 +917,7 @@ const PEOPLE = [
     ["snb","Director & CEO","board","v"]]},
   {id:"ziad_al_tunisi", n:"Ziad Al-Tunisi", t:2, p:52, s:"finance", roles:[
     ["alfaisaliah","Group Chief Executive Officer","executive","ns"],
-    ["snb","Board Member","board","ns"]]},
+    ["snb","Board Member","board","v"]]},
   {id:"huda_ghoson", n:"Huda Ghoson", t:2, p:52, s:"finance", roles:[
     ["snb","Board Member","board","v"]]},
   {id:"ibrahim_almojel", n:"Ibrahim Almojel", t:2, p:52, s:"finance", roles:[
