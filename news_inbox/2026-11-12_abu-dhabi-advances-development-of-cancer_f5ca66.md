@@ -1,0 +1,5 @@
+# Abu Dhabi advances development of cancer-care expertise by hosting 14th Emirates Oncology Conference
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTjREbVBDRVE1UFA4aWxxdVROZ0xrZUtBdFZqeGRkRFZ5RGkwSTdBVWZPWThHTjVKODU0UWFLYUtIN3ZPalkwbGk5TVZyamtfOWFRZmpveldmMjZCamN6N3drU3lKOEFzSGg4c0M1UUpnaElIMkJhdmFDZ3pGbnJnc1RZNlVpR1ZybnZFM3pZcWdocndkOUJqakl5VGFkc1JGcE9Hbi1oeE9FbzdZY1VMYVRjeENlU3hJME9SalhxR2Y5ZUlTUVdtVW5id1F5M0cwS2M2VnpTMEhqTkRv?oc=5
+
+Abu Dhabi advances development of cancer-care expertise by hosting 14th Emirates Oncology Conference    مكتب أبوظبي الإعلامي

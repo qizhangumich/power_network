@@ -1,0 +1,5 @@
+# United Kingdom.. Masdar and Scottish Power begin electricity production from the East Anglia 3 offshore wind plant
+source: صوت الإمارات
+url: https://news.google.com/rss/articles/CBMijgJBVV95cUxQMmE4WWtMdk1jVTBpa2tsRzJxOVU3cmJSVk1mR3dTN3RqYktwbkoyekxmTlBCRmV1cWNZeS11MzdRZ1pFeE1uOFdQWVVaRDR4VUVfY2p2N0ktN1RiU19qVlpFYUg3SFo2LWhEcUxGMWFmTUdRMU93REhLMXFJT3BodUM4MngxSWRKR2tTZ3N2N1F0MkNtNzQ3QjFHU1FIakRwLURNV04yQWczTUhhVHlsejRDc0J5T1p3LURxMXJERnpCY3JEN3hBX1gzcFNGdXgwbnphMkxoc2JRVGRTS29tdGlweU9zVW1RZWFDdno2N21ucUJUcVJ5UEtTb2thOXlObEZKdkxvNmNlTVIyRkE?oc=5
+
+United Kingdom.. Masdar and Scottish Power begin electricity production from the East Anglia 3 offshore wind plant    صوت الإمارات

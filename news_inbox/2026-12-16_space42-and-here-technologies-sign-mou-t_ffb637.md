@@ -1,0 +1,5 @@
+# Space42 and HERE Technologies sign MoU to explore collaboration in mapping, automotive, and autonomous mobility
+source: Zawya
+url: https://news.google.com/rss/articles/CBMigAJBVV95cUxOWk93Y0Z1ZkpwZE1SM3BuX242em4tN0dSMXk3Q0hNai1wRTBtYXIxZlZ4X3NHMnY3UEtfdlh2WDJPLU51Nm5pYXV5Z0ZFcEZYWXVDVmdlLWRFNlk4b1lfZEE1MXZwbm5ERlZhTGk2MUJYX2Z0S2VURWVlSW5sNVBiQ05BZmhUeVVqT0o2eUJTb0xUQ0JnRTI2aHF3WVFIeEZES296bnQzbGRicjZvUUpMWGF0VHY5OWdUZXJZbHNzMDdiUEhRTHJ4dnhpVndLc1pXeWY5R1JnVjlDajVnRVkwR1VvNWMyU3ZjejBYaXVUbWNCaDNmbTB2ODliQ2JpOS1P?oc=5
+
+Space42 and HERE Technologies sign MoU to explore collaboration in mapping, automotive, and autonomous mobility    Zawya

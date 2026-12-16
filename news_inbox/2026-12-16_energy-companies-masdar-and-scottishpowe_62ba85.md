@@ -1,0 +1,5 @@
+# Energy companies Masdar and ScottishPower begin generating electricity in Britain — The National
+source: UA.NEWS
+url: https://news.google.com/rss/articles/CBMizAFBVV95cUxQT3NTNm5JcE5Za0FneHZPQ1hMWVU4T0RMb3VmRHVsTmxYVzd6ZnRIeUc3cW9uaklwWDQ1UVFvYVg3cFR0RGh2bkcxYi1lSUg4ajVlZEYtOTBQZmVtWkFOMWhpS2hORlhWQU9iNl82aWhZdUQwX0ZGN29aQ0VzYkY4WnhfS3E4WDdwOGliR3RBYV9nZ0dWYTJUYzAwMmZEcFotVmpGcVp1S2UwQ3ptWlphbVFDUElLdFlZY0xvUUFSdUN0SjVxaDdUMTN3d1c?oc=5
+
+Energy companies Masdar and ScottishPower begin generating electricity in Britain — The National    UA.NEWS

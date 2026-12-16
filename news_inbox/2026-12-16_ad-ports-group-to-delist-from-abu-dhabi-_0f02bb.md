@@ -1,0 +1,5 @@
+# AD Ports Group to delist from Abu Dhabi Securities Exchange following full acquisition
+source: Container News
+url: https://news.google.com/rss/articles/CBMitAFBVV95cUxOWFpaRGdjc2NUSjk0YW9OaXZzN1A0RUE1N0RrQ2ExdmRzZ182emtWelZkQ2lEOElQQnlRdl92YlhmOXRFU0MzZXk3ZF94MURldmJ1N2J2N21OeUxibzQ0OFNRSUZNVnpYbld5Tnd1cXBka2x6b2ZCalFlaDBpbloyNFR2aHZIZW9EWVpMdzl2YTExbTlvYy1LZTl6c2thMXFIMDRsVk5XcHJPMEdJb0JHekV6MGs?oc=5
+
+AD Ports Group to delist from Abu Dhabi Securities Exchange following full acquisition    Container News

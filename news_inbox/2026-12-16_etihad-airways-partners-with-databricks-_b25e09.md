@@ -1,0 +1,5 @@
+# Etihad Airways partners with Databricks to expand AI capabilities across airline operations
+source: Aviation Business Middle East
+url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxQazZoU3NycVo2ME1ZVGdMOWlNdGhHZlFfZzRic3NfSExPUFRTUl9ndERNNTdKdkVlcmxmR3BwUGxjaGJQWHRCZkpmd19ydWVrNmo4SUhFUWdaekNXU29VOVllUmhFdXc2WW1yeXR2bFZ1WHlDNkx5VTBxdlhsLWFSQ2VKeWhORF85QlMxbzRUTTI2dVFWVXhSVERsdXNwTm9qaHk5bnViaVhBc2VpQ1BpWHNONENDNXpGUkktSm8yN1pjRHpOV0k1WHhZbFJ1NDRG?oc=5
+
+Etihad Airways partners with Databricks to expand AI capabilities across airline operations    Aviation Business Middle East

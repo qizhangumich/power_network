@@ -1,0 +1,5 @@
+# FPSO contractors submit revised proposals for major Indonesia project
+source: Upstream Online
+url: https://news.google.com/rss/articles/CBMiygFBVV95cUxNZTRFMV9oXzB2cnVqeHBVNnRsS1MtajdEOWQxOTE2Nm5Zakl0WW81NkZ4ZTBnbFlfeXlUTU5jY0EwVi1WSUd6MzBPOXNFbXk3N3JxcjA4Y3dEZkkybDN1RmhKUnNEZmZIQUU1cnBNQnBVYTZkVk4xZEhDY2F0WXcwVlJhY0Yyc1Itd2l6Y1lLMEdNQXBPdm51ZkRUc1lxSkhyWFh3X0Vua3haR1p5QlIzZlZaU0ctR0x1RTNJS25vMkRJTkpCUXpDOEd3?oc=5
+
+FPSO contractors submit revised proposals for major Indonesia project    Upstream Online

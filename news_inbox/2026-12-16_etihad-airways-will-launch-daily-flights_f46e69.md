@@ -1,0 +1,5 @@
+# Etihad Airways Will Launch Daily Flights Between Abu Dhabi And Malta From June 18, 2027
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZGVyLXBsQVV3S1AyLVBSeTBRQnd6UVZ5Q3VQTlJYX0FkX3VnbHJuWlFuei1KZjNGV0tlSW1qcDVpdVFaMjBFN1lYc1REWnVEdDd1OE01Z3h3RkhGSmxsOFVIR2d1RDd6WEZwdkNwSlplTUFpODI3dUM1bG5MWkxrOHR4OTFubE8wSGxyS0FJX0JWVFd6VkdVR1lFaTZ4WEFodnFBWGpLQ1lIZElQWHpsdTVqUXFma2JJZTB5TThJVWVPazNZdWQ5UzFNMm03NTZyVWxTaVVLUFhiWVB1NG9mVy05NTdqRnRvTDdQNw?oc=5
+
+Etihad Airways Will Launch Daily Flights Between Abu Dhabi And Malta From June 18, 2027    TradingView

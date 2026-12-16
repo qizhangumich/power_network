@@ -1,0 +1,5 @@
+# Sheikh Khaled tells G20 economic growth is founded on trust, openness and partnership
+source: The National
+url: https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTkdDUTVkYW1rZnZvZktCQzdnNnFKNVFVWXEzUktLWUpPcHU4ZXduNmxqcDdYbm5NOGVmVlpoUFE3QkVrOWR1M3EwVUl1Sng5TnBZZk04UHpGbGR1bVIxM2puLVozUkxNMUxoQl84dXBqQnUzNmFXOVMtYUhLQVVFazMzSzZlSHVaM1l3Q1FQTEQySnc1U2gxeFlwRG9mNllGWWVKSXg1VXZEcTEzWnMzS1BaMUEtSjJEUU5pSlkxM2JqenM4cHkzZ1dEdGU1OHZCdHRv?oc=5
+
+Sheikh Khaled tells G20 economic growth is founded on trust, openness and partnership    The National

@@ -1,0 +1,5 @@
+# Masdar and ScottishPower start producing wind energy at UK mega project
+source: The National
+url: https://news.google.com/rss/articles/CBMiywFBVV95cUxPeDN1ZWpRN3VSY0hKWkdoODQwdDFNeHZMaVVrTFBlY2lMaXEtcjNBdG9xbE1fXzNxcU5Uelg2d1FhcHdPRmZqWDIyTTh2RHJ4S2VtNWZ6UEtGenNwdEtjbXlKZTZzQy1oNlhVUkNLWHlkLUZuYTZRQ2JHQ0xJZVE4MnpONlhpMzNKU0RJM1JDWnFWYWdRbTZycWhvNU9mYWEyTlEybXliOFhyM3N6ZDJ3LUNTbjZpYXc4WmY3MThCS0lNamVJNHRWSU9ibw?oc=5
+
+Masdar and ScottishPower start producing wind energy at UK mega project    The National

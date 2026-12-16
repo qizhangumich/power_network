@@ -1,0 +1,5 @@
+# Etihad Airways partners with Databricks to advance AI adoption
+source: Aviation Business News
+url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQV2JWRGdzU0thMTZOSXk0LVM3ZF80a0hvQWRPaVowR1UtWnQxRGEzMmdSeW9FbkhrRGwtS0IxWUdVZk9lUm8zNWlPRmd4R3pyMVRjcWV0MS0wQVdMaVgxbGFtZ3ZQMXc3UDhaOHhOYkZEUXo4MzRGVlVjQWpucXBfSy15c3FUMlFFSExTSnYxbFdYeHdhbU1PaHdJbmVhazNCbE1kSUlwVFd3ZTdCX2hBUkZLTnJWYW1NRVkw?oc=5
+
+Etihad Airways partners with Databricks to advance AI adoption    Aviation Business News

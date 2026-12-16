@@ -1,0 +1,5 @@
+# Mubadala Investment sells its stake in AVRAMAR to Amerra Capital
+source: misPeces
+url: https://news.google.com/rss/articles/CBMinwFBVV95cUxNNE5zUl9mX3pyVmduVlp2ellyWmd2NTRyTXlJQVZFS3dCNDdmdHkwZmJVa2xNZ3NoVHpveS16SzhnRUJOSkd0dHNPSk5FRzNoemdtRldOVDg1WHRyaV9tYUFrbnhMdlFmTmplakluNHphZXhwM3ZqN281RTA5SWRKdFM2V25QaVhxYVFyRFJkZ19yakJMWXJNNm1uSTJxTkU?oc=5
+
+Mubadala Investment sells its stake in AVRAMAR to Amerra Capital    misPeces
