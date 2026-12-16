@@ -303,6 +303,10 @@ const INSTITUTIONS = [
   {id:"dwtca", n:"Dubai World Trade Centre Authority", s:"gov", t:2, p:58, short:"DWTCA"},
   {id:"awr_logistics", n:"AWR Logistics", s:"industry", t:2, p:56, short:"AWR Logistics"},
   {id:"gulf_news", n:"Al Nisr Publishing LLC (Gulf News)", s:"comm", t:3, p:54, short:"Gulf News"},
+  {id:"mag_lifestyle", n:"MAG Lifestyle Development", s:"realestate", t:2, p:60, short:"MAG Lifestyle"},
+  {id:"ahs_properties", n:"AHS Properties", s:"realestate", t:3, p:58, short:"AHS Properties"},
+  {id:"one_development", n:"One Development", s:"realestate", t:3, p:55, short:"ONE Development"},
+  {id:"ziina", n:"Ziina", s:"tech", t:3, p:57, short:"Ziina"},
 ];
 
 const PEOPLE = [
@@ -3695,6 +3699,7 @@ const OWNERSHIP = [
   ["vox_cinemas","maf","subsidiary","v"],
   ["dubai_prosecution","dxbgov","reports to","v"],
   ["awr_logistics","alrostamani","subsidiary","ns"],
+  ["mag_lifestyle","mag","real estate development arm / subsidiary","v"],
 ];
 
 const FAMILY = [
@@ -3832,4 +3837,6 @@ const AKA = {
   dubai_humanitarian:["IHC","International Humanitarian City","International Humanitarian City Authority"],
   awr_logistics:["AWR"],
   gulf_news:["Al Nisr Publishing"],
+  mag_lifestyle:["MAG Property Development","MAG PD"],
+  one_development:["One Real Estate Development"],
 };

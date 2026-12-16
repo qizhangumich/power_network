@@ -626,6 +626,14 @@ const INSTITUTIONS = [
   {id:"ibn_zahr", n:"Saudi European Petrochemical Company", s:"materials", t:3, p:52, short:"Ibn Zahr"},
   {id:"motiva", n:"Motiva Enterprises LLC", s:"energy", t:2, p:58, short:"Motiva"},
   {id:"s_oil", n:"S-Oil Corporation", s:"energy", t:2, p:60, short:"S-Oil"},
+  {id:"rafal", n:"RAFAL Real Estate Development Company", s:"realestate", t:3, p:56, short:"RAFAL"},
+  {id:"daman_projects", n:"Daman Projects Real Estate Company", s:"realestate", t:3, p:54, short:"Daman Projects"},
+  {id:"rikaz", n:"Rikaz Properties", s:"realestate", t:2, p:58, short:"RIKAZ"},
+  {id:"hdb", n:"HDB Group", s:"realestate", t:2, p:57, short:"HDB Group"},
+  {id:"dar_global", n:"Dar Global PLC", s:"realestate", t:2, p:60, short:"Dar Global"},
+  {id:"lendo", n:"Lendo", s:"tech", t:2, p:59, short:"Lendo"},
+  {id:"lamaa_tech", n:"Lamaa for Information Technology", s:"tech", t:3, p:55, short:"Lamaa Tech"},
+  {id:"wadaie", n:"Wadaie", s:"tech", t:3, p:54, short:"Wadaie"},
 ];
 
 const PEOPLE = [
@@ -5352,6 +5360,9 @@ const OWNERSHIP = [
   ["ibn_zahr","sabic","subsidiary","ns"],
   ["motiva","aramco","subsidiary","ns"],
   ["s_oil","aramco","subsidiary","ns"],
+  ["rafal","al_muhaidib","co-founding shareholder (1994, with A.K. Al Muhaidib & Sons Group)","v"],
+  ["dar_global","lst_4300","majority-owned international development subsidiary (LSE-listed)","v"],
+  ["lendo","sanabil","lead investor in Series B round (minority stake)","ns"],
 ];
 
 const FAMILY = [
@@ -5547,4 +5558,5 @@ const AKA = {
   ma_aden_phosphate:["MPC","Ma'aden Phosphate Co"],
   united_jubail:["UNITED","Jubail United Petrochemical"],
   s_oil:["S-OIL"],
+  lamaa_tech:["Lamaa"],
 };

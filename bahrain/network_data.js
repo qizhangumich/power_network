@@ -245,6 +245,8 @@ const INSTITUTIONS = [
   {id:"first_motors", n:"First Motors W.L.L.", s:"consumer_disc", t:3, p:52, short:"First Motors"},
   {id:"zayani_motors", n:"Zayani Motors", s:"consumer_disc", t:3, p:52, short:"Zayani Motors"},
   {id:"doo", n:"DOO", s:"tech", t:3, p:52, short:"DOO"},
+  {id:"eazypay", n:"Eazy Financial Services (EazyPay)", s:"tech", t:2, p:60, short:"EazyPay"},
+  {id:"rain", n:"Rain", s:"tech", t:2, p:60, short:"Rain"},
 ];
 
 const PEOPLE = [
@@ -4331,4 +4333,6 @@ const AKA = {
   gbcorp:["Global Banking Corporation","GB Corp","c"],
   euro_motors:["BMW Bahrain"],
   zayani_motors:["Z Motors","ZMotors"],
+  eazypay:["Eazy Financial Services","EazyPay.com"],
+  rain:["Rain Management"],
 };

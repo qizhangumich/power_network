@@ -311,6 +311,7 @@ const INSTITUTIONS = [
   {id:"jahra_hospital", n:"Jahra Hospital", s:"health", t:3, p:53, short:"Jahra Hospital"},
   {id:"nbk_capital", n:"NBK Capital", s:"finance", t:2, p:57, short:"NBK Capital"},
   {id:"kio", n:"Kuwait Investment Office", s:"finance", t:2, p:58, short:"KIO"},
+  {id:"tap_payments", n:"Tap Payments", s:"tech", t:2, p:60, short:"Tap Payments"},
 ];
 
 const PEOPLE = [
@@ -2717,6 +2718,7 @@ const OWNERSHIP = [
   ["lst_boubyan","nbk","majority shareholder","v"],
   ["lst_burg","kipco","majority shareholder","v"],
   ["lst_kamco","kipco","KIPCO Group subsidiary (majority held via Burgan Bank/United Gulf Bank, 62.92%)","v"],
+  ["lst_nre","agility","cross-shareholder, ~20% stake held by Agility Investment","v"],
   ["cabinet_kw","kwgov","governs under"],
   ["mof_kw","cabinet_kw"],["mofa_kw","cabinet_kw"],
   ["moo_kw","cabinet_kw"],["moci_kw","cabinet_kw"],["moinfo_kw","cabinet_kw"],["mopw_kw","cabinet_kw"],["kwmun","cabinet_kw"],
@@ -3007,4 +3009,5 @@ const AKA = {
   jahra_hospital:["Al-Jahra Hospital","New Jahra Hospital Medical City"],
   nbk_capital:["NBK Capital Investment Co"],
   kio:["Kuwait Investment Office - London"],
+  tap_payments:["Tap Company"],
 };

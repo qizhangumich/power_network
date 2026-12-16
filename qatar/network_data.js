@@ -298,6 +298,7 @@ const INSTITUTIONS = [
   {id:"silatech", n:"Silatech", s:"gov", t:3, p:53, short:"Silatech"},
   {id:"qatar_red_crescent", n:"Qatar Red Crescent Society", s:"health", t:3, p:56, short:"Qatar Red Crescent"},
   {id:"qnb_finansbank", n:"QNB Finansbank A.S.", s:"finance", t:2, p:62, short:"QNB Finansbank"},
+  {id:"dibsy", n:"Dibsy", s:"tech", t:3, p:54, short:"Dibsy"},
 ];
 
 const PEOPLE = [
