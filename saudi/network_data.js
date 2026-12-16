@@ -4905,6 +4905,16 @@ const PEOPLE = [
     ["s_oil","Non-standing Director","board","v"]]},
   {id:"anas_m_al", n:"Anas M. Al-Bassam", t:2, p:52, s:"materials", roles:[
     ["mwspc","Board Member, Board of Managers","board","v"]]},
+  {id:"abdulaziz_al_asaker", n:"Abdulaziz Al-Asaker", t:2, p:58, s:"industry", roles:[
+    ["riyadh_airports","Chief Commercial Officer","executive","ns"]]},
+  {id:"khalid_al_moammar", n:"Khalid Al Moammar", t:2, p:62, s:"tech", roles:[
+    ["lst_7202","Chairman of the Board","board","ns"]]},
+  {id:"abdulilah_mohammed_al", n:"Abdulilah Mohammed Al-Wabel", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_6050","Vice Chairman of the Board (effective Sep 29 2026)","board","ns"]]},
+  {id:"riyan_al_mansour", n:"Riyan Al-Mansour", t:2, p:60, s:"consumer_stap", roles:[
+    ["lst_6050","Chief Executive Officer","executive","ns"]]},
+  {id:"khaled_gama", n:"Khaled Gama", t:2, p:62, s:"finance", roles:[
+    ["lst_8311","Chairman of the Board","board","ns"]]},
 ];
 
 const OWNERSHIP = [

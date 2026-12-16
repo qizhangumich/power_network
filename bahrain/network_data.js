@@ -779,6 +779,7 @@ const PEOPLE = [
   {id:"wissam_fareed_haddad", n:"Wissam Fareed Haddad", t:2, p:52, s:"consumer_disc", roles:[
     ["lst_abraaj","Director","board","v"]]},
   {id:"khaled_mohamed_mattar", n:"Khaled Mohamed Mattar", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_silah","Board Member","board","ns"],
     ["radio_bahrain","Chairman of the Board of Directors","board","ns"],
     ["lst_abraaj","Director","board","v"]]},
   {id:"muhammad_ramzan", n:"Muhammad Ramzan", t:2, p:58, s:"consumer_disc", roles:[
@@ -2458,6 +2459,7 @@ const PEOPLE = [
   {id:"badriah_bader_jassim", n:"Badriah Bader Jassim Alyacoub", t:2, p:52, s:"industry", roles:[
     ["lst_cpark","Director","board","v"]]},
   {id:"marwa_khalid_ebrahim", n:"Marwa Khalid Ebrahim Alsabbagh", t:2, p:52, s:"industry", roles:[
+    ["lst_silah","Vice Chairman","board","v"],
     ["lst_cpark","Director","board","v"]]},
   {id:"hasan_bader_ahmed", n:"Hasan Bader Ahmed Kaiksow", t:2, p:52, s:"industry", roles:[
     ["lst_cpark","Director","board","v"]]},
@@ -2915,6 +2917,7 @@ const PEOPLE = [
   {id:"ali_ashoor_abdullatif", n:"Ali Ashoor Abdullatif", t:2, p:58, s:"utilities", roles:[
     ["ewa_bh","Vice President, Resources & Services","executive","v"]]},
   {id:"mohammed_ali_al", n:"Mohammed Ali Al-Qaed", t:2, p:60, s:"gov", roles:[
+    ["lst_silah","Chairman","board","v"],
     ["iga","Chief Executive","executive","v"]]},
   {id:"khalid_ahmed_almutawa", n:"Khalid Ahmed AlMutawa", t:2, p:60, s:"gov", roles:[
     ["iga","Deputy Chief Executive, Operations & Governance","executive","v"]]},
@@ -3013,6 +3016,7 @@ const PEOPLE = [
   {id:"hesham_yusuf_ali", n:"Hesham Yusuf Ali", t:2, p:60, s:"health", roles:[
     ["king_hamad_univ","Deputy Chief Executive Officer","executive","v"]]},
   {id:"ghassan_ghaleb_abdulaal", n:"Ghassan Ghaleb Abdulaal", t:2, p:62, s:"finance", roles:[
+    ["lst_silah","Board Member","board","ns"],
     ["bdb","Chairman","board","v"]]},
   {id:"amna_ali_alarrayedh", n:"Amna Ali Alarrayedh", t:2, p:52, s:"finance", roles:[
     ["bdb","Board Member","board","v"]]},
@@ -4089,6 +4093,10 @@ const PEOPLE = [
     ["infracorp","Senior Director of Information Technology","executive","v"]]},
   {id:"abdulaziz_bin_saud", n:"Abdulaziz bin Saud Al Khalifa", t:2, p:52, s:"gov", roles:[
     ["national_guard","Staff Director of the National Guard","board","ns"]]},
+  {id:"ebrahim_al_sairafi", n:"Ebrahim Al Sairafi", t:2, p:46, s:"consumer_disc", roles:[
+    ["al_dana_theatre","Senior Manager of Facilities","executive","ns"]]},
+  {id:"nada_al_gassab", n:"Nada Al Gassab", t:2, p:52, s:"industry", roles:[
+    ["lst_silah","Board Member","board","ns"]]},
 ];
 
 const OWNERSHIP = [

@@ -2312,6 +2312,7 @@ const PEOPLE = [
   {id:"sheikh_ghuson_bin", n:"Sheikh Ghuson bin Hilal Al Alawi", t:2, p:62, s:"gov", roles:[
     ["state_audit_inst","Chairman of the State Audit Institution","board","v"]]},
   {id:"hani_mohammed_al", n:"Hani Mohammed Al Zubair", t:2, p:62, s:"finance", roles:[
+    ["lst_nfci","Chairman of the Board","board","v"],
     ["zubair_automotive","Executive Chairman","board","ns"],
     ["sharakah","Chairman of the Board","board","v"]]},
   {id:"maryam_al_balushi", n:"Maryam Al Balushi", t:2, p:62, s:"finance", roles:[
@@ -2519,6 +2520,8 @@ const PEOPLE = [
     ["lst_sfmi","Group Chief Executive Officer","executive","ns"]]},
   {id:"ahmed_amer_al", n:"Ahmed Amer Al Shanfari", t:2, p:58, s:"consumer_stap", roles:[
     ["lst_sfmi","Chief Operations Officer","executive","ns"]]},
+  {id:"marwa_ali_al", n:"Marwa Ali Al Kharusi", t:2, p:58, s:"finance", roles:[
+    ["lst_nfci","Chief People Officer - General Manager","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

@@ -1592,6 +1592,7 @@ const PEOPLE = [
   {id:"nabila_al_meer", n:"Nabila Al Meer", t:2, p:58, s:"health", roles:[
     ["hmc","Deputy Chief for Continuing Care Group & Ministry of Public Health Nursing Affairs","executive","v"]]},
   {id:"abdulla_al_ansari", n:"Abdulla Al Ansari", t:2, p:58, s:"health", roles:[
+    ["lst_tqes","Chief Executive Officer (co-founder)","executive","ns"],
     ["hmc","Acting Chief Medical Officer","executive","v"]]},
   {id:"abdul_badi_abou", n:"Abdul Badi Abou Samra", t:2, p:62, s:"health", roles:[
     ["hmc","Deputy Chief Medical Officer and Chairman of Medicine","executive","v"]]},
@@ -2913,6 +2914,8 @@ const PEOPLE = [
     ["qatar_red_crescent","President and Chairman of the Board of Directors","board","ns"]]},
   {id:"ibrahim_bin_hashim", n:"Ibrahim bin Hashim Al-Sada", t:2, p:60, s:"health", roles:[
     ["qatar_red_crescent","Managing Director - Secretary-General","executive","ns"]]},
+  {id:"abdul_latif_mohamed", n:"Abdul Latif Mohamed Al Jaidah", t:2, p:62, s:"tech", roles:[
+    ["lst_tqes","Chairman of the Board of Directors","board","ns"]]},
 ];
 
 const OWNERSHIP = [

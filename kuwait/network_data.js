@@ -1810,6 +1810,7 @@ const PEOPLE = [
   {id:"fergus_healy", n:"Fergus Healy", t:2, p:60, s:"finance", roles:[
     ["wafra","Interim Chief Executive Officer and Chief Operating Officer","executive","v"]]},
   {id:"adel_a_alderbas", n:"Adel A. Alderbas", t:2, p:58, s:"finance", roles:[
+    ["wafra_inc","Chief Investment Officer","executive","v"],
     ["wafra","Chief Investment Officer","executive","v"]]},
   {id:"david_w_hamm", n:"David W. Hamm", t:2, p:60, s:"finance", roles:[
     ["wafra","Senior Managing Director, Head of Real Estate","executive","v"]]},

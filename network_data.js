@@ -486,6 +486,7 @@ const PEOPLE = [
     ["khalifa_u","Member, Board of Trustees","board","v"],
     ["riq","Chairman","board","v"],
     ["borouge_intl","Chairman, Supervisory Board (Managing Director & Group CEO, ADNOC; Executive Chairman, XRG)","board","v"],
+    ["fabmisr","Non-Executive Chairman of the Board","board","v"],
     ], note:"Runs the hydrocarbon engine and its clean-energy / AI diversification arms; COP28 President."},
   {id:"jassem_zaabi", n:"Jassem Mohamed Bu Ataba Al Zaabi", t:1, p:95, s:"gov", roles:[
     ["dof","Chairman","government","v"],
@@ -5602,6 +5603,9 @@ const PEOPLE = [
   {id:"mohamed_hamad_al", n:"Mohamed Hamad Al Kuwaiti", t:2, p:62, s:"gov", roles:[
     ["uae_csc","Chairman (Head of Cyber Security for the UAE Government)","board","v"],
     ]},
+  {id:"khaled_zaabi_nimr", n:"Khaled Al Zaabi", t:2, p:58, s:"industry", roles:[
+    ["nimr_automotive","Chief Commercial Officer","executive","v"],
+    ], note:"Distinct person from ADNOC Group CFO Khaled Al Zaabi (khaled_zaabi_cfo) - name-collision"},
 ];
 
 const OWNERSHIP = [
