@@ -1,0 +1,5 @@
+# Crucial bidding milestone reached on multibillion-dollar UAE gas project
+source: Upstream Online
+url: https://news.google.com/rss/articles/CBMizgFBVV95cUxPa0lWS3J3TVExU0dsdU43RXI4bGM3MUhhNkVtNGdSUzgyYm1HUjlCa1VJeUdtRXJRYWhvZWJQWmwyZlc4RWY0OFBkTENXeVFZZlF0UWFsZ0N5Q3ROQnEtZHQwQWJ5OVg4SGUzSWhCR0lkenBhSDBfTmZqallQUnQ3dGdmaXJscS1nbjBReURCbEZ4cm5fR3ZLUXBKTFZPeDhuWHgyTzhIQklzVXE1OE9JUkUwUEhPREs5MEE0N2RhN1BGTE10SHdMNkFUWlVPdw?oc=5
+
+Crucial bidding milestone reached on multibillion-dollar UAE gas project    Upstream Online

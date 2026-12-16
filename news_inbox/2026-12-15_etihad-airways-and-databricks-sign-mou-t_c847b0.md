@@ -1,0 +1,5 @@
+# Etihad Airways And Databricks Sign MoU To Accelerate AI, Data Transformation Across Airline
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaUVwSHFvVFQteHQ5UU1TcjdKck9SNTZOT3dlelRIbjRMTU5TNUR1eDM4cnBDZ0M4ZWRVazh1S3FxR2pIb2lIeWVVdHE0cHhTXzU0bU9YTm0xeFdsS2liQW9kRlBnLXpwOHZHUWhPcHk1dy1Pa2syX05idFhHV2RUT3lGNDFfOU9TdzBERUw1VF83NUxjOUhHZVhaWDRuUDZMZi1vUFdGNTJlb2NoLTVwME9MSGVHME1YNkxLakxldFFaYWFsZ1pnSHpMWnZHeUgyZ1pTd1RMY1c0RFc1cUl1aWZfek4wSlVJVnoyLU1yY1FSdw?oc=5
+
+Etihad Airways And Databricks Sign MoU To Accelerate AI, Data Transformation Across Airline    TradingView

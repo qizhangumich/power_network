@@ -1,0 +1,5 @@
+# Mubadala’s French holiday group takeover secures EU approval + DP World weighs selling a piece of London Gateway Terminal
+source: EnterpriseAM
+url: https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcGpoNDRFd2lGS3NjSnFOa2laRHdVN1pGLTVudW5oajVfblZWcnN0Sk9xa0lNZExCSklISjVZM2pqeVhNT09jMHZycWplUXVFVzkxS0EyNldqWHhQcVVTQkUtWmVORWIyUHZUNGhOdXZ1NjN5RUtUdU5LNDVJNTNfbUhGb29fSXhiV21EcHJfLTBOLXV2ck5pbWY2Mkk4RDdLLXRJTjJHbUE1X2lTWnVvZzhhZGp3V1l6NjFTcnJTM3h0Q0dsNlNaQ3E5cnc5S1dTdFFJbUJ2M0ZCcjk0SlhIejd0dTlKSk8tN3RRWEdYY0M?oc=5
+
+Mubadala’s French holiday group takeover secures EU approval + DP World weighs selling a piece of London Gateway Terminal    EnterpriseAM

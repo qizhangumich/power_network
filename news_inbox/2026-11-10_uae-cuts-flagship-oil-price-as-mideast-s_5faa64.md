@@ -1,0 +1,5 @@
+# UAE Cuts Flagship Oil Price as Mideast Supply Jump Stirs Rivalry
+source: Bloomberg
+url: https://news.google.com/rss/articles/CBMitgFBVV95cUxNT01meHEyRUtyc0p1cC1QRW9RZjAyT1JLVU54RGlMcjN2NUN6cXYwY3dBQXY0VjhRWXJmbno1dFBrSkU5ejhpSEdYWGZ5RG1tRzhscjJTZUxFeEQzQjZ5dndxYlNCclpDaExzMjJVLVltUmF0QVFSWGdXREZmcjlBRzl5NGRGNWMtNUwtV0cySlRVd0hBSXhycVFDbmZfa05tdng4U29QQ0J3Yl92blVIT1JBVGpfUQ?oc=5
+
+UAE Cuts Flagship Oil Price as Mideast Supply Jump Stirs Rivalry    Bloomberg

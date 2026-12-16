@@ -1,0 +1,5 @@
+# Andy Burnham refused to criticise Manchester City’s Abu Dhabi owners
+source: The Times
+url: https://news.google.com/rss/articles/CBMiugFBVV95cUxQel9YZE5NMmxqWjdreG9uUEVyY3hIWVQ3SDFiY2NRSTgzZ0UwNURJX3NONmpxQnR1U0R1dGJ5N1ZyZFE4ZUZ4QjRPMEdCaVlXN3JYOEtFSVNiYmdnQ0pHU19YLUlLM1BxcE84Q0Z6WXJrWWQ2bzVIdmxxOG5tM3g5U0xIMjZ0dkI3Nm1MWkxRbEg1VTB5QVNEVjdqYnRoOTBocFljcHhXaDdydVo5aEFIUXpCbVM3WGdmaXc?oc=5
+
+Andy Burnham refused to criticise Manchester City’s Abu Dhabi owners    The Times

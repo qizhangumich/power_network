@@ -1,0 +1,5 @@
+# AD Ports delists from ADX after L'imad acquisition
+source: The National
+url: https://news.google.com/rss/articles/CBMirwFBVV95cUxNMjgyZ2Frekd6aU9xM0Nrckc5c0ZibUkxbnVkVGN6akpoZURVay1NbThXdVh4TFpRb0dYbU5RelVpcHpPU05JTTJCaGtTWTNlWGlaNWxuN1dKUW5GV1FrNDl0ZU1Xd053NkItMnJkSThFWjg1eTNUeENqM2lya1JLUE91QkQ3M0lEMkNmVG94WG5DZm83M0gzWWg5V2V2NWhoVlhNdEF6Zy1IQUNoQnJr?oc=5
+
+AD Ports delists from ADX after L'imad acquisition    The National

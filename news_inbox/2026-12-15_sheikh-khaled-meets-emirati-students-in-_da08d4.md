@@ -1,0 +1,5 @@
+# Sheikh Khaled meets Emirati students in Miami before G20 summit
+source: The National
+url: https://news.google.com/rss/articles/CBMitwFBVV95cUxQS1NqU25PMVpoSUtZNHQ1QnRSV3BOV01objhWRzBKSFdVeDB6SE8yNFBpOTRIS1RKUzh0blI4QzJpcTRMand5TTlNbnVfRWxvejNFZnBrZnhycEY5WWw3Y0d3aU1kdEo3YV9jaDh4X3lvSG9DLVpTUGJZSnRha0UwUldVSWYyQnd4d2QyYS1yS285Q0I0SFN1Z0szdk0zT21qSTFRS2hyUXhKc2RmWGhqZ1ZxSG5ELUk?oc=5
+
+Sheikh Khaled meets Emirati students in Miami before G20 summit    The National

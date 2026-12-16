@@ -1,0 +1,5 @@
+# Khaled bin Mohamed bin Zayed visits Emirati homegrown brand Saddle’s new branch in Miami
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZGtjWWhZMHNPNTZMZHo0NlUyMTlfdWFNWmhjV0RUbzVCZjRLVW9lSkdlRFBjZ3cyN1Nza1lSeE4tZURqdGpfcjROMkpTOUpGd0l1N0JtZGVnV3U1NFBMQjdfZGhLT3VsNzNZY0hQNDlSMndiRTJkRThWdEc3NEp2eUVLSVllTVFaeWlOVlk1MHRYd21fVkoyMGd2N19JTmM3ZGpmWE15c1hkZlVWenQwRG5QUlFGMHRoakVEUktPM0pid292dGw0dmItOFRWZmVkaDItZF9BTkRUUQ?oc=5
+
+Khaled bin Mohamed bin Zayed visits Emirati homegrown brand Saddle’s new branch in Miami    مكتب أبوظبي الإعلامي
