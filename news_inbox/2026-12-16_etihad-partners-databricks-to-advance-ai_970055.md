@@ -1,0 +1,5 @@
+# Etihad partners Databricks to advance airline AI
+source: TravelBiz Monitor
+url: https://news.google.com/rss/articles/CBMilAFBVV95cUxOU3VHRWZ5ZjlxQjRPejR5cExtaFBlVm51MGxKTk1QODlVNTNfTFpnQUNaLUY2c05URk4tU1doWldpNTNaTU5YaHNORG1KeFhWT2dUODBKVTFwNW5IOEhkVi11Q19ncUlCT1p5a0JhVXUtdUlvYXlMVU80T3NrcHlGZjRWV0VOajVoa1AxdVVpZWxMdDZZ?oc=5
+
+Etihad partners Databricks to advance airline AI    TravelBiz Monitor

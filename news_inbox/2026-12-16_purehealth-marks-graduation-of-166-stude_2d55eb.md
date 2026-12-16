@@ -1,0 +1,5 @@
+# PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMizgFBVV95cUxNODBXNlFNMkhwUHJxWnBFUzc1em0wUS03bnVlcDhWaHpXTFZXc1hUbE81dUhNd1Nkb1ZTckpWV01hN2xxVXdRaHpraDI4X3ZIZWQwMHJBNHpucXFjZGplWTZkbHk4TXJlNHQ5QXNKYURVYktfcjdTa3o4NE9tMUFmdndyM3lIeW94TWxjT1Y0QkZoOUFCYk40VHM0YkZvaHdodmxEVTVCY2pzRFFxYjB5all1dEpIcmw4MlotQjZ6S3g2ZlZ6SnN2a3NXZlh4dw?oc=5
+
+PureHealth marks graduation of 166 students from 4th Emirati Development Centre programme    مكتب أبوظبي الإعلامي

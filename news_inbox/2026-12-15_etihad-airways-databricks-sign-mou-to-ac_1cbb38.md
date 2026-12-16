@@ -1,0 +1,5 @@
+# Etihad Airways, Databricks sign MoU to accelerate AI, data transformation across airline
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUEVOM0RuVk02TlloeWRCNnMtLVgzNlJOTmczR0I5aGZaZkZGMl9lU0Etc3E3Wl8teVdtOEQ4Z3RidGZqbWtGZF83UFUxdDZLcmdod1dHYlRpaWdqWXI1YXBOd2czWXhTOXl2VGJ6WGRmbi14SmR5XzZ6cTVyNnotOXBlTmlJdW1yUXNnTDNFc3lEQk9xVFM5SFBRZ2Q1b0ZKcnM2ODNjYUhlT1hMZ0U3dXI0cXkwNXhnWkpDRGxpT3R5em9Jd2I4bWpJNE5KZlI3SmpjODZPTGsyMG9XOTBuMDRiZXdLWHBVQkE?oc=5
+
+Etihad Airways, Databricks sign MoU to accelerate AI, data transformation across airline    Zawya

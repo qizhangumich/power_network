@@ -1,0 +1,5 @@
+# Gulf SWF, Private Investment House To Acquire Canaccord Wealth
+source: WealthBriefing
+url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc3R5aVpoLTY3Vmx0TnV5WXdPdGJNTjhUZm1JLUZFVW1GWUw0dUhScm9wYmJUcHUyeU8yU0w5SHdfX1NpUVNSYkxzQUk2RzRBQlY1MzN5ajMzRmkyZFRwQ21ydTY5aEw2NDVta2NoQ0NVVzRrV3J5QlRBR1VZYlljd0RQOTY2aUVlUzYxNnk5STJzS1VYd3dTNERvajc0QWpmZUVGZ1NpaGJYajQ?oc=5
+
+Gulf SWF, Private Investment House To Acquire Canaccord Wealth    WealthBriefing

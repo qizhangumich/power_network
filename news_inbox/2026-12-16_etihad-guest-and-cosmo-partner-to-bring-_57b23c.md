@@ -1,0 +1,5 @@
+# Etihad Guest and Cosmo partner to bring miles to more points exchange partners globally
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMzdmaFYtUVo2TmM2eXFNV000Y1Bzd3ZRZGFOaEo1cXlmMzQ5WlFyTUY1M0VCVHVJdllMZmJEQ2x4by0tWG5EcGFtR2t3WExiV2l4cC1QODJTZFpTX3d3dHA1QThEakF1QjV0QWg1Wk9ReUcyRS1tWkJfMkZZV180ZVBOU1dYMlllMkcyQ1ZVZUhFM0p4QzRIMW5OM2tRUjhuZlBvbXpVdl9CWVVXQmZ2TW14WDBIZ2lDMWViTWNCajJPeExUaDBEUWE3bXkzcEI2ZTJkNzNYSkFZc1pZRWF3LTRiOA?oc=5
+
+Etihad Guest and Cosmo partner to bring miles to more points exchange partners globally    Zawya

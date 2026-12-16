@@ -1,0 +1,5 @@
+# Dubai Announces Yet Another Multibillion-Dollar Megaproject
+source: Newsweek
+url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNbTROX05Gc0JDOTNCc3IyQkpKeXVfVkpmZEZnT2Y1STVXNkkwMUZzeW1nOUFMajBBQW1xWnhPMG9tOGxlTWJiT1hySkVPT1NVbVhfQzQ2dE9FMWtsS0MyYmxKMTV6czFNX3FWWFowQVI1UENZTDE0bFNUX3FOVE1xUEhUWlM0TDFnZjQtWWZfTzNsczZRczd0QTRn?oc=5
+
+Dubai Announces Yet Another Multibillion-Dollar Megaproject    Newsweek

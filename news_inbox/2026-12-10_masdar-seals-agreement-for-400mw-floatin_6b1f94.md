@@ -1,0 +1,5 @@
+# Masdar seals agreement for 400MW floating solar project in Malaysia
+source: TradeArabia
+url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS3pzdHdWVExMSkoxTWI2OVZmRUZQNVVCbWc1VHVDZWhRY3pvTHVtUjVSRDFsOVUxTHVNNEh3YlJOMXhvODVqNEE2ZUx1dmx6bDk2Znh2WHlHZy1lUHZydl9pdWtib2x1VkxGMXAzTVRzaWJ2Y2lfbjdMdDY5Mm5sUWU1SUwtWENoeUF5ZnlDeXpid193SlZYM3hfdWZVYXhpM1d5MG12Q3pUanc?oc=5
+
+Masdar seals agreement for 400MW floating solar project in Malaysia    TradeArabia

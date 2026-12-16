@@ -1,0 +1,5 @@
+# AD Ports Group Delists from Abu Dhabi Securities Exchange Following Acquisition by ADQ
+source: Data Portuaria
+url: https://news.google.com/rss/articles/CBMizgFBVV95cUxPckpkaVYzdk4xNV9fb2V1eDA3RWM3R3ZoRk9kWVV4Q2hQRVoyUi11LWwwUXJYUlVyYjBIbEljMDJuY0NyckN1cTFWeXZlRWJnTzFlN0ZKd2lWM2pyV1JxeldpRm1HMlBSYVhWSGQ3VU9hTXRqbFFRZ1dnSlp2Zk52YWc0REQtdVpJOVhvQk5KSjZpN0s2dXBuTzV4MG83VkhaSkRSWUJGVnJidmNHR3lNaER0T185cFVKVnZoeGNUblFuRmNGbEZMTzhrM0pHQQ?oc=5
+
+AD Ports Group Delists from Abu Dhabi Securities Exchange Following Acquisition by ADQ    Data Portuaria
