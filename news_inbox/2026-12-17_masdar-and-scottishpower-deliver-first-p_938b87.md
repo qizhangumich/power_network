@@ -1,0 +1,5 @@
+# Masdar And ScottishPower Deliver First Power From 1.4 GW East Anglia THREE Offshore Windfarm To UK Grid
+source: SolarQuarter
+url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcDRQN1FnNHRKcUs1Z1Vuc1NNaUl3ZVJ1N3puckVmd3ZWWVpqRUVmQjBrVW5obWxKZ0poc29YRzdlS1dsWWc4MjA4OFVlWEl6Z21DZF92Y0hTSTJETDZvSzVodkExcWtBMWtOSXVtZ1BnNzlmSlVBM2VqYmIxRVVjUjBVaFBpRTJZYlMzX3ZhSXFsSC1oTFNtQTk4czlPbkMySFBJTjBFU0pPallEbU81MlRkazdjclJrQWsyakhMN1dKcnFsVTRKT21RU3U1N0xlenBlSFVjVQ?oc=5
+
+Masdar And ScottishPower Deliver First Power From 1.4 GW East Anglia THREE Offshore Windfarm To UK Grid    SolarQuarter

@@ -1,0 +1,5 @@
+# Andy Burnham had undisclosed meeting with Man City boss this week
+source: Daily Mail
+url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSGYzNDNIdGFHUTNvcXVJbktIRUVtdHFiVXRQalhsMVdEbWFWMFZILVZPOFRpOWhYN2d1NDhYTHBMb19BdDRPNEp1S0JoNHBhZHVJcGlTRXc3THZtY2Q3cmRUeF9DdlpHd3NyWFdmYkgtMGI4U3NRMFFGZUZzSlhXeVR6X3JiUlRkN1BVcG42NFZHSVBSVnMxSHROc3FLWFE3UUdGSXc4QUVKcjEwaXFsMks0Tlp2UGVWNUl6bjEtSzc3dw?oc=5
+
+Andy Burnham had undisclosed meeting with Man City boss this week    Daily Mail

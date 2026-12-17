@@ -1,0 +1,5 @@
+# Space42 and Viasat team up to allow phones to connect anywhere without towers
+source: ITP.net
+url: https://news.google.com/rss/articles/CBMilgJBVV95cUxPbk9fOXJuZlpmM3lKMjBqdzVIRHRxWUFEczZ4bjFwWndEMnk5WDlhSUZtLVRfTFVBMHJFZWJzV2cxbmNhYnQyQUVGYVZ4alMtRG50ODRuR285R2JtRHNVR3R2STNVc28tRWxLbUJ5LWhVdVEySjNDWG5hZ3c2N3lnazJCMnJ6NWVtWlhuOGpIQmlyMkEtS1gxcnFubDhwNTlDVFhmbXY2dERqTkliWU14cGk2TFM2clBlSExWaVREbm1LSmtpRWo4Mm5aXzRsdnFtVTh4WFpTcnFuZnRWYVlBTDNWRDF4ZG81MFJSUHoyNXNLa0o0eldFdjlvYm85YXIzX0kyRFhJVS04QUVTeUgwNUk0MVVPUQ?oc=5
+
+Space42 and Viasat team up to allow phones to connect anywhere without towers    ITP.net

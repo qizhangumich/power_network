@@ -1,0 +1,5 @@
+# Aldar and Arada partner to develop 100-bed multi-specialty hospital on Yas Island
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZHFxX1dENkhTWDdBNGhvUk44UUFiWXVpRnJfWXJUbmNxd0FoTTRBMXM1RFUzTXR0cGZZYUk2ZkdSUjlqSjdvYjZYUmJFTDVGbm9DRGZ6SGRYWVktbTNORXl2TDMxeXdHRnRUdG5MaWxvTlN4ZUxIczU2eGJNOGQ3TXVkeUtVbkRTNmpMS0taN2lRVGp5ZVpLRlc2Y3RyTUwyQXdPZzY0Vk95NW1IUGlkRkpQTDhyNm12dG9RbVFLVmZmclQ4MmYtaGtKaHFUa2xOMTZ6b1NhdW5BT2c?oc=5
+
+Aldar and Arada partner to develop 100-bed multi-specialty hospital on Yas Island    Zawya

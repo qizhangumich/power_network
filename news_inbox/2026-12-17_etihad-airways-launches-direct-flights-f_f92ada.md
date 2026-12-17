@@ -1,0 +1,5 @@
+# Etihad Airways launches direct flights from Göteborg Landvetter Airport to Abu Dhabi International Airport
+source: Airline Routes & Ground Services
+url: https://news.google.com/rss/articles/CBMiygFBVV95cUxQNHVfMXNzYlhhQ3kxOFlmWHdCZ0xWdnBUX1V5OVMxcjliTU5nSlc1YnByZXk0aTVqQjhqTGQwdUUwa3RGYVhLSXUzbmZfd1ZtcEZ0N1M1eUs5NUpDOHZnUm1Cd2szNXBJNURNejZvaEdoSVpBMDI5NGJkR01ZX0pyTHBVenhzd2FGdzlpMldiSEFjOHdvWHJXbno3Rnd6b2ZVXzJ0V2xIeWtzYm9lUWVMZ0tpclNLeUxyclQyUmpTeHRybEdCVUQtUjZ3?oc=5
+
+Etihad Airways launches direct flights from Göteborg Landvetter Airport to Abu Dhabi International Airport    Airline Routes & Ground Services

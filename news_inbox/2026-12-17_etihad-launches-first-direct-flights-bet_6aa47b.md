@@ -1,0 +1,5 @@
+# Etihad launches first direct flights between Abu Dhabi and Gothenburg
+source: The European Magazine
+url: https://news.google.com/rss/articles/CBMirwFBVV95cUxOWnJHd0tIQlQtTmZSUW1Hb1d0VW1nQXRqaEtjX292QXRBMnhMRzRFM1EyZFVkVzA3ZEVzY0MyelpCdFBhdks2M1Q5SXBHano0UFdOQVlRQ29NdldKVFlhaTFzMTlwS2FObnBIRUlaYmZvaVlLdHBmcFcwSnZ5OW5ZcFQzMmR3RG1PSFBHNGdpeTQyY05WdHk4WU9nbnBPRWY4QWdadHNYX2I2UXFyck5V?oc=5
+
+Etihad launches first direct flights between Abu Dhabi and Gothenburg    The European Magazine

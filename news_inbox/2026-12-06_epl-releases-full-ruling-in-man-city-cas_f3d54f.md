@@ -1,0 +1,5 @@
+# EPL releases full ruling in Man City case that implicates key individuals
+source: theScore
+url: https://news.google.com/rss/articles/CBMitgFBVV95cUxQU1JDVWNyVDBCcC1EWXVQY0RheDNnOVg5OW9DS2lIODJmdlBFUlR1R2Ntb2NPWExSdzVPbmxmR0Q1Zl9aWWFhYkxmSE0wZ3BCeExmMDN1X1RRWW1DVGJtSjN3TV9RT084VzdaNzhmNnU3RmFHSnJ6S09INW01ZDNhNHBBSFJkRlZwWTBZZ0Vfc21sSFE2aGhsb1pSN2VmSFkzV0QyNjEzQlJLNUJwOVljeHZDRndVUQ?oc=5
+
+EPL releases full ruling in Man City case that implicates key individuals    theScore

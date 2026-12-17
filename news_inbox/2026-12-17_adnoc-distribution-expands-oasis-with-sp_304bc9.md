@@ -1,0 +1,5 @@
+# ADNOC Distribution expands Oasis with specialty fresh food, drinks and everyday essentials
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVGEzSTR2Q0dPeF9kVGswa2Jzd0wxa2dOLTZwUkstaFFHMy1iOW93Y0dHblBHTlZ6VVdyeGFkR2NNTGhOWktTQnBoNXFGVG05MGhuZzJWZ3U4U0JFdzJmclBpOWFwdFNuVVNxRmlVcUdhNU5CRml4WUZXM2FNZTlQNC13VFMwelNCYjVqaEtQUllPekE1cEhUYTNFTFdCenNfbGVyQUN1a2xsdDc5NC04MnZpdjZ3bXlpRnZKeG4wcU1SUkg2S3hSNVFpTlgwZU9uVXp5bDh4SVA4TVJCYUdOZHpoRXRWQQ?oc=5
+
+ADNOC Distribution expands Oasis with specialty fresh food, drinks and everyday essentials    Zawya
