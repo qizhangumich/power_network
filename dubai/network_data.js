@@ -89,7 +89,7 @@ const INSTITUTIONS = [
   {id:"lst_salama", n:"Islamic Arab Insurance Co. (Salama) PJSC", s:"finance", t:2, p:50, short:"SALAMA"},
   {id:"lst_ngi", n:"National General Insurance Co. P.J.S.C.", s:"finance", t:2, p:56, short:"NGI"},
   {id:"lst_shuaa", n:"SHUAA Capital PSC", s:"finance", t:2, p:62, short:"SHUAA Capital PSC"},
-  {id:"lst_alramz", n:"Al Ramz Corporation Investment and Development P.J.S.C.", s:"finance", t:2, p:50, short:"ALRAMZ"},
+  {id:"lst_alramz", n:"Al Ramz Corporation Investment and Development P.J.S.C.", s:"finance", t:2, p:60, short:"ALRAMZ"},
   {id:"lst_dsi", n:"Drake and Scull International P.J.S.C.", s:"industry", t:2, p:50, short:"DSI"},
   {id:"lst_nih", n:"National International Holding Company K.S.C.P.", s:"finance", t:2, p:53, short:"NIH Holding"},
   {id:"lst_mazaya", n:"Al-Mazaya Holding Company K.S.C.", s:"realestate", t:2, p:50, short:"MAZAYA"},
@@ -307,6 +307,10 @@ const INSTITUTIONS = [
   {id:"ahs_properties", n:"AHS Properties", s:"realestate", t:3, p:58, short:"AHS Properties"},
   {id:"one_development", n:"One Development", s:"realestate", t:3, p:55, short:"ONE Development"},
   {id:"ziina", n:"Ziina", s:"tech", t:3, p:57, short:"Ziina"},
+  {id:"dh_land_estates", n:"Dubai Holding Land Estates", s:"realestate", t:2, p:58, short:"DH Land Estates"},
+  {id:"dubai_retail", n:"Dubai Retail", s:"consumer_disc", t:3, p:54, short:"Dubai Retail"},
+  {id:"osn", n:"OSN Group Holding", s:"comm", t:2, p:58, short:"OSN"},
+  {id:"gfh_partners", n:"GFH Partners Ltd", s:"finance", t:3, p:54, short:"GFH Partners"},
 ];
 
 const PEOPLE = [
@@ -914,6 +918,7 @@ const PEOPLE = [
     ["prypco","Founder & CEO","executive","v"],
     ["damac","Managing Director","executive","v"]]},
   {id:"abbas_sajwani", n:"Abbas Sajwani", t:2, p:52, s:"realestate", roles:[
+    ["ahs_properties","Founder and CEO","executive","v"],
     ["damac","Board Member","board","v"]]},
   {id:"sofyan_khatib", n:"Sofyan Khatib", t:2, p:58, s:"realestate", roles:[
     ["damac","Group Director","executive","v"]]},
@@ -2220,6 +2225,7 @@ const PEOPLE = [
   {id:"moafaq_ahmad_al", n:"Moafaq Ahmad Al Gaddah", t:2, p:62, s:"realestate", roles:[
     ["mag","Chairman","board","v"]]},
   {id:"talal_moafaq_al", n:"Talal Moafaq Al Gaddah", t:2, p:62, s:"realestate", roles:[
+    ["mag_lifestyle","Senior Executive Vice Chairman","board","ns"],
     ["mag","Senior Executive Vice Chairman","executive","v"]]},
   {id:"ahmad_al_gaddah", n:"Ahmad Al Gaddah", t:2, p:60, s:"realestate", roles:[
     ["mag","Chief Executive Officer","executive","v"]]},
@@ -3523,6 +3529,26 @@ const PEOPLE = [
     ["lst_alsalamsudan","Board Member Al Salam Bank - Sudan","board","ns"]]},
   {id:"mohammed_el_amin", n:"Mohammed El Amin", t:2, p:60, s:"finance", roles:[
     ["lst_alsalamsudan","Chief Executive Officer Al Salam Bank - Sudan","executive","ns"]]},
+  {id:"nawal_saleh_ahmed", n:"Nawal Saleh Ahmed Ma'ally", t:2, p:58, s:"finance", roles:[
+    ["lst_watania","Secretary to the Board of Directors","executive","v"]]},
+  {id:"shehab_mahmoud_lotfi", n:"Shehab Mahmoud Lotfi", t:2, p:60, s:"consumer_disc", roles:[
+    ["lst_alfirdous","General Manager and Chief Executive Officer","executive","ns"]]},
+  {id:"amal_yousef", n:"Amal Yousef", t:2, p:46, s:"consumer_disc", roles:[
+    ["lst_alfirdous","Head of Investor Relations","executive","ns"]]},
+  {id:"saeed_khalifa_al", n:"Saeed Khalifa Al Rumaithi", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_alfirdous","Board Member nominee for 2026-2029 term (AGM confirmation not independently verified)","board","ns"]]},
+  {id:"hamda_khaled_bin", n:"Hamda Khaled Bin Zayed", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_alfirdous","Board Member nominee for 2026-2029 term (AGM confirmation not independently verified)","board","ns"]]},
+  {id:"adel_ahmed_khalifa", n:"Adel Ahmed Khalifa Mohammed Al Falasi", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_alfirdous","Board Member nominee for 2026-2029 term (AGM confirmation not independently verified)","board","ns"]]},
+  {id:"omnia_kelig", n:"Omnia Kelig", t:2, p:60, s:"finance", roles:[
+    ["lst_naho","Group Deputy Chief Executive Officer","executive","ns"]]},
+  {id:"nasser_abdullah_bin_b", n:"Nasser Abdullah bin Nasser Al-Mohawes", t:2, p:52, s:"finance", roles:[
+    ["lst_naho","Co-Founder and Board Member","board","ns"]]},
+  {id:"fahd_ben_faleh", n:"Fahd Ben Faleh Al-Damer", t:2, p:52, s:"finance", roles:[
+    ["lst_naho","Board Member","board","ns"]]},
+  {id:"alvaro_benevides", n:"Alvaro Benevides", t:2, p:58, s:"industry", roles:[
+    ["lst_etihadenergy","Board Secretary","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -3700,6 +3726,11 @@ const OWNERSHIP = [
   ["dubai_prosecution","dxbgov","reports to","v"],
   ["awr_logistics","alrostamani","subsidiary","ns"],
   ["mag_lifestyle","mag","real estate development arm / subsidiary","v"],
+  ["dh_land_estates","dubaiholding","wholly owned","ns"],
+  ["dubai_retail","dubai_asset_mgmt","subsidiary","v"],
+  ["gfh_partners","lst_gfh","wholly owned","ns"],
+  ["dubaiinv","dubaiholding","wholly owned","v"],
+  ["dubai_residential","dubai_asset_mgmt","subsidiary","v"],
 ];
 
 const FAMILY = [

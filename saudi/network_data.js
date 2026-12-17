@@ -634,6 +634,7 @@ const INSTITUTIONS = [
   {id:"lendo", n:"Lendo", s:"tech", t:2, p:59, short:"Lendo"},
   {id:"lamaa_tech", n:"Lamaa for Information Technology", s:"tech", t:3, p:55, short:"Lamaa Tech"},
   {id:"wadaie", n:"Wadaie", s:"tech", t:3, p:54, short:"Wadaie"},
+  {id:"gfh_capital_ksa", n:"GFH Capital Saudi Arabia", s:"finance", t:3, p:52, short:"GFH Capital KSA"},
 ];
 
 const PEOPLE = [

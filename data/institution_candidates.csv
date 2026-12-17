@@ -1,5 +1,8 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
-Solar Park,2,abudhabi,pending,2026-12-11,2026-12-14,DEWA Picks Masdar for $2.98 Billion Solar Park Phase Pairing 3.2 GW of PV With 9.6 GWh of Storage
+HERE Technologies,2,abudhabi,pending,2026-12-16,2026-12-16,Space42 signs MoU with HERE Technologies for mapping projects in UAE and Africa
+Transport Ministry,2,qatar,pending,2026-12-11,2026-12-16,Transport Ministry launches drawing competition for National Day celebrations
+Carlyle Group,2,qatar,pending,2026-12-10,2026-12-16,"Doha Bank, Carlyle Group explore new opportunities for strategic collaboration"
+Chamber of Commerce,2,qatar,pending,2026-12-10,2026-12-16,"Qatari Businessmen Association meets with Spanish Chamber of Commerce, leading Spanish companies operating in Qatar"
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
 Abu Dhabi Investment,4,abudhabi,rejected,2026-09-28,2026-10-11,A subsidiary holds the shares behind Abu Dhabi Investment Authority’s Eikon Therapeutics (EIKN) stake.
@@ -21,8 +24,7 @@ TAQA Water Solutions,3,abudhabi,added,2026-09-09,2026-09-09,TAQA Water Solutions
 Masdar City,3,abudhabi,added,2026-08-26,2026-09-03,"Masdar City Launches Emirati Package to Empower National Entrepreneurs, Aligning with Emirati Women's Day and the Year of Family"
 Dubai Healthcare City,3,dubai,added,2026-09-10,2026-09-11,"Dubai Healthcare City begins work on Dh3b Creek GardensMore than 1,400 homes planned in a 127,000-square-metre community overlooking Dubai C"
 SNB Capital,3,saudi,added,2026-09-03,2026-09-05,SNB Capital North America Index Fund
-Canadian Finance,2,abudhabi,rejected,2026-11-25,2026-11-25,Canadian Finance Minister says his country and the UAE are 'open for business'
-Asian Power,2,abudhabi,rejected,2026-11-25,2026-11-27,Masdar triumphs at Asian Power Awards 2026
+Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-14,DEWA Picks Masdar for $2.98 Billion Solar Park Phase Pairing 3.2 GW of PV With 9.6 GWh of Storage
 Space42 Partners,2,abudhabi,rejected,2026-12-07,2026-12-07,Space42 Partners with Amazon Leo to Launch LEO Broadband Services in UAE by Q4 2027
 President of World Bank Group,2,abudhabi,rejected,2026-12-03,2026-12-03,Khaled bin Mohamed meets President of World Bank Group
 Rashid Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-12,DEWA Awards Seventh Phase of Mohammed bin Rashid Solar Park to Masdar at World's Lowest Electricity Cost
@@ -39,6 +41,7 @@ RAK Water City,2,northern,rejected,2026-12-03,2026-12-03,Gotion signs MoU for RA
 Siemens Energy,2,saudi,rejected,2026-12-01,2026-12-04,"Siemens Energy signs $1.5bn Saudi grid deal, expands Dammam factory"
 Envision Energy,2,bahrain,rejected,2026-12-10,2026-12-10,Envision Energy nears 1GW of grid-connected wind capacity in Egypt
 Oman Al-Thuraya City,2,oman,rejected,2026-12-08,2026-12-08,MEED EXCLUSIVE Lowest bidder emerges for Oman Al-Thuraya City works
+Canadian Finance,2,abudhabi,rejected,2026-11-25,2026-11-25,Canadian Finance Minister says his country and the UAE are 'open for business'
 Riyadh Financial,2,saudi,rejected,2026-11-24,2026-11-24,11 Injured in Houthi attack on Riyadh Financial District Tower
 Volkswagen Group,2,qatar,rejected,2026-11-21,2026-11-21,"Volkswagen Group hails Qatar as trusted long-term partner, sees scope for deeper cooperation"
 Zayed Military University,2,abudhabi,added,2026-12-09,2026-12-09,Khaled bin Mohamed bin Zayed attends graduation of third cohort of Zayed Military University
@@ -170,12 +173,15 @@ BlueFive Capital,2,abudhabi,added,2026-09-11,2026-09-12,Abu Dhabi’s BlueFive C
 ATL Partners,1,abudhabi,rejected,2026-11-27,2026-11-27,ATL Partners Completes Recapitalisation of Arrive Logistics Stake with Mubadala Capital
 Deputy Group,1,abudhabi,rejected,2026-12-08,2026-12-08,"Panel - Remarks by Deputy Group CEO, Mubadala Investment Company Waleed Al Mokarrab Al Muhairi"
 Taweelah C Power,1,abudhabi,rejected,2026-12-01,2026-12-01,Linklaters advises TAQA on landmark US$2.1bn Taweelah C Power Project in Abu Dhabi
+Port Technology,1,abudhabi,rejected,2026-12-16,2026-12-16,AD Ports Group delists from ADX after ADQ takeover
 Adnoc Logistics,1,abudhabi,rejected,2026-12-02,2026-12-02,Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze
 Al Seer Marine,1,abudhabi,added,2026-12-14,2026-12-14,Abu Dhabi's Al Seer Marine becomes majority investor in global yachting fund
+Singapore Airlines,1,,rejected,2026-12-16,2026-12-16,Middle East flights: Singapore Airlines and Cathay Pacific extend suspensions
 Transitional Sovereignty Council,1,oman,rejected,2026-12-03,2026-12-03,HM sends written message to Sudan’s Transitional Sovereignty Council Chairman
 Social Development,1,qatar,rejected,2026-12-05,2026-12-05,Doha Forum 2026: Minister of Social Development and Family Calls for Greater Inclusion of Women and Girls with Disabilities
 Communications and Information Technology,1,qatar,rejected,2026-12-01,2026-12-01,Minister of Communications and Information Technology Discusses PP-26 Outcomes with ITU Secretary-General
 Hamad International Airport,1,qatar,rejected,2026-12-15,2026-12-15,Hamad International Airport shares baggage packing tips for holiday travellers
+Awqaf Ministry,1,qatar,rejected,2026-12-16,2026-12-16,Awqaf Ministry Performs 26 Cochlear Implant Surgeries for Children with Hearing Loss in Syria
 Houthi Group,1,saudi,rejected,2026-12-11,2026-12-11,"Coalition Announces Interception, Destruction of Two Drones Launched by Houthi Group Toward Riyadh Region, South of the Kingdom."
 Ebara Elliott Energy,1,bahrain,rejected,2026-12-04,2026-12-04,Ebara Elliott Energy secures compressor order for Brazil renewable fuels project
 Moon World Resorts,1,bahrain,rejected,2026-12-13,2026-12-13,Moon World Resorts picks SmartPixel as exclusive 3D tech partner
@@ -207,9 +213,7 @@ British Airways,1,bahrain,rejected,2026-11-13,2026-11-13,British Airways plane�
 Thai Trade Center,1,dubai,rejected,2026-11-12,2026-11-12,Thai Trade Center Dubai launches new campaign 2m read
 Port of Salalah,1,oman,rejected,2026-11-12,2026-11-12,Port of Salalah container volumes rise 18% in nine months
 Hawiyat Najm Park,1,oman,rejected,2026-11-12,2026-11-12,Hawiyat Najm Park project to boost tourism potential
-Singapore Airlines Group,1,qatar,rejected,2026-11-12,2026-11-12,Singapore Airlines Group H1 net profit declines 43.9%
 Offshore Energy,1,abudhabi,rejected,2026-11-11,2026-11-11,ADNOC widens its Asian footprint with decade-long LNG offtake deal
-Port Technology,1,abudhabi,rejected,2026-11-11,2026-11-11,AD Ports Group posts record Q3 profit despite regional disruption
 German Press Agency,1,qatar,rejected,2026-11-10,2026-11-10,German Press Agency opens office at Media City Qatar
 Aker Solutions,1,qatar,rejected,2026-11-10,2026-11-10,Aker Solutions secures engineering role in Qatar offshore project
 I Squared Capital,1,abudhabi,rejected,2026-11-09,2026-11-09,"Avolon, I Squared Capital and ADIA launch aircraft leasing and infrastructure investment platform"
@@ -218,7 +222,6 @@ Hull City,1,oman,rejected,2026-11-08,2026-11-08,Odegaard's strike helps Arsenal 
 HRSD Ministry,1,saudi,rejected,2026-11-07,2026-11-07,Naseej Tech pens SAR 11M contract with HRSD Ministry
 Navi Mumbai Airport,1,oman,rejected,2026-11-06,2026-11-06,Shift to Navi Mumbai Airport from Muscat: Higher costs for some travelers
 Bank of England Governor,1,qatar,rejected,2026-11-06,2026-11-06,QCB Governor meets Bank of England Governor
-Awqaf Ministry,1,qatar,rejected,2026-11-04,2026-11-04,Awqaf Ministry issues statement on Istisqa prayer in Qatar
 EXCLUSIVEMoon World Resorts,1,,rejected,2026-11-03,2026-11-03,EXCLUSIVEMoon World Resorts signs Artemis II’s Jeremy Hansen3m read
 Labour Ministry,1,qatar,added,2026-11-03,2026-11-03,Labour Ministry shuts down two recruitment offices in Qatar
 Riyadh Municipality,1,saudi,added,2026-11-03,2026-11-03,Riyadh Municipality launches 1st land investment with private sector
@@ -312,6 +315,7 @@ Qatar Development,1,qatar,rejected,2026-09-08,2026-09-08,"Qatar Development Bank
 Dell Technologies,1,,rejected,2026-09-07,2026-09-07,Dell Technologies and Armada sign strategic MoU to accelerate mobile and edge data infrastructure ac
 Saudi Investment,1,saudi,rejected,2026-09-04,2026-09-04,Saudi Investment Bank to exit AmEx Saudi Arabia via $381mln stake sale
 Trump-Linked World Liberty Financial,1,abudhabi,rejected,2026-08-28,2026-08-28,WSJ: UAE Royal Sheikh Tahnoon Bin Zayed Holds 49% Stake in Trump-Linked World Liberty Financial Banking Venture
+Asian Power,0,abudhabi,rejected,2026-11-27,2026-11-27,Masdar triumphs at Asian Power Awards 2026
 Muharraq City,0,bahrain,rejected,2026-11-25,2026-11-25,Focus on Muharraq City Development Project
 Brixmor Property Group,0,abudhabi,rejected,2026-09-29,2026-09-29,Adia backs buyout of US-based Slate Grocery REIT
 Advanced Energy,0,saudi,rejected,2026-09-22,2026-09-22,Advanced Energy Trading and Contracting

@@ -71,14 +71,14 @@ const INSTITUTIONS = [
   {id:"lst_bcfc", n:"Bahrain Commercial Facilities Company B.S.C.", s:"finance", t:2, p:58, short:"BCFC"},
   {id:"lst_zainbh", n:"Zain Bahrain B.S.C.", s:"comm", t:2, p:62, short:"Zain Bahrain"},
   {id:"lst_inovest", n:"Inovest B.S.C.", s:"finance", t:2, p:54, short:"Inovest"},
-  {id:"lst_esterad", n:"Esterad Investment Company B.S.C.", s:"finance", t:2, p:50, short:"ESTERAD"},
+  {id:"lst_esterad", n:"Esterad Investment Company B.S.C.", s:"finance", t:2, p:58, short:"ESTERAD"},
   {id:"lst_nhotel", n:"National Hotels Company B.S.C.", s:"consumer_disc", t:2, p:53, short:"NHOTEL"},
   {id:"lst_ithmr", n:"Ithmaar Holding B.S.C.", s:"finance", t:2, p:62, short:"Ithmaar"},
   {id:"lst_basrec", n:"The Bahrain Ship Repairing and Engineering Company B.S.C.", s:"industry", t:2, p:50, short:"BASREC"},
   {id:"lst_trafco", n:"Trafco Group B.S.C.", s:"consumer_stap", t:2, p:57, short:"Trafco Group"},
   {id:"lst_cpark", n:"Bahrain Car Parks Company (Amakin) B.S.C.", s:"industry", t:2, p:50, short:"CPARK"},
   {id:"lst_cineco", n:"Bahrain Cinema Company B.S.C.", s:"consumer_disc", t:2, p:50, short:"CINECO"},
-  {id:"lst_bfm", n:"Bahrain Flour Mills Company B.S.C.", s:"consumer_stap", t:2, p:50, short:"BFM"},
+  {id:"lst_bfm", n:"Bahrain Flour Mills Company B.S.C.", s:"consumer_stap", t:2, p:56, short:"BFM"},
   {id:"lst_silah", n:"Silah Gulf B.S.C. Closed", s:"industry", t:2, p:50, short:"SILAH"},
   {id:"lst_ugic", n:"United Gulf Investment Corporation B.S.C.", s:"finance", t:2, p:55, short:"UGIC"},
   {id:"lst_poltry", n:"Delmon Poultry Company B.S.C.", s:"consumer_stap", t:2, p:50, short:"POLTRY"},
@@ -288,6 +288,7 @@ const PEOPLE = [
     ["benefit","Board Member","board","v"],
     ["bic","CEO","executive","v"]]},
   {id:"fawzi_kanoo", n:"Fawzi Ahmed Kanoo", t:2, p:60, s:"conglomerate", roles:[
+    ["lst_basrec","Chairman","board","v"],
     ["kanoo_logistics","Chairman, YBA Kanoo Group","board","v"],
     ["kanoo_shipping","Chairman, YBA Kanoo Group","board","v"],
     ["lst_ghg","Chairman of the Board of Directors","board","v"],
@@ -1407,6 +1408,7 @@ const PEOPLE = [
   {id:"abdulla_esam_abdulla", n:"Abdulla Esam Abdulla Fakhro", t:2, p:62, s:"consumer_disc", roles:[
     ["lst_cineco","Vice-Chairman","board","v"]]},
   {id:"khaled_mohamed_j", n:"Khaled Mohamed J. Alhammadi", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_family","Non-Executive Director","board","v"],
     ["lst_cineco","Director","board","v"]]},
   {id:"faisal_mohamed_yusuf", n:"Faisal Mohamed Yusuf A.R. Engineer", t:2, p:52, s:"consumer_disc", roles:[
     ["lst_cineco","Director","board","v"]]},
@@ -1478,22 +1480,22 @@ const PEOPLE = [
     ["lst_esterad","Head of Finance, Operations & Administration","executive","v"]]},
   {id:"sameera_albulushi", n:"Sameera AlBulushi", t:2, p:58, s:"finance", roles:[
     ["lst_esterad","Board Secretary","executive","v"]]},
-  {id:"abdul_latif_khalid", n:"Abdul Latif Khalid Al-Aujan", t:2, p:62, s:"consumer_disc", roles:[
-    ["lst_family","Chairman","board","v"]]},
+  {id:"abdul_latif_khalid", n:"Abdul Latif Khalid Al-Aujan", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_family","Chairman (until Jul 2026)","board","v","former:until Jul 2026"]]},
   {id:"ahmed_janahi", n:"Ahmed Janahi", t:2, p:62, s:"consumer_disc", roles:[
-    ["lst_family","Vice Chairman","board","v"],
+    ["lst_family","Vice Chairman (until Jul 2026)","board","v","former:until Jul 2026"],
     ["lst_ghg","Group CEO","executive","v"]]},
-  {id:"bashar_mohammed_ali", n:"Bashar Mohammed Ali Al Hassan", t:2, p:52, s:"consumer_disc", roles:[
-    ["lst_family","Director","board","v"]]},
+  {id:"bashar_mohammed_ali", n:"Bashar Mohammed Ali Al Hassan", t:2, p:46, s:"consumer_disc", roles:[
+    ["lst_family","Director (until Jul 2026)","board","v","former:until Jul 2026"]]},
   {id:"farooq_mohamed_h", n:"Farooq Mohamed H. Alkhaja", t:2, p:52, s:"consumer_disc", roles:[
-    ["lst_family","Director","board","v"]]},
-  {id:"sharif_mohamed_sharif", n:"Sharif Mohamed Sharif Ahmadi", t:2, p:52, s:"consumer_disc", roles:[
-    ["lst_family","Director","board","v"]]},
+    ["lst_family","Independent Director","board","v"]]},
+  {id:"sharif_mohamed_sharif", n:"Sharif Mohamed Sharif Ahmadi", t:2, p:46, s:"consumer_disc", roles:[
+    ["lst_family","Director (until Jul 2026)","board","v","former:until Jul 2026"]]},
   {id:"reem_alrayes", n:"Reem Alrayes", t:2, p:58, s:"consumer_disc", roles:[
-    ["lst_family","Director","board","v"],
+    ["lst_family","Director (until Jul 2026)","board","v","former:until Jul 2026"],
     ["lst_ghg","Legal Counsel, Compliance and Board Secretary","executive","v"]]},
   {id:"mohamed_algharbi", n:"Mohamed Algharbi", t:2, p:58, s:"consumer_disc", roles:[
-    ["lst_family","Director","board","v"],
+    ["lst_family","Director (until Jul 2026)","board","v","former:until Jul 2026"],
     ["lst_ghg","Chief Financial Officer","executive","v"]]},
   {id:"abdul_haseeb", n:"Abdul Haseeb", t:2, p:58, s:"consumer_disc", roles:[
     ["lst_family","Financial Controller, Compliance and Board Secretary","executive","v"]]},
@@ -4097,10 +4099,29 @@ const PEOPLE = [
     ["al_dana_theatre","Senior Manager of Facilities","executive","ns"]]},
   {id:"nada_al_gassab", n:"Nada Al Gassab", t:2, p:52, s:"industry", roles:[
     ["lst_silah","Board Member","board","ns"]]},
+  {id:"nayef_tawfeeq_al", n:"Nayef Tawfeeq Al Alawi", t:2, p:60, s:"tech", roles:[
+    ["eazypay","Founder, Managing Director and CEO","executive","v"]]},
+  {id:"talal_al_zain", n:"Talal Al Zain", t:2, p:52, s:"tech", roles:[
+    ["rain","Board Member","board","v"]]},
+  {id:"john_robson", n:"John Robson", t:2, p:60, s:"industry", roles:[
+    ["lst_basrec","Chief Executive Officer","executive","v"]]},
+  {id:"narjis_almoosawi", n:"Narjis AlMoosawi", t:2, p:58, s:"industry", roles:[
+    ["lst_basrec","Board Secretary","executive","v"]]},
+  {id:"mohamed_nedham_khonji", n:"Mohamed Nedham Khonji", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_family","Chairman","board","v"]]},
+  {id:"mahmood_mohammed_ali", n:"Mahmood Mohammed Ali", t:2, p:62, s:"consumer_disc", roles:[
+    ["lst_family","Vice Chairman","board","v"]]},
+  {id:"wissam_hussein", n:"Wissam Hussein", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_family","Non-Executive Director","board","v"]]},
+  {id:"faisal_hassan_aljalahma", n:"Faisal Hassan AlJalahma", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_family","Non-Executive Director","board","v"]]},
+  {id:"ayman_moussa_abdelghany", n:"Ayman Moussa Abdelghany Gadallah", t:2, p:52, s:"consumer_disc", roles:[
+    ["lst_family","Independent Director","board","v"]]},
 ];
 
 const OWNERSHIP = [
   ["lst_apmtb","kanoo","16% shareholder (A.P. Moller-Maersk holds 64% via APM Terminals B.V.)","ns"],
+  ["lst_bfm","mumtalakat","majority shareholder (~65.73%, per financial-data aggregator, not an official filing)","ns"],
   ["cabinet_bh","bhgov","governs under"],
   ["mofin_bh","cabinet_bh"],["mofa_bh","cabinet_bh"],
   ["moi_bh","cabinet_bh"],["moic_bh","cabinet_bh"],["mtt_bh","cabinet_bh"],["moo_bh","cabinet_bh"],["moh_bh","cabinet_bh"],

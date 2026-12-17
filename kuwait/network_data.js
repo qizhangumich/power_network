@@ -86,7 +86,7 @@ const INSTITUTIONS = [
   {id:"lst_alftaqa", n:"Action Energy Company K.S.C.P", s:"energy", t:2, p:58, short:"ALFTAQA"},
   {id:"lst_trolley", n:"Trolley General Trading Company K.S.C.P", s:"consumer_disc", t:2, p:50, short:"TROLLEY"},
   {id:"lst_cbk", n:"Commercial Bank of Kuwait (Al-Tijari)", s:"finance", t:2, p:62, short:"Al-Tijari"},
-  {id:"lst_facil", n:"Commercial Facilities Co S.A.K", s:"finance", t:2, p:50, short:"FACIL"},
+  {id:"lst_facil", n:"Commercial Facilities Co S.A.K", s:"finance", t:2, p:58, short:"FACIL"},
   {id:"lst_coast", n:"Coast Investment and Development", s:"finance", t:2, p:50, short:"COAST"},
   {id:"lst_sech", n:"The Securities House K.S.C", s:"finance", t:2, p:55, short:"SECH"},
   {id:"lst_markaz", n:"Kuwait Financial Centre", s:"finance", t:2, p:60, short:"Markaz"},
@@ -105,7 +105,7 @@ const INSTITUTIONS = [
   {id:"lst_ekttitab", n:"Ekttitab Holding", s:"finance", t:2, p:50, short:"Ekttitab Holding"},
   {id:"lst_sokouk", n:"Sokouk Holding", s:"realestate", t:2, p:50, short:"Sokouk Holding"},
   {id:"lst_noor", n:"Noor Financial Investment Co", s:"finance", t:2, p:58, short:"Noor Invest"},
-  {id:"lst_taminv", n:"Tamdeen Investment Co KPSC", s:"finance", t:2, p:50, short:"TAMINV"},
+  {id:"lst_taminv", n:"Tamdeen Investment Co KPSC", s:"finance", t:2, p:62, short:"TAMINV"},
   {id:"lst_emirates", n:"Kuwait Emirates Holding Company K.S.C.P", s:"finance", t:2, p:50, short:"EMIRATES"},
   {id:"lst_asiya", n:"Asiya Capital Investments Co", s:"finance", t:2, p:50, short:"ASIYA"},
   {id:"lst_rasiyat", n:"Rasiyat Holding Company K.P.S.C.", s:"finance", t:2, p:50, short:"RASIYAT"},
@@ -361,6 +361,7 @@ const PEOPLE = [
     ["boodaicorp","Vice Chairman","board","v"],
     ["jazeera","Chairman","board","v"]]},
   {id:"alshamlan_kfh", n:"Khaled Yousef Alshamlan", t:2, p:72, s:"finance", roles:[
+    ["kfh_capital","Chairman","board","v"],
     ["kfh","Group Chief Executive Officer","executive","v"]]},
   {id:"aleidan_koc", n:"Ahmad Jaber Al-Eidan", t:2, p:68, s:"energy", roles:[
     ["koc","Chief Executive Officer","executive","v"]]},
@@ -473,6 +474,7 @@ const PEOPLE = [
     ["lst_nre","Vice Chairman and Chief Executive Officer","executive","ns"],
     ["agility","Board Member","board","v"]]},
   {id:"essa_al_saleh", n:"Essa Al-Saleh", t:2, p:52, s:"industry", roles:[
+    ["lst_alsafat","Chief Operating Officer","executive","ns"],
     ["agility","Board Member","board","v"]]},
   {id:"ehab_aziz", n:"Ehab Aziz", t:2, p:58, s:"industry", roles:[
     ["agility","Chief Financial Officer","executive","v"]]},
@@ -732,6 +734,7 @@ const PEOPLE = [
   {id:"timothy_drury", n:"Timothy Drury", t:2, p:58, s:"consumer_stap", roles:[
     ["mezzan","Chief Supply Chain Officer","executive","v"]]},
   {id:"h_e_abdulaziz", n:"H.E. Abdulaziz AlMarzooq", t:2, p:62, s:"sovereign", roles:[
+    ["lst_aayan","Board Member","board","ns"],
     ["kia","State Minister for Economic Affairs and Investment and Chairman of the Board","board","v"]]},
   {id:"h_e_tareq", n:"H.E. Tareq Al-Roumi", t:2, p:52, s:"sovereign", roles:[
     ["kia","Board Member (Minister of Oil)","board","v"]]},
@@ -1347,6 +1350,7 @@ const PEOPLE = [
   {id:"faisal_bader_al", n:"Faisal Bader Al-Sayer", t:2, p:62, s:"conglomerate", roles:[
     ["alsayer","Chairman","board","v"]]},
   {id:"musaed_bader_al", n:"Musaed Bader Al-Sayer", t:2, p:62, s:"conglomerate", roles:[
+    ["lst_facil","Board Member","board","ns"],
     ["alsayer","Vice Chairman","board","ns"]]},
   {id:"mohamed_naser_al", n:"Mohamed Naser Al-Sayer", t:2, p:52, s:"conglomerate", roles:[
     ["alsayer","Executive Board Member","board","ns"]]},
@@ -1593,6 +1597,7 @@ const PEOPLE = [
   {id:"fahad_ali_alghanem", n:"Fahad Ali Alghanem", t:2, p:62, s:"health", roles:[
     ["daralshifa","Chairman","board","v"]]},
   {id:"abdullah_muhammed_alshatti", n:"Abdullah Muhammed Alshatti", t:2, p:62, s:"health", roles:[
+    ["lst_aayan","Chief Executive Officer","executive","ns"],
     ["daralshifa","Vice Chairman","board","v"]]},
   {id:"bader_jeraq", n:"Bader Jeraq", t:2, p:52, s:"health", roles:[
     ["daralshifa","Board Member","board","v"]]},
@@ -2710,10 +2715,55 @@ const PEOPLE = [
     ["lst_ekttitab","Vice Chairman and Chief Executive Officer Ekttitab Holding Company","executive","ns"]]},
   {id:"ahmad_mohammad_al_b_b", n:"Ahmad Mohammad Al-Qraishi", t:2, p:60, s:"realestate", roles:[
     ["lst_sokouk","Chief Executive Officer Sokouk Holding Company","executive","ns"]]},
+  {id:"ali_abulhasan", n:"Ali Abulhasan", t:2, p:60, s:"tech", roles:[
+    ["tap_payments","Co-Founder and CEO","executive","v"]]},
+  {id:"nasser_adel_mohammed", n:"Nasser Adel Mohammed Behbehani", t:2, p:52, s:"finance", roles:[
+    ["lst_facil","Independent Board Member","board","ns"]]},
+  {id:"al_hareth_abdul", n:"Al-Hareth Abdul Razzak Al-Khaled", t:2, p:52, s:"finance", roles:[
+    ["lst_facil","Non-Executive Director","board","ns"]]},
+  {id:"khaled_al_ali", n:"Khaled Al-Ali", t:2, p:58, s:"finance", roles:[
+    ["lst_facil","Executive Vice President","executive","ns"]]},
+  {id:"muhannad_mohamed_abdullah", n:"Muhannad Mohamed Abdullah Al-Sanee", t:2, p:52, s:"finance", roles:[
+    ["lst_aayan","Board Member","board","ns"]]},
+  {id:"nasser_ibrahim_borosli", n:"Nasser Ibrahim Borosli", t:2, p:52, s:"finance", roles:[
+    ["lst_aayan","Board Member","board","ns"]]},
+  {id:"ali_abduljaleel_behbehani", n:"Ali Abduljaleel Behbehani", t:2, p:52, s:"finance", roles:[
+    ["lst_aayan","Board Member","board","ns"]]},
+  {id:"sayyid_mohammad_al", n:"Sayyid Mohammad Al-Sayyid Abdul Razzaq Al-Tabtaba'e", t:2, p:62, s:"finance", roles:[
+    ["lst_aayan","Chairman of the Fatwa and Sharia Supervisory Board","board","ns"]]},
+  {id:"mamdouh_abdul_ghani", n:"Mamdouh Abdul Ghani El-Sherbini", t:2, p:60, s:"finance", roles:[
+    ["lst_nih","Chief Executive Officer","executive","ns"]]},
+  {id:"yousef_sultan_majed", n:"Yousef Sultan Majed Al-Majid", t:2, p:52, s:"finance", roles:[
+    ["lst_nih","Board Member","board","ns"]]},
+  {id:"naser_abdul_mohsen", n:"Naser Abdul Mohsen Ali Al-Merri", t:2, p:52, s:"finance", roles:[
+    ["lst_nih","Board Member","board","ns"]]},
+  {id:"zeyad_tareq_abdulmohsen", n:"Zeyad Tareq Abdulmohsen Al-Mukhaizeem", t:2, p:60, s:"finance", roles:[
+    ["lst_alsafat","Chief Executive Officer","executive","ns"]]},
+  {id:"abdul_muhsen_al", n:"Abdul Muhsen Al-Meshaan", t:2, p:52, s:"finance", roles:[
+    ["lst_alsafat","Non-Executive Director","board","ns"]]},
+  {id:"anwar_al_naqi", n:"Anwar Al Naqi", t:2, p:52, s:"finance", roles:[
+    ["lst_alsafat","Independent Director","board","ns"]]},
+  {id:"mishaal_al_jareki", n:"Mishaal Al Jareki", t:2, p:52, s:"finance", roles:[
+    ["lst_alsafat","Independent Director","board","ns"]]},
+  {id:"fawaz_al_bader", n:"Fawaz Al-Bader", t:2, p:52, s:"finance", roles:[
+    ["lst_bayaninv","Board Member","board","ns"]]},
+  {id:"walid_kamel_ahmed", n:"Walid Kamel Ahmed", t:2, p:58, s:"finance", roles:[
+    ["lst_bayaninv","Group Chief Financial Officer","executive","ns"]]},
+  {id:"heba_ereiqat", n:"Heba Ereiqat", t:2, p:46, s:"finance", roles:[
+    ["lst_bayaninv","Head of Investor Relations","executive","ns"]]},
+  {id:"michleen_nahas", n:"Michleen Nahas", t:2, p:46, s:"finance", roles:[
+    ["lst_bayaninv","Group Senior Manager - HR and Administration","executive","ns"]]},
+  {id:"mohamad_hanafi_mohamad", n:"Mohamad Hanafi Mohamad", t:2, p:46, s:"finance", roles:[
+    ["lst_bayaninv","Group Head of Legal and Compliance","executive","ns"]]},
+  {id:"ibtissam_mekkaoui", n:"Ibtissam Mekkaoui", t:2, p:46, s:"finance", roles:[
+    ["lst_bayaninv","Group Head of Risk Management","executive","ns"]]},
+  {id:"abdulkarim_faisal_al", n:"Abdulkarim Faisal Al Tameemi", t:2, p:46, s:"finance", roles:[
+    ["lst_bayaninv","Group Head of IT","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
   ["lst_oulafuel","knpc","2 of 9 board seats represent KNPC (per Oula annual report)","v"],
+  ["lst_taminv","lst_tam","majority shareholder (~80.09%, per financial-data aggregator, not an official filing)","ns"],
   ["lst_kmefic","al_thekair","majority owner (74.33%, acquired from Ahli United Bank Sept 2019)","v"],
   ["lst_urc","kipco","majority/controlling shareholder","v"],
   ["lst_boubyan","nbk","majority shareholder","v"],
@@ -2919,6 +2969,7 @@ const OWNERSHIP = [
   ["nbk_capital","nbk","subsidiary","ns"],
   ["kio","kia","subsidiary (London-based overseas investment office)","v"],
   ["shamalazzour","kia","portfolio company (5% anchor shareholder alongside PIFSS at IPO)","ns"],
+  ["lst_kamco","lst_burg","subsidiary","v"],
 ];
 
 const FAMILY = [
