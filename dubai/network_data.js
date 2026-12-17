@@ -334,7 +334,7 @@ const PEOPLE = [
     ["difc","President","political","v"]],
     note:"Dubai's financial-markets czar: DIFC, the IPO program and federal finance."},
   {id:"ahmed_saeed", n:"H.H. Sheikh Ahmed bin Saeed Al Maktoum", t:0, p:92, s:"industry", roles:[
-    ["dwtca","Chairman","board","ns"],
+    ["dwtca","Chairman","board","v"],
     ["dh_investments","Chairman","board","v"],
     ["dhre","Chairman","board","v"],
     ["dafza","Chairman, Dubai Integrated Economic Zones Authority (DIEZ)","board","v"],

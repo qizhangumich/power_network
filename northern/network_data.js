@@ -402,7 +402,7 @@ const PEOPLE = [
   {id:"matar_al_blooshi", n:"Matar Al Blooshi", t:2, p:52, s:"industry", roles:[
     ["airarabia","Independent Member","board","v"]]},
   {id:"dr_ohoud_shehail", n:"Dr. Ohoud Shehail", t:2, p:52, s:"industry", roles:[
-    ["digital_ajman","Director General","executive","ns"],
+    ["digital_ajman","Director General","executive","v"],
     ["airarabia","Independent Member","board","v"]]},
   {id:"mohamed_omran_alshamsi", n:"Mohamed Omran Alshamsi", t:2, p:62, s:"finance", roles:[
     ["al_qasimi_fdn","Chair of the Board","board","ns"],

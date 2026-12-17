@@ -361,7 +361,7 @@ const PEOPLE = [
     ["boodaicorp","Vice Chairman","board","v"],
     ["jazeera","Chairman","board","v"]]},
   {id:"alshamlan_kfh", n:"Khaled Yousef Alshamlan", t:2, p:72, s:"finance", roles:[
-    ["kfh_capital","Chairman","board","v"],
+    ["kfh_capital","Vice Chairman","board","v"],
     ["kfh","Group Chief Executive Officer","executive","v"]]},
   {id:"aleidan_koc", n:"Ahmad Jaber Al-Eidan", t:2, p:68, s:"energy", roles:[
     ["koc","Chief Executive Officer","executive","v"]]},
@@ -381,7 +381,7 @@ const PEOPLE = [
 
   // ===== ADDED SEP 2026 — KEY MINISTRIES PREVIOUSLY MISSING FROM THE MAP =====
   {id:"alroumi_oil", n:"Tareq Al-Roumi", t:1, p:76, s:"energy", roles:[
-    ["spc_kuwait","Minister of Oil and Chairman of Kuwait Petroleum Corporation","board","ns"],
+    ["spc_kuwait","Minister of Oil and Chairman of Kuwait Petroleum Corporation","board","v"],
     ["moo_kw","Minister of Oil","political","v"],
     ["kpc","Chairman of the Board","board","v"]],
     note:"Appointed Minister of Oil on 29 October 2024; the portfolio carries the ex officio KPC board chairmanship."},
