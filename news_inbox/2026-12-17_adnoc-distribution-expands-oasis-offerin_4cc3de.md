@@ -1,0 +1,5 @@
+# ADNOC Distribution expands Oasis offerings
+source: Zawya
+url: https://news.google.com/rss/articles/CBMilgFBVV95cUxPb1JTQzFXeFN4TGlEc0U0NnhrZEJOejFWT09NRmRNZUdJNFpKb1hxeUd5S0VGYUxXOHV3LUZ4bnZWdTFzMjZIVGFZUkQ5SW1JczNTdFdxdHJwS3lIbGMtRWlaRHNHY3VNcjhDTzVxU292RGdXOXJyTG1xdWF2NXhVNkZTZlVjcVZwMFEyM2xTcmRlRDYwbHc?oc=5
+
+ADNOC Distribution expands Oasis offerings    Zawya

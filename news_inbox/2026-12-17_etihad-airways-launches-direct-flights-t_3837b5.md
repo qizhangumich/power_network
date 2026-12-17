@@ -1,0 +1,5 @@
+# Etihad Airways launches direct flights to Gothenburg, Bucharest
+source: Zawya
+url: https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFo4ajhBbGtSY3hSZzI3ZUFOM1RoaUxITkpwOUg0aF91Z2k4Nks3S29TMkRYcWt4ZzhvQ3AyTGtLYUFLbVBkajFWZ0NPdzRUUFg1dWI3cXhVYUtXMzVQSWIzaEJCYXhjY1JTaWttUXdkX2h4SWYyWjA3M090RXpEbWRmOWREUkhqZ3RVUmFDZkJ1cEpSMjdzM3ROZ0pSUC1ZTTd3RFAyYw?oc=5
+
+Etihad Airways launches direct flights to Gothenburg, Bucharest    Zawya

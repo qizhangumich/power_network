@@ -1,0 +1,5 @@
+# ADSB launches second BR71 Mk II corvette for Angola
+source: Janes Defence Intelligence
+url: https://news.google.com/rss/articles/CBMivAFBVV95cUxQTEJNV2xWMGhKNm9Gc3ZhdUxwcUtyRzlpeVVnZEJKbmRXUGVna2hKbDFaMUdaZklmQXA2VTRmZk1odFdGRFlXQUVDMjU0OEtUOVVOTFc4TWQzMFVPVVVKV3EtMzZzNy1SWF9ONDR5TVUyaXdGVFR2OXlxdy1Db211eG94RmVhVzFuMHpNVkxDRUV0TURHbnhJTTJQWnZTOWNHZlptSk1mUTl1ZW1TN1A2VldCTjY1TTNYeUxveg?oc=5
+
+ADSB launches second BR71 Mk II corvette for Angola    Janes Defence Intelligence

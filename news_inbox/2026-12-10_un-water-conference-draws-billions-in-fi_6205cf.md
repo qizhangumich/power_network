@@ -1,0 +1,5 @@
+# UN water conference draws billions in financing plans, but focus turns to delivery
+source: Reuters
+url: https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFp1YmsyZ2djdjRaNW9hb0VNM01IQUdBZ2dLTWtmV2VmbzJHanQyLVNjeGFQdHJkYnlIeWdQNlhodkNBdWJWMTJTZ3h3bXMwZ01WREVpT2J6bUxpYldkazJfVDZRLTFBN3VjVUJjSFBQeVVfaXM2MjAyOTY3ekdYRkROd1FDMEptN3hkT1hZbEw4S1ZuNHRxSGhXS3FGUl9KdFBNSkFDcUk1a2I4eXhQeTdjSkh4NGVMeEJQTTdGdEJuNzhNaXlN?oc=5
+
+UN water conference draws billions in financing plans, but focus turns to delivery    Reuters

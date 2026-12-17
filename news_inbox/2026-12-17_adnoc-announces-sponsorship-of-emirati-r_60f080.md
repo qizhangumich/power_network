@@ -1,0 +1,5 @@
+# ADNOC Announces Sponsorship of Emirati Racing Driver
+source: Rigzone
+url: https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXNxVnlHWF9YSWxPVUtzLTVhdUplWTBzNGZoWDUyZ3Z6bHBVOEVpSGtqUlZFWXVJWFpQaThBbThRNG4zVFc4dkFuM1pUdkRwNkhBZmlIYTBsSTZpcm5XVFptLUV0X3hsLS1zNXdOaW9ZMU83UG5YSXp5ODd1aWZNbmhld3l1VXEtbVM5RkdnNjgyeHRKM0o1V05GcklfUVBsQXBlbUtza0FpMFZFT0E?oc=5
+
+ADNOC Announces Sponsorship of Emirati Racing Driver    Rigzone

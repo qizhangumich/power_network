@@ -1,0 +1,5 @@
+# LANXESS and ADNOC Distribution Partner to Accelerate ADNOC Voyager's Expansion into Aviation, Data Centers and Specialty Applications
+source: First India
+url: https://news.google.com/rss/articles/CBMiigJBVV95cUxNejd3V2tJUEhoUktfb3JFWkQwLTNUYUlIcmluQXpQSExqYXlKWGFLZlFpblU1dURvQVJZS3ZpX0ljSHlfS3RudjRhYnREeWJwNnF3NzVqZ3lTeHcxQlVKQjF6WEh2aXBIVHFmUGd2N1pQRnJ1cWxVS2pQRnBhejBWT2ZGT0I0YTF3anNjcEgtR2hyZGh3Y0VzWjlXcXhhTGtKRzg4Z0pjOGN1cGtsMkhhOG1EWnRtek1tbHBZdUFyNTZvaWJ2T0M1b1pQelZTcktaWHNVRFVzQzAxa3puYm9laVlWM1c0dFFjaWpmN3psSnNTNWxlWlJpWk9lQ0VEd3VKX1RLckptd1pfQQ?oc=5
+
+LANXESS and ADNOC Distribution Partner to Accelerate ADNOC Voyager's Expansion into Aviation, Data Centers and Specialty Applications    First India

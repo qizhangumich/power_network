@@ -1,0 +1,5 @@
+# Etihad Airways launches year-round Gothenburg–Abu Dhabi flights
+source: Aviation24.be
+url: https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWZ1Q1l4eVgwbUh1Sm9Xc2JMR05JMWtOeXh2U1lTcGh4WnlXLUpOdjIxZjJnamR0eFFZbWJJMmNwdG1qMDRSX21XSUlNb2ZycUN0U0NIVnpKUExRdUxUd1VaRFRvUk1aQklmUTN4aVNhQktRZ3J3U0FqdW55NExEcFR0cWlMWHN1STN0MWpEREFualJheDA3cUNhOWR2QndnVEVHVnZxRWNBR1ZXMTdrbmdNekU?oc=5
+
+Etihad Airways launches year-round Gothenburg–Abu Dhabi flights    Aviation24.be

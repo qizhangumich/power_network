@@ -1,0 +1,5 @@
+# Aldar Properties : and Arada sign the agreement to develop a Reem Hospital on Yas Island
+source: www.marketscreener.com
+url: https://news.google.com/rss/articles/CBMiywJBVV95cUxOUXBaNi1EVUFaT1BEcURGc2Qwby1aaFR3UE9HYy00UVhxZzl4dVpnYUp3QUJFdjJoYWczd3I2WEluUHBvQzVWWGJ2VnIxbDhJRlVNRC1BWTRWVEZhcTZ5M3NlZ2czeHVEQ0RHSm0xNFlsWlVseFFTN3I1THJRR2xaMTFtWU5VWlNQWE1lZlJJeng0UE9nUnpCNUpZVzh3Mms1YmJucDJTZWdqMklqamExU0VUYmFha2FlamktTmg1SDNxR2pyY1Y5SldRUFVma2NUTUVUWllJQmlDT1pyTDZEQ3JpTTVRaVZNZXM3V2lQOFk5YjFZRXBBNkYtRnliQ3Q3NmlYWHhYbXFoYlVjdHBXdlpuUmVPN1FMMmdGQjgtcVJQRG5lcGpfdnFhaWhOcEtrcHFaWTM1c2hvOXBRMkEydHhRdXA4WmtUVTFZ?oc=5
+
+Aldar Properties : and Arada sign the agreement to develop a Reem Hospital on Yas Island    www.marketscreener.com
