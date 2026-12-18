@@ -1,0 +1,5 @@
+# Adia invests in yet another Indian IPO, Indian engineering giant plants flag in Abu Dhabi, 2PointZero sells stake in Egyptian firm, and more Dubai South activity
+source: EnterpriseAM
+url: https://news.google.com/rss/articles/CBMipgJBVV95cUxOUzV4MXQwWFpSdWhVNGd2TEdwX1FocDBiTElIWVA2aTdOTHU5c0Z1ZVFiU2M2R1ZkT2pSTXVVaGRsQzc3b05uMDFhZ2NJM19DbWRfdkFqTGtuMHE2NjQtRnE3OGR4dEdZa3lyVWJ5cVd1eVY0LXlnYUtlSjBndGpLZ3ZPZFRlQlRPMjc2Qm1CV1J1azVNeFp5SjdzRjJHYlVSWUU3a21jQTluTzBvdWJNdEZkMnhGbkpxQU40Z0Vyc2FuSjVhZng2N24wYmhSNmU0SmNVakI2UFBUV216cXNqaTBpcC11VUd3NVFMOWUwZXRyUGktNzRwd29pdmRJY1N6NjJlRHNuOUN4YVJ0c0NKeldSdmVxTVZsQ1NEemZRWHNCLS0tMlE?oc=5
+
+Adia invests in yet another Indian IPO, Indian engineering giant plants flag in Abu Dhabi, 2PointZero sells stake in Egyptian firm, and more Dubai South activity    EnterpriseAM

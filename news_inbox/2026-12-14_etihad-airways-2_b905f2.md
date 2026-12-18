@@ -1,0 +1,5 @@
+# Etihad Airways (2)
+source: The Romania Journal
+url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMHRrRXkwSXpFSHVNUEF4MERST0ZMWGk4amh1QzhHS3U2eXNqYlc0dFRHUXYzRTlUZFlnalp5Zzd3TUxZaDRkT2JneXlUN1BNQmRwSWxBYzljMHVNUkc1SkJqRFFwNV9VMDRjd1h5bXJLeTZGWmoxNkpZcHpLWjZjdWpucEw2NjJ1cGZDdXBvNDZ2R09JVzc5eTNOSTh2WjE1MmN3akJUUzlONlZvaXBaN1h4UjlmN09nZExVdkdwUHF0UQ?oc=5
+
+Etihad Airways (2)    The Romania Journal

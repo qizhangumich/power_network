@@ -1,0 +1,5 @@
+# Kepler Weber says tender offer launched by Mubadala-linked fund was not carried out
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi6AFBVV95cUxNT1gyV0p2bXM3Zmw0aDdPdXdYYWdRdjgyc1lsNktiNjhLYndSRHhCX2I2NjVVOWhDS1ZCMjFMNXhhamVXVDJaYmpxQUdfemRnV0t2QVNjZWFGQWo3YW5yei1aaVd3Q0lXOGMzaTAtMHpPVEwwdmJMUHlia2pheEFIT1ZTYnlnSXdKUUtMUjBwWTZOb3pnX3NHX3czaVMtSkhTX0VuR3JRV2k2bUdhRm1iYmE4V0J6RW9FRHh6dEVQdlRwYzZqZ3RzbnVRUmFvYzdmdkVrcV9EWWZNcG1tcWFnSXUwUmxwMDJ0?oc=5
+
+Kepler Weber says tender offer launched by Mubadala-linked fund was not carried out    TradingView
