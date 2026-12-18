@@ -1,0 +1,5 @@
+# Etihad Engineering and FL Technics partner to boost aviation training
+source: Aviation Business News
+url: https://news.google.com/rss/articles/CBMixAFBVV95cUxNMjRpaDdqQ196dHZld1F1cXA4MlpTSFlZQ0Jhd1ZLcXNlVzhQaXNXOEMtOTFRTkpxOUhhelNKQkpiMU4zRTJJcE83alNJTEhSeHBkRERITmJhR2tkNnhJendNU1M1YmxVWERpZmVLeXlNanZBWWZlWUNHZ2d0U1hfSllUTDE5QlV3dXltQXBieER4c0tmdDVHQ0cxeFdHNVkyU3EtQmlIZ1J3QnQzakR6T1NMMHVZT2Z6Q2RpZXlrUXJYN2cz?oc=5
+
+Etihad Engineering and FL Technics partner to boost aviation training    Aviation Business News

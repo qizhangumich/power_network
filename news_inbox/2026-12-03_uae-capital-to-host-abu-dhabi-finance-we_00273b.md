@@ -1,0 +1,5 @@
+# UAE capital to host Abu Dhabi Finance Week as it draws investment despite Iran war
+source: The National
+url: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPamtXZ3Nuck95dldfdGFMTFlValEyRGY3Q0VDcWdDbWZrYi1TNDZKWDFTUWlmUGJlODNOT1RaYktyek5zUkNZQ1hTeGY2dzZ0SzVvTFdQS1NDbTN1WkVuZlhlLVppOHNKaldwVko2dFptdnBhOW1YSmItMFhKMm5aeGMyZ3ltTk0zenljY2ZlSkpJVkpTY2FwRDhoVTlPcU5naGhNeE9qVW9hWi1UWllJMWdMb1BXSHNLbUo3Y3Q5bDZabVBfUnJLSGExRVNoNDdkMU1pQkI5N3VEN2c?oc=5
+
+UAE capital to host Abu Dhabi Finance Week as it draws investment despite Iran war    The National

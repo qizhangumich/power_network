@@ -1,0 +1,5 @@
+# Etihad Airways launches the A321LR service to Gothenburg: the first direct route between Sweden and the UAE, with no winter break
+source: Air Journal
+url: https://news.google.com/rss/articles/CBMijgJBVV95cUxQWTN4WEswNXN6MWVNZGJwM25QYndBSHZJejg0TkFzNVlvcXk1Mk9mZHk1SXRrVVVwSUkxbWZUcFU4cnlTMFhhUlRaRF96VG9Jb2RrYktVak1tVm01MGtoSFZSeVF4Q0l1RHE1MmQ1Mzh0aHhvMm12bVBFNnVLSnJxUzJqdm5EelhXaXJ2TDhaTGJsNnV5ZDY1RjRRSzRxclZxTUNBQ3BZUUlsX0lnSFpxRTBsQUE5em00YWhPUVk0ZWJLdUVWS01HVTROb1VHUlI2alVkWVdaQ0NHQ0I3VjRkempURnJqckZ3UUMwS1A3YmVrMGJ3enNzcjNGMzJ4ZlZnV21vbkdLd2tpTmRwN3c?oc=5
+
+Etihad Airways launches the A321LR service to Gothenburg: the first direct route between Sweden and the UAE, with no winter break    Air Journal
