@@ -1,0 +1,5 @@
+# ADNOC and Comera expand supplier financing program to support UAE industrial growth
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQkZ6bVdkUFplTTZkdUthdGRJQnFtaTlqZkk4Mkx5dVd1eU9UMk41R2hDYUxTOFRVamNxQ0tINmY2TU1wSEN3czQ0dWdNQTdXVklodmk4dEhJRmlBVGQxeTdwZktpWjBfZHYtQXpyQ29KejVxd1hxMHkwM29GNW9CUF9OcGhfR2hlYWFTX2E5Z0VlSWd1bElUdWxnaXFndHJTMDFTb21QOHBoVXR4SnE0YTRZRVA2M2Q0NENLY21TUldlWGtCZ3pIemF2S2FGUVRUU0Z5OHhpWXprbHpnbkE?oc=5
+
+ADNOC and Comera expand supplier financing program to support UAE industrial growth    Zawya

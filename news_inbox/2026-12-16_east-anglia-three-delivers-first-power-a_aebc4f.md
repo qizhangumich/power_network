@@ -1,0 +1,5 @@
+# East Anglia THREE delivers first power as Berwick Bank B and Dogger Bank A reach milestones
+source: Offshore Magazine
+url: https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbXNHSm5lY0F2Qy1IaF9NZkFPVkllY2FCektQMG9vUW5WanhIdWRGVHVWTTFqUUxBc0dyd2kxVEVRVm9WSHk3eWFPdzI1aEd4Z3NVZ292RmR6Qko0aWNuVko3ck9LVWloOW10OG9qWjZhcWk3RThUMDcyQ2s5NHJyTGRrOVM2N05EUWtsTUg3N1h4dFJoVURvM3d4ZDB6U2hBUmF1ZnNYcGwzeE9WeG1BM2NpWUtNamZxeHJSeTNvVUhsb0FacDRlOFpkdkNWdkhoTkhqVThIWEJQVElGR2hxM3pTdExGd0VENE5LSGFJRU1JMG5KZ19ieGl2VTE1SUE?oc=5
+
+East Anglia THREE delivers first power as Berwick Bank B and Dogger Bank A reach milestones    Offshore Magazine

@@ -1,0 +1,5 @@
+# Etihad Airways expands European network with daily flights to Malta
+source: Aviation Business Middle East
+url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd0o0X1AzYXlkdFl5aWFtUVhGRzMzcGtfMFVHSHJmY0NPR1BrQkdZUFNmYjVoYkIySmtmeTcxQzVyVFF3N2wyeDVraHdvREl4NWF2Tms3Smh5SWktMWVESFBnT01xQWNrNVd5NEZWb0tQMUVrU3BzZWZXQnVYa2ZjSXVRcjdldW1fLXV6ZU5vMlRyMnQ2Zkk1VThGUU40TXA4Y1RGT3FRRW5DcjA?oc=5
+
+Etihad Airways expands European network with daily flights to Malta    Aviation Business Middle East

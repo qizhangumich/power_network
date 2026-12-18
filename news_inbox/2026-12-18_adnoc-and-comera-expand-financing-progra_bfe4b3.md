@@ -1,0 +1,5 @@
+# Adnoc and Comera expand financing programme to support UAE industrial growth
+source: The National
+url: https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMFVlUXdxUnUzQUh3RDJ3N0xOX2M4X2RjYlBfTnJuMFlPVENXMnRVMmIyX3ZPNHhyZ2E1Q0d2ODZPeU1sOFJldlV1NHZZUmFrR01HTEZYbWhDWVB4NENIYjNDaWRLM3FZRGNQanpLMnhBZGQ0anZSVmV4ODNIQVJ5UUxPcWdHRUdDZDFvXzhqV2JrV193SDNTUl96MnNtR25qbGJxWUVGcnhsYVJsT19sWkI0aWJ0VThPQnViOEZxVXhMbE1UOW5wZ3EzMER3aUxLemc?oc=5
+
+Adnoc and Comera expand financing programme to support UAE industrial growth    The National

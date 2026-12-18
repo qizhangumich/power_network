@@ -1,0 +1,5 @@
+# ADNOC and Comera expand supplier financing program to support industrial growth
+source: صوت الإمارات
+url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdU01ZkVrU1FSSlNKUzFJdzJvYTZjMlpiX2NCYm42SklGUWlGdEFPSHRoaWZSM0VUYWtIMEhSV0lWaUNaWUdGZE1HakZyTTN6ZVdXdGVhRkpXYWhyUmRSNV9MT3RKd096eUQtMGg0MUJWR05VRWFFQi0tcFRyQUJYeEVMNE5aU2JRTDV1UlVPMm11MVdvOE5Vbllrd2V4emVUa01tUXlYZWFIb0Q0NkN4aGVRSGtXbG1GVW5SZ3ZnNkcxOUpnYTdxWXNzeVdPR2Jk?oc=5
+
+ADNOC and Comera expand supplier financing program to support industrial growth    صوت الإمارات

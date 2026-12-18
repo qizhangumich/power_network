@@ -1,0 +1,5 @@
+# Space42, Here Technologies partner on mapping and autonomous mobility
+source: Telecompaper
+url: https://news.google.com/rss/articles/CBMisAFBVV95cUxQQVhySEZ4UjdLdnRvNS1HSmVpal9GNHZIOGJUZ0dsU0lkWWZrdzI5cEFkeXg1WU52NzVLaWp5eGhCZy0tWnBFVnpnZDJXdERLdGtKY0VJYnFYQ245enFOQ211ekxINlVFZG1jUDNVelNVVXZQRUcwN0txUm9FYUVwS2dabngwaE5NczYwR2Z1RjNVMEhOOTFHTFd2dVFDVGJlY3BZVHZZaFZzVVY5LW5HYg?oc=5
+
+Space42, Here Technologies partner on mapping and autonomous mobility    Telecompaper
