@@ -1,8 +1,5 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
-HERE Technologies,2,abudhabi,pending,2026-12-16,2026-12-16,Space42 signs MoU with HERE Technologies for mapping projects in UAE and Africa
-Transport Ministry,2,qatar,pending,2026-12-11,2026-12-16,Transport Ministry launches drawing competition for National Day celebrations
-Carlyle Group,2,qatar,pending,2026-12-10,2026-12-16,"Doha Bank, Carlyle Group explore new opportunities for strategic collaboration"
-Chamber of Commerce,2,qatar,pending,2026-12-10,2026-12-16,"Qatari Businessmen Association meets with Spanish Chamber of Commerce, leading Spanish companies operating in Qatar"
+Reem Hospital,2,abudhabi,pending,2026-12-17,2026-12-18,Aldar Properties : and Arada sign the agreement to develop a Reem Hospital on Yas Island
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
 Abu Dhabi Investment,4,abudhabi,rejected,2026-09-28,2026-10-11,A subsidiary holds the shares behind Abu Dhabi Investment Authority’s Eikon Therapeutics (EIKN) stake.
@@ -10,6 +7,7 @@ Than Financial,4,abudhabi,rejected,2026-09-26,2026-09-26,Man City chairman Khald
 Airport and King Khalid International Airport,4,saudi,rejected,2026-10-08,2026-10-08,text-parsing fragment of two headline-adjacent airport names
 Hamad University for Military and Technology,4,qatar,rejected,2026-09-29,2026-09-30,"HH the Amir Issues Amiri Decision Establishing, Organizing Tamim bin Hamad University for Military and Technology Sciences"
 Hutchison Ports,3,oman,added,2026-12-01,2026-12-13,Hutchison Ports Sohar plans US$235 million terminal investment
+Meteorology Department,3,qatar,rejected,2026-12-02,2026-12-17,Meteorology Department warns of poor horizontal visibility
 AWR Logistics,3,dubai,added,2026-12-07,2026-12-07,AWR Logistics and AD Ports Group to Strengthen Automotive Logistics at Fujairah Terminals
 Abha International Airport,3,saudi,rejected,2026-10-08,2026-10-08,Saudi Arabia: Attacks target facilities at Abha International Airport and King Khalid International Airport
 Civil Defence and Ambulance Authority,3,oman,added,2026-10-14,2026-10-14,HM inaugurates new identity of Civil Defence and Ambulance Authority
@@ -24,6 +22,7 @@ TAQA Water Solutions,3,abudhabi,added,2026-09-09,2026-09-09,TAQA Water Solutions
 Masdar City,3,abudhabi,added,2026-08-26,2026-09-03,"Masdar City Launches Emirati Package to Empower National Entrepreneurs, Aligning with Emirati Women's Day and the Year of Family"
 Dubai Healthcare City,3,dubai,added,2026-09-10,2026-09-11,"Dubai Healthcare City begins work on Dh3b Creek GardensMore than 1,400 homes planned in a 127,000-square-metre community overlooking Dubai C"
 SNB Capital,3,saudi,added,2026-09-03,2026-09-05,SNB Capital North America Index Fund
+HERE Technologies,2,abudhabi,rejected,2026-12-16,2026-12-16,Space42 signs MoU with HERE Technologies for mapping projects in UAE and Africa
 Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-14,DEWA Picks Masdar for $2.98 Billion Solar Park Phase Pairing 3.2 GW of PV With 9.6 GWh of Storage
 Space42 Partners,2,abudhabi,rejected,2026-12-07,2026-12-07,Space42 Partners with Amazon Leo to Launch LEO Broadband Services in UAE by Q4 2027
 President of World Bank Group,2,abudhabi,rejected,2026-12-03,2026-12-03,Khaled bin Mohamed meets President of World Bank Group
@@ -31,11 +30,13 @@ Rashid Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-12,DEWA Awards Seventh 
 Coventry City,2,oman,rejected,2026-12-05,2026-12-06,Man United v Coventry ​City delayed after protest at Carrington training ground
 Two American Airlines,2,oman,rejected,2026-11-28,2026-11-28,Two American Airlines planes clip wings at airport
 York City,2,oman,rejected,2026-12-05,2026-12-07,New York City chef dies after being beaten by teens in subway station
+Transport Ministry,2,qatar,rejected,2026-12-11,2026-12-16,Transport Ministry launches drawing competition for National Day celebrations
+Carlyle Group,2,qatar,rejected,2026-12-10,2026-12-16,"Doha Bank, Carlyle Group explore new opportunities for strategic collaboration"
 Liberty Strategic Capital,2,qatar,rejected,2026-12-10,2026-12-11,QCB governor meets Liberty Strategic Capital founder
 Gujarat Energy,2,qatar,rejected,2026-12-02,2026-12-02,QatarEnergy signs 10-year LNG supply agreement with India’s Gujarat Energy Limited
 Bank of England,2,qatar,rejected,2026-11-29,2026-12-15,"Bank of England may not enter tightening cycle, says QNB"
 Qatar-Uzbekistan Joint Business Council,2,qatar,rejected,2026-12-06,2026-12-07,Qatar-Uzbekistan Joint Business Council focuses on expanding trade opportunities
-Meteorology Department,2,qatar,rejected,2026-12-02,2026-12-08,Meteorology Department forecasts start of winter season in December
+Chamber of Commerce,2,qatar,rejected,2026-12-10,2026-12-16,"Qatari Businessmen Association meets with Spanish Chamber of Commerce, leading Spanish companies operating in Qatar"
 Chair of Siemens Energy,2,qatar,rejected,2026-12-03,2026-12-03,QFZ CEO meets with Chair of Siemens Energy Supervisory Board
 RAK Water City,2,northern,rejected,2026-12-03,2026-12-03,Gotion signs MoU for RAK Water City unlocking Mena green value
 Siemens Energy,2,saudi,rejected,2026-12-01,2026-12-04,"Siemens Energy signs $1.5bn Saudi grid deal, expands Dammam factory"
@@ -97,7 +98,6 @@ Asian Infrastructure Investment Bank,2,qatar,rejected,2026-09-28,2026-09-28,"Asi
 Jamjoom Pharma,2,saudi,added,2026-10-11,2026-10-15,already mapped as lst_4015 -- promoted (listed-company promotion) with real name/power/leadership this round
 Jaber Hospital,2,kuwait,added,2026-10-12,2026-10-15,Jaber Al-Ahmad Al-Sabah Hospital (Kuwait MOH
 UAE-listed MAIR Group,2,,added,2026-09-24,2026-09-24,UAE-listed MAIR Group to acquire 70% stake in Espressolab owner Eslab
-Oman Investment,2,oman,rejected,2026-09-24,2026-09-24,Oman floats $7bn of tenders for private sector
 High Altitude Platform Systems,2,abudhabi,rejected,2026-09-23,2026-09-23,Space42 and Telespazio Ibérica Begin Wildfire Monitoring in Spain supported by High Altitude Platform Systems
 Special Economic Zone,2,oman,rejected,2026-09-23,2026-09-23,His Majesty the Sultan visits Special Economic Zone in Duqm
 Riyad Capital,2,saudi,added,2026-10-03,2026-10-12,Q3 2026 earnings forecasts: Riyad Capital -- added as riyad_capital
@@ -172,12 +172,15 @@ Saudi Investment Bank,2,saudi,rejected,2026-09-03,2026-09-04,Saudi Investment Ba
 BlueFive Capital,2,abudhabi,added,2026-09-11,2026-09-12,Abu Dhabi’s BlueFive Capital acquires 30% stake in supercar producer Bugatti Rimac
 ATL Partners,1,abudhabi,rejected,2026-11-27,2026-11-27,ATL Partners Completes Recapitalisation of Arrive Logistics Stake with Mubadala Capital
 Deputy Group,1,abudhabi,rejected,2026-12-08,2026-12-08,"Panel - Remarks by Deputy Group CEO, Mubadala Investment Company Waleed Al Mokarrab Al Muhairi"
+African Energy,1,abudhabi,rejected,2026-12-17,2026-12-17,Morocco: New details of wind IPP finance and procurement
 Taweelah C Power,1,abudhabi,rejected,2026-12-01,2026-12-01,Linklaters advises TAQA on landmark US$2.1bn Taweelah C Power Project in Abu Dhabi
 Port Technology,1,abudhabi,rejected,2026-12-16,2026-12-16,AD Ports Group delists from ADX after ADQ takeover
 Adnoc Logistics,1,abudhabi,rejected,2026-12-02,2026-12-02,Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze
 Al Seer Marine,1,abudhabi,added,2026-12-14,2026-12-14,Abu Dhabi's Al Seer Marine becomes majority investor in global yachting fund
 Singapore Airlines,1,,rejected,2026-12-16,2026-12-16,Middle East flights: Singapore Airlines and Cathay Pacific extend suspensions
 Transitional Sovereignty Council,1,oman,rejected,2026-12-03,2026-12-03,HM sends written message to Sudan’s Transitional Sovereignty Council Chairman
+Mexico City,1,oman,rejected,2026-12-18,2026-12-18,A person dressed as the Grinch holds a gingerbread man decoration amid Christmas lights at Zocalo Square in Mexico City. - AFP
+Qatar Financial,1,qatar,rejected,2026-12-17,2026-12-17,"National Day/ CEO of Qatar Financial Centre to QNA: National Day is Exceptional, Cherished Occasion to Reflect Qatar's Journey, Achievements"
 Social Development,1,qatar,rejected,2026-12-05,2026-12-05,Doha Forum 2026: Minister of Social Development and Family Calls for Greater Inclusion of Women and Girls with Disabilities
 Communications and Information Technology,1,qatar,rejected,2026-12-01,2026-12-01,Minister of Communications and Information Technology Discusses PP-26 Outcomes with ITU Secretary-General
 Hamad International Airport,1,qatar,rejected,2026-12-15,2026-12-15,Hamad International Airport shares baggage packing tips for holiday travellers
@@ -187,10 +190,11 @@ Ebara Elliott Energy,1,bahrain,rejected,2026-12-04,2026-12-04,Ebara Elliott Ener
 Moon World Resorts,1,bahrain,rejected,2026-12-13,2026-12-13,Moon World Resorts picks SmartPixel as exclusive 3D tech partner
 Egyptian Exchange,1,,rejected,2026-11-29,2026-11-29,Misr Life Insurance announces EGP 12.80 per share as the final offer price for its IPO on the Egyptian Exchange
 UAE Ministry,1,,rejected,2026-12-01,2026-12-01,UAE postpones new music-licensing fees for businesses due to start December 1
+Oman Investment,1,oman,rejected,2026-12-17,2026-12-17,Oman Investment Authority launches third Spanish-Omani fund targeting $224mln
 OPEC Fund,1,kuwait,rejected,2026-12-05,2026-12-05,"Kuwait's ambassador to Austria, OPEC Fund chief discuss cooperation"
+Bank of Japan,1,kuwait,rejected,2026-12-18,2026-12-18,Bank of Japan raises rates to 31-year high to counter inflation
 SriLankan Airlines,1,abudhabi,rejected,2026-11-24,2026-11-24,"China to suspend Etihad Airways, SriLankan Airlines Shanghai route from Aug 17"
 Arrive Logistics,1,abudhabi,rejected,2026-11-23,2026-11-23,ATL Partners completes partial exit of Arrive Logistics to Mubadala Capital
-Qatar Financial,1,qatar,rejected,2026-11-23,2026-11-23,Court affirms Qatar Financial Markets Authority's power to approve board candidate lists
 Undersecretary of Ministry,1,qatar,rejected,2026-11-23,2026-11-23,"Undersecretary of Ministry of Sports and Youth, Minister of Sports of Cote d'Ivoire Discuss Cooperation"
 Riyadh Airport,1,saudi,rejected,2026-11-22,2026-11-22,Riyadh Airport latest update: IndiGo extends flight cancellations
 Zam Elect Properties,1,,rejected,2026-11-22,2026-11-22,5.Zam Elect Properties wins Top Property Seller Award 2026 from Shah Rukh Khan
@@ -198,7 +202,6 @@ President of Olympic Council,1,qatar,rejected,2026-11-21,2026-11-21,Acting Presi
 Council of Asia,1,qatar,rejected,2026-11-21,2026-11-21,Acting President of Venezuela Meets President of Olympic Council of Asia
 Deutsche Bank,1,,rejected,2026-11-19,2026-11-19,"Deutsche Bank leak: What was exposed, and who’s probing2h ago3m read"
 Commerce Ministry,1,oman,rejected,2026-11-19,2026-11-19,"ROP, Commerce Ministry issue public and commercial guidelines ahead of National Day"
-Mexico City,1,qatar,rejected,2026-11-18,2026-11-18,Years of Culture and JEDARIART Bring Qatari Artist Huda Basahal to Mexico City for New Public Mural
 Mubadala and Centerbridge Partners,1,abudhabi,rejected,2026-11-17,2026-11-17,Mubadala and Centerbridge Partners Move to Acquire Canaccord Genuity Wealth Business in the UK and Crown World
 Space42 and IEC Telecom,1,abudhabi,rejected,2026-11-16,2026-11-16,Space42 and IEC Telecom open a new chapter for L-band
 ADNOC Partners,1,abudhabi,rejected,2026-11-16,2026-11-16,ADNOC Partners With OpenAI and G42 to Expand AI in Energy Operations
@@ -231,7 +234,6 @@ International Monetary Fund,1,oman,rejected,2026-11-02,2026-11-02,OCCI receives 
 Gateway Gulf Investment,1,bahrain,rejected,2026-11-02,2026-11-02,GOLDEN GATEWAY: HRH Prince Salman inaugurates Gateway Gulf Investment Forum 2026
 Fourth Qatar Real Estate,1,qatar,rejected,2026-11-01,2026-11-01,"Fourth Qatar Real Estate Forum Tops QAR 1 Billion in Sales, Doubles Last Year's Total"
 Secretary-General of Ministry,1,qatar,rejected,2026-11-01,2026-11-01,Secretary-General of Ministry of Foreign Affairs Meets Finland’s Under-Secretary of State for Foreign and Security Policy
-Bank of Japan,1,qatar,rejected,2026-10-31,2026-10-31,Bank of Japan says inflation hit 2% target after 13 years
 Woodside Energy,1,,rejected,2026-10-31,2026-10-31,QatarEnergy signs LNG purchase deal with Woodside Energy
 Met Department,1,kuwait,rejected,2026-10-30,2026-10-30,"Met Department warns of thundery rain, dust and rough seas"
 Sharjah Airport,1,northern,rejected,2026-10-29,2026-10-29,"Sharjah Airport plans integrated check-in, VIP services2m read"
@@ -260,7 +262,6 @@ Social Development Ministry,1,oman,added,2026-10-18,2026-10-18,Social Developmen
 Sustainable Development,1,qatar,rejected,2026-10-18,2026-10-18,"Qatar: Continued Exploitation of Natural Resources in Occupied Palestinian Territory, Syrian Golan Poses Obstacle to Sustainable Development"
 Turkish Airlines,1,bahrain,rejected,2026-10-18,2026-10-18,"Turkish Airlines, CFM sign MoU for over 600 LEAP-1B engines"
 FIFA Council,1,qatar,rejected,2026-10-17,2026-10-17,QFA takes part in FIFA Council's 37th meeting
-African Energy,1,abudhabi,rejected,2026-10-16,2026-10-16,"ADNOC Makes Strong Debut at African Energy Week 2026, Signals Growing Ambitions Across Africa"
 Bank of China,1,qatar,rejected,2026-10-15,2026-10-15,"Qatar Central Bank, People’s Bank of China sign agreement to extend local currency swap"
 Clear Channel Outdoor Holdings,1,abudhabi,rejected,2026-10-14,2026-10-14,"Clear Channel Outdoor Holdings, Inc. Announces Completion of Acquisition by Mubadala Capital"
 Al Ain International Airport,1,abudhabi,rejected,2026-10-14,2026-10-14,Al Ain International Airport renamed to Tahnoun International Airport

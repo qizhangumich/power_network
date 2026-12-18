@@ -635,6 +635,12 @@ const INSTITUTIONS = [
   {id:"lamaa_tech", n:"Lamaa for Information Technology", s:"tech", t:3, p:55, short:"Lamaa Tech"},
   {id:"wadaie", n:"Wadaie", s:"tech", t:3, p:54, short:"Wadaie"},
   {id:"gfh_capital_ksa", n:"GFH Capital Saudi Arabia", s:"finance", t:3, p:52, short:"GFH Capital KSA"},
+  {id:"juffali_automotive", n:"Juffali Automotive Company", s:"consumer_disc", t:2, p:60, short:"Juffali Automotive"},
+  {id:"saudi_bus_machines", n:"Saudi Business Machines", s:"tech", t:2, p:58, short:"Saudi Bus. Machines"},
+  {id:"zamil_air_cond", n:"Zamil Air Conditioners", s:"industry", t:2, p:58, short:"Zamil Air Cond."},
+  {id:"alesayi_electronics", n:"Alesayi Electronics", s:"consumer_disc", t:3, p:52, short:"Alesayi Electronics"},
+  {id:"initial_saudi", n:"Initial Saudi Group", s:"industry", t:2, p:56, short:"Initial Saudi Group"},
+  {id:"erada_adv_projects", n:"Erada Advanced Projects", s:"tech", t:3, p:52, short:"Erada Adv. Projects"},
 ];
 
 const PEOPLE = [
@@ -5374,6 +5380,12 @@ const OWNERSHIP = [
   ["rafal","al_muhaidib","co-founding shareholder (1994, with A.K. Al Muhaidib & Sons Group)","v"],
   ["dar_global","lst_4300","majority-owned international development subsidiary (LSE-listed)","v"],
   ["lendo","sanabil","lead investor in Series B round (minority stake)","ns"],
+  ["juffali_automotive","juffali","wholly-owned Juffali business unit; exclusive Mercedes-Benz passenger-car distributor in Saudi Arabia","v"],
+  ["saudi_bus_machines","juffali","subsidiary of E.A. Juffali and Brothers; IBM's General Marketing and Services Representative in Saudi Arabia since 1981","v"],
+  ["zamil_air_cond","zamil","air-conditioning manufacturing company of Zamil Group (founded 1974)","ns"],
+  ["alesayi_electronics","alesayi","electronics distribution arm of Alesayi Holding (TCL/Hoover/Whirlpool partner)","ns"],
+  ["initial_saudi","alesayi","Alesayi Holding acquired 85% stake (Sept 2023); parent of Initial Facilities Management and Workforce Saudia","ns"],
+  ["erada_adv_projects","alesayi","technology-solutions subsidiary of Alesayi Holding (with sub-units E2/Enjaz/Masaar)","ns"],
 ];
 
 const FAMILY = [
@@ -5570,4 +5582,8 @@ const AKA = {
   united_jubail:["UNITED","Jubail United Petrochemical"],
   s_oil:["S-OIL"],
   lamaa_tech:["Lamaa"],
+  juffali_automotive:["JACO"],
+  saudi_bus_machines:["SBM"],
+  zamil_air_cond:["ZAC"],
+  initial_saudi:["ISG"],
 };

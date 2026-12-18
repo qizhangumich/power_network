@@ -312,6 +312,7 @@ const INSTITUTIONS = [
   {id:"nbk_capital", n:"NBK Capital", s:"finance", t:2, p:57, short:"NBK Capital"},
   {id:"kio", n:"Kuwait Investment Office", s:"finance", t:2, p:58, short:"KIO"},
   {id:"tap_payments", n:"Tap Payments", s:"tech", t:2, p:60, short:"Tap Payments"},
+  {id:"behbehani_motors", n:"Behbehani Motors", s:"consumer_disc", t:3, p:52, short:"Behbehani Motors"},
 ];
 
 const PEOPLE = [
@@ -2970,6 +2971,7 @@ const OWNERSHIP = [
   ["kio","kia","subsidiary (London-based overseas investment office)","v"],
   ["shamalazzour","kia","portfolio company (5% anchor shareholder alongside PIFSS at IPO)","ns"],
   ["lst_kamco","lst_burg","subsidiary","v"],
+  ["behbehani_motors","behbehani","automotive arm of the Morad Yousuf Behbehani Group; formed a 2006 joint venture with Al Mulla Group creating Al Mulla & Behbehani Motor Company","ns"],
 ];
 
 const FAMILY = [

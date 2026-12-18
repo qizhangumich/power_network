@@ -2696,6 +2696,7 @@ const PEOPLE = [
   {id:"ali_nimer", n:"Ali Nimer", t:2, p:58, s:"tech", roles:[
     ["core42","Chief Client and Growth Officer","executive","v"],
     ["ankabut","Chief Executive Officer","executive","ns"],
+    ["kuec","CEO of Ankabut (KUEC subsidiary)","executive","ns"],
     ]},
   {id:"andrew_jackson", n:"Andrew Jackson", t:2, p:58, s:"tech", roles:[
     ["core42","Executive Vice President & Chief AI Officer","executive","v"],
@@ -5096,6 +5097,7 @@ const PEOPLE = [
     ]},
   {id:"mohamed_haji_alkhoori", n:"Mohamed Haji Alkhoori", t:2, p:52, s:"consumer_stap", roles:[
     ["lst_mair","Board Member","board","v"],
+    ["lst_emobility","Vice Chairman","board","ns"],
     ]},
   {id:"majed_ateeq_almheiri", n:"Majed Ateeq Almheiri", t:2, p:52, s:"consumer_stap", roles:[
     ["lst_mair","Board Member","board","v"],
@@ -5606,6 +5608,81 @@ const PEOPLE = [
   {id:"khaled_zaabi_nimr", n:"Khaled Al Zaabi", t:2, p:58, s:"industry", roles:[
     ["nimr_automotive","Chief Commercial Officer","executive","v"],
     ], note:"Distinct person from ADNOC Group CFO Khaled Al Zaabi (khaled_zaabi_cfo) - name-collision"},
+  {id:"marty_edelman", n:"Marty Edelman", t:2, p:52, s:"comm", roles:[
+    ["cfg","Board Member","board","v"],
+    ]},
+  {id:"simon_pearce", n:"Simon Pearce", t:2, p:52, s:"comm", roles:[
+    ["cfg","Board Member","board","v"],
+    ]},
+  {id:"john_macbeath", n:"John MacBeath", t:2, p:52, s:"comm", roles:[
+    ["cfg","Board Member","board","v"],
+    ]},
+  {id:"alberto_galassi", n:"Alberto Galassi", t:2, p:52, s:"comm", roles:[
+    ["cfg","Board Member","board","v"],
+    ]},
+  {id:"abdulla_khouri", n:"Abdulla Khouri", t:2, p:52, s:"comm", roles:[
+    ["cfg","Board Member","board","v"],
+    ]},
+  {id:"egon_durban", n:"Egon Durban", t:2, p:52, s:"comm", roles:[
+    ["cfg","Board Member","board","v"],
+    ]},
+  {id:"diego_gigliani", n:"Diego Gigliani", t:2, p:52, s:"comm", roles:[
+    ["cfg","Vice-President of the Board","board","v"],
+    ]},
+  {id:"ferran_soriano", n:"Ferran Soriano", t:2, p:60, s:"comm", roles:[
+    ["cfg","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"roel_de_vries", n:"Roel de Vries", t:2, p:58, s:"comm", roles:[
+    ["cfg","Group Chief Operating Officer","executive","v"],
+    ]},
+  {id:"ingo_bank", n:"Ingo Bank", t:2, p:58, s:"comm", roles:[
+    ["cfg","Chief Financial Officer","executive","v"],
+    ]},
+  {id:"simon_cliff", n:"Simon Cliff", t:2, p:58, s:"comm", roles:[
+    ["cfg","General Counsel","executive","v"],
+    ]},
+  {id:"simon_heggie", n:"Simon Heggie", t:2, p:58, s:"comm", roles:[
+    ["cfg","Chief Communications Officer","executive","v"],
+    ]},
+  {id:"carolyn_macnab", n:"Carolyn Macnab", t:2, p:58, s:"comm", roles:[
+    ["cfg","Chief People Officer","executive","v"],
+    ]},
+  {id:"brian_marwood", n:"Brian Marwood", t:2, p:60, s:"comm", roles:[
+    ["cfg","Managing Director of Global Football","executive","v"],
+    ]},
+  {id:"waleed_al_naqbi", n:"Waleed Al Naqbi", t:2, p:58, s:"education", roles:[
+    ["zayed_military_univ","Deputy Commandant","executive","ns"],
+    ]},
+  {id:"khalifa_abdulla_al", n:"Khalifa Abdulla Al Romaithi", t:2, p:62, s:"industry", roles:[
+    ["lst_emobility","Chairman of the Board","board","ns"],
+    ]},
+  {id:"mishal_hamad_kanoo", n:"Mishal Hamad Kanoo", t:2, p:62, s:"finance", roles:[
+    ["lst_hayah","Non-Executive Chairman of the Board","board","ns"],
+    ]},
+  {id:"khalifa_yousif_alkhoori", n:"Khalifa Yousif Alkhoori", t:2, p:52, s:"finance", roles:[
+    ["lst_hayah","Non-Executive Independent Board Member","board","ns"],
+    ]},
+  {id:"isao_takahashi", n:"Isao Takahashi", t:2, p:58, s:"energy", roles:[
+    ["inpex","Vice President, Abu Dhabi Projects and General Manager, Abu Dhabi Office","executive","ns"],
+    ]},
+  {id:"abdulla_nasser_hawaileel", n:"Abdulla Nasser Hawaileel Al Mansoori", t:2, p:62, s:"industry", roles:[
+    ["al_nasser","Chairman of the Board","board","ns"],
+    ]},
+  {id:"thomas_caulfield", n:"Thomas Caulfield", t:2, p:62, s:"tech", roles:[
+    ["globalfoundries","Executive Chairman","board","v"],
+    ]},
+  {id:"tim_breen", n:"Tim Breen", t:2, p:60, s:"tech", roles:[
+    ["globalfoundries","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"niels_anderskouv", n:"Niels Anderskouv", t:2, p:58, s:"tech", roles:[
+    ["globalfoundries","President and Chief Operating Officer","executive","v"],
+    ]},
+  {id:"ganesh_moorthy", n:"Ganesh Moorthy", t:2, p:52, s:"tech", roles:[
+    ["globalfoundries","Director","board","v"],
+    ]},
+  {id:"david_kerko", n:"David Kerko", t:2, p:52, s:"tech", roles:[
+    ["globalfoundries","Lead Independent Director","board","v"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -5926,6 +6003,8 @@ const OWNERSHIP = [
   ["aircarbon_exch","mubadala","strategic minority stake (~20%)","v"],
   ["adcp","mubadala_capital","JV with Alpha Wave Global (ex-Falcon Edge), $1.65bn ADGM fund","v"],
   ["micad","mubadala_capital","private-credit JV managed by Mubadala Capital; Alpha Dhabi Holding holds 40%","v"],
+  ["reem_finance","judan_financial","subsidiary","v"],
+  ["lst_emobility","multiply","wholly owned subsidiary (rebranded from Emirates Driving Company / ADX ticker DRIVE->EMOBILITY May 2026)","v"],
 ];
 
 const FAMILY = [

@@ -2041,6 +2041,10 @@ const PEOPLE = [
     ["nbf","Board Member","board","v"]]},
   {id:"easa_farid_al", n:"Easa Farid Al Gurg", t:2, p:52, s:"finance", roles:[
     ["nbf","Board Member","board","v"]]},
+  {id:"khalid_al_qassimi", n:"Khalid Al Qassimi", t:2, p:58, s:"health", roles:[
+    ["al_qassimi_hospital","Hospital Manager","executive","v"]]},
+  {id:"arif_al_nooryani", n:"Arif Al Nooryani", t:2, p:58, s:"health", roles:[
+    ["al_qassimi_hospital","Executive Director and Head of the Heart Centre","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

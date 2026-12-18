@@ -89,6 +89,7 @@ const INSTITUTIONS = [
   {id:"lst_mhas", n:"Al Maha Petroleum Products Marketing Company SAOG", s:"energy", t:2, p:62, short:"Al Maha Petroleum"},
   {id:"lst_ocoi", n:"Oman Cement Company SAOG", s:"materials", t:2, p:57, short:"OCOI"},
   {id:"lst_ords_om", n:"Omani Qatari Telecommunications Company SAOG (Ooredoo)", s:"comm", t:2, p:62, short:"Ooredoo Oman"},
+  {id:"ooredoo",   n:"Ooredoo Group",                 s:"comm", t:1, p:80, short:"Ooredoo"},
   {id:"lst_sihc", n:"A'Sharqiya Investment Holding Co. SAOG", s:"finance", t:2, p:50, short:"SIHC"},
   {id:"lst_brde", n:"Barka Desalination Company SAOG", s:"utilities", t:2, p:50, short:"BRDE"},
   {id:"lst_abrj", n:"Abraj Energy Services SAOG", s:"energy", t:2, p:60, short:"Abraj Energy"},
@@ -290,6 +291,11 @@ const INSTITUTIONS = [
   {id:"ncfi_oman", n:"National Center for Financial Information", s:"finance", t:2, p:58, short:"NCFI Oman"},
   {id:"zubair_automotive", n:"Zubair Automotive Group LLC", s:"consumer_disc", t:3, p:58, short:"Zubair Automotive"},
   {id:"bahwan_cybertek", n:"Bahwan CyberTek", s:"tech", t:3, p:58, short:"Bahwan CyberTek"},
+  {id:"carillion_alawi", n:"Carillion Alawi LLC", s:"industry", t:3, p:54, short:"Carillion Alawi"},
+  {id:"zawawi_minerals", n:"Zawawi Minerals LLC", s:"materials", t:3, p:52, short:"Zawawi Minerals"},
+  {id:"oman_catering", n:"Oman Catering Company LLC", s:"industry", t:3, p:52, short:"Oman Catering Co."},
+  {id:"muscat_pharmacy", n:"Muscat Pharmacy and Stores LLC", s:"health", t:3, p:54, short:"Muscat Pharmacy"},
+  {id:"lbh_zawawi_shipping", n:"LBH Zawawi Shipping and Logistics LLC", s:"industry", t:3, p:52, short:"LBH Zawawi Shipping"},
 ];
 
 const PEOPLE = [
@@ -540,6 +546,7 @@ const PEOPLE = [
     ["moafwr","Minister of Agriculture, Fisheries and Water Resources","board","v"],
     ["oia","Board Member (Minister of Agriculture Fisheries & Water Resources)","board","v"]]},
   {id:"abdullah_al_harthi", n:"Abdullah Al Harthi", t:2, p:52, s:"sovereign", roles:[
+    ["mof_om","Deputy Minister","executive","v"],
     ["fincorp","Chairman of the Board of Directors","board","v"],
     ["oia","Board Member (Undersecretary Ministry of Finance)","board","v"]]},
   {id:"kwa_chong_seng", n:"Kwa Chong Seng", t:2, p:52, s:"sovereign", roles:[
@@ -714,6 +721,7 @@ const PEOPLE = [
   {id:"ahmed_al_abdali", n:"Ahmed Al Abdali", t:2, p:46, s:"utilities", roles:[
     ["lst_oqgn","Head of Internal Audit","executive","v"]]},
   {id:"sultan_al_habsi", n:"Sultan Al Habsi", t:2, p:62, s:"sovereign", roles:[
+    ["mof_om","Minister of Finance","executive","v"],
     ["future_fund_oman","Chairman, Oman Investment Authority Board of Directors","board","v"],
     ["oia","Chairman of the Board","board","v"]]},
   {id:"salim_al_aufi", n:"Salim Al Aufi", t:2, p:62, s:"sovereign", roles:[
@@ -2522,6 +2530,22 @@ const PEOPLE = [
     ["lst_sfmi","Chief Operations Officer","executive","ns"]]},
   {id:"marwa_ali_al", n:"Marwa Ali Al Kharusi", t:2, p:58, s:"finance", roles:[
     ["lst_nfci","Chief People Officer - General Manager","executive","ns"]]},
+  {id:"ibtisam_bint_ahmed_b_b", n:"Ibtisam bint Ahmed Al Farooji", t:2, p:58, s:"gov", roles:[
+    ["moci_om","Undersecretary of the Ministry of Commerce, Industry and Investment Promotion for Investment Promotion","executive","v"]]},
+  {id:"ghalib_bin_said_b", n:"Ghalib bin Said Al Mamari", t:2, p:58, s:"gov", roles:[
+    ["moci_om","Undersecretary of the Ministry of Commerce, Industry and Investment Promotion for Commerce and Industry","executive","v"]]},
+  {id:"ibrahim_said_al_b", n:"Ibrahim Said Al Riyami", t:2, p:62, s:"comm", roles:[
+    ["lst_ords_om","Vice Chairman","board","v"]]},
+  {id:"said_faraj_al", n:"Said Faraj Al Rabeea", t:2, p:52, s:"comm", roles:[
+    ["lst_ords_om","Director","board","v"]]},
+  {id:"hamed_hashim_al", n:"Hamed Hashim Al Dhahab", t:2, p:52, s:"education", roles:[
+    ["oaaaqa","Board Member","board","v"]]},
+  {id:"sulaiman_mohammed_al", n:"Sulaiman Mohammed Al Balushi", t:2, p:52, s:"education", roles:[
+    ["oaaaqa","Board Member","board","v"]]},
+  {id:"yaqoub_bin_mansour", n:"Yaqoub bin Mansour Al Raqhishi", t:2, p:62, s:"health", roles:[
+    ["natl_vet_vaccines","Chairman","board","ns"]]},
+  {id:"abdullah_bin_khamis", n:"Abdullah bin Khamis Al Raisi", t:2, p:58, s:"gov", roles:[
+    ["mod_oman","Chief of Staff of the Sultan's Armed Forces","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -2579,6 +2603,7 @@ const OWNERSHIP = [
   ["lst_mhas","msx","listed on MSX","ns"],
   ["lst_ocoi","msx","listed on MSX","ns"],
   ["lst_ords_om","msx","listed on MSX","ns"],
+  ["lst_ords_om","ooredoo","55%-owned by Ooredoo Q.P.S.C. (Qatar)","v"],
   ["lst_sihc","msx","listed on MSX","ns"],
   ["lst_brde","msx","listed on MSX","ns"],
   ["lst_abrj","msx","listed on MSX","ns"],
@@ -2714,6 +2739,12 @@ const OWNERSHIP = [
   ["hp_sohar","asyad","JV, Rakiza/OIA ~31%","v"],
   ["ligentia","asyad","subsidiary","v"],
   ["zubair_automotive","zubair","flagship operating company","ns"],
+  ["carillion_alawi","zawawi","Zawawi Group facilities/construction joint-venture company (formerly Wimpey Alawi, then Tarmac Alawi)","v"],
+  ["zawawi_minerals","zawawi","Zawawi Group portfolio company (minerals)","v"],
+  ["oman_catering","zawawi","Zawawi Group food & hospitality portfolio company","v"],
+  ["muscat_pharmacy","zawawi","Zawawi Group healthcare-distribution portfolio company","v"],
+  ["lbh_zawawi_shipping","zawawi","Zawawi Group shipping & logistics portfolio company","v"],
+  ["lst_sahs","zawawi","Zawawi Group hospitality company listed on the Muscat Securities Market since 2000; builds/operates PDO contractor accommodation","v"],
 ];
 
 const FAMILY = [
@@ -2824,4 +2855,5 @@ const AKA = {
   ncfi_oman:["NCFI"],
   zubair_automotive:["ZAG"],
   bahwan_cybertek:["BCT","BCT Digital"],
+  lbh_zawawi_shipping:["LBH Zawawi"],
 };

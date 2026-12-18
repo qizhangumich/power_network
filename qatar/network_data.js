@@ -299,6 +299,11 @@ const INSTITUTIONS = [
   {id:"qatar_red_crescent", n:"Qatar Red Crescent Society", s:"health", t:3, p:56, short:"Qatar Red Crescent"},
   {id:"qnb_finansbank", n:"QNB Finansbank A.S.", s:"finance", t:2, p:62, short:"QNB Finansbank"},
   {id:"dibsy", n:"Dibsy", s:"tech", t:3, p:54, short:"Dibsy"},
+  {id:"alfardan_automobiles", n:"Alfardan Automobiles", s:"consumer_disc", t:2, p:58, short:"Alfardan Automobiles"},
+  {id:"alfardan_jewellery", n:"Alfardan Jewellery", s:"consumer_disc", t:3, p:54, short:"Alfardan Jewellery"},
+  {id:"alfardan_exchange", n:"Alfardan Exchange", s:"finance", t:2, p:56, short:"Alfardan Exchange"},
+  {id:"jaidah_motors", n:"Jaidah Motors and Trading Company", s:"consumer_disc", t:2, p:56, short:"Jaidah Motors Co."},
+  {id:"jaidah_energy", n:"Jaidah Energy", s:"energy", t:3, p:52, short:"Jaidah Energy"},
 ];
 
 const PEOPLE = [
@@ -1618,7 +1623,7 @@ const PEOPLE = [
     ["alfaisal","Director and Chief Operating Officer","board","ns"]]},
   {id:"saleh_bin_mohammed", n:"Saleh bin Mohammed Al Nabit", t:2, p:52, s:"finance", roles:[
     ["psa_qatar","President (–May 2024; PSA dissolved, succeeded by National Planning Council)","executive","v","former:until May 2024"],
-    ["qcb","Board Member","board","ns"]]},
+    ["qcb","Board Member","board","v"]]},
   {id:"tamy_bin_ahmed", n:"Tamy bin Ahmed bin Ali Al Binali", t:2, p:52, s:"finance", roles:[
     ["qcb","Board Member","board","v"]]},
   {id:"khalid_nasser_al", n:"Khalid Nasser Al Khater", t:2, p:52, s:"finance", roles:[
@@ -2027,7 +2032,7 @@ const PEOPLE = [
   {id:"clare_selway", n:"Clare Selway", t:2, p:60, s:"health", roles:[
     ["sidra","Executive Director of the CEO Office","executive","v"]]},
   {id:"usman_ahmed", n:"Usman Ahmed", t:2, p:60, s:"finance", roles:[
-    ["masraf","Group Chief Executive Officer (incoming; QCB-approved","executive","ns"]]},
+    ["masraf","Group Chief Executive Officer (incoming; QCB-approved, succeeding Fahad Al Khalifa)","executive","ns"]]},
   {id:"omar_al_emadi", n:"Omar Al Emadi", t:2, p:60, s:"finance", roles:[
     ["masraf","Acting Group Chief Executive Officer (effective 1 Oct 2026; concurrent with Group Chief Operations and Administration Officer)","executive","v"]]},
   {id:"yahya_saeed_al", n:"Yahya Saeed Al Jafali Al Nuaimi", t:2, p:52, s:"gov", roles:[
@@ -2916,6 +2921,16 @@ const PEOPLE = [
     ["qatar_red_crescent","Managing Director - Secretary-General","executive","ns"]]},
   {id:"abdul_latif_mohamed", n:"Abdul Latif Mohamed Al Jaidah", t:2, p:62, s:"tech", roles:[
     ["lst_tqes","Chairman of the Board of Directors","board","ns"]]},
+  {id:"fahad_bin_hamad_b_b", n:"Fahad bin Hamad bin Saud Al-Thani", t:2, p:58, s:"gov", roles:[
+    ["state_audit_bureau","Deputy President","executive","ns"]]},
+  {id:"abdullah_mohammed_al_b", n:"Abdullah Mohammed Al Maliki", t:2, p:58, s:"gov", roles:[
+    ["public_prosecution","First Attorney General and Director of the Judicial Inspection Department","executive","v"]]},
+  {id:"loyan_farah", n:"Loyan Farah", t:2, p:60, s:"tech", roles:[
+    ["dibsy","Chief Executive Officer and Co-Founder","executive","ns"]]},
+  {id:"ahmed_isse", n:"Ahmed Isse", t:2, p:58, s:"tech", roles:[
+    ["dibsy","Co-Founder","executive","ns"]]},
+  {id:"anouar_el_mekki", n:"Anouar El Mekki", t:2, p:58, s:"tech", roles:[
+    ["dibsy","Co-Founder","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3085,6 +3100,11 @@ const OWNERSHIP = [
   ["indosat_ooredoo","ooredoo","indirect stake held via the Ooredoo Hutchison Asia Pte Ltd joint-holding company (a 50/50 JV with CK Hutchison) which is not yet its own node in the map","ns"],
   ["qewc","qatar_holding","major_shareholder_~28pct","ns"],
   ["qnb_finansbank","qnb","subsidiary","v"],
+  ["alfardan_automobiles","alfardan","Alfardan Group automotive division; BMW Group distributor in Qatar since 1996","ns"],
+  ["alfardan_jewellery","alfardan","Alfardan Group's founding jewellery and watches business (est. 1954)","ns"],
+  ["alfardan_exchange","alfardan","Alfardan Group currency-exchange house; Qatar's first exchange house (est. 1971)","ns"],
+  ["jaidah_motors","jaidah","Jaidah Group automotive arm; Chevrolet/Hyundai/Genesis distributor in Qatar","ns"],
+  ["jaidah_energy","jaidah","Jaidah Group oil & gas services arm (mechanical/instrumentation","ns"],
 ];
 
 const FAMILY = [
@@ -3225,4 +3245,6 @@ const AKA = {
   education_above_all:["EAA","EAA Foundation"],
   qatar_red_crescent:["QRCS"],
   qnb_finansbank:["Finansbank","QNBFB"],
+  jaidah_motors:["JMTC"],
+  jaidah_energy:["ns"],
 };
