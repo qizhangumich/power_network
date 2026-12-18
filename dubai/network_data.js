@@ -3549,6 +3549,8 @@ const PEOPLE = [
     ["lst_naho","Board Member","board","ns"]]},
   {id:"alvaro_benevides", n:"Alvaro Benevides", t:2, p:58, s:"industry", roles:[
     ["lst_etihadenergy","Board Secretary","executive","v"]]},
+  {id:"sheikha_dana_nasser", n:"Sheikha Dana Nasser Al-Sabah", t:2, p:62, s:"comm", roles:[
+    ["osn","Chairperson","board","ns"]]},
 ];
 
 const OWNERSHIP = [

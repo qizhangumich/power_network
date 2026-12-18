@@ -2546,6 +2546,8 @@ const PEOPLE = [
     ["natl_vet_vaccines","Chairman","board","ns"]]},
   {id:"abdullah_bin_khamis", n:"Abdullah bin Khamis Al Raisi", t:2, p:58, s:"gov", roles:[
     ["mod_oman","Chief of Staff of the Sultan's Armed Forces","executive","ns"]]},
+  {id:"hicham_maalouf", n:"Hicham Maalouf", t:2, p:46, s:"consumer_disc", roles:[
+    ["lst_sahs","General Manager","executive","v"]]},
 ];
 
 const OWNERSHIP = [

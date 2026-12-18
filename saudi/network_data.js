@@ -1142,6 +1142,7 @@ const PEOPLE = [
     ["lst_2380","Chairman","board","v"],
     ["aramco","Business Line Executive Vice President, Global Manufacturing","executive","v"]]},
   {id:"yasser_m_mufti", n:"Yasser M. Mufti", t:2, p:58, s:"energy", roles:[
+    ["yasref","Chairman","board","v"],
     ["luberef","Chairman of the Board (non-executive; appointed 24 May 2026)","board","v"],
     ["aramco_trading","Board Member","board","v"],
     ["aramco","Business Line Executive Vice President, Products & Customers","executive","v"]]},
@@ -3009,7 +3010,7 @@ const PEOPLE = [
   {id:"basim_wali", n:"Basim Wali", t:2, p:58, s:"conglomerate", roles:[
     ["juffali","Director of Marketing and Development (Juffali Automotive Company)","executive","ns"]]},
   {id:"essam_al_shiha", n:"Essam Al-Shiha", t:2, p:60, s:"conglomerate", roles:[
-    ["juffali","President and Chief Executive Officer (Saudi Business Machines)","executive","ns"]]},
+    ["saudi_bus_machines","President & Chief Executive Officer","executive","v"]]},
   {id:"waleed_y_zahid", n:"Waleed Y. Zahid", t:2, p:62, s:"consumer_disc", roles:[
     ["zahid","Group Chairman","board","v"]]},
   {id:"haytham_w_zahid", n:"Haytham W. Zahid", t:2, p:60, s:"consumer_disc", roles:[
@@ -3048,6 +3049,7 @@ const PEOPLE = [
   {id:"saleh_al_hathloul", n:"Saleh Al Hathloul", t:2, p:62, s:"realestate", roles:[
     ["lst_4300","Vice Chairman","board","ns"]]},
   {id:"ziad_naeem_el", n:"Ziad Naeem El Chaar", t:2, p:52, s:"realestate", roles:[
+    ["dar_global","Chief Executive Officer","executive","ns"],
     ["lst_4300","Board Member","board","ns"]]},
   {id:"ibrahim_al_moammar", n:"Ibrahim Al Moammar", t:2, p:60, s:"tech", roles:[
     ["lst_7202","Chief Executive Officer","executive","ns"]]},
@@ -4922,6 +4924,18 @@ const PEOPLE = [
     ["lst_6050","Chief Executive Officer","executive","ns"]]},
   {id:"khaled_gama", n:"Khaled Gama", t:2, p:62, s:"finance", roles:[
     ["lst_8311","Chairman of the Board","board","ns"]]},
+  {id:"david_weinreb", n:"David Weinreb", t:2, p:62, s:"realestate", roles:[
+    ["dar_global","Chairman","board","ns"]]},
+  {id:"richard_stockdale", n:"Richard Stockdale", t:2, p:52, s:"realestate", roles:[
+    ["dar_global","Non-Executive Director","board","ns"]]},
+  {id:"abdulaziz_sager", n:"Abdulaziz Sager", t:2, p:62, s:"education", roles:[
+    ["gulf_research_ctr","Founder and Chairman","board","v"]]},
+  {id:"mustafa_alani", n:"Mustafa Alani", t:2, p:58, s:"education", roles:[
+    ["gulf_research_ctr","Senior Advisor and Director of Security and Defense Research Program","executive","v"]]},
+  {id:"osama_alraee", n:"Osama AlRaee", t:2, p:60, s:"tech", roles:[
+    ["lendo","Founder and Chief Executive Officer","executive","ns"]]},
+  {id:"mohamed_jawabri", n:"Mohamed Jawabri", t:2, p:58, s:"tech", roles:[
+    ["lendo","Co-Founder and Chief Operating Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

@@ -613,6 +613,7 @@ const PEOPLE = [
   {id:"ahmad_mohammad_al", n:"Ahmad Mohammad Al Bahar", t:2, p:62, s:"finance", roles:[
     ["gulfbank","Chairman of the Board of Directors","board","v"]]},
   {id:"ali_morad_yusuf", n:"Ali Morad Yusuf Behbehani", t:2, p:62, s:"finance", roles:[
+    ["behbehani_motors","President","executive","v"],
     ["behbehani","Company President","executive","v"],
     ["gulfbank","Deputy Chairman of the Board of Directors","board","v"]]},
   {id:"omar_hamad_youssef", n:"Omar Hamad Youssef Al-Essa", t:2, p:62, s:"finance", roles:[
@@ -2760,6 +2761,10 @@ const PEOPLE = [
     ["lst_bayaninv","Group Head of Risk Management","executive","ns"]]},
   {id:"abdulkarim_faisal_al", n:"Abdulkarim Faisal Al Tameemi", t:2, p:46, s:"finance", roles:[
     ["lst_bayaninv","Group Head of IT","executive","ns"]]},
+  {id:"hussain_morad_behbehani", n:"Hussain Morad Behbehani", t:2, p:58, s:"consumer_disc", roles:[
+    ["behbehani_motors","Vice President","executive","v"]]},
+  {id:"abdulmohsen_behbehani", n:"Abdulmohsen Behbehani", t:2, p:52, s:"consumer_disc", roles:[
+    ["behbehani_motors","Director","board","v"]]},
 ];
 
 const OWNERSHIP = [
