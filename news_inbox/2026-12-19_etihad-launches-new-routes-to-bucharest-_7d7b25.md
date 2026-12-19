@@ -1,0 +1,5 @@
+# Etihad launches new routes to Bucharest and Gothenburg
+source: KarloBag.eu
+url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdXMtWlVSTmVVVW9xY3EycGhIb0tQb3FBMDdFdUNHVnNad19pXy1QN3JOZGJqNVVQOEVyQUlfdFlqbklPTFdza0tlbXlEdGVDUDMzandwOXhVVmNuRVZPNTh6ODhCNWF1a0xQZXdFTU56Tk9RRkFpUEZNRlZpckQtODNiRVh2SjVKTnpOMExzWlk0ZUo4SVFhdklxazFCUE8ydlZCeXA2RjZON3BQMDdGQWZCMllXTFNY?oc=5
+
+Etihad launches new routes to Bucharest and Gothenburg    KarloBag.eu

@@ -1,0 +1,5 @@
+# ADSB to relocate shipyard as it eyes shipbuilding expansion
+source: Naval News
+url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdWU2b2ZHOC1paC04Znh2SjZFZmVmT0NsRUswV0p6a0lCeFo2MnVIazNBTXEwZm9sV2FVeVE4RVNlNWZvSXpTQl9pc3ZSSUprMEZhbTJaaG5LN1hhXzFhbjNFQkswNkQwOVlDdWE3bnQyV2FjUklfV2R1T1Qyd3NJRFVmUWlzQmJOVEdxcTNoTW9keDlhSmJBanNoTWxGdXVVbGJ3bnByVW0?oc=5
+
+ADSB to relocate shipyard as it eyes shipbuilding expansion    Naval News
