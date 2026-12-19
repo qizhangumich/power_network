@@ -1,0 +1,5 @@
+# Aldar Properties launches AED 30 billion Grounds masterplan in Dubai
+source: PropNewsTime
+url: https://news.google.com/rss/articles/CBMivAFBVV95cUxPelJhV2xOdlNEY2hFd09IV0NURmJyTWJ6ZUtyMmhzUkd6NlFEUTFicXNQd0dUZ0lRckxNNkEzQllmT2RNV2U1X256VXVBWFZGMVVucTVabTB2Q2lxZlY5ZVlpNm1vMWZubWk3WnNrZDJyajFpYUpkRURCZ091Z0pLSnNkYVo2b0lUeFdNOTRZT3VxYThHbWFaRnJ4ZGhfWFIzQ1pPRjV4cS1TZm1VS0M5X21ubktOVlYxbk9LNQ?oc=5
+
+Aldar Properties launches AED 30 billion Grounds masterplan in Dubai    PropNewsTime

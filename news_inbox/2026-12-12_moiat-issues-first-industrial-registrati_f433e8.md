@@ -1,0 +1,5 @@
+# MoIAT issues first industrial registration and permit using AI through government assistant Mira
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTHV1M0hrd19YclY0dmtnQ1c5eVJBaUNYMTFJMHpZSHFiQ3NibFpyZnE0azFnRzVfTFZfMVlXbU5JcklnbFA1ZDZ2ZmdFRWhaSmcxSnRfOHlTeWxEWkcwRktvaHRIX21ZVkVGYmlFYkxOWWpDUUxhNmZNRUlQYktVODJzLVNiSFZwLVBnWWx0NVNKRUEzUTFtSkVyYm84eFNoLURpcFpWZ2EzY0JqV0xQd2pRc0wyN1JJdnk2OUdxb01QT0NIU1RqclpwV0dUSjJZWXlsdy1nZWhEUXpNNjR5MGJWaXRYYXhoUDVZWWxyNGM?oc=5
+
+MoIAT issues first industrial registration and permit using AI through government assistant Mira    Zawya
