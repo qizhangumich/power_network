@@ -1,0 +1,5 @@
+# Etihad Airways Celebrates 60 International Awards in 2026
+source: Passionate In Marketing
+url: https://news.google.com/rss/articles/CBMinAFBVV95cUxQVXhfZFlRa1JCUzBrdjJLUUttNjBUTTBEaVNSZG9NanJoSHFZSEl6RFdIX21oenRsT1BVdG5kaW5JQ2RIaGN0UVZkNVRvR0RTQ20xWnZNM09NVnVHclpmN0JGMC1HZjFHMFExRVFTblBpS1N2RWtaSFBJUFNsRWlaMC1iWjBPeDNtSmJvdGZ4OEVpYUVTMlp3UDRIZFU?oc=5
+
+Etihad Airways Celebrates 60 International Awards in 2026    Passionate In Marketing

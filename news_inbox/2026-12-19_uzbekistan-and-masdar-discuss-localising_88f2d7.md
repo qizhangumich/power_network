@@ -1,0 +1,5 @@
+# Uzbekistan and Masdar discuss localising energy equipment production
+source: UzDaily.uz
+url: https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1pXdlZxX2c1ZHhqMkVfWnhFNmhfclZyQ2VlczJTNlZNd3V1UXY2UEJlTWttUXJPdTZ6eDA0R2VJdXphX2tuTm5INDFFTVRuVUJFcENCY1ZNbkQ5bUtWcFgyQ0lGN21UcmtXdXFEYmMyT0lYd2tyMGxCNDJoaVE2WklXSm82TWpWSzkwZWd5Y1Nub21SZ1pwYTBTaw?oc=5
+
+Uzbekistan and Masdar discuss localising energy equipment production    UzDaily.uz
