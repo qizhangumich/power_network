@@ -2936,6 +2936,14 @@ const PEOPLE = [
     ["ashghal","Director of Asset Affairs","executive","ns"]]},
   {id:"ma_n_alhamawi", n:"Ma'n Alhamawi", t:2, p:60, s:"consumer_disc", roles:[
     ["alfardan_automobiles","Chief Executive Officer","executive","ns"]]},
+  {id:"saud_ali_al", n:"Saud Ali Al-Maadeed", t:2, p:58, s:"comm", roles:[
+    ["qatar_media","Assistant Director, Qatar TV","executive","ns"]]},
+  {id:"abdulrahman_abdullah_hassan", n:"Abdulrahman Abdullah Hassan Al Maliki", t:2, p:58, s:"gov", roles:[
+    ["msy","Assistant Undersecretary for Sports Affairs","executive","ns"]]},
+  {id:"ahmed_mohammed_al_b", n:"Ahmed Mohammed Al Harami", t:2, p:58, s:"gov", roles:[
+    ["msy","Assistant Undersecretary for Youth Affairs","executive","ns"]]},
+  {id:"bashar_al_waqfi", n:"Bashar Al Waqfi", t:2, p:60, s:"finance", roles:[
+    ["alfardan_exchange","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

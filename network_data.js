@@ -5684,6 +5684,9 @@ const PEOPLE = [
   {id:"david_kerko", n:"David Kerko", t:2, p:52, s:"tech", roles:[
     ["globalfoundries","Lead Independent Director","board","v"],
     ]},
+  {id:"ravi_sharma", n:"Ravi Sharma", t:2, p:62, s:"materials", roles:[
+    ["irh","Chief Operating Officer, International Resources Holding; Chairman, Mopani Copper Mines","executive","v"],
+    ]},
 ];
 
 const OWNERSHIP = [

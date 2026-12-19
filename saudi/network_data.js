@@ -1333,6 +1333,7 @@ const PEOPLE = [
   {id:"michael_k_young", n:"Michael K. Young", t:2, p:58, s:"realestate", roles:[
     ["neom","Chancellor of the NEOM Education, Research, and Innovation sector","executive","v"]]},
   {id:"wesam_y_alghamdi", n:"Wesam Y. Alghamdi", t:2, p:60, s:"realestate", roles:[
+    ["neom_green_h2","CEO","executive","ns"],
     ["neom","CEO of NEOM Green Hydrogen Company","executive","v"]]},
   {id:"gilberto_antoniazzi", n:"Gilberto Antoniazzi", t:2, p:58, s:"materials", roles:[
     ["maaden","Executive Vice President and Chief Financial Officer","executive","v"]]},
@@ -4937,6 +4938,28 @@ const PEOPLE = [
     ["lendo","Founder and Chief Executive Officer","executive","ns"]]},
   {id:"mohamed_jawabri", n:"Mohamed Jawabri", t:2, p:58, s:"tech", roles:[
     ["lendo","Co-Founder and Chief Operating Officer","executive","ns"]]},
+  {id:"stefan_leser", n:"Stefan Leser", t:2, p:60, s:"consumer_disc", roles:[
+    ["adeera","CEO","executive","v"]]},
+  {id:"hamad_bin_nasser", n:"Hamad bin Nasser Al-Turaiki", t:2, p:58, s:"education", roles:[
+    ["psau","Vice Rector","executive","v"]]},
+  {id:"raed_al_yousef", n:"Raed Al-Yousef", t:2, p:58, s:"education", roles:[
+    ["psau","Vice Rector for Graduate Studies and Scientific Research","executive","v"]]},
+  {id:"boshra_al_hammad", n:"Boshra Al-Hammad", t:2, p:58, s:"education", roles:[
+    ["psau","Vice Rector for Female Student Affairs","executive","v"]]},
+  {id:"mark_taylor", n:"Mark Taylor", t:2, p:60, s:"realestate", roles:[
+    ["sarcc","CEO","executive","v"]]},
+  {id:"khalid_bin_hassan", n:"Khalid bin Hassan Al-Qahtani", t:2, p:62, s:"realestate", roles:[
+    ["rikaz","Chairman & CEO","board","ns"]]},
+  {id:"mohammad_ali_al", n:"Mohammad Ali Al-Sahib", t:2, p:58, s:"industry", roles:[
+    ["zamil_air_cond","Executive Vice President","executive","ns"]]},
+  {id:"khalid_ali_alturki", n:"Khalid Ali Alturki", t:2, p:62, s:"conglomerate", roles:[
+    ["alturki","Chairman","board","v"]]},
+  {id:"rami_khalid_alturki", n:"Rami Khalid Alturki", t:2, p:60, s:"conglomerate", roles:[
+    ["alturki","President & CEO","executive","v"]]},
+  {id:"bader_alshathry", n:"Bader Alshathry", t:2, p:58, s:"conglomerate", roles:[
+    ["alturki","Executive Vice President","executive","v"]]},
+  {id:"ibrahim_al_muhaidib", n:"Ibrahim Al Muhaidib", t:2, p:62, s:"realestate", roles:[
+    ["hdb","Founder & Chairman","board","ns"]]},
 ];
 
 const OWNERSHIP = [

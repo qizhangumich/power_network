@@ -3556,6 +3556,12 @@ const PEOPLE = [
     ["diac","Board Member","board","v"]]},
   {id:"ahmed_al_rasheed", n:"Ahmed Al Rasheed", t:2, p:52, s:"gov", roles:[
     ["diac","Board Member","board","v"]]},
+  {id:"faisal_toukan", n:"Faisal Toukan", t:2, p:60, s:"tech", roles:[
+    ["ziina","Co-Founder & CEO","executive","ns"]]},
+  {id:"sarah_toukan", n:"Sarah Toukan", t:2, p:58, s:"tech", roles:[
+    ["ziina","Co-Founder & Chief Product Officer","executive","ns"]]},
+  {id:"talal_toukan", n:"Talal Toukan", t:2, p:58, s:"tech", roles:[
+    ["ziina","Co-Founder","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
