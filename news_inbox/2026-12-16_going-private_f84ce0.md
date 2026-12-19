@@ -1,0 +1,5 @@
+# Going private
+source: EnterpriseAM
+url: https://news.google.com/rss/articles/CBMic0FVX3lxTE1yYS1BVDhQOFhpZF9TZE9QY21GbVhzMVFqODY3SG9jU090d0cwX1RzcGR0X2ZxcU1nTDZUZ1RjRFlvUzFVNjgwa3JkTXVkd0hfRzdrbFdfVDZpaFE1cGNCZGpBRHl3R1o1VUc1NFBJUXBIbjQ?oc=5
+
+Going private    EnterpriseAM
