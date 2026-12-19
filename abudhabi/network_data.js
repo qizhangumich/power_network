@@ -377,6 +377,7 @@ const INSTITUTIONS = [
   {id:"nta", n:"National Telecommunications Authority", s:"gov", t:1, p:68, short:"NTA"},
   {id:"zayed_military_univ", n:"Zayed Military University", s:"education", t:2, p:62, short:"Zayed Military Univ"},
   {id:"uae_csc", n:"UAE Cyber Security Council", s:"gov", t:2, p:66, short:"UAE CSC"},
+  {id:"reem_hospital", n:"Reem Hospital", s:"health", t:3, p:56, short:"Reem Hospital"},
 ];
 
 const PEOPLE = [

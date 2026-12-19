@@ -65,7 +65,7 @@ const INSTITUTIONS = [
   {id:"lst_ifa", n:"International Financial Advisors Holding", s:"finance", t:2, p:50, short:"IFA"},
   {id:"lst_ninv", n:"National Investments Co", s:"finance", t:2, p:56, short:"NINV"},
   {id:"lst_arzan", n:"Arzan Financial Group for Financing and Investment K.P.S.C.", s:"finance", t:2, p:53, short:"ARZAN"},
-  {id:"lst_aayan", n:"Aayan Leasing and Investment", s:"finance", t:2, p:50, short:"AAYAN"},
+  {id:"lst_aayan", n:"Aayan Leasing and Investment", s:"finance", t:2, p:60, short:"AAYAN"},
   {id:"lst_kre", n:"Kuwait Real Estate Co KSC", s:"realestate", t:2, p:58, short:"KRE"},
   {id:"lst_urc", n:"United Real Estate K.S.C", s:"realestate", t:2, p:61, short:"URC"},
   {id:"lst_sre", n:"Salhia Real Estate Company K.S.C.P.", s:"realestate", t:2, p:56, short:"Salhia Real Estate"},
@@ -313,6 +313,7 @@ const INSTITUTIONS = [
   {id:"kio", n:"Kuwait Investment Office", s:"finance", t:2, p:58, short:"KIO"},
   {id:"tap_payments", n:"Tap Payments", s:"tech", t:2, p:60, short:"Tap Payments"},
   {id:"behbehani_motors", n:"Behbehani Motors", s:"consumer_disc", t:3, p:52, short:"Behbehani Motors"},
+  {id:"afesd", n:"Arab Fund for Economic and Social Development", s:"sovereign", t:2, p:62, short:"AFESD"},
 ];
 
 const PEOPLE = [
@@ -2765,6 +2766,21 @@ const PEOPLE = [
     ["behbehani_motors","Vice President","executive","v"]]},
   {id:"abdulmohsen_behbehani", n:"Abdulmohsen Behbehani", t:2, p:52, s:"consumer_disc", roles:[
     ["behbehani_motors","Director","board","v"]]},
+  {id:"sheikh_hamad_jaber", n:"Sheikh Hamad Jaber Al-Ali Al-Sabah", t:2, p:58, s:"gov", roles:[
+    ["kwgov","Minister of Amiri Diwan Affairs","executive","v"]]},
+  {id:"sheikh_abdulaziz_mishal", n:"Sheikh Abdulaziz Mishal Mubarak Al-Ahmad Al-Sabah", t:2, p:58, s:"gov", roles:[
+    ["kwgov","Undersecretary of the Amiri Diwan","executive","v"]]},
+  {id:"jamal_al_theyab", n:"Jamal Al-Theyab", t:2, p:58, s:"gov", roles:[
+    ["kwgov","Director of the Office of His Highness the Amir","executive","v"]]},
+  {id:"ahmed_al_hunayan", n:"Ahmed Al-Hunayan", t:2, p:58, s:"education", roles:[
+    ["paaet","Deputy Director General for Applied Education and Research (Acting)","executive","ns"]]},
+  {id:"saud_al_zamanan", n:"Saud Al-Zamanan", t:2, p:58, s:"gov", roles:[
+    ["sab_kuwait","Acting Assistant Undersecretary for Administrative Financial and Legal Affairs and Prior Audit","executive","ns"]]},
+  {id:"faisal_alharoun", n:"Faisal Alharoun", t:2, p:62, s:"tech", roles:[
+    ["tap_payments","Vice Chairman and Managing Director Kuwait","executive","v"]]},
+  {id:"fawzi_yousef_alhunaif", n:"Fawzi Yousef Alhunaif", t:2, p:62, s:"sovereign", roles:[
+    ["afesd","Director General","executive","v"],
+    ["afesd","Chairman of the Board of Directors","board","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2800,6 +2816,7 @@ const OWNERSHIP = [
   ["kipco","boursa","listed on Boursa Kuwait","ns"],
   ["lst_arzan","boursa","listed on Boursa Kuwait","ns"],
   ["lst_aayan","boursa","listed on Boursa Kuwait","ns"],
+  ["lst_aayan","kfh","~17% shareholder per market-data aggregator (Mubasher)","ns"],
   ["lst_kre","boursa","listed on Boursa Kuwait","ns"],
   ["lst_urc","boursa","listed on Boursa Kuwait","ns"],
   ["lst_sre","boursa","listed on Boursa Kuwait","ns"],
@@ -3069,4 +3086,5 @@ const AKA = {
   nbk_capital:["NBK Capital Investment Co"],
   kio:["Kuwait Investment Office - London"],
   tap_payments:["Tap Company"],
+  afesd:["Arab Fund"],
 };

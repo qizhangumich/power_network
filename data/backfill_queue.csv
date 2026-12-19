@@ -1,12 +1,8 @@
 ﻿region,institution_id,name,sector,power,people_linked,status
-oman,ooredoo,Ooredoo Group,comm,80,0,pending
 kuwait,national_assembly,National Assembly,gov,72,0,skip
 abudhabi,uae_csc,UAE Cyber Security Council,gov,66,1,pending
 bahrain,defence_affairs,Ministry of Defence Affairs,gov,66,1,done
 qatar,sjc,Supreme Judiciary Council,gov,66,1,skip
-bahrain,judicial_council,Supreme Judicial Council,gov,64,1,done
-kuwait,paaet,Public Authority for Applied Education and Training,education,64,1,skip
-kuwait,sab_kuwait,State Audit Bureau,gov,64,1,skip
 qatar,eni,Eni,energy,64,0,skip
 saudi,psmmc,Prince Sultan Military Medical City,health,64,0,skip
 abudhabi,omv,OMV,energy,62,0,skip
@@ -17,13 +13,9 @@ qatar,qe_renewables,QatarEnergy Renewable Solutions,energy,62,0,skip
 abudhabi,cerebras,Cerebras Systems,tech,60,0,skip
 abudhabi,oxy,Occidental Petroleum,energy,60,0,skip
 abudhabi,etimad,Etimad Holding,tech,60,1,skip
-bahrain,public_prosecution,Public Prosecution,gov,60,1,done
-bahrain,eazypay,Eazy Financial Services (EazyPay),tech,60,1,pending
-bahrain,rain,Rain,tech,60,1,pending
 dubai,aither,Aither,tech,60,0,skip
 dubai,mag_lifestyle,MAG Lifestyle Development,realestate,60,1,pending
 kuwait,capt,Central Agency for Public Tenders,gov,60,1,skip
-kuwait,tap_payments,Tap Payments,tech,60,1,pending
 qatar,sinopec,Sinopec,energy,60,0,skip
 qatar,ras_laffan_petrochem,Ras Laffan Petrochemicals Company,materials,60,1,skip
 qatar,qatarenergy_trading,QatarEnergy Trading LLC,energy,60,1,skip
@@ -64,12 +56,12 @@ qatar,qna,Qatar News Agency,comm,58,1,skip
 qatar,qnbfs,QNB Financial Services,finance,58,1,skip
 qatar,competition_cmte,Competition Protection and Anti-Monopoly Committee,gov,58,1,skip
 qatar,food_safety_auth,General Authority for Food Safety,gov,58,0,skip
-qatar,alfardan_automobiles,Alfardan Automobiles,consumer_disc,58,0,pending
+qatar,alfardan_automobiles,Alfardan Automobiles,consumer_disc,58,1,pending
+qatar,qcri,Qatar Computing Research Institute,education,58,0,pending
 saudi,iot_squared,iot squared,tech,58,1,pending
 saudi,taqnia,Saudi Technology Development and Investment Company,tech,58,1,skip
 saudi,tarshid,National Energy Services Company,energy,58,1,skip
 saudi,ppa,Public Pension Agency,gov,58,1,pending
-saudi,gulf_coast_dev,Gulf Coast Development Company,realestate,58,1,pending
 saudi,kemya,Al-Jubail Petrochemical Company,materials,58,0,skip
 saudi,sadaf,Saudi Petrochemical Company,materials,58,0,skip
 saudi,saudi_bugshan,Saudi Bugshan Company,conglomerate,58,1,skip
@@ -100,6 +92,7 @@ abudhabi,fatima_college,Fatima College of Health Sciences,education,56,0,skip
 abudhabi,e_enterprise,e& enterprise,tech,56,1,pending
 abudhabi,halcon,Halcon,industry,56,1,pending
 abudhabi,image_nation_ad,Image Nation Abu Dhabi,comm,56,1,pending
+abudhabi,reem_hospital,Reem Hospital,health,56,0,pending
 bahrain,synergy_shared_svcs,Synergy Shared Services Company W.L.L.,industry,56,1,skip
 bahrain,gbcorp,GBCORP B.S.C.(c),finance,56,1,skip
 dubai,level_shoes,Level Shoes,consumer_disc,56,1,pending

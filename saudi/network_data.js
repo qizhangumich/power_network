@@ -1282,6 +1282,7 @@ const PEOPLE = [
     ["manara_minerals","Chairman of the Board","board","v"],
     ["pif","Deputy Governor, Head of International Investments Division and Acting Head of Shared Services Division","executive","v"]]},
   {id:"saad_alkroud", n:"Saad Alkroud", t:2, p:46, s:"sovereign", roles:[
+    ["gulf_coast_dev","Chairman","board","ns"],
     ["lst_3050","Chairman","board","v"],
     ["lst_1150","Vice Chairman of the Board (also Chief of Staff","executive","ns"],
     ["qiddiya_investment","Board Member","board","v"],

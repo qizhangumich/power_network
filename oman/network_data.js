@@ -1458,6 +1458,7 @@ const PEOPLE = [
   {id:"yousuf_bin_mohammed", n:"Yousuf bin Mohammed bin Thani Al Riyami", t:2, p:58, s:"gov", roles:[
     ["ncsi","Director General of the General Directorate of National Statistics","executive","v"]]},
   {id:"sheikh_nasser_bin", n:"Sheikh Nasser Bin Hamad Al Thani", t:2, p:62, s:"comm", roles:[
+    ["ooredoo","Group Regional Chief Executive Officer - Middle East","executive","v"],
     ["lst_ords_om","Chairman","board","v"]]},
   {id:"saoud_hamad_al", n:"Saoud Hamad Al Riyami", t:2, p:60, s:"comm", roles:[
     ["lst_ords_om","Chief Executive Officer","executive","v"]]},
@@ -2548,6 +2549,48 @@ const PEOPLE = [
     ["mod_oman","Chief of Staff of the Sultan's Armed Forces","executive","ns"]]},
   {id:"hicham_maalouf", n:"Hicham Maalouf", t:2, p:46, s:"consumer_disc", roles:[
     ["lst_sahs","General Manager","executive","v"]]},
+  {id:"sheikh_faisal_bin", n:"Sheikh Faisal bin Thani Al Thani", t:2, p:62, s:"comm", roles:[
+    ["ooredoo","Chairman","board","v"]]},
+  {id:"nasser_marafih", n:"Nasser Marafih", t:2, p:62, s:"comm", roles:[
+    ["ooredoo","Vice Chairman","board","v"]]},
+  {id:"nasser_rashid_al", n:"Nasser Rashid Al-Humaidi", t:2, p:52, s:"comm", roles:[
+    ["ooredoo","Board Member","board","v"]]},
+  {id:"saud_bin_nasser_b", n:"Saud Bin Nasser Al Thani", t:2, p:52, s:"comm", roles:[
+    ["ooredoo","Board Member","board","v"]]},
+  {id:"yousef_al_obaidly", n:"Yousef Al-Obaidly", t:2, p:52, s:"comm", roles:[
+    ["ooredoo","Board Member","board","v"]]},
+  {id:"essa_bin_hilal", n:"Essa Bin Hilal Al Kuwari", t:2, p:52, s:"comm", roles:[
+    ["ooredoo","Board Member","board","v"]]},
+  {id:"mohammed_bin_nasser_b", n:"Mohammed Bin Nasser Al-Hajri", t:2, p:52, s:"comm", roles:[
+    ["ooredoo","Board Member","board","v"]]},
+  {id:"aziz_aluthman_fakhroo", n:"Aziz Aluthman Fakhroo", t:2, p:60, s:"comm", roles:[
+    ["ooredoo","Managing Director & Group CEO","executive","v"]]},
+  {id:"abdulla_ahmad_al", n:"Abdulla Ahmad Al Zaman", t:2, p:58, s:"comm", roles:[
+    ["ooredoo","Group Chief Financial Officer","executive","v"]]},
+  {id:"ahmad_abdulaziz_al", n:"Ahmad Abdulaziz Al Neama", t:2, p:60, s:"comm", roles:[
+    ["ooredoo","Group Regional Chief Executive Officer - North Africa and Asia","executive","v"]]},
+  {id:"hamad_yahya_al", n:"Hamad Yahya Al Nuaimi", t:2, p:58, s:"comm", roles:[
+    ["ooredoo","Group Chief Board Affairs Officer","executive","v"]]},
+  {id:"fatima_sultan_al", n:"Fatima Sultan Al Kuwari", t:2, p:58, s:"comm", roles:[
+    ["ooredoo","Group Chief Human Resources and Sustainability Officer","executive","v"]]},
+  {id:"saim_yaksan", n:"Saim Yaksan", t:2, p:58, s:"comm", roles:[
+    ["ooredoo","Group Chief Procurement Officer","executive","v"]]},
+  {id:"rene_werner", n:"Rene Werner", t:2, p:58, s:"comm", roles:[
+    ["ooredoo","Group Chief Commercial Officer","executive","v"]]},
+  {id:"sara_al_asmakh", n:"Sara Al Asmakh", t:2, p:58, s:"comm", roles:[
+    ["ooredoo","Group Chief Audit Executive","executive","v"]]},
+  {id:"hilal_mohammed_al", n:"Hilal Mohammed Al-Khulaifi", t:2, p:58, s:"comm", roles:[
+    ["ooredoo","Group Chief Legal Regulatory and Governance Officer","executive","v"]]},
+  {id:"efthymios_tsokanis", n:"Efthymios Tsokanis", t:2, p:58, s:"comm", roles:[
+    ["ooredoo","Group Chief Technology and Information Officer","executive","v"]]},
+  {id:"thomas_chevanne", n:"Thomas Chevanne", t:2, p:58, s:"comm", roles:[
+    ["ooredoo","Group Chief Strategy and M&A Officer","executive","v"]]},
+  {id:"ibrahim_said_al_b_b", n:"Ibrahim Said Al Hosni", t:2, p:58, s:"gov", roles:[
+    ["mjla","Director General of Judicial Affairs","executive","v"]]},
+  {id:"munir_bin_mohammed", n:"Munir bin Mohammed Al Mughairy", t:2, p:62, s:"finance", roles:[
+    ["lst_liva","Chairman of the Risk Committee","board","ns"]]},
+  {id:"michael_thomssen", n:"Michael Thomssen", t:2, p:58, s:"finance", roles:[
+    ["lst_liva","Group Chief Financial and Investment Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

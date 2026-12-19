@@ -393,7 +393,7 @@ const PEOPLE = [
     ["dpworld","Chairman","board","v"]],
     note:"Chaired DFM 2007–Nov 2021; succeeded as DFM chairman by Helal Saeed Al Marri (Dubai Media Office, 3 Nov 2021). Appointed Chairman of DP World in Feb 2026."},
   {id:"helal_marri", n:"Helal Saeed Almarri", t:1, p:78, s:"gov", roles:[
-    ["dwtca","Director General","executive","ns"],
+    ["dwtca","Director General","executive","v"],
     ["borse_dubai","Chairman, Dubai Financial Market","board","v"],
     ["dwtc","Director General, DWTC Authority","executive","v"],
     ["dubai_future_fdn","Board Member (Director General, Dubai Department of Economy and Tourism)","board","v"],
@@ -2402,6 +2402,7 @@ const PEOPLE = [
   {id:"gert_hoefman", n:"Gert Hoefman", t:2, p:52, s:"materials", roles:[
     ["ducab","Board Member","board","ns"]]},
   {id:"ahmad_belyouha", n:"Ahmad Belyouha", t:2, p:52, s:"materials", roles:[
+    ["diac","Vice-Chairman","board","v"],
     ["ducab","Board Member","board","ns"]]},
   {id:"sami_najati", n:"Sami Najati", t:2, p:52, s:"materials", roles:[
     ["ducab","Board Member","board","ns"]]},
@@ -3551,6 +3552,10 @@ const PEOPLE = [
     ["lst_etihadenergy","Board Secretary","executive","v"]]},
   {id:"sheikha_dana_nasser", n:"Sheikha Dana Nasser Al-Sabah", t:2, p:62, s:"comm", roles:[
     ["osn","Chairperson","board","ns"]]},
+  {id:"abdulaziz_bin_shafar", n:"Abdulaziz Bin Shafar", t:2, p:52, s:"gov", roles:[
+    ["diac","Board Member","board","v"]]},
+  {id:"ahmed_al_rasheed", n:"Ahmed Al Rasheed", t:2, p:52, s:"gov", roles:[
+    ["diac","Board Member","board","v"]]},
 ];
 
 const OWNERSHIP = [

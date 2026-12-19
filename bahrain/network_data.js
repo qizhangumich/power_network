@@ -79,7 +79,7 @@ const INSTITUTIONS = [
   {id:"lst_cpark", n:"Bahrain Car Parks Company (Amakin) B.S.C.", s:"industry", t:2, p:50, short:"CPARK"},
   {id:"lst_cineco", n:"Bahrain Cinema Company B.S.C.", s:"consumer_disc", t:2, p:50, short:"CINECO"},
   {id:"lst_bfm", n:"Bahrain Flour Mills Company B.S.C.", s:"consumer_stap", t:2, p:56, short:"BFM"},
-  {id:"lst_silah", n:"Silah Gulf B.S.C. Closed", s:"industry", t:2, p:50, short:"SILAH"},
+  {id:"lst_silah", n:"Silah Gulf B.S.C. Closed", s:"industry", t:2, p:56, short:"SILAH"},
   {id:"lst_ugic", n:"United Gulf Investment Corporation B.S.C.", s:"finance", t:2, p:55, short:"UGIC"},
   {id:"lst_poltry", n:"Delmon Poultry Company B.S.C.", s:"consumer_stap", t:2, p:50, short:"POLTRY"},
   {id:"lst_family", n:"Bahrain Family Leisure Company B.S.C.", s:"consumer_disc", t:2, p:50, short:"FAMILY"},
@@ -472,6 +472,7 @@ const PEOPLE = [
   {id:"buddhadeb_samanta", n:"Buddhadeb Samanta", t:2, p:58, s:"comm", roles:[
     ["beyon","Chief of Internal Audit","executive","v"]]},
   {id:"shaikh_mohamed_bin_b", n:"Shaikh Mohamed bin Isa Al Khalifa", t:2, p:52, s:"sovereign", roles:[
+    ["national_guard","Commander","executive","ns"],
     ["bluefive_capital","Chairman","board","ns"],
     ["mumtalakat","Board Member","board","v"]]},
   {id:"hamad_bin_faisal", n:"Hamad bin Faisal Al Malki", t:2, p:52, s:"sovereign", roles:[
@@ -576,6 +577,7 @@ const PEOPLE = [
   {id:"mohammed_abdulla_isa", n:"Mohammed Abdulla Isa", t:2, p:58, s:"finance", roles:[
     ["lst_bbk","Group Chief Financial Officer","executive","v"]]},
   {id:"nadeem_al_kooheji", n:"Nadeem Al Kooheji", t:2, p:58, s:"finance", roles:[
+    ["credimax","Deputy Chairman","board","v"],
     ["lst_bbk","Chief Wholesale Banking Officer","executive","v"]]},
   {id:"mohamed_al_rayes", n:"Mohamed Al Rayes", t:2, p:58, s:"finance", roles:[
     ["lst_bbk","Chief Treasury and Investments Officer","executive","v"]]},
@@ -591,6 +593,7 @@ const PEOPLE = [
   {id:"simone_carminati", n:"Simone Carminati", t:2, p:58, s:"finance", roles:[
     ["lst_bbk","Group Chief Corporate and Business Development Officer","executive","v"]]},
   {id:"mohamed_alaali", n:"Mohamed Alaali", t:2, p:58, s:"finance", roles:[
+    ["credimax","Board Member","board","v"],
     ["lst_bbk","Group Chief Strategy and Transformation Officer","executive","v"]]},
   {id:"vidhu_mittal", n:"Vidhu Mittal", t:2, p:58, s:"finance", roles:[
     ["lst_bbk","Group Chief Information Officer","executive","v"]]},
@@ -1934,6 +1937,7 @@ const PEOPLE = [
   {id:"abdulla_ahmed_nass", n:"Abdulla Ahmed Nass", t:2, p:62, s:"industry", roles:[
     ["lst_nass","Chairman","board","v"]]},
   {id:"sameer_abdulla_nass", n:"Sameer Abdulla Nass", t:2, p:62, s:"industry", roles:[
+    ["asu_bahrain","Chairman, Board of Directors","board","v"],
     ["lst_nass","Deputy Chairman &Managing Director","executive","v"]]},
   {id:"ghazi_abdulla_nass", n:"Ghazi Abdulla Nass", t:2, p:52, s:"industry", roles:[
     ["lst_nass","Director","board","v"]]},
@@ -4117,6 +4121,40 @@ const PEOPLE = [
     ["lst_family","Non-Executive Director","board","v"]]},
   {id:"ayman_moussa_abdelghany", n:"Ayman Moussa Abdelghany Gadallah", t:2, p:52, s:"consumer_disc", roles:[
     ["lst_family","Independent Director","board","v"]]},
+  {id:"khalid_showaiter", n:"Khalid Showaiter", t:2, p:58, s:"tech", roles:[
+    ["eazypay","Chief Business Officer","executive","ns"]]},
+  {id:"dominic_francis", n:"Dominic Francis", t:2, p:58, s:"tech", roles:[
+    ["eazypay","Chief Financial Officer","executive","ns"]]},
+  {id:"ali_shukeralla", n:"Ali Shukeralla", t:2, p:58, s:"tech", roles:[
+    ["eazypay","Chief Operations Officer","executive","ns"]]},
+  {id:"layal_ebrahim", n:"Layal Ebrahim", t:2, p:58, s:"tech", roles:[
+    ["eazypay","Chief Human Resources Officer","executive","ns"]]},
+  {id:"abdulla_hamad_aloqab", n:"Abdulla Hamad Aloqab", t:2, p:58, s:"tech", roles:[
+    ["eazypay","Chief Technology Officer, Head of Innovation and IT","executive","ns"]]},
+  {id:"joseph_dallago", n:"Joseph Dallago", t:2, p:60, s:"tech", roles:[
+    ["rain","Chief Executive Officer and Co-Founder","executive","ns"]]},
+  {id:"abdullah_almoaiqel", n:"Abdullah Almoaiqel", t:2, p:58, s:"tech", roles:[
+    ["rain","Co-Founder","executive","ns"]]},
+  {id:"yehia_badawy", n:"Yehia Badawy", t:2, p:58, s:"tech", roles:[
+    ["rain","Co-Founder","executive","ns"]]},
+  {id:"adam_jon_nelson", n:"Adam Jon Nelson", t:2, p:58, s:"tech", roles:[
+    ["rain","Co-Founder","executive","ns"]]},
+  {id:"mohamed_khalid_ateeq", n:"Mohamed Khalid Ateeq", t:2, p:46, s:"tech", roles:[
+    ["rain","General Manager, Rain Management Bahrain","executive","ns"]]},
+  {id:"khalid_bin_ali_b", n:"Khalid bin Ali bin Abdullah Al Khalifa", t:2, p:62, s:"gov", roles:[
+    ["judicial_council","Deputy Chairman, Supreme Judicial Council","board","ns"]]},
+  {id:"wael_rashid_buallay", n:"Wael Rashid Buallay", t:2, p:58, s:"gov", roles:[
+    ["public_prosecution","Assistant to the Attorney General","executive","ns"]]},
+  {id:"ahmed_al_hammadi", n:"Ahmed Al-Hammadi", t:2, p:46, s:"gov", roles:[
+    ["public_prosecution","Head of Judicial Inspection","executive","ns"]]},
+  {id:"ali_al_muraikhi", n:"Ali Al Muraikhi", t:2, p:62, s:"materials", roles:[
+    ["foulath","Vice Chairman of the Board","board","ns"]]},
+  {id:"simon_haslam", n:"Simon Haslam", t:2, p:52, s:"finance", roles:[
+    ["credimax","Board Member","board","v"]]},
+  {id:"abdullah_al_ahmad", n:"Abdullah Al-Ahmad", t:2, p:58, s:"education", roles:[
+    ["derasat","Executive Director","executive","v"]]},
+  {id:"farooq_al_moayyed", n:"Farooq Al Moayyed", t:2, p:62, s:"education", roles:[
+    ["ahlia_university","Chairman, Board of Directors","board","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -4243,6 +4281,7 @@ const OWNERSHIP = [
   ["credimax","lst_bbk","wholly owned subsidiary of","v"],
   ["kfh_bahrain","lst_kfh","wholly owned subsidiary of","v"],
   ["invita","lst_silah","acquired by (subsidiary of)","v"],
+  ["lst_silah","mumtalakat","69.30% owned via Marsat W.L.L. (Bahrain Investment Holding subsidiary) per Bahrain Bourse major-shareholder filing","v"],
   ["abc_islamic_bank","abc","wholly owned subsidiary of","v"],
   ["gic","mumtalakat","portfolio company (1/6 government stake)","v"],
   ["nbr","mofin_bh","subordinate agency","v"],

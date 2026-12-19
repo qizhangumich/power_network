@@ -271,6 +271,7 @@ const PEOPLE = [
     ["shj_execco","Chairman","political","v"]],
     note:"Grandson of the Ruler; runs day-to-day government execution across Sharjah's departments."},
   {id:"bodour", n:"H.H. Sheikha Bodour Al Qasimi", t:0, p:82, s:"comm", roles:[
+    ["srtip","Chairperson","board","v"],
     ["omran_properties","Chairperson of the Board of Directors","board","v"],
     ["kalimat","Founder & Chief Executive Officer","executive","v"],
     ["eagle_hills_sharjah","Chairperson of Shurooq (chairs Eagle Hills Sharjah Development LLC board)","board","v"],
@@ -290,7 +291,7 @@ const PEOPLE = [
   {id:"hamad_sharqi", n:"H.H. Sheikh Hamad bin Mohammed Al Sharqi", t:0, p:84, s:"gov", roles:[
     ["fujgov","Ruler of Fujairah","political","v"]]},
   {id:"mohammed_sharqi", n:"H.H. Sheikh Mohammed bin Hamad Al Sharqi", t:0, p:74, s:"gov", roles:[
-    ["fujairah_environment","Crown Prince of Fujairah; Chairman of the Board of Directors","board","ns"],
+    ["fujairah_environment","Crown Prince of Fujairah; Chairman of the Board of Directors","board","v"],
     ["fujairah_cement","Chairman","board","v"],
     ["fujgov","Crown Prince of Fujairah","political","v"]]},
   {id:"humaid_nuaimi", n:"H.H. Sheikh Humaid bin Rashid Al Nuaimi", t:0, p:80, s:"gov", roles:[
@@ -2045,6 +2046,18 @@ const PEOPLE = [
     ["al_qassimi_hospital","Hospital Manager","executive","v"]]},
   {id:"arif_al_nooryani", n:"Arif Al Nooryani", t:2, p:58, s:"health", roles:[
     ["al_qassimi_hospital","Executive Director and Head of the Heart Centre","executive","ns"]]},
+  {id:"maamar_bettayeb", n:"Maamar Bettayeb", t:2, p:58, s:"education", roles:[
+    ["university_of_sharjah","Vice Chancellor for Research and Graduate Studies","executive","v"]]},
+  {id:"shihab_alhammadi", n:"Shihab Alhammadi", t:2, p:58, s:"education", roles:[
+    ["university_of_sharjah","Vice Chancellor for Financial and Administrative Affairs","executive","v"]]},
+  {id:"salah_taher", n:"Salah Taher", t:2, p:58, s:"education", roles:[
+    ["university_of_sharjah","Vice Chancellor for Community Affairs","executive","v"]]},
+  {id:"amina_al_marzouqi", n:"Amina Al-Marzouqi", t:2, p:58, s:"education", roles:[
+    ["university_of_sharjah","Vice Chancellor for Student Affairs","executive","v"]]},
+  {id:"majid_al_jarwan", n:"Majid Al-Jarwan", t:2, p:58, s:"education", roles:[
+    ["university_of_sharjah","Vice Chancellor for Public Relations","executive","v"]]},
+  {id:"hussain_al_mahmoudi", n:"Hussain Al Mahmoudi", t:2, p:60, s:"tech", roles:[
+    ["srtip","Chief Executive Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [

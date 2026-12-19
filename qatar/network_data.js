@@ -151,7 +151,7 @@ const INSTITUTIONS = [
   {id:"lst_mkdm", n:"Mekdam Holding Group Q.P.S.C.", s:"industry", t:2, p:58, short:"MKDM"},
   {id:"lst_dbis", n:"Dlala Brokerage and Investment Holding Company Q.P.S.C.", s:"finance", t:2, p:50, short:"DBIS"},
   {id:"lst_wdam", n:"Widam Food Company Q.P.S.C.", s:"consumer_stap", t:2, p:57, short:"Widam Food"},
-  {id:"lst_tqes", n:"Qatar Electronic Systems Company (Techno Q) Q.P.S.C.", s:"tech", t:2, p:50, short:"TQES"},
+  {id:"lst_tqes", n:"Qatar Electronic Systems Company (Techno Q) Q.P.S.C.", s:"tech", t:2, p:56, short:"TQES"},
   {id:"lst_qcfs", n:"Qatar Cinema and Film Distribution Co. Q.P.S.C.", s:"consumer_disc", t:2, p:50, short:"QCFS"},
   {id:"lst_qgmd", n:"Qatari German Company for Medical Devices Q.P.S.C.", s:"health", t:2, p:50, short:"QGMD"},
   {id:"lst_ihgs", n:"INMA Holding Company Q.P.S.C.", s:"conglomerate", t:2, p:50, short:"IHGS"},
@@ -304,6 +304,7 @@ const INSTITUTIONS = [
   {id:"alfardan_exchange", n:"Alfardan Exchange", s:"finance", t:2, p:56, short:"Alfardan Exchange"},
   {id:"jaidah_motors", n:"Jaidah Motors and Trading Company", s:"consumer_disc", t:2, p:56, short:"Jaidah Motors Co."},
   {id:"jaidah_energy", n:"Jaidah Energy", s:"energy", t:3, p:52, short:"Jaidah Energy"},
+  {id:"qcri", n:"Qatar Computing Research Institute", s:"education", t:2, p:58, short:"QCRI"},
 ];
 
 const PEOPLE = [
@@ -2931,6 +2932,10 @@ const PEOPLE = [
     ["dibsy","Co-Founder","executive","ns"]]},
   {id:"anouar_el_mekki", n:"Anouar El Mekki", t:2, p:58, s:"tech", roles:[
     ["dibsy","Co-Founder","executive","ns"]]},
+  {id:"ahmed_al_ahmad", n:"Ahmed Al Ahmad", t:2, p:58, s:"gov", roles:[
+    ["ashghal","Director of Asset Affairs","executive","ns"]]},
+  {id:"ma_n_alhamawi", n:"Ma'n Alhamawi", t:2, p:60, s:"consumer_disc", roles:[
+    ["alfardan_automobiles","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3105,6 +3110,7 @@ const OWNERSHIP = [
   ["alfardan_exchange","alfardan","Alfardan Group currency-exchange house; Qatar's first exchange house (est. 1971)","ns"],
   ["jaidah_motors","jaidah","Jaidah Group automotive arm; Chevrolet/Hyundai/Genesis distributor in Qatar","ns"],
   ["jaidah_energy","jaidah","Jaidah Group oil & gas services arm (mechanical/instrumentation","ns"],
+  ["qcri","hbku","research institute operated within HBKU","v"],
 ];
 
 const FAMILY = [
