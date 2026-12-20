@@ -1,5 +1,0 @@
-# Consortium Led by Todd Boehly Reportedly Targets Lukoil's International Assets
-source: energynews.pro
-url: https://news.google.com/rss/articles/CBMipgFBVV95cUxQU2FsY0xzY01GemVEb25LUnRYbUV6NnpVb2ZuV2FKMGpNWEwwQV9FNlFHUF8zbzQ2SGJWLWRmLXhheEJ1QnZUcW93V3lhalRpWkQxUkctd2d4cV9HWlc2MXZCZ2JpQzlOaTBLTHJNVG9GcnNXbTJVaE9wUW5YRkdsOEpXQ3NWX3FNWWx4UF9laWFGZnJsYVp0N1FocHpPUjZ1MTBwbGFR?oc=5
-
-Consortium Led by Todd Boehly Reportedly Targets Lukoil's International Assets    energynews.pro
