@@ -311,6 +311,7 @@ const INSTITUTIONS = [
   {id:"dubai_retail", n:"Dubai Retail", s:"consumer_disc", t:3, p:54, short:"Dubai Retail"},
   {id:"osn", n:"OSN Group Holding", s:"comm", t:2, p:58, short:"OSN"},
   {id:"gfh_partners", n:"GFH Partners Ltd", s:"finance", t:3, p:54, short:"GFH Partners"},
+  {id:"omnix_intl", n:"Omnix International", s:"tech", t:3, p:54, short:"Omnix Intl"},
 ];
 
 const PEOPLE = [
@@ -3598,6 +3599,8 @@ const PEOPLE = [
     ["dubai_customs","Executive Director - Human Resources Division","executive","v"]]},
   {id:"frederic_chemin", n:"Frederic Chemin", t:2, p:46, s:"energy", roles:[
     ["dubai_petroleum","General Manager","executive","ns"]]},
+  {id:"walid_helou", n:"Walid Helou", t:2, p:60, s:"tech", roles:[
+    ["omnix_intl","Acting Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

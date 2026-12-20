@@ -155,8 +155,8 @@ obaid_aljaber,Obaid Khaleefa Al Jaber,aljaber,Al Jaber Group,Founder & Chairman,
 essam_tamimi,Essam Al Tamimi,altamimi,Al Tamimi & Company,Founder & Senior Partner,executive,v,
 nasser_nowais,Nasser Al Nowais,rotana,Rotana Hotels,Co-founder & Chairman,board,v,
 amr_menhali,Amr Al Menhali,waha,Waha Capital,CEO (2019–2020),executive,v,former:until Oct 2020
-hamad_ameri,Eng. Hamad Al Ameri,trojan,Trojan Holding,Chairman,board,ns,
-ahmed_al_shamsi_b,Eng. Ahmed Al Shamsi,trojan,Trojan Holding,Group CEO,executive,ns,
+hamad_ameri,Eng. Hamad Al Ameri,trojan,Trojan Holding,Chairman,board,v,
+ahmed_al_shamsi_b,Eng. Ahmed Al Shamsi,trojan,Trojan Holding,Group CEO,executive,v,
 ahmed_elhoshy,Ahmed El-Hoshy,fertiglobe,Fertiglobe,CEO,executive,v,
 ebrahim_alhajri,Dr. Ebrahim Saeed Al Hajri,khalifa_u,Khalifa University,President,executive,v,
 fabio_piano,Fabio Piano,nyuad,NYU Abu Dhabi,Vice Chancellor,executive,v,
@@ -262,7 +262,7 @@ abdulla_abdul_aziz,Abdulla Abdul Aziz AlShamsi,adcb,Abu Dhabi Commercial Bank,Gr
 reem_albanna,Reem AlBanna,adcb,Abu Dhabi Commercial Bank,Group Chief Risk Officer,executive,v,
 sofia_abdellatif_lasky,Sofia Abdellatif Lasky,aldar,Aldar Properties,Board Member,board,v,
 dr_bakheet_saeed,Dr. Bakheet Saeed Al Katheeri,aldar,Aldar Properties,Board Member,board,v,
-eng_hamad_salem,Eng. Hamad Salem Mohamed Al Ameri,aldar,Aldar Properties,Board Member,board,ns,
+hamad_ameri,Eng. Hamad Al Ameri,aldar,Aldar Properties,Board Member,board,v,
 faisal_falaknaz,Faisal Falaknaz,aldar,Aldar Properties,Group Chief Financial & Sustainability Officer,executive,v,
 bayan_al_hosani,Bayan Al Hosani,aldar,Aldar Properties,Chief People & Communications Officer,executive,v,
 jonathan_emery,Jonathan Emery,aldar,Aldar Properties,"CEO, Aldar Development",executive,v,
@@ -1420,7 +1420,6 @@ tariq_bin_hendi,Tariq bin Hendi,astra_tech,Astra Tech,Managing Director and Boar
 mohamed_yahya_alseiari,Mohamed Yahya Alseiari,skmc_abu_dhabi,,Chief Medical Officer,executive,v
 sameer_al_maskari,Sameer Al Maskari,astra_tech,,Chief Human Resources Officer,executive,ns
 tareq_hosani,Tareq Abdul Raheem Al Hosani,calidus,Calidus Holding,Chairman of Calidus,board,ns,
-ahmed_al_shamsi,Ahmed Al Shamsi,trojan,Trojan Holding,Group Chief Executive Officer,executive,ns,
 amal_al_ameri,Amal Al Ameri,mubadala,Mubadala Investment Company,"Senior Vice President, Group Finance",executive,ns,
 mohamed_saif_al,Mohamed Saif Al Suwaidi,lst_ords,Ooredoo Q.P.S.C.,Board Member,board,v,
 khalaf_sultan_rashed,Khalaf Sultan Rashed Saeed Al Dhaheri,adnh,,Chairman of the Board of Directors,board,ns

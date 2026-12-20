@@ -892,14 +892,15 @@ const PEOPLE = [
     ["waha","CEO (2019–2020)","executive","v","former:until Oct 2020"],
     ], note:"Former CEO of Waha Capital (2019–2020); succeeded by Ahmed Khalifa Al Mehairi."},
   {id:"hamad_ameri", n:"Eng. Hamad Al Ameri", t:2, p:62, s:"industry", roles:[
-    ["trojan","Chairman","board","ns"],
+    ["trojan","Chairman","board","v"],
+    ["aldar","Board Member","board","v"],
     ["alphadhabi","Managing Director and Group Chief Executive Officer","executive","v"],
     ["wio","Board Member","board","v"],
     ["uaeu","Member, Board of Trustees","board","v"],
     ["micad","Managing Director and Group CEO of Alpha Dhabi Holding","executive","v"],
     ]},
   {id:"ahmed_al_shamsi_b", n:"Eng. Ahmed Al Shamsi", t:2, p:60, s:"industry", roles:[
-    ["trojan","Group CEO","executive","ns"],
+    ["trojan","Group CEO","executive","v"],
     ]},
   {id:"ahmed_elhoshy", n:"Ahmed El-Hoshy", t:2, p:64, s:"materials", roles:[
     ["fertiglobe","CEO","executive","v"],
@@ -1289,9 +1290,6 @@ const PEOPLE = [
     ]},
   {id:"dr_bakheet_saeed", n:"Dr. Bakheet Saeed Al Katheeri", t:2, p:52, s:"realestate", roles:[
     ["aldar","Board Member","board","v"],
-    ]},
-  {id:"eng_hamad_salem", n:"Eng. Hamad Salem Mohamed Al Ameri", t:2, p:52, s:"realestate", roles:[
-    ["aldar","Board Member","board","ns"],
     ]},
   {id:"faisal_falaknaz", n:"Faisal Falaknaz", t:2, p:58, s:"realestate", roles:[
     ["aldar","Group Chief Financial & Sustainability Officer","executive","v"],
@@ -1763,7 +1761,6 @@ const PEOPLE = [
   {id:"ahmed_al_shamsi", n:"Ahmed Al Shamsi", t:2, p:58, s:"comm", roles:[
     ["e_and","Group Chief Corporate Affairs Officer","executive","v"],
     ["adssc","Chief Executive Officer","executive","v"],
-    ["trojan","Group Chief Executive Officer","executive","ns"],
     ["hct","Member, Board of Trustees","board","v"],
     ]},
   {id:"mohamed_dukandar", n:"Mohamed Dukandar", t:2, p:58, s:"comm", roles:[
