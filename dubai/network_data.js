@@ -778,6 +778,7 @@ const PEOPLE = [
   {id:"justin_shields", n:"Justin Shields", t:2, p:58, s:"comm", roles:[
     ["du","Chief Information Officer","executive","v"]]},
   {id:"malek_al_malek", n:"Malek Al Malek", t:2, p:62, s:"comm", roles:[
+    ["dubai_retail","Group Chief Executive Officer - Dubai Holding Asset Management","executive","v"],
     ["dubai_asset_mgmt","Group CEO","executive","v"],
     ["dubai_residential","Chairman, Investment Committee (Group CEO, Dubai Holding Asset Management)","board","v"],
     ["dhcc","Chairman","board","v"],
@@ -1343,6 +1344,7 @@ const PEOPLE = [
   {id:"vinod_ramabhadran", n:"Vinod Ramabhadran", t:2, p:58, s:"finance", roles:[
     ["enbd","Group Chief Credit Officer","executive","v"]]},
   {id:"brian_enright", n:"Brian Enright", t:2, p:60, s:"industry", roles:[
+    ["syncreon","Chief Executive Officer","executive","ns"],
     ["dpworld","CEO & Managing Director, Americas","executive","v"]]},
   {id:"glen_hilton", n:"Glen Hilton", t:2, p:60, s:"industry", roles:[
     ["dpworld","CEO & Managing Director, Asia Pacific","executive","v"]]},
@@ -1391,6 +1393,7 @@ const PEOPLE = [
     ["cda_dubai","Director General","executive","v"],
     ["execco","Member (Director General of Community Development Authority)","board","v"]]},
   {id:"abdulla_bin_damithan", n:"Abdulla bin Damithan", t:2, p:62, s:"gov", roles:[
+    ["dubai_maritime_auth","Chairman - Ports Customs and Free Zone Corporation","board","v"],
     ["dubai_customs","Chairman, Ports Customs and Free Zone Corporation (Dubai Customs' parent authority)","board","ns"],
     ["dubai_future_fdn","Board Member (CEO & Managing Director, DP World GCC)","board","v"],
     ["economic_zones_world","CEO & Managing Director, DP World UAE Region / CEO, Jafza (EZW)","executive","v"],
@@ -2223,6 +2226,7 @@ const PEOPLE = [
   {id:"ziyad_shahrouri", n:"Ziyad Shahrouri", t:2, p:58, s:"conglomerate", roles:[
     ["jumaalmajid","Chief Property Officer","executive","v"]]},
   {id:"moafaq_ahmad_al", n:"Moafaq Ahmad Al Gaddah", t:2, p:62, s:"realestate", roles:[
+    ["mag_lifestyle","Chairman - MAG Group Holding","board","v"],
     ["mag","Chairman","board","v"]]},
   {id:"talal_moafaq_al", n:"Talal Moafaq Al Gaddah", t:2, p:62, s:"realestate", roles:[
     ["mag_lifestyle","Senior Executive Vice Chairman","board","ns"],
@@ -3562,6 +3566,38 @@ const PEOPLE = [
     ["ziina","Co-Founder & Chief Product Officer","executive","ns"]]},
   {id:"talal_toukan", n:"Talal Toukan", t:2, p:58, s:"tech", roles:[
     ["ziina","Co-Founder","executive","ns"]]},
+  {id:"alex_salter", n:"Alex Salter", t:2, p:58, s:"realestate", roles:[
+    ["dh_land_estates","Vice President of Human Resources","executive","ns"]]},
+  {id:"julian_mordaunt", n:"Julian Mordaunt", t:2, p:58, s:"industry", roles:[
+    ["syncreon","Chief Information Officer & EVP","executive","ns"]]},
+  {id:"michael_neumann", n:"Michael Neumann", t:2, p:58, s:"industry", roles:[
+    ["syncreon","Director & President - Automotive","executive","ns"]]},
+  {id:"marc_boonen", n:"Marc Boonen", t:2, p:58, s:"industry", roles:[
+    ["syncreon","Chief Commercial Officer","executive","ns"]]},
+  {id:"ali_al_gebely", n:"Ali Al Gebely", t:2, p:62, s:"realestate", roles:[
+    ["one_development","Founder and Chairman","board","ns"]]},
+  {id:"ahmad_ayyoub", n:"Ahmad Ayyoub", t:2, p:62, s:"realestate", roles:[
+    ["one_development","Co-Founder & Vice Chairman","board","ns"]]},
+  {id:"fareed_abdelrahman", n:"Fareed Abdelrahman", t:2, p:60, s:"consumer_disc", roles:[
+    ["dubai_retail","Managing Director - Retail Destinations - Dubai Holding Asset Management","executive","v"]]},
+  {id:"nael_mustafa", n:"Nael Mustafa", t:2, p:60, s:"finance", roles:[
+    ["gfh_partners","Chief Executive Officer - GFH Partners Ltd","executive","v"]]},
+  {id:"nabeel_kanoo", n:"Nabeel Kanoo", t:2, p:52, s:"finance", roles:[
+    ["gfh_partners","Board of Directors","board","ns"]]},
+  {id:"ali_humaid_ali", n:"Ali Humaid Ali bin Khatam", t:2, p:60, s:"gov", roles:[
+    ["dubai_prosecution","Chief Executive Officer - Criminal Cases Sector","executive","ns"]]},
+  {id:"khalifa_rashid_bin", n:"Khalifa Rashid bin Deemas Al Suwaidi", t:2, p:60, s:"gov", roles:[
+    ["dubai_prosecution","Chief Executive Officer - Judicial Sector","executive","ns"]]},
+  {id:"wedad_abdullah_musabbah", n:"Wedad Abdullah Musabbah Buhannad Al Muhairi", t:2, p:60, s:"gov", roles:[
+    ["dubai_prosecution","Chief Executive Officer - Corporate Support Sector","executive","ns"]]},
+  {id:"tariq_hamid_al", n:"Tariq Hamid Al Tayer", t:2, p:52, s:"consumer_disc", roles:[
+    ["al_tayer","Board Member","board","ns"]]},
+  {id:"adel_al_suwaidi", n:"Adel Al Suwaidi", t:2, p:58, s:"gov", roles:[
+    ["dubai_customs","Director - Strategy and Corporate Excellence Department","executive","v"]]},
+  {id:"mohammed_al_ghaffari", n:"Mohammed Al Ghaffari", t:2, p:58, s:"gov", roles:[
+    ["dubai_customs","Executive Director - Human Resources Division","executive","v"]]},
+  {id:"frederic_chemin", n:"Frederic Chemin", t:2, p:46, s:"energy", roles:[
+    ["dubai_petroleum","General Manager","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

@@ -247,6 +247,15 @@ const INSTITUTIONS = [
   {id:"doo", n:"DOO", s:"tech", t:3, p:52, short:"DOO"},
   {id:"eazypay", n:"Eazy Financial Services (EazyPay)", s:"tech", t:2, p:60, short:"EazyPay"},
   {id:"rain", n:"Rain", s:"tech", t:2, p:60, short:"Rain"},
+  {id:"nass_contracting", n:"Nass Contracting Co. W.L.L.", s:"industry", t:3, p:52, short:"Nass Contracting"},
+  {id:"nass_mechanical", n:"Nass Mechanical Contracting W.L.L.", s:"industry", t:3, p:50, short:"Nass Mechanical"},
+  {id:"nass_electrical", n:"Nass Electrical Contracting W.L.L.", s:"industry", t:3, p:50, short:"Nass Electrical"},
+  {id:"nass_dredging", n:"Nass Dredging Company", s:"industry", t:3, p:52, short:"Nass Dredging"},
+  {id:"al_baraka_islamic", n:"Al Baraka Islamic Bank B.S.C.", s:"finance", t:3, p:58, short:"Al Baraka Islamic"},
+  {id:"midal_cables", n:"Midal Cables Limited", s:"materials", t:3, p:56, short:"Midal Cables"},
+  {id:"gulf_closures", n:"Gulf Closures W.L.L.", s:"materials", t:3, p:50, short:"Gulf Closures"},
+  {id:"alosra", n:"Alosra W.L.L.", s:"consumer_stap", t:3, p:52, short:"Alosra"},
+  {id:"banader_hotels", n:"Banader Hotels Company B.S.C.", s:"consumer_disc", t:3, p:50, short:"Banader Hotels"},
 ];
 
 const PEOPLE = [
@@ -4300,6 +4309,15 @@ const OWNERSHIP = [
   ["first_motors","alzayani","automotive dealership subsidiary","v"],
   ["zayani_motors","alzayani","automotive dealership subsidiary","ns"],
   ["doo","mumtalakat","portfolio company (strategic investment in Bahraini Arabic-first AI customer-experience startup)","ns"],
+  ["nass_contracting","lst_nass","100% subsidiary","ns"],
+  ["nass_mechanical","lst_nass","100% subsidiary","ns"],
+  ["nass_electrical","lst_nass","100% subsidiary","ns"],
+  ["nass_dredging","lst_nass","wholly-owned subsidiary","ns"],
+  ["al_baraka_islamic","lst_barka","wholly-owned retail banking subsidiary","v"],
+  ["midal_cables","alzayani","majority-owned subsidiary (exact % not disclosed in source)","ns"],
+  ["gulf_closures","alzayani","joint venture (with Aptar Group)","ns"],
+  ["alosra","bmmi","subsidiary (supermarket chain)","v"],
+  ["banader_hotels","bmmi","subsidiary (hospitality arm)","v"],
 ];
 
 const FAMILY = [
@@ -4403,4 +4421,5 @@ const AKA = {
   zayani_motors:["Z Motors","ZMotors"],
   eazypay:["Eazy Financial Services","EazyPay.com"],
   rain:["Rain Management"],
+  al_baraka_islamic:["AIB"],
 };

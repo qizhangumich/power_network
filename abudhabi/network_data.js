@@ -1100,6 +1100,7 @@ const PEOPLE = [
     ]},
   {id:"martin_tricaud", n:"Martin Tricaud", t:2, p:58, s:"finance", roles:[
     ["fab","Group Head of Wholesale Banking","executive","v"],
+    ["fab_private_bank","Chairman of the Board","board","v"],
     ]},
   {id:"chris_jaques", n:"Chris Jaques", t:2, p:58, s:"finance", roles:[
     ["fab","Group Chief Risk Officer","executive","v"],
@@ -5686,6 +5687,39 @@ const PEOPLE = [
     ]},
   {id:"ravi_sharma", n:"Ravi Sharma", t:2, p:62, s:"materials", roles:[
     ["irh","Chief Operating Officer, International Resources Holding; Chairman, Mopani Copper Mines","executive","v"],
+    ]},
+  {id:"zaid_al_siksek", n:"Zaid Al Siksek", t:2, p:62, s:"health", roles:[
+    ["reem_hospital","Chairman","board","v"],
+    ]},
+  {id:"alaa_obeid", n:"Alaa Obeid", t:2, p:60, s:"health", roles:[
+    ["reem_hospital","Chief Executive Officer","executive","ns"],
+    ]},
+  {id:"olivier_stahler", n:"Olivier Stahler", t:2, p:62, s:"finance", roles:[
+    ["fab_private_bank","Vice-Chairman of the Board, Chair of Risk Committee","board","v"],
+    ]},
+  {id:"david_bueche", n:"David Bueche", t:2, p:62, s:"finance", roles:[
+    ["fab_private_bank","Independent Board Member, Chair of Audit Committee","board","v"],
+    ]},
+  {id:"antoine_maroun", n:"Antoine Maroun", t:2, p:52, s:"finance", roles:[
+    ["fab_private_bank","Independent Board Member","board","v"],
+    ]},
+  {id:"muwaffak_bibi", n:"Muwaffak Bibi", t:2, p:52, s:"finance", roles:[
+    ["fab_private_bank","Board Member","board","v"],
+    ]},
+  {id:"fouad_hamiyeh", n:"Fouad Hamiyeh", t:2, p:60, s:"finance", roles:[
+    ["fab_private_bank","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"juan_gomez_cordobes", n:"Juan Gomez-Cordobes", t:2, p:60, s:"industry", roles:[
+    ["tbx_nexxia","Chief Executive Officer","executive","ns"],
+    ]},
+  {id:"mohamed_hussein_karmastaji", n:"Mohamed Hussein Karmastaji", t:2, p:60, s:"industry", roles:[
+    ["q_mobility","Chief Executive Officer","executive","ns"],
+    ]},
+  {id:"thomas_mcmahon", n:"Thomas McMahon", t:2, p:58, s:"finance", roles:[
+    ["aircarbon_exch","Co-Founder and Co-CEO","executive","v"],
+    ]},
+  {id:"edwin_t_f", n:"Edwin T.F. Khew", t:2, p:62, s:"finance", roles:[
+    ["aircarbon_exch","Chairman and Co-Founder","board","v"],
     ]},
 ];
 

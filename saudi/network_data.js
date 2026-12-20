@@ -1187,6 +1187,7 @@ const PEOPLE = [
   {id:"faisal_saeed_alsaber", n:"Faisal Saeed Alsaber", t:2, p:58, s:"comm", roles:[
     ["stc","Group Chief Commercial Officer","executive","v"]]},
   {id:"riyadh_saeed_muawad", n:"Riyadh Saeed Muawad", t:2, p:58, s:"comm", roles:[
+    ["iot_squared","Chairman","board","v"],
     ["solutions_by_stc","Chairman of the Board","board","v"],
     ["sirar_by_stc","Chairman of the Board","board","v"],
     ["stc","Group Chief Business Officer","executive","v"]]},
@@ -1215,6 +1216,7 @@ const PEOPLE = [
   {id:"amir_abdulaziz_algibreen", n:"Amir Abdulaziz Algibreen", t:2, p:58, s:"comm", roles:[
     ["stc","Group Chief Regulatory and Compliance Officer","executive","v"]]},
   {id:"ibrahim_alsuwail", n:"Ibrahim Alsuwail", t:2, p:58, s:"comm", roles:[
+    ["iot_squared","Board Member","board","v"],
     ["center3","Board Member","board","v"],
     ["stc","Group Chief of Staff","executive","v"]]},
   {id:"omer_abdullah_alnomany", n:"Omer Abdullah Alnomany", t:2, p:60, s:"comm", roles:[
@@ -4960,6 +4962,32 @@ const PEOPLE = [
     ["alturki","Executive Vice President","executive","v"]]},
   {id:"ibrahim_al_muhaidib", n:"Ibrahim Al Muhaidib", t:2, p:62, s:"realestate", roles:[
     ["hdb","Founder & Chairman","board","ns"]]},
+  {id:"shahad_attar", n:"Shahad Attar", t:2, p:52, s:"tech", roles:[
+    ["iot_squared","Board Member","board","v"]]},
+  {id:"omar_jahidi", n:"Omar Jahidi", t:2, p:52, s:"tech", roles:[
+    ["iot_squared","Board Member","board","v"]]},
+  {id:"omar_alshabibi", n:"Omar Alshabibi", t:2, p:52, s:"tech", roles:[
+    ["iot_squared","Board Member","board","v"]]},
+  {id:"khaled_alsubeaee", n:"Khaled Alsubeaee", t:2, p:60, s:"tech", roles:[
+    ["iot_squared","CEO of Machinestalk (subsidiary)","executive","v"]]},
+  {id:"shabbab_alghamdi", n:"Shabbab Alghamdi", t:2, p:58, s:"tech", roles:[
+    ["iot_squared","Chief Commercial Officer","executive","v"]]},
+  {id:"saleh_almekbel", n:"Saleh Almekbel", t:2, p:58, s:"tech", roles:[
+    ["iot_squared","Chief Strategy Officer","executive","v"]]},
+  {id:"mohammad_alsogih", n:"Mohammad Alsogih", t:2, p:58, s:"tech", roles:[
+    ["iot_squared","Chief Financial Officer","executive","v"]]},
+  {id:"yousef_abed", n:"Yousef Abed", t:2, p:58, s:"tech", roles:[
+    ["iot_squared","Chief Product Officer","executive","v"]]},
+  {id:"ahmed_algosaibi", n:"Ahmed Algosaibi", t:2, p:58, s:"tech", roles:[
+    ["iot_squared","Chief Business Excellence Officer","executive","v"]]},
+  {id:"mazen_bin_ahmed", n:"Mazen bin Ahmed Al-Jubeir", t:2, p:52, s:"gov", roles:[
+    ["ppa","Board Member (private-sector representative)","board","v"]]},
+  {id:"abdul_malik_bin", n:"Abdul Malik bin Abdullah Al-Huqail", t:2, p:52, s:"gov", roles:[
+    ["ppa","Board Member (private-sector representative)","board","v"]]},
+  {id:"abdullah_bin_hassan_b", n:"Abdullah bin Hassan Al-Abdalqader", t:2, p:52, s:"gov", roles:[
+    ["ppa","Board Member (retired civil-service representative)","board","v"]]},
+  {id:"musaed_bin_abdulaziz", n:"Musaed bin Abdulaziz bin Shalhoob", t:2, p:52, s:"gov", roles:[
+    ["ppa","Board Member (retired military representative)","board","v"]]},
 ];
 
 const OWNERSHIP = [

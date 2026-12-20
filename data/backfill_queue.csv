@@ -14,7 +14,6 @@ abudhabi,cerebras,Cerebras Systems,tech,60,0,skip
 abudhabi,oxy,Occidental Petroleum,energy,60,0,skip
 abudhabi,etimad,Etimad Holding,tech,60,1,skip
 dubai,aither,Aither,tech,60,0,skip
-dubai,mag_lifestyle,MAG Lifestyle Development,realestate,60,1,pending
 kuwait,capt,Central Agency for Public Tenders,gov,60,1,skip
 qatar,sinopec,Sinopec,energy,60,0,skip
 qatar,ras_laffan_petrochem,Ras Laffan Petrochemicals Company,materials,60,1,skip
@@ -32,10 +31,11 @@ abudhabi,gridora,Gridora,industry,58,1,skip
 abudhabi,wizz_air_ad,Wizz Air Abu Dhabi,industry,58,1,skip
 abudhabi,insead,INSEAD,education,58,0,skip
 abudhabi,orion_ad,Orion Abu Dhabi,materials,58,1,skip
+bahrain,al_baraka_islamic,Al Baraka Islamic Bank B.S.C.,finance,58,0,pending
 dubai,arabtec,Arabtec Holding,industry,58,0,skip
 dubai,arab_media,Arab Media Group,comm,58,1,skip
 dubai,ahs_properties,AHS Properties,realestate,58,1,pending
-dubai,dh_land_estates,Dubai Holding Land Estates,realestate,58,0,pending
+dubai,dh_land_estates,Dubai Holding Land Estates,realestate,58,1,pending
 dubai,osn,OSN Group Holding,comm,58,1,pending
 kuwait,farwaniya_hosp,Farwaniya Hospital,health,58,1,skip
 kuwait,dhaman,Health Assurance Hospitals Company (Dhaman),health,58,1,skip
@@ -56,12 +56,8 @@ qatar,qna,Qatar News Agency,comm,58,1,skip
 qatar,qnbfs,QNB Financial Services,finance,58,1,skip
 qatar,competition_cmte,Competition Protection and Anti-Monopoly Committee,gov,58,1,skip
 qatar,food_safety_auth,General Authority for Food Safety,gov,58,0,skip
-qatar,alfardan_automobiles,Alfardan Automobiles,consumer_disc,58,1,pending
-qatar,qcri,Qatar Computing Research Institute,education,58,0,pending
-saudi,iot_squared,iot squared,tech,58,1,pending
 saudi,taqnia,Saudi Technology Development and Investment Company,tech,58,1,skip
 saudi,tarshid,National Energy Services Company,energy,58,1,skip
-saudi,ppa,Public Pension Agency,gov,58,1,pending
 saudi,kemya,Al-Jubail Petrochemical Company,materials,58,0,skip
 saudi,sadaf,Saudi Petrochemical Company,materials,58,0,skip
 saudi,saudi_bugshan,Saudi Bugshan Company,conglomerate,58,1,skip
@@ -88,11 +84,10 @@ abudhabi,fatima_college,Fatima College of Health Sciences,education,56,0,skip
 abudhabi,e_enterprise,e& enterprise,tech,56,1,pending
 abudhabi,halcon,Halcon,industry,56,1,pending
 abudhabi,image_nation_ad,Image Nation Abu Dhabi,comm,56,1,pending
-abudhabi,reem_hospital,Reem Hospital,health,56,0,pending
 bahrain,synergy_shared_svcs,Synergy Shared Services Company W.L.L.,industry,56,1,skip
 bahrain,gbcorp,GBCORP B.S.C.(c),finance,56,1,skip
+bahrain,midal_cables,Midal Cables Limited,materials,56,0,pending
 dubai,level_shoes,Level Shoes,consumer_disc,56,1,pending
-dubai,syncreon,Syncreon International Group,industry,56,0,skip
 dubai,dh_community_mgmt,Dubai Holding Community Management,realestate,56,1,pending
 northern,sharjah_sust_city,Sharjah Sustainable City,realestate,56,0,skip
 northern,air_arabia_egypt,Air Arabia Egypt,industry,56,1,skip
@@ -101,6 +96,7 @@ northern,skhf,Sheikh Khalifa Hospital Fujairah,health,56,1,skip
 northern,obaidullah_hosp,Ibrahim Bin Hamad Obaidullah Hospital,health,56,1,skip
 northern,arab_heavy_industries,Arab Heavy Industries PJSC,industry,56,0,skip
 northern,momentum_logistics,Momentum Logistics,industry,56,1,skip
+northern,bnw_developments,BNW Developments,realestate,56,0,pending
 oman,armed_forces_hosp,Armed Forces Hospital,health,56,0,skip
 qatar,qas,Qatar Aviation Services,industry,56,1,skip
 qatar,laffan_refinery,Laffan Refinery Company,energy,56,1,pending
@@ -144,7 +140,6 @@ abudhabi,adi_foundation,ADI Foundation,tech,55,1,pending
 abudhabi,vision_bank,Vision Bank Limited,finance,55,1,pending
 dubai,imtiaz_developments,Imtiaz Developments,realestate,55,1,pending
 dubai,vox_cinemas,VOX Cinemas,consumer_disc,55,1,pending
-dubai,one_development,One Development,realestate,55,0,pending
 northern,rak_minerals,RAK Minerals and Metals Investments LLC,materials,55,0,skip
 oman,al_nahdha_hospital,Al Nahdha Hospital,health,55,1,skip
 oman,oman_rail,Oman Rail Company,industry,55,0,skip
@@ -164,10 +159,8 @@ abudhabi,rafed,Rafed,health,54,1,pending
 abudhabi,q_logistics_hldg,Q Logistics Holding,industry,54,0,pending
 abudhabi,peko,Peko Holdings Limited,tech,54,1,pending
 abudhabi,fab_islamic_fin,First Abu Dhabi Islamic Finance,finance,54,0,pending
-abudhabi,fab_private_bank,FAB Private Bank (Suisse) SA,finance,54,0,pending
 abudhabi,mannesmann_energy,Mannesmann Energy LLC,energy,54,1,pending
-abudhabi,tbx_nexxia,TBX Nexxia,industry,54,0,pending
-abudhabi,aircarbon_exch,AirCarbon Exchange,finance,54,0,pending
+abudhabi,tbx_nexxia,TBX Nexxia,industry,54,1,pending
 bahrain,gulf_handling,Gulf Handling Company,industry,54,0,skip
 bahrain,insead,INSEAD,education,54,0,pending
 bahrain,blboc,Bahrain Lube Base Oil Company,energy,54,0,skip
@@ -180,8 +173,6 @@ dubai,bits_pilani_dubai,BITS Pilani Dubai Campus,education,54,1,pending
 dubai,beyond_developments,BEYOND Developments,realestate,54,1,pending
 dubai,gulf_extrusions,Gulf Extrusions,materials,54,1,pending
 dubai,emirates_snack_foods,Emirates Snack Foods LLC,consumer_stap,54,1,pending
-dubai,dubai_retail,Dubai Retail,consumer_disc,54,0,pending
-dubai,gfh_partners,GFH Partners Ltd,finance,54,0,pending
 kuwait,al_sagar,Al Sagar Group,conglomerate,54,1,skip
 kuwait,enertech,EnerTech Holding Company,energy,54,1,pending
 kuwait,insead,INSEAD,education,54,0,pending
@@ -252,7 +243,7 @@ abudhabi,cliffordchance,Clifford Chance,industry,52,0,pending
 abudhabi,al_foah,Al Foah Company,consumer_stap,52,0,pending
 abudhabi,provis,Provis Real Estate Management,realestate,52,0,pending
 abudhabi,emirates_policy_ctr,Emirates Policy Center,gov,52,0,pending
-abudhabi,q_mobility,Q Mobility LLC,industry,52,0,pending
+abudhabi,q_mobility,Q Mobility LLC,industry,52,1,pending
 abudhabi,danat_al_emarat,Danat Al Emarat Hospital for Women & Children,health,52,1,pending
 abudhabi,guardian_fire_svcs,Guardian Fire Services,industry,52,1,pending
 abudhabi,kanawha_scales,Kanawha Scales & Systems,industry,52,1,pending
@@ -260,6 +251,9 @@ bahrain,al_jishi,Al-Jishi Corporation,health,52,1,skip
 bahrain,hala_bahrain,Hala Bahrain,consumer_disc,52,0,skip
 bahrain,invita,Invita W.L.L.,industry,52,1,skip
 bahrain,doo,DOO,tech,52,0,skip
+bahrain,nass_contracting,Nass Contracting Co. W.L.L.,industry,52,0,pending
+bahrain,nass_dredging,Nass Dredging Company,industry,52,0,pending
+bahrain,alosra,Alosra W.L.L.,consumer_stap,52,0,pending
 dubai,gdrfa_dubai,General Directorate of Residency and Foreigners Affairs Dubai,gov,52,1,pending
 dubai,diamondlease,Diamondlease LLC,consumer_disc,52,1,pending
 dubai,dubai_national_ins,Dubai National Insurance & Reinsurance Co. P.S.C.,finance,52,1,pending
@@ -340,6 +334,10 @@ abudhabi,lst_ih,Insurance House PJSC,finance,50,0,pending
 abudhabi,lst_methaq,Methaq Takaful Insurance P.S.C.,finance,50,0,pending
 abudhabi,scad,Statistics Centre Abu Dhabi,gov,50,1,pending
 abudhabi,adqcc,Abu Dhabi Quality and Conformity Council,gov,50,0,pending
+bahrain,nass_mechanical,Nass Mechanical Contracting W.L.L.,industry,50,0,pending
+bahrain,nass_electrical,Nass Electrical Contracting W.L.L.,industry,50,0,pending
+bahrain,gulf_closures,Gulf Closures W.L.L.,materials,50,0,pending
+bahrain,banader_hotels,Banader Hotels Company B.S.C.,consumer_disc,50,0,pending
 dubai,lst_unikai,Unikai Foods P.J.S.C.,consumer_stap,50,1,pending
 dubai,dubai_statistics,Dubai Statistics Center,gov,50,1,pending
 kuwait,lst_sokouk,Sokouk Holding,realestate,50,1,pending

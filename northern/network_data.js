@@ -251,6 +251,7 @@ const INSTITUTIONS = [
   {id:"rafid", n:"Rafid Automotive Solutions", s:"consumer_disc", t:3, p:54, short:"Rafid"},
   {id:"souq_al_jubail", n:"Souq Al Jubail", s:"consumer_stap", t:3, p:54, short:"Souq Al Jubail"},
   {id:"mantis_sharjah", n:"Mantis Sharjah", s:"consumer_disc", t:3, p:52, short:"Mantis Sharjah"},
+  {id:"bnw_developments", n:"BNW Developments", s:"realestate", t:3, p:56, short:"BNW Developments"},
 ];
 
 const PEOPLE = [

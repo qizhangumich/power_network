@@ -2944,6 +2944,16 @@ const PEOPLE = [
     ["msy","Assistant Undersecretary for Youth Affairs","executive","ns"]]},
   {id:"bashar_al_waqfi", n:"Bashar Al Waqfi", t:2, p:60, s:"finance", roles:[
     ["alfardan_exchange","Chief Executive Officer","executive","ns"]]},
+  {id:"ahmed_k_elmagarmid", n:"Ahmed K. Elmagarmid", t:2, p:58, s:"education", roles:[
+    ["qcri","Executive Director","executive","v"]]},
+  {id:"abdellatif_saoudi", n:"Abdellatif Saoudi", t:2, p:60, s:"education", roles:[
+    ["qcri","Managing Director","executive","v"]]},
+  {id:"karem_sakallah", n:"Karem Sakallah", t:2, p:58, s:"education", roles:[
+    ["qcri","Chief Scientist","executive","v"]]},
+  {id:"ayman_berjawi", n:"Ayman Berjawi", t:2, p:46, s:"consumer_disc", roles:[
+    ["alfardan_automobiles","General Manager","executive","v"]]},
+  {id:"philippe_haykal", n:"Philippe Haykal", t:2, p:58, s:"consumer_disc", roles:[
+    ["alfardan_automobiles","Brand Manager (Rolls-Royce Motor Cars Doha)","executive","v"]]},
 ];
 
 const OWNERSHIP = [
