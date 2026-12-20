@@ -234,6 +234,7 @@ saudi,red_sea_aluminium,Red Sea Aluminium Industrial Company,materials,54,0,pend
 saudi,united_jubail,Jubail United Petrochemical Company,materials,54,0,pending
 saudi,daman_projects,Daman Projects Real Estate Company,realestate,54,0,pending
 saudi,wadaie,Wadaie,tech,54,0,pending
+abudhabi,lst_manazel,Manazel PJSC,realestate,53,1,pending
 northern,cim_steel_industry,CIM Steel Industry LLC,materials,53,0,skip
 northern,beam_education,Bukhatir Education Advancement and Management International,education,53,1,skip
 qatar,qsalt,Qatar Salt Products Company,materials,53,0,pending
@@ -311,14 +312,10 @@ abudhabi,lst_2pointzero,Two Point Zero Group PJSC,tech,50,0,pending
 abudhabi,lst_saga,Sagasse Investment Company Plc,finance,50,0,pending
 abudhabi,lst_e7,E7 Group PJSC,industry,50,1,pending
 abudhabi,lst_scidc,Sharjah Cement and Industrial Development Co. PJSC,materials,50,0,pending
-abudhabi,lst_manazel,Manazel PJSC,realestate,50,0,pending
 abudhabi,lst_sudatel,Sudatel Telecom Group Limited,comm,50,0,pending
 abudhabi,lst_qic,Umm Al Qaiwain General Investments Company P.S.C.,finance,50,0,pending
 abudhabi,lst_easylease,Easy Lease Motor Cycle Rental P.S.C.,industry,50,0,pending
-abudhabi,lst_fh,Finance House PJSC,finance,50,0,pending
 abudhabi,lst_rakwct,Ras Al Khaimah Co. for White Cement & Construction Materials P.S.C.,materials,50,0,pending
-abudhabi,lst_kico,Al Khaleej Investment PJSC,finance,50,0,pending
-abudhabi,lst_alain,Al Ain Ahlia Insurance Company P.S.C.,finance,50,0,pending
 abudhabi,lst_gcem,Gulf Cement Company P.S.C.,materials,50,0,pending
 abudhabi,lst_fbi,Fujairah Building Industries PJSC,materials,50,0,pending
 abudhabi,lst_rpm,Response Plus Holding PJSC,health,50,0,pending
@@ -345,7 +342,6 @@ kuwait,lst_sokouk,Sokouk Holding,realestate,50,1,pending
 kuwait,lst_emirates,Kuwait Emirates Holding Company K.S.C.P,finance,50,0,pending
 kuwait,lst_asiya,Asiya Capital Investments Co,finance,50,0,pending
 kuwait,lst_rasiyat,Rasiyat Holding Company K.P.S.C.,finance,50,0,pending
-kuwait,lst_alimtiaz,Al Imtiaz Group Holding Company K.S.C.P,finance,50,0,skip
 kuwait,lst_kins,Kuwait Insurance Co S.A.K,finance,50,1,pending
 kuwait,lst_ains,Al Ahleia Insurance Co S.A.K.P.,finance,50,1,pending
 kuwait,lst_winsre,Warba Insurance and Reinsurance Company K.S.C.P,finance,50,1,pending
@@ -353,9 +349,7 @@ kuwait,lst_kuwaitre,Kuwait Reinsurance Co K.S.P.C,finance,50,0,skip
 kuwait,lst_wethaq,Wethaq Takaful Insurance,finance,50,0,pending
 kuwait,lst_areec,Ajial Real Estate Entertainment,realestate,50,0,pending
 kuwait,lst_arabrec,Al Arabiya Real Estate Co KSC,realestate,50,0,pending
-kuwait,lst_alenma,Al Enma'a Real Estate Co. K.S.C.P,realestate,50,0,pending
 kuwait,lst_injazzat,Injazzat Real Estate Development,realestate,50,0,pending
-kuwait,lst_sanam,Sanam Group Holding Company K.P.S.C,realestate,50,0,pending
 kuwait,lst_aayanre,Aayan Real Estate Co KSCP,realestate,50,0,pending
 kuwait,lst_aqar,Aqar Real Estate Investments,realestate,50,0,pending
 kuwait,lst_mazaya,Al Mazaya Holding,realestate,50,1,pending

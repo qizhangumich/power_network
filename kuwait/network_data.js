@@ -109,7 +109,7 @@ const INSTITUTIONS = [
   {id:"lst_emirates", n:"Kuwait Emirates Holding Company K.S.C.P", s:"finance", t:2, p:50, short:"EMIRATES"},
   {id:"lst_asiya", n:"Asiya Capital Investments Co", s:"finance", t:2, p:50, short:"ASIYA"},
   {id:"lst_rasiyat", n:"Rasiyat Holding Company K.P.S.C.", s:"finance", t:2, p:50, short:"RASIYAT"},
-  {id:"lst_alimtiaz", n:"Al Imtiaz Group Holding Company K.S.C.P", s:"finance", t:2, p:50, short:"ALIMTIAZ"},
+  {id:"lst_alimtiaz", n:"Al Imtiaz Group Holding Company K.S.C.P", s:"finance", t:2, p:57, short:"ALIMTIAZ"},
   {id:"lst_kins", n:"Kuwait Insurance Co S.A.K", s:"finance", t:2, p:50, short:"KINS"},
   {id:"lst_gins", n:"Gulf Insurance Group", s:"finance", t:2, p:62, short:"Gulf Insurance Group"},
   {id:"lst_ains", n:"Al Ahleia Insurance Co S.A.K.P.", s:"finance", t:2, p:50, short:"AINS"},
@@ -121,9 +121,9 @@ const INSTITUTIONS = [
   {id:"lst_tam", n:"Tamdeen Real Estate Co KSC", s:"realestate", t:2, p:50, short:"TAM"},
   {id:"lst_areec", n:"Ajial Real Estate Entertainment", s:"realestate", t:2, p:50, short:"AREEC"},
   {id:"lst_arabrec", n:"Al Arabiya Real Estate Co KSC", s:"realestate", t:2, p:50, short:"ARABREC"},
-  {id:"lst_alenma", n:"Al Enma'a Real Estate Co. K.S.C.P", s:"realestate", t:2, p:50, short:"ALENMA"},
+  {id:"lst_alenma", n:"Al Enma'a Real Estate Co. K.S.C.P", s:"realestate", t:2, p:59, short:"ALENMA"},
   {id:"lst_injazzat", n:"Injazzat Real Estate Development", s:"realestate", t:2, p:50, short:"INJAZZAT"},
-  {id:"lst_sanam", n:"Sanam Group Holding Company K.P.S.C", s:"realestate", t:2, p:50, short:"SANAM"},
+  {id:"lst_sanam", n:"Sanam Group Holding Company K.P.S.C", s:"realestate", t:2, p:56, short:"SANAM"},
   {id:"lst_aayanre", n:"Aayan Real Estate Co KSCP", s:"realestate", t:2, p:50, short:"AAYANRE"},
   {id:"lst_aqar", n:"Aqar Real Estate Investments", s:"realestate", t:2, p:50, short:"AQAR"},
   {id:"lst_mazaya", n:"Al Mazaya Holding", s:"realestate", t:2, p:50, short:"Al Mazaya Holding"},
@@ -1476,6 +1476,7 @@ const PEOPLE = [
   {id:"issa_abdullah_al", n:"Issa Abdullah Al Muzaini", t:2, p:52, s:"finance", roles:[
     ["lst_arzan","Board Member","board","v"]]},
   {id:"sulaiman_tareq_al", n:"Sulaiman Tareq Al-Abduljader", t:2, p:52, s:"finance", roles:[
+    ["lst_sanam","Vice Chairman & Chief Executive Officer","executive","v"],
     ["lst_arzan","Board Member","board","v"]]},
   {id:"sheikha_bibi_nasser", n:"Sheikha Bibi Nasser Al-Sabah", t:2, p:62, s:"realestate", roles:[
     ["lst_urc","Chairperson of the Board","board","v"]]},
@@ -2781,9 +2782,26 @@ const PEOPLE = [
   {id:"fawzi_yousef_alhunaif", n:"Fawzi Yousef Alhunaif", t:2, p:62, s:"sovereign", roles:[
     ["afesd","Director General","executive","v"],
     ["afesd","Chairman of the Board of Directors","board","v"]]},
+  {id:"khalid_sultan_al", n:"Khalid Sultan Al Essa", t:2, p:62, s:"finance", roles:[
+    ["lst_alimtiaz","Chairman - Non Executive","board","v"]]},
+  {id:"ahmad_mohammad_boodai", n:"Ahmad Mohammad Boodai", t:2, p:62, s:"finance", roles:[
+    ["lst_alimtiaz","Deputy Chairman","board","v"]]},
+  {id:"fouzi_khalid_al", n:"Fouzi Khalid Al Essa", t:2, p:60, s:"finance", roles:[
+    ["lst_alimtiaz","Chief Executive Officer","executive","v"]]},
+  {id:"bandar_sulaiman_al", n:"Bandar Sulaiman Al-Jarallah", t:2, p:62, s:"realestate", roles:[
+    ["lst_sanam","Chairman of the Board (Non-Executive)","board","v"]]},
+  {id:"ahmad_abdullah_al", n:"Ahmad Abdullah Al Muzaini", t:2, p:52, s:"realestate", roles:[
+    ["lst_sanam","Independent Board Member","board","v"]]},
+  {id:"saleh_turki_al", n:"Saleh Turki Al Khamees", t:2, p:62, s:"realestate", roles:[
+    ["lst_alenma","Chairman of the Board","board","v"]]},
+  {id:"abdullah_sulaiman_al_b", n:"Abdullah Sulaiman Al-Ghurair", t:2, p:62, s:"realestate", roles:[
+    ["lst_alenma","Vice Chairman of the Board","board","v"]]},
+  {id:"abdul_aziz_mutlaq", n:"Abdul Aziz Mutlaq Al-Osseimi", t:2, p:60, s:"realestate", roles:[
+    ["lst_alenma","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
+  ["lst_alenma","kfh","majority shareholder (~55.67%, per Al Enma'a's own financial statements)","v"],
   ["lst_oulafuel","knpc","2 of 9 board seats represent KNPC (per Oula annual report)","v"],
   ["lst_taminv","lst_tam","majority shareholder (~80.09%, per financial-data aggregator, not an official filing)","ns"],
   ["lst_kmefic","al_thekair","majority owner (74.33%, acquired from Ahli United Bank Sept 2019)","v"],

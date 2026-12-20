@@ -205,14 +205,14 @@ const INSTITUTIONS = [
   {id:"lst_julphar", n:"Gulf Pharmaceutical Industries P.S.C.", s:"health", t:2, p:58, short:"Julphar"},
   {id:"lst_dhafra", n:"Al Dhafra Insurance Company P.S.C.", s:"finance", t:2, p:50, short:"DHAFRA"},
   {id:"lst_scidc", n:"Sharjah Cement and Industrial Development Co. PJSC", s:"materials", t:2, p:50, short:"SCIDC"},
-  {id:"lst_manazel", n:"Manazel PJSC", s:"realestate", t:2, p:50, short:"Manazel PJSC"},
+  {id:"lst_manazel", n:"Manazel PJSC", s:"realestate", t:2, p:53, short:"Manazel PJSC"},
   {id:"lst_sudatel", n:"Sudatel Telecom Group Limited", s:"comm", t:2, p:50, short:"SUDATEL"},
   {id:"lst_qic", n:"Umm Al Qaiwain General Investments Company P.S.C.", s:"finance", t:2, p:50, short:"QIC"},
   {id:"lst_easylease", n:"Easy Lease Motor Cycle Rental P.S.C.", s:"industry", t:2, p:50, short:"EASYLEASE"},
-  {id:"lst_fh", n:"Finance House PJSC", s:"finance", t:2, p:50, short:"Finance House PJSC"},
+  {id:"lst_fh", n:"Finance House PJSC", s:"finance", t:2, p:58, short:"Finance House PJSC"},
   {id:"lst_rakwct", n:"Ras Al Khaimah Co. for White Cement & Construction Materials P.S.C.", s:"materials", t:2, p:50, short:"RAKWCT"},
-  {id:"lst_kico", n:"Al Khaleej Investment PJSC", s:"finance", t:2, p:50, short:"KICO"},
-  {id:"lst_alain", n:"Al Ain Ahlia Insurance Company P.S.C.", s:"finance", t:2, p:50, short:"ALAIN"},
+  {id:"lst_kico", n:"Al Khaleej Investment PJSC", s:"finance", t:2, p:54, short:"KICO"},
+  {id:"lst_alain", n:"Al Ain Ahlia Insurance Company P.S.C.", s:"finance", t:2, p:55, short:"ALAIN"},
   {id:"lst_gcem", n:"Gulf Cement Company P.S.C.", s:"materials", t:2, p:50, short:"GCEM"},
   {id:"lst_fbi", n:"Fujairah Building Industries PJSC", s:"materials", t:2, p:50, short:"FBI"},
   {id:"lst_rpm", n:"Response Plus Holding PJSC", s:"health", t:2, p:50, short:"RPM"},
@@ -4740,6 +4740,7 @@ const PEOPLE = [
     ]},
   {id:"alia_abdullah_al", n:"Alia Abdullah Al Mazrouei", t:2, p:52, s:"education", roles:[
     ["al_ain_university","Board of Trustees Member","board","v"],
+    ["lst_kico","Vice Chairman of the Board","board","v"],
     ]},
   {id:"abdul_rahman_mahmoud", n:"Abdul Rahman Mahmoud Al Afifi", t:2, p:52, s:"education", roles:[
     ["al_ain_university","Board of Trustees Member","board","v"],
@@ -5717,6 +5718,33 @@ const PEOPLE = [
     ]},
   {id:"edwin_t_f", n:"Edwin T.F. Khew", t:2, p:62, s:"finance", roles:[
     ["aircarbon_exch","Chairman and Co-Founder","board","v"],
+    ]},
+  {id:"mohamed_mehanna_al", n:"Mohamed Mehanna Al Qubaisi", t:2, p:62, s:"realestate", roles:[
+    ["lst_manazel","Chairman of the Board","board","v"],
+    ]},
+  {id:"ahmad_obaid_humaid", n:"Ahmad Obaid Humaid Al Mazrooei", t:2, p:62, s:"finance", roles:[
+    ["lst_fh","Chairman of the Board","board","v"],
+    ]},
+  {id:"mohammed_abdulla_jumaa", n:"Mohammed Abdulla Jumaa Alqubaisi", t:2, p:62, s:"finance", roles:[
+    ["lst_fh","Vice Chairman of the Board","board","v"],
+    ]},
+  {id:"raman_tirunelveli_kuppuswamy", n:"Raman Tirunelveli Kuppuswamy", t:2, p:60, s:"finance", roles:[
+    ["lst_fh","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"abdulmajeed_al_fahim", n:"Abdulmajeed Al Fahim", t:2, p:52, s:"finance", roles:[
+    ["lst_fh","Board Member","board","v"],
+    ]},
+  {id:"khalifa_yousif_abdulla", n:"Khalifa Yousif Abdulla Husain Al Khouri", t:2, p:62, s:"finance", roles:[
+    ["lst_kico","Chairman of the Board","board","v"],
+    ]},
+  {id:"mohamed_jouan_rashed", n:"Mohamed Jouan Rashed Al Badi Al Dhaheri", t:2, p:62, s:"finance", roles:[
+    ["lst_alain","Chairman of the Board","board","v"],
+    ]},
+  {id:"khalid_mohamed_jouan", n:"Khalid Mohamed Jouan Rashed Al Badi Al Dhaheri", t:2, p:62, s:"finance", roles:[
+    ["lst_alain","Vice Chairman of the Board","board","v"],
+    ]},
+  {id:"ronald_bakica", n:"Ronald Bakica", t:2, p:60, s:"finance", roles:[
+    ["lst_alain","Chief Executive Officer","executive","ns"],
     ]},
 ];
 
