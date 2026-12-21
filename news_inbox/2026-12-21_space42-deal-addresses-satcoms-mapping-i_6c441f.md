@@ -1,0 +1,5 @@
+# Space42 deal addresses satcoms mapping in UAE and Africa
+source: Developing Telecoms
+url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWGdzVlBpT3ZJM0Fjc2NkZFRRQ2w4X1pxVHJlLXd6THZIamowVmxOZDVnS1BYR01kZ0lDSUVnaHducUV4NlZMNng4eDZTWVU0WFc4bHRzRjcza2NQTHRsclJQNVEtbFNGQk9YMmRmaXpMTXhjd2J4UW40RGxsZ1FQdmhCN1V6ak56NVpFNWl0a3V3N1FGLXY2RDdKZWZYQVNNWUtFSEdWWmZuR3B2QlFkdG9xZzRkMVJaM3dZdzM3ckI0azk2dmk4VmtlczhDc0w3SDF5OHB2UVZTYUJ4dHM5RWY3UkN5QQ?oc=5
+
+Space42 deal addresses satcoms mapping in UAE and Africa    Developing Telecoms

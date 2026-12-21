@@ -1,0 +1,5 @@
+# Key Man City Bosses Threatened With Most Serious Punishment by Soccer Regulator
+source: Sports Illustrated
+url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSmZQd3F3RE1BSW9aakMzUVlGMXVIM00tc0lES0t3ekF3dlMxR2hnUlJKOG5FYUZ3WUhOclJGVVZCeDBtM1k4UlpyNzFnSFNQRHRTY2h6Y3pLc051SjVqUlhRSnI3UVlfdW9DSlRJQm9vclVUbF9HcUJ0NHQ5MHJNMllBLXM5S0ZGcWxBZEQwbHZ6YXJpblNfNUJPa3Y5OExyNkFLNVUtNHlHN0NPLXMwZVMxcU5Va3gySWNJ?oc=5
+
+Key Man City Bosses Threatened With Most Serious Punishment by Soccer Regulator    Sports Illustrated

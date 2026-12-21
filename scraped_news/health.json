@@ -1,173 +1,173 @@
 {
  "bahrain/Al Ayam": {
-  "fails": 61,
+  "fails": 62,
   "freq_h": 12,
-  "last_attempt": "2026-12-20T16:58:29Z",
+  "last_attempt": "2026-12-21T04:32:17Z",
   "last_new": "2026-11-01T21:48:00Z",
   "last_success": "2026-11-01T21:48:00Z"
  },
  "bahrain/BNA": {
-  "fails": 156,
+  "fails": 157,
   "freq_h": 12,
-  "last_attempt": "2026-12-20T16:58:29Z",
+  "last_attempt": "2026-12-21T04:32:17Z",
   "last_new": "2026-09-03T17:12:26Z",
   "last_success": "2026-09-03T17:12:26Z"
  },
  "bahrain/GDN": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
-  "last_new": "2026-12-20T21:12:46Z",
-  "last_success": "2026-12-20T21:12:46Z"
+  "last_attempt": "2026-12-21T04:32:17Z",
+  "last_new": "2026-12-21T04:32:17Z",
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "bahrain/TradeArabia": {
   "fails": 0,
   "freq_h": 12,
-  "last_attempt": "2026-12-20T16:58:29Z",
-  "last_new": "2026-12-20T16:58:29Z",
-  "last_success": "2026-12-20T16:58:29Z"
+  "last_attempt": "2026-12-21T04:32:17Z",
+  "last_new": "2026-12-21T04:32:17Z",
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "kuwait/Al Rai": {
-  "fails": 24,
+  "fails": 25,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
+  "last_attempt": "2026-12-21T04:32:17Z",
   "last_new": "2026-12-08T01:29:42Z",
   "last_success": "2026-12-08T01:29:42Z"
  },
  "kuwait/KUNA": {
-  "fails": 156,
+  "fails": 157,
   "freq_h": 12,
-  "last_attempt": "2026-12-20T16:58:29Z",
+  "last_attempt": "2026-12-21T04:32:17Z",
   "last_new": "2026-09-03T17:12:26Z",
   "last_success": "2026-09-03T17:12:26Z"
  },
  "kuwait/Kuwait Times": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
-  "last_new": "2026-12-20T21:12:46Z",
-  "last_success": "2026-12-20T21:12:46Z"
+  "last_attempt": "2026-12-21T04:32:17Z",
+  "last_new": "2026-12-21T04:32:17Z",
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "oman/Muscat Daily": {
-  "fails": 80,
+  "fails": 81,
   "freq_h": 12,
-  "last_attempt": "2026-12-20T16:58:29Z",
+  "last_attempt": "2026-12-21T04:32:17Z",
   "last_new": "2026-10-20T16:30:36Z",
   "last_success": "2026-10-20T16:30:36Z"
  },
  "oman/ONA": {
-  "fails": 157,
+  "fails": 158,
   "freq_h": 12,
-  "last_attempt": "2026-12-20T16:58:29Z"
+  "last_attempt": "2026-12-21T04:32:17Z"
  },
  "oman/Oman Observer": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
-  "last_new": "2026-12-20T21:12:46Z",
-  "last_success": "2026-12-20T21:12:46Z"
+  "last_attempt": "2026-12-21T04:32:17Z",
+  "last_new": "2026-12-21T04:32:17Z",
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "oman/Times of Oman": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
-  "last_new": "2026-12-20T21:12:46Z",
-  "last_success": "2026-12-20T21:12:46Z"
+  "last_attempt": "2026-12-21T04:32:17Z",
+  "last_new": "2026-12-21T04:32:17Z",
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "qatar/Gulf Times": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
+  "last_attempt": "2026-12-21T04:32:17Z",
   "last_new": "2026-12-20T21:12:46Z",
-  "last_success": "2026-12-20T21:12:46Z"
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "qatar/QNA": {
   "fails": 0,
   "freq_h": 12,
-  "last_attempt": "2026-12-20T16:58:29Z",
-  "last_new": "2026-12-20T16:58:29Z",
-  "last_success": "2026-12-20T16:58:29Z"
+  "last_attempt": "2026-12-21T04:32:17Z",
+  "last_new": "2026-12-21T04:32:17Z",
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "qatar/The Peninsula": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
+  "last_attempt": "2026-12-21T04:32:17Z",
   "last_new": "2026-12-20T21:12:46Z",
-  "last_success": "2026-12-20T21:12:46Z"
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "regional/AGBI": {
-  "fails": 157,
+  "fails": 158,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
+  "last_attempt": "2026-12-21T04:32:17Z",
   "last_new": "2026-10-14T21:21:59Z",
   "last_success": "2026-10-14T21:21:59Z"
  },
  "regional/Arabian Business": {
-  "fails": 8,
+  "fails": 9,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
+  "last_attempt": "2026-12-21T04:32:17Z",
   "last_new": "2026-12-18T04:24:52Z",
   "last_success": "2026-12-18T04:24:52Z"
  },
  "regional/FT Middle East": {
   "fails": 0,
   "freq_h": 12,
-  "last_attempt": "2026-12-20T16:58:29Z",
-  "last_new": "2026-12-20T16:58:29Z",
-  "last_success": "2026-12-20T16:58:29Z"
+  "last_attempt": "2026-12-21T04:32:17Z",
+  "last_new": "2026-12-21T04:32:17Z",
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "regional/MEED": {
   "fails": 0,
   "freq_h": 24,
-  "last_attempt": "2026-12-20T04:00:06Z",
+  "last_attempt": "2026-12-21T04:32:17Z",
   "last_new": "2026-12-20T04:00:06Z",
-  "last_success": "2026-12-20T04:00:06Z"
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "regional/Zawya": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
-  "last_new": "2026-12-20T21:12:46Z",
-  "last_success": "2026-12-20T21:12:46Z"
+  "last_attempt": "2026-12-21T04:32:17Z",
+  "last_new": "2026-12-21T04:32:17Z",
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "saudi/Al Eqtisadiah": {
   "fails": 0,
   "freq_h": 24,
-  "last_attempt": "2026-12-20T04:00:06Z",
-  "last_new": "2026-12-20T04:00:06Z",
-  "last_success": "2026-12-20T04:00:06Z"
+  "last_attempt": "2026-12-21T04:32:17Z",
+  "last_new": "2026-12-21T04:32:17Z",
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "saudi/Arab News": {
-  "fails": 98,
+  "fails": 99,
   "freq_h": 24,
-  "last_attempt": "2026-12-20T04:00:06Z"
+  "last_attempt": "2026-12-21T04:32:17Z"
  },
  "saudi/Argaam": {
-  "fails": 8,
+  "fails": 9,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
+  "last_attempt": "2026-12-21T04:32:17Z",
   "last_new": "2026-12-18T04:24:52Z",
   "last_success": "2026-12-18T04:24:52Z"
  },
  "uae/Gulf News": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
-  "last_new": "2026-12-20T21:12:46Z",
-  "last_success": "2026-12-20T21:12:46Z"
+  "last_attempt": "2026-12-21T04:32:17Z",
+  "last_new": "2026-12-21T04:32:17Z",
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "uae/Khaleej Times": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
-  "last_new": "2026-12-20T21:12:46Z",
-  "last_success": "2026-12-20T21:12:46Z"
+  "last_attempt": "2026-12-21T04:32:17Z",
+  "last_new": "2026-12-21T04:32:17Z",
+  "last_success": "2026-12-21T04:32:17Z"
  },
  "uae/The National": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-20T21:12:46Z",
-  "last_new": "2026-12-20T21:12:46Z",
-  "last_success": "2026-12-20T21:12:46Z"
+  "last_attempt": "2026-12-21T04:32:17Z",
+  "last_new": "2026-12-21T04:32:17Z",
+  "last_success": "2026-12-21T04:32:17Z"
  }
 }
