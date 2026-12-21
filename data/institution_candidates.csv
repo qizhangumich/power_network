@@ -1,9 +1,4 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
-Action Energy,3,kuwait,pending,2026-12-20,2026-12-21,"Action Energy secures preliminary approval for UAE, China expansion"
-La Renon Healthcare,2,abudhabi,pending,2026-12-18,2026-12-18,"Blackstone, ADIA compete in final round for La Renon Healthcare stake sale"
-Energies Media,2,abudhabi,pending,2026-12-01,2026-12-20,Boehly and US government's DFC sign $10 billion share swap agreement to acquire Lukoil's international energy assets
-Space42 and HERE Technologies,2,abudhabi,pending,2026-12-16,2026-12-19,Space42 and HERE Technologies Team Up on HD Maps for Self-Driving Cars
-Asia Motors,2,bahrain,pending,2026-12-15,2026-12-20,Asia Motors supports Forever Green tree-planting campaign
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
 Abu Dhabi Investment,4,abudhabi,rejected,2026-09-28,2026-10-11,A subsidiary holds the shares behind Abu Dhabi Investment Authority’s Eikon Therapeutics (EIKN) stake.
@@ -14,6 +9,7 @@ HERE Technologies,3,abudhabi,rejected,2026-12-16,2026-12-18,Space42 signs MoU wi
 Space42 Partners,3,abudhabi,rejected,2026-12-07,2026-12-07,Space42 Partners with Amazon Leo to Launch LEO Broadband Services in UAE by Q4 2027
 Hutchison Ports,3,oman,added,2026-12-01,2026-12-13,Hutchison Ports Sohar plans US$235 million terminal investment
 Meteorology Department,3,qatar,rejected,2026-12-02,2026-12-17,Meteorology Department warns of poor horizontal visibility
+Action Energy,3,kuwait,added,2026-12-20,2026-12-21,"Action Energy secures preliminary approval for UAE, China expansion"
 AWR Logistics,3,dubai,added,2026-12-07,2026-12-07,AWR Logistics and AD Ports Group to Strengthen Automotive Logistics at Fujairah Terminals
 Abha International Airport,3,saudi,rejected,2026-10-08,2026-10-08,Saudi Arabia: Attacks target facilities at Abha International Airport and King Khalid International Airport
 Civil Defence and Ambulance Authority,3,oman,added,2026-10-14,2026-10-14,HM inaugurates new identity of Civil Defence and Ambulance Authority
@@ -28,8 +24,11 @@ TAQA Water Solutions,3,abudhabi,added,2026-09-09,2026-09-09,TAQA Water Solutions
 Masdar City,3,abudhabi,added,2026-08-26,2026-09-03,"Masdar City Launches Emirati Package to Empower National Entrepreneurs, Aligning with Emirati Women's Day and the Year of Family"
 Dubai Healthcare City,3,dubai,added,2026-09-10,2026-09-11,"Dubai Healthcare City begins work on Dh3b Creek GardensMore than 1,400 homes planned in a 127,000-square-metre community overlooking Dubai C"
 SNB Capital,3,saudi,added,2026-09-03,2026-09-05,SNB Capital North America Index Fund
+La Renon Healthcare,2,abudhabi,rejected,2026-12-18,2026-12-18,"Blackstone, ADIA compete in final round for La Renon Healthcare stake sale"
 Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-14,DEWA Picks Masdar for $2.98 Billion Solar Park Phase Pairing 3.2 GW of PV With 9.6 GWh of Storage
+Energies Media,2,abudhabi,rejected,2026-12-01,2026-12-20,Boehly and US government's DFC sign $10 billion share swap agreement to acquire Lukoil's international energy assets
 President of World Bank Group,2,abudhabi,rejected,2026-12-03,2026-12-03,Khaled bin Mohamed meets President of World Bank Group
+Space42 and HERE Technologies,2,abudhabi,rejected,2026-12-16,2026-12-19,Space42 and HERE Technologies Team Up on HD Maps for Self-Driving Cars
 Rashid Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-12,DEWA Awards Seventh Phase of Mohammed bin Rashid Solar Park to Masdar at World's Lowest Electricity Cost
 Coventry City,2,oman,rejected,2026-12-05,2026-12-06,Man United v Coventry ​City delayed after protest at Carrington training ground
 York City,2,oman,rejected,2026-12-05,2026-12-07,New York City chef dies after being beaten by teens in subway station
@@ -45,6 +44,7 @@ Siemens Energy,2,saudi,rejected,2026-12-01,2026-12-04,"Siemens Energy signs $1.5
 Moon World Resorts,2,bahrain,rejected,2026-12-13,2026-12-20,Moon World Resorts signs up Tricon as F&B consultant
 Envision Energy,2,bahrain,rejected,2026-12-10,2026-12-10,Envision Energy nears 1GW of grid-connected wind capacity in Egypt
 Oman Al-Thuraya City,2,oman,rejected,2026-12-08,2026-12-08,MEED EXCLUSIVE Lowest bidder emerges for Oman Al-Thuraya City works
+Asia Motors,2,bahrain,rejected,2026-12-15,2026-12-20,Asia Motors supports Forever Green tree-planting campaign
 Two American Airlines,2,oman,rejected,2026-11-28,2026-11-28,Two American Airlines planes clip wings at airport
 Canadian Finance,2,abudhabi,rejected,2026-11-25,2026-11-25,Canadian Finance Minister says his country and the UAE are 'open for business'
 Riyadh Financial,2,saudi,rejected,2026-11-24,2026-11-24,11 Injured in Houthi attack on Riyadh Financial District Tower

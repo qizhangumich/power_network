@@ -305,6 +305,9 @@ const INSTITUTIONS = [
   {id:"jaidah_motors", n:"Jaidah Motors and Trading Company", s:"consumer_disc", t:2, p:56, short:"Jaidah Motors Co."},
   {id:"jaidah_energy", n:"Jaidah Energy", s:"energy", t:3, p:52, short:"Jaidah Energy"},
   {id:"qcri", n:"Qatar Computing Research Institute", s:"education", t:2, p:58, short:"QCRI"},
+  {id:"qdvc", n:"Qatari Diar Vinci Construction", s:"industry", t:2, p:60, short:"QDVC"},
+  {id:"qpm", n:"Qatar Project Management", s:"industry", t:3, p:54, short:"QPM"},
+  {id:"es_hailsat", n:"Es'hailSat (Qatar Satellite Company)", s:"comm", t:2, p:62, short:"Es'hailSat"},
 ];
 
 const PEOPLE = [
@@ -3137,6 +3140,9 @@ const OWNERSHIP = [
   ["jaidah_motors","jaidah","Jaidah Group automotive arm; Chevrolet/Hyundai/Genesis distributor in Qatar","ns"],
   ["jaidah_energy","jaidah","Jaidah Group oil & gas services arm (mechanical/instrumentation","ns"],
   ["qcri","hbku","research institute operated within HBKU","v"],
+  ["qdvc","qatariddiar","jv","ns"],
+  ["qpm","barwa","subsidiary","ns"],
+  ["es_hailsat","qia","subsidiary","ns"],
 ];
 
 const FAMILY = [
@@ -3279,4 +3285,5 @@ const AKA = {
   qnb_finansbank:["Finansbank","QNBFB"],
   jaidah_motors:["JMTC"],
   jaidah_energy:["ns"],
+  es_hailsat:["Qatar Satellite Company"],
 };

@@ -256,6 +256,7 @@ const INSTITUTIONS = [
   {id:"gulf_closures", n:"Gulf Closures W.L.L.", s:"materials", t:3, p:50, short:"Gulf Closures"},
   {id:"alosra", n:"Alosra W.L.L.", s:"consumer_stap", t:3, p:52, short:"Alosra"},
   {id:"banader_hotels", n:"Banader Hotels Company B.S.C.", s:"consumer_disc", t:3, p:50, short:"Banader Hotels"},
+  {id:"tanami_capital", n:"Tanami Capital", s:"finance", t:3, p:52, short:"Tanami Capital"},
 ];
 
 const PEOPLE = [
@@ -4395,6 +4396,7 @@ const OWNERSHIP = [
   ["gulf_closures","alzayani","joint venture (with Aptar Group)","ns"],
   ["alosra","bmmi","subsidiary (supermarket chain)","v"],
   ["banader_hotels","bmmi","subsidiary (hospitality arm)","v"],
+  ["tanami_capital","mumtalakat","portfolio","ns"],
 ];
 
 const FAMILY = [
@@ -4405,6 +4407,7 @@ const FAMILY = [
 ];
 
 const AKA = {
+  almoayyed_sons:["Asia Motors"],
   gfh:["GFH Financial Group","GFH"],
   kinghamad:["King Hamad"],
   salman_cp:["Salman bin Hamad","Crown Prince Salman"],

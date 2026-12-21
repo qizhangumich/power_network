@@ -312,6 +312,9 @@ const INSTITUTIONS = [
   {id:"osn", n:"OSN Group Holding", s:"comm", t:2, p:58, short:"OSN"},
   {id:"gfh_partners", n:"GFH Partners Ltd", s:"finance", t:3, p:54, short:"GFH Partners"},
   {id:"omnix_intl", n:"Omnix International", s:"tech", t:3, p:54, short:"Omnix Intl"},
+  {id:"meglobal", n:"MEGlobal", s:"materials", t:3, p:54, short:"MEGlobal"},
+  {id:"al_ittihad_ids", n:"Al Ittihad Drug Store (IDS)", s:"health", t:3, p:54, short:"Al Ittihad (IDS)"},
+  {id:"kelix_bio", n:"Kelix Bio", s:"health", t:2, p:58, short:"Kelix Bio"},
 ];
 
 const PEOPLE = [
@@ -3925,4 +3928,6 @@ const AKA = {
   gulf_news:["Al Nisr Publishing"],
   mag_lifestyle:["MAG Property Development","MAG PD"],
   one_development:["One Real Estate Development"],
+  al_ittihad_ids:["IDS"],
+  kelix_bio:["KELIX bio"],
 };

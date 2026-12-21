@@ -9,9 +9,11 @@ abudhabi,moelis,Moelis & Company,finance,62,0,skip
 kuwait,part_kuwait,Public Authority for Roads and Transportation (abolished Dec 2025 — departments transferred to Ministry of Public Works & Ministry of Interior per Amiri Decree),industry,62,0,skip
 qatar,psa_qatar,Planning and Statistics Authority,gov,62,0,skip
 qatar,qe_renewables,QatarEnergy Renewable Solutions,energy,62,0,skip
+qatar,es_hailsat,Es'hailSat (Qatar Satellite Company),comm,62,0,pending
 abudhabi,cerebras,Cerebras Systems,tech,60,0,skip
 abudhabi,oxy,Occidental Petroleum,energy,60,0,skip
 abudhabi,etimad,Etimad Holding,tech,60,1,skip
+abudhabi,invest_ad,Invest AD (Abu Dhabi Investment Company),finance,60,0,pending
 dubai,aither,Aither,tech,60,0,skip
 kuwait,capt,Central Agency for Public Tenders,gov,60,1,skip
 qatar,sinopec,Sinopec,energy,60,0,skip
@@ -20,6 +22,7 @@ qatar,qatarenergy_trading,QatarEnergy Trading LLC,energy,60,1,skip
 qatar,katara_foundation,Katara Cultural Village Foundation,gov,60,1,skip
 qatar,qgosm,Qatar General Organization for Standards and Metrology,gov,60,1,skip
 qatar,mowasalat,Mowasalat (Karwa),industry,60,1,skip
+qatar,qdvc,Qatari Diar Vinci Construction,industry,60,0,pending
 saudi,fas,Saudi FAS Holding Company,consumer_disc,60,1,skip
 saudi,maaden_aluminium,Ma'aden Aluminium Company,materials,60,1,skip
 saudi,kkh_al_majmaah,King Khalid Hospital - Al Majma'ah,health,60,1,skip
@@ -33,6 +36,7 @@ abudhabi,orion_ad,Orion Abu Dhabi,materials,58,1,skip
 dubai,arabtec,Arabtec Holding,industry,58,0,skip
 dubai,arab_media,Arab Media Group,comm,58,1,skip
 dubai,ahs_properties,AHS Properties,realestate,58,1,pending
+dubai,kelix_bio,Kelix Bio,health,58,0,pending
 kuwait,farwaniya_hosp,Farwaniya Hospital,health,58,1,skip
 kuwait,dhaman,Health Assurance Hospitals Company (Dhaman),health,58,1,skip
 kuwait,cait,Central Agency for Information Technology,tech,58,1,skip
@@ -155,6 +159,8 @@ abudhabi,peko,Peko Holdings Limited,tech,54,1,pending
 abudhabi,fab_islamic_fin,First Abu Dhabi Islamic Finance,finance,54,0,pending
 abudhabi,mannesmann_energy,Mannesmann Energy LLC,energy,54,1,pending
 abudhabi,tbx_nexxia,TBX Nexxia,industry,54,1,pending
+abudhabi,nrl,National Reference Laboratory,health,54,0,pending
+abudhabi,gmsc,Global Medical Supply Chain (GMSC),health,54,0,pending
 bahrain,gulf_handling,Gulf Handling Company,industry,54,0,skip
 bahrain,insead,INSEAD,education,54,0,pending
 bahrain,blboc,Bahrain Lube Base Oil Company,energy,54,0,skip
@@ -168,6 +174,8 @@ dubai,beyond_developments,BEYOND Developments,realestate,54,1,pending
 dubai,gulf_extrusions,Gulf Extrusions,materials,54,1,pending
 dubai,emirates_snack_foods,Emirates Snack Foods LLC,consumer_stap,54,1,pending
 dubai,omnix_intl,Omnix International,tech,54,1,pending
+dubai,meglobal,MEGlobal,materials,54,0,pending
+dubai,al_ittihad_ids,Al Ittihad Drug Store (IDS),health,54,0,pending
 kuwait,al_sagar,Al Sagar Group,conglomerate,54,1,skip
 kuwait,enertech,EnerTech Holding Company,energy,54,1,pending
 kuwait,insead,INSEAD,education,54,0,pending
@@ -192,6 +200,7 @@ qatar,al_rayyan_tv,Al Rayyan TV,comm,54,0,pending
 qatar,x2_ventures,X2 Ventures,finance,54,1,pending
 qatar,difi,Doha International Family Institute,gov,54,1,pending
 qatar,alfardan_jewellery,Alfardan Jewellery,consumer_disc,54,0,pending
+qatar,qpm,Qatar Project Management,industry,54,0,pending
 saudi,adeptio,Adeptio AD Investments Ltd,conglomerate,54,0,pending
 saudi,safe,National Security Service Company,industry,54,0,pending
 saudi,al_qahtani,Al-Qahtani Holding,conglomerate,54,0,pending
@@ -247,6 +256,7 @@ bahrain,hala_bahrain,Hala Bahrain,consumer_disc,52,0,skip
 bahrain,invita,Invita W.L.L.,industry,52,1,skip
 bahrain,doo,DOO,tech,52,0,skip
 bahrain,alosra,Alosra W.L.L.,consumer_stap,52,0,pending
+bahrain,tanami_capital,Tanami Capital,finance,52,0,pending
 dubai,gdrfa_dubai,General Directorate of Residency and Foreigners Affairs Dubai,gov,52,1,pending
 dubai,diamondlease,Diamondlease LLC,consumer_disc,52,1,pending
 dubai,dubai_national_ins,Dubai National Insurance & Reinsurance Co. P.S.C.,finance,52,1,pending

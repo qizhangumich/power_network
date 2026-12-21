@@ -378,6 +378,9 @@ const INSTITUTIONS = [
   {id:"zayed_military_univ", n:"Zayed Military University", s:"education", t:2, p:62, short:"Zayed Military Univ"},
   {id:"uae_csc", n:"UAE Cyber Security Council", s:"gov", t:2, p:66, short:"UAE CSC"},
   {id:"reem_hospital", n:"Reem Hospital", s:"health", t:3, p:56, short:"Reem Hospital"},
+  {id:"invest_ad", n:"Invest AD (Abu Dhabi Investment Company)", s:"finance", t:2, p:60, short:"Invest AD"},
+  {id:"nrl", n:"National Reference Laboratory", s:"health", t:3, p:54, short:"NRL"},
+  {id:"gmsc", n:"Global Medical Supply Chain (GMSC)", s:"health", t:3, p:54, short:"GMSC"},
 ];
 
 const PEOPLE = [
@@ -6069,6 +6072,9 @@ const OWNERSHIP = [
   ["micad","mubadala_capital","private-credit JV managed by Mubadala Capital; Alpha Dhabi Holding holds 40%","v"],
   ["reem_finance","judan_financial","subsidiary","v"],
   ["lst_emobility","multiply","wholly owned subsidiary (rebranded from Emirates Driving Company / ADX ticker DRIVE->EMOBILITY May 2026)","v"],
+  ["invest_ad","mubadala","subsidiary","ns"],
+  ["nrl","m42","subsidiary","ns"],
+  ["gmsc","mubadala_bio","subsidiary","ns"],
 ];
 
 const FAMILY = [
@@ -6187,4 +6193,5 @@ const AKA = {
   zayed_military_univ:["ZMU"],
   uae_csc:["UAE Cybersecurity Council","CSC"],
   reem_finance:["Reem Finance","Reem Finance PJSC"],
+  invest_ad:["Abu Dhabi Investment Company"],
 };
