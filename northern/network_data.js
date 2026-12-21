@@ -2059,6 +2059,16 @@ const PEOPLE = [
     ["university_of_sharjah","Vice Chancellor for Public Relations","executive","v"]]},
   {id:"hussain_al_mahmoudi", n:"Hussain Al Mahmoudi", t:2, p:60, s:"tech", roles:[
     ["srtip","Chief Executive Officer","executive","v"]]},
+  {id:"ankur_aggarwal", n:"Ankur Aggarwal", t:2, p:62, s:"realestate", roles:[
+    ["bnw_developments","Chairman and Founder","board","ns"]]},
+  {id:"vivek_anand_oberoi", n:"Vivek Anand Oberoi", t:2, p:60, s:"realestate", roles:[
+    ["bnw_developments","Co-Founder and Managing Director","executive","ns"]]},
+  {id:"swapnil_lal", n:"Swapnil Lal", t:2, p:58, s:"realestate", roles:[
+    ["bnw_developments","Chief Marketing Officer","executive","ns"]]},
+  {id:"ahmed_ben_zaied", n:"Ahmed Ben Zaied", t:2, p:46, s:"consumer_disc", roles:[
+    ["mantis_sharjah","General Manager - Sharjah Collection (Mantis-managed","executive","ns"]]},
+  {id:"puneet_khurana", n:"Puneet Khurana", t:2, p:60, s:"materials", roles:[
+    ["fujairah_gold","CEO - Copper Business (covers Fujairah Gold FZC and Silvassa operations)","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

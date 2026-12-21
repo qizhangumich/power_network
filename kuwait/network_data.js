@@ -586,7 +586,7 @@ const PEOPLE = [
     ["kipco","Group Treasurer","executive","v"]]},
   {id:"mohammad_abdullah_al", n:"Mohammad Abdullah Al Hubail", t:2, p:58, s:"sovereign", roles:[
     ["n_africa","Vice Chairman & Chief Executive Officer","executive","ns"],
-    ["kipco","Group Chief Corporate Affairs and Government Relations Officer","executive","ns"]]},
+    ["kipco","Group Chief Corporate Affairs and Government Relations Officer","executive","v"]]},
   {id:"eman_mohammad_al", n:"Eman Mohammad Al Awadhi", t:2, p:46, s:"sovereign", roles:[
     ["kipco","Group SVP - Corporate Communications & Investor Relations","executive","v"]]},
   {id:"riyad_mohammed_hanbali", n:"Riyad Mohammed Hanbali", t:2, p:46, s:"sovereign", roles:[
@@ -1349,7 +1349,9 @@ const PEOPLE = [
   {id:"mishari_al_hunaidi", n:"Mishari Al-Hunaidi", t:2, p:52, s:"industry", roles:[
     ["kuwaitairways","Board Member (former)","board","ns","former:until 2026"]]},
   {id:"abdul_wahab_al", n:"Abdul Wahab Al-Shatti", t:2, p:60, s:"industry", roles:[
-    ["kuwaitairways","Chief Executive Officer","executive","v"]]},
+    ["kuwaitairways","Chief Executive Officer (2025–Dec 2026)","executive","ns","former:until Dec 2026"]]},
+  {id:"con_korfiatis", n:"Con Korfiatis", t:2, p:60, s:"industry", roles:[
+    ["kuwaitairways","Chief Executive Officer","executive","ns"]]},
   {id:"faisal_bader_al", n:"Faisal Bader Al-Sayer", t:2, p:62, s:"conglomerate", roles:[
     ["alsayer","Chairman","board","v"]]},
   {id:"musaed_bader_al", n:"Musaed Bader Al-Sayer", t:2, p:62, s:"conglomerate", roles:[

@@ -1946,6 +1946,10 @@ const PEOPLE = [
   {id:"abdulla_ahmed_nass", n:"Abdulla Ahmed Nass", t:2, p:62, s:"industry", roles:[
     ["lst_nass","Chairman","board","v"]]},
   {id:"sameer_abdulla_nass", n:"Sameer Abdulla Nass", t:2, p:62, s:"industry", roles:[
+    ["nass_dredging","Chairman and Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_electrical","Chairman and Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_mechanical","Chairman and Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_contracting","Chairman and Executive Director (Nass Corporation group board)","board","ns"],
     ["asu_bahrain","Chairman, Board of Directors","board","v"],
     ["lst_nass","Deputy Chairman &Managing Director","executive","v"]]},
   {id:"ghazi_abdulla_nass", n:"Ghazi Abdulla Nass", t:2, p:52, s:"industry", roles:[
@@ -1964,6 +1968,10 @@ const PEOPLE = [
   {id:"mustafa_al_sayed", n:"Mustafa Al Sayed", t:2, p:52, s:"industry", roles:[
     ["lst_nass","Director","board","v"]]},
   {id:"sami_abdulla_nass", n:"Sami Abdulla Nass", t:2, p:52, s:"industry", roles:[
+    ["nass_dredging","Deputy Chairman and Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_electrical","Deputy Chairman and Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_mechanical","Deputy Chairman and Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_contracting","Deputy Chairman and Executive Director (Nass Corporation group board)","board","ns"],
     ["lst_nass","Director","board","v"]]},
   {id:"saleh_salim_al", n:"Saleh Salim Al Nashwan", t:2, p:52, s:"industry", roles:[
     ["lst_nass","Director","board","v"]]},
@@ -2391,6 +2399,7 @@ const PEOPLE = [
   {id:"musa_abdelaziz_shehadeh", n:"Musa AbdelAziz Shehadeh", t:2, p:52, s:"finance", roles:[
     ["lst_barka","Board Member","board","v"]]},
   {id:"masood_ahmed_albastaki", n:"Masood Ahmed AlBastaki", t:2, p:52, s:"finance", roles:[
+    ["al_baraka_islamic","Board Member","board","ns"],
     ["lst_barka","Board Member","board","v"]]},
   {id:"dalia_hazem_khorshid", n:"Dalia Hazem Khorshid", t:2, p:52, s:"finance", roles:[
     ["lst_barka","Board Member","board","v"]]},
@@ -2405,10 +2414,12 @@ const PEOPLE = [
   {id:"saud_saleh_alsaleh", n:"Saud Saleh Alsaleh", t:2, p:52, s:"finance", roles:[
     ["lst_barka","Board member","board","v"]]},
   {id:"dr_khalid_abdulla", n:"Dr. Khalid Abdulla Mohamed Ateeq", t:2, p:52, s:"finance", roles:[
+    ["al_baraka_islamic","Vice Chairman","board","ns"],
     ["lst_barka","Board member","board","v"]]},
   {id:"tawfig_shaikh_mohamed", n:"Tawfig Shaikh Mohamed Mufti", t:2, p:52, s:"finance", roles:[
     ["lst_barka","Board member","board","v"]]},
   {id:"houssem_ben_haj", n:"Houssem Ben Haj Amor", t:2, p:60, s:"finance", roles:[
+    ["al_baraka_islamic","Board Member","board","ns"],
     ["lst_barka","Group Chief Executive Officer and Board Member","executive","v"]]},
   {id:"wajeeha_husain_ramadhan", n:"Wajeeha Husain Ramadhan Awadh", t:2, p:58, s:"finance", roles:[
     ["lst_barka","Chief Digital Officeer","executive","v"]]},
@@ -2721,6 +2732,7 @@ const PEOPLE = [
   {id:"khalid_rashid_alzayani", n:"Khalid Rashid Alzayani", t:2, p:62, s:"conglomerate", roles:[
     ["alzayani","Honorary Chairman","board","v"]]},
   {id:"hamid_rashid_alzayani", n:"Hamid Rashid Alzayani", t:2, p:52, s:"conglomerate", roles:[
+    ["gulf_closures","Founder and Chairman of Alzayani Investments (Gulf Closures parent/JV partner)","board","ns"],
     ["bahrain_spec_hosp","Chairman","board","ns"],
     ["alzayani","Founder & Partner","board","v"]]},
   {id:"nawaf_khalid_alzayani", n:"Nawaf Khalid Alzayani", t:2, p:62, s:"conglomerate", roles:[
@@ -4164,6 +4176,71 @@ const PEOPLE = [
     ["derasat","Executive Director","executive","v"]]},
   {id:"farooq_al_moayyed", n:"Farooq Al Moayyed", t:2, p:62, s:"education", roles:[
     ["ahlia_university","Chairman, Board of Directors","board","v"]]},
+  {id:"hemant_joshi", n:"Hemant Joshi", t:2, p:52, s:"industry", roles:[
+    ["nass_contracting","Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_mechanical","Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_electrical","Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_dredging","Executive Director (Nass Corporation group board)","board","ns"]]},
+  {id:"feryal_abdulla_nass", n:"Feryal Abdulla Nass", t:2, p:52, s:"industry", roles:[
+    ["nass_contracting","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_mechanical","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_electrical","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_dredging","Non-Executive Director (Nass Corporation group board)","board","ns"]]},
+  {id:"mariam_abdulla_nass", n:"Mariam Abdulla Nass", t:2, p:52, s:"industry", roles:[
+    ["nass_contracting","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_mechanical","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_electrical","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_dredging","Non-Executive Director (Nass Corporation group board)","board","ns"]]},
+  {id:"abdulla_sami_nass", n:"Abdulla Sami Nass", t:2, p:52, s:"industry", roles:[
+    ["nass_contracting","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_mechanical","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_electrical","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_dredging","Non-Executive Director (Nass Corporation group board)","board","ns"]]},
+  {id:"khaled_adel_nass", n:"Khaled Adel Nass", t:2, p:52, s:"industry", roles:[
+    ["nass_contracting","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_mechanical","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_electrical","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_dredging","Non-Executive Director (Nass Corporation group board)","board","ns"]]},
+  {id:"abdulla_fawzi_nass", n:"Abdulla Fawzi Nass", t:2, p:52, s:"industry", roles:[
+    ["nass_contracting","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_mechanical","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_electrical","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_dredging","Non-Executive Director (Nass Corporation group board)","board","ns"]]},
+  {id:"abdulla_ghazi_nass", n:"Abdulla Ghazi Nass", t:2, p:52, s:"industry", roles:[
+    ["nass_contracting","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_mechanical","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_electrical","Non-Executive Director (Nass Corporation group board)","board","ns"],
+    ["nass_dredging","Non-Executive Director (Nass Corporation group board)","board","ns"]]},
+  {id:"akram_yassin", n:"Akram Yassin", t:2, p:62, s:"finance", roles:[
+    ["al_baraka_islamic","Chairman","board","ns"]]},
+  {id:"adnan_al_bassam", n:"Adnan Al Bassam", t:2, p:52, s:"finance", roles:[
+    ["al_baraka_islamic","Board Member","board","ns"]]},
+  {id:"faisal_alshowaikh", n:"Faisal Alshowaikh", t:2, p:52, s:"finance", roles:[
+    ["al_baraka_islamic","Board Member","board","ns"]]},
+  {id:"sawsan_abualhasan", n:"Sawsan Abualhasan", t:2, p:52, s:"finance", roles:[
+    ["al_baraka_islamic","Board Member","board","ns"]]},
+  {id:"abdulla_edham", n:"Abdulla Edham", t:2, p:52, s:"finance", roles:[
+    ["al_baraka_islamic","Board Member","board","ns"]]},
+  {id:"abdul_malek_mezher", n:"Abdul Malek Mezher", t:2, p:52, s:"finance", roles:[
+    ["al_baraka_islamic","Board Member","board","ns"]]},
+  {id:"adel_abdullah_salem", n:"Adel Abdullah Salem", t:2, p:60, s:"finance", roles:[
+    ["al_baraka_islamic","Chief Executive Officer","executive","ns"]]},
+  {id:"yasser_mohamed_al", n:"Yasser Mohamed Al Saad", t:2, p:58, s:"finance", roles:[
+    ["al_baraka_islamic","Chief Treasury and Investment Officer","executive","ns"]]},
+  {id:"mohammed_ali_al_b", n:"Mohammed Ali Al Tamimi", t:2, p:58, s:"finance", roles:[
+    ["al_baraka_islamic","Chief Compliance Officer and MLRO","executive","ns"]]},
+  {id:"hussain_yousif_atiyah", n:"Hussain Yousif Atiyah", t:2, p:58, s:"finance", roles:[
+    ["al_baraka_islamic","Chief Corporate and Institutional Banking Officer","executive","ns"]]},
+  {id:"khalid_a_latif", n:"Khalid A. Latif", t:2, p:60, s:"materials", roles:[
+    ["midal_cables","Group Chief Executive Officer","executive","ns"]]},
+  {id:"janaka_mendis", n:"Janaka Mendis", t:2, p:58, s:"materials", roles:[
+    ["midal_cables","Group Chief Financial Officer","executive","ns"]]},
+  {id:"simon_baker", n:"Simon Baker", t:2, p:58, s:"materials", roles:[
+    ["midal_cables","Group Chief Operating Officer","executive","ns"]]},
+  {id:"rashed_hamed_alzayani", n:"Rashed Hamed Alzayani", t:2, p:60, s:"materials", roles:[
+    ["midal_cables","Managing Director and Board Member","board","ns"]]},
+  {id:"rashid_hamid_alzayani", n:"Rashid Hamid Alzayani", t:2, p:60, s:"materials", roles:[
+    ["gulf_closures","Managing Director of Zayani Industries (Gulf Closures parent/JV partner)","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

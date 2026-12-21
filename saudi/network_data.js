@@ -142,10 +142,10 @@ const INSTITUTIONS = [
   {id:"lst_4146", n:"Gulf Applied Solutions Co. (Gas Arabian Services)", s:"industry", t:2, p:50, short:"4146"},
   {id:"lst_4147", n:"Canar Telecommunication Co.", s:"industry", t:2, p:50, short:"4147"},
   {id:"lst_4148", n:"Alwasail Industrial Co.", s:"industry", t:2, p:50, short:"4148"},
-  {id:"lst_1831", n:"Maharah Human Resources Co.", s:"industry", t:2, p:50, short:"1831"},
+  {id:"lst_1831", n:"Maharah Human Resources Co.", s:"industry", t:2, p:56, short:"Maharah"},
   {id:"lst_1832", n:"Saudi Distribution and Logistics Co. (SADR)", s:"industry", t:2, p:50, short:"1832"},
   {id:"lst_1833", n:"Al Mawarid Manpower Co.", s:"industry", t:2, p:50, short:"1833"},
-  {id:"lst_1834", n:"Saudi Manpower Solutions Co. (SMASCO)", s:"industry", t:2, p:50, short:"1834"},
+  {id:"lst_1834", n:"Saudi Manpower Solutions Co. (SMASCO)", s:"industry", t:2, p:55, short:"SMASCO"},
   {id:"lst_1835", n:"Tamkeen Human Resources Co.", s:"industry", t:2, p:50, short:"1835"},
   {id:"lst_4270", n:"Saudi Printing and Packaging Co. (SPPC)", s:"industry", t:2, p:50, short:"4270"},
   {id:"lst_6004", n:"Catrion Catering Holding Co.", s:"industry", t:2, p:50, short:"6004"},
@@ -936,7 +936,7 @@ const PEOPLE = [
   {id:"huda_ghoson", n:"Huda Ghoson", t:2, p:52, s:"finance", roles:[
     ["snb","Board Member","board","v"]]},
   {id:"ibrahim_almojel", n:"Ibrahim Almojel", t:2, p:52, s:"finance", roles:[
-    ["snb","Board Member","board","ns"]]},
+    ["snb","Board Member","board","v"]]},
   {id:"abdullah_al_rowais", n:"Abdullah Al-Rowais", t:2, p:52, s:"finance", roles:[
     ["snb","Board Member","board","v"]]},
   {id:"faisal_al_sakkaf", n:"Faisal Al-Sakkaf", t:2, p:52, s:"finance", roles:[
@@ -1369,7 +1369,10 @@ const PEOPLE = [
   {id:"dr_samir_j", n:"Dr. Samir J Serhan", t:2, p:60, s:"utilities", roles:[
     ["acwa","Chief Executive Officer","executive","v"]]},
   {id:"abdulhameed_al_muhaidib", n:"Abdulhameed Al Muhaidib", t:2, p:58, s:"utilities", roles:[
-    ["acwa","Chief Financial Officer","executive","v"]]},
+    ["acwa","Chief Financial Officer (–Dec 2026)","executive","ns","former:until Dec 2026"],
+    ["acwa","President, Saudi Arabia and Middle East","executive","ns"]]},
+  {id:"atanu_das", n:"Atanu Das", t:2, p:58, s:"utilities", roles:[
+    ["acwa","Group Chief Financial Officer","executive","ns"]]},
   {id:"faisal_jadu", n:"Faisal Jadu", t:2, p:58, s:"utilities", roles:[
     ["nwc","Board Member (Independent)","board","v"],
     ["acwa","Chief People and Culture Officer","executive","v"]]},
@@ -3006,6 +3009,7 @@ const PEOPLE = [
   {id:"stefan_feuerstein", n:"Stefan Feuerstein", t:2, p:62, s:"conglomerate", roles:[
     ["alfaisaliah","Chairman of the Board (Al Faisaliah Electronics and Systems Company)","board","ns"]]},
   {id:"khaled_juffali", n:"Khaled Juffali", t:2, p:62, s:"conglomerate", roles:[
+    ["juffali_automotive","Chairman, E.A. Juffali & Brothers (parent group that wholly owns Juffali Automotive Company)","board","ns"],
     ["juffali","Chairman","board","ns"]]},
   {id:"dana_juffali", n:"Dana Juffali", t:2, p:52, s:"conglomerate", roles:[
     ["juffali","Board Member","board","ns"]]},
@@ -4988,6 +4992,16 @@ const PEOPLE = [
     ["ppa","Board Member (retired civil-service representative)","board","v"]]},
   {id:"musaed_bin_abdulaziz", n:"Musaed bin Abdulaziz bin Shalhoob", t:2, p:52, s:"gov", roles:[
     ["ppa","Board Member (retired military representative)","board","v"]]},
+  {id:"abdullah_sulaiman_al", n:"Abdullah Sulaiman Al Amro", t:2, p:62, s:"industry", roles:[
+    ["lst_1831","Chairman","board","ns"]]},
+  {id:"ahmed_saleh_al_b_b_b", n:"Ahmed Saleh Al Humaidan", t:2, p:62, s:"industry", roles:[
+    ["lst_1831","Vice Chairman","board","ns"]]},
+  {id:"abdulaziz_edah_alkathiry", n:"Abdulaziz Edah Alkathiry", t:2, p:60, s:"industry", roles:[
+    ["lst_1831","Chief Executive Officer","executive","ns"]]},
+  {id:"fahad_ali_al", n:"Fahad Ali Al Muhaideb", t:2, p:62, s:"industry", roles:[
+    ["lst_1834","Chairman","board","ns"]]},
+  {id:"saad_nahar_al", n:"Saad Nahar Al Badah Al Mutairi", t:2, p:62, s:"industry", roles:[
+    ["lst_1834","Vice Chairman","board","ns"]]},
 ];
 
 const OWNERSHIP = [

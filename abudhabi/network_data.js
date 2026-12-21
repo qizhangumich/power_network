@@ -1716,7 +1716,7 @@ const PEOPLE = [
     ["adcb","Group Chief Compliance Officer","executive","v"],
     ]},
   {id:"jane_livingston", n:"Jane Livingston", t:2, p:58, s:"finance", roles:[
-    ["adcb","Group General Counsel","executive","ns"],
+    ["adcb","Group General Counsel","executive","v"],
     ]},
   {id:"abdirizak_mohamed", n:"Abdirizak Mohamed", t:2, p:58, s:"finance", roles:[
     ["adcb","Group Chief Internal Auditor","executive","v"],
@@ -4795,6 +4795,7 @@ const PEOPLE = [
     ]},
   {id:"mubarak_saeed_al", n:"Mubarak Saeed Al Jabri", t:2, p:52, s:"tech", roles:[
     ["spaceagency","Board Member","board","v"],
+    ["uae_csc","Vice Chairman, UAE Cyber Security Council","board","ns"],
     ]},
   {id:"masood_mohamed_sharif", n:"Masood Mohamed Sharif", t:2, p:52, s:"tech", roles:[
     ["spaceagency","Board Member","board","v"],

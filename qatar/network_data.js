@@ -597,7 +597,7 @@ const PEOPLE = [
   {id:"maitha_mubarak_rashid", n:"Maitha Mubarak Rashid Al Jabr Al-Naemi", t:2, p:52, s:"finance", roles:[
     ["qib","Independent Board Member","board","v"]]},
   {id:"abdulaziz_mohammed_al", n:"Abdulaziz Mohammed Al-Mannai", t:2, p:62, s:"materials", roles:[
-    ["qnb","Independent Board Member","board","ns"],
+    ["qnb","Independent Board Member","board","v"],
     ["muntajat","Vice Chairman of the Board","board","v"],
     ["north_oil","Chairman","board","v"],
     ["qelng","Executive Vice President, Human Capital","executive","v"],
@@ -2954,6 +2954,14 @@ const PEOPLE = [
     ["alfardan_automobiles","General Manager","executive","v"]]},
   {id:"philippe_haykal", n:"Philippe Haykal", t:2, p:58, s:"consumer_disc", roles:[
     ["alfardan_automobiles","Brand Manager (Rolls-Royce Motor Cars Doha)","executive","v"]]},
+  {id:"mitesh_agrawal", n:"Mitesh Agrawal", t:2, p:60, s:"tech", roles:[
+    ["positron_ai","Chief Executive Officer","executive","ns"]]},
+  {id:"thomas_sohmers", n:"Thomas Sohmers", t:2, p:58, s:"tech", roles:[
+    ["positron_ai","Chief Technology Officer and Co-Founder","executive","ns"]]},
+  {id:"edward_kmett", n:"Edward Kmett", t:2, p:58, s:"tech", roles:[
+    ["positron_ai","Chief Scientist and Co-Founder","executive","ns"]]},
+  {id:"barrett_woodside", n:"Barrett Woodside", t:2, p:46, s:"tech", roles:[
+    ["positron_ai","VP Sales and Business Development","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

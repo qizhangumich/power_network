@@ -586,6 +586,7 @@ const PEOPLE = [
     ["digitaldubai","Chief Executive Officer of Digital Dubai Government Establishment","executive","v"],
     ["emaar","Board Member","board","v"]]},
   {id:"omar_karim", n:"Omar Karim", t:2, p:52, s:"realestate", roles:[
+    ["dh_land_estates","Chief Executive Officer, Dubai Holding Investments & Dubai Holding Land Estates","executive","ns"],
     ["merex_investment","Chairman","board","v"],
     ["dh_investments","Chief Executive Officer, Dubai Holding Investments; Group Chief Investment Officer","executive","v"],
     ["dhre","Group Chief Investment Officer","executive","ns"],
@@ -3556,7 +3557,7 @@ const PEOPLE = [
   {id:"alvaro_benevides", n:"Alvaro Benevides", t:2, p:58, s:"industry", roles:[
     ["lst_etihadenergy","Board Secretary","executive","v"]]},
   {id:"sheikha_dana_nasser", n:"Sheikha Dana Nasser Al-Sabah", t:2, p:62, s:"comm", roles:[
-    ["osn","Chairperson","board","ns"]]},
+    ["osn","Chairperson","board","v"]]},
   {id:"abdulaziz_bin_shafar", n:"Abdulaziz Bin Shafar", t:2, p:52, s:"gov", roles:[
     ["diac","Board Member","board","v"]]},
   {id:"ahmed_al_rasheed", n:"Ahmed Al Rasheed", t:2, p:52, s:"gov", roles:[
@@ -3601,6 +3602,8 @@ const PEOPLE = [
     ["dubai_petroleum","General Manager","executive","ns"]]},
   {id:"walid_helou", n:"Walid Helou", t:2, p:60, s:"tech", roles:[
     ["omnix_intl","Acting Chief Executive Officer","executive","ns"]]},
+  {id:"meshal_abdullah_mohammad", n:"Meshal Abdullah Mohammad Ali", t:2, p:60, s:"comm", roles:[
+    ["osn","Interim Chief Executive Officer, OSN Group","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3720,7 +3723,7 @@ const OWNERSHIP = [
   ["khda","dxbgov","government entity","v"],
   ["dpworld","dubai_world","wholly owned","ns"],
   ["emirates_islamic","enbd","subsidiary","ns"],
-  ["emirates_islamic","dib","to be acquired by DIB for newly-issued DIB shares (Dh585bn combined entity), signed 25 Nov 2026, not yet closed","ns"],
+  ["emirates_islamic","dib","to be acquired by DIB for newly-issued DIB shares (Dh585bn combined entity), signed 25 Nov 2026; DIB shareholders approved at EGM 19 Dec 2026 (ratio 0.642 DIB sh./EI sh., ENBD to hold ~32.5% of enlarged DIB); still pending UAE Central Bank/SCA approval, not yet closed","ns"],
   ["unifeeder","dpworld","wholly-owned subsidiary (acquired 2018)","v"],
   ["p_o_ferries","dpworld","wholly-owned subsidiary (acquired 2019 for $421m)","v"],
   ["emaar_development","emaar","majority-owned subsidiary — Emaar Properties launched a Dh15/share cash offer (Nov 2026) for the remaining ~19.84% stake, aiming to take it private and delist from DFM (board-backed, shareholder deadline 10 Dec 2026, not yet closed)","v"],

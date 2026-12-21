@@ -2591,6 +2591,14 @@ const PEOPLE = [
     ["lst_liva","Chairman of the Risk Committee","board","ns"]]},
   {id:"michael_thomssen", n:"Michael Thomssen", t:2, p:58, s:"finance", roles:[
     ["lst_liva","Group Chief Financial and Investment Officer","executive","ns"]]},
+  {id:"abdullah_sarhan_al", n:"Abdullah Sarhan Al Alawi", t:2, p:58, s:"industry", roles:[
+    ["carillion_alawi","Chief Operating Officer","executive","ns"]]},
+  {id:"malcolm_mccrae", n:"Malcolm McCrae", t:2, p:58, s:"industry", roles:[
+    ["carillion_alawi","Commercial Director","executive","ns"]]},
+  {id:"albert_barclay", n:"Albert Barclay", t:2, p:58, s:"industry", roles:[
+    ["carillion_alawi","Commercial Consultant","executive","ns"]]},
+  {id:"stephen_cowgill", n:"Stephen Cowgill", t:2, p:58, s:"industry", roles:[
+    ["carillion_alawi","Senior Leadership Team","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
