@@ -1,0 +1,5 @@
+# VESSEL REVIEW | ADNOC MP03 – OSV with 180 POB capacity for subsea construction duties in Middle East
+source: Baird Maritime
+url: https://news.google.com/rss/articles/CBMilwFBVV95cUxOTlduRS1kOFJrTlBtQ1hHWElnbUh6Y0FXUHlHSWdWc2otSU1KQjlBZDBqdkRNSTE0cWRfS1dTdVBPT0VhbUktZGJMODdKQkhJaEtOMFdnbV80c1hNejFxa0dxdVdkN0JvUVlkZ3JWRmhQSWhSckJqVno1UDhIcVFzZnJkamRyWmJMSncyV0lkZVJ1ZzZjeS1n0gGkAUFVX3lxTE9NalJ6QTFpMjRNd2x3RjhrUUx2cW5wWVJVUWdqdDRxVlFldUh1U1ZfMElJNy1sbzRYc3M3Rk5rVl9RMVlkWUFFWnBtMlhXaThwSXdHM1kyVXFPYTlHaXQ2alRQQXV3cFE4Y2NxSTE4UjdMN0JqeWsybWNUV1gxVmFDa25nLXVnSUJnSUVJWk02SnJnUWNHQ1BfcFVqdGtCRC12S01L?oc=5
+
+VESSEL REVIEW | ADNOC MP03 – OSV with 180 POB capacity for subsea construction duties in Middle East    Baird Maritime

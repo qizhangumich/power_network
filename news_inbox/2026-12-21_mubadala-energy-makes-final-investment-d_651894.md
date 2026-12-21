@@ -1,0 +1,5 @@
+# Mubadala Energy makes final investment decision on Indonesian gas project
+source: The National
+url: https://news.google.com/rss/articles/CBMizgFBVV95cUxNd1NpU2NzUy15M1VkWmU3N0RhVTNkMU5Qal82Nl9KNVg0RlNXd0gzUi00WWJ3OVJvcTFmQUFobEtmVW95U1BsMkRtNU9GSk1udjZvcERhY1l6R09zY0hTQW1PalF1SUF6SzBIeEZaMHRWOG4ydHJDN3ozOUxDUGJmMUh5eGxrU3czSGtlNlFHRUM0eFgwcnR6c0t0S0hLbm1zTjhrZTFheUlObFFlaU5vWEVJcUx0VjZ4Y0t0SFJyQnpNdWZmVGVBNnRBdXhGZw?oc=5
+
+Mubadala Energy makes final investment decision on Indonesian gas project    The National

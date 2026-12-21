@@ -1,0 +1,5 @@
+# Mubadala Energy Takes Final Investment Decision on Tangkulo Offshore Gas Project in Indonesia
+source: energynews.pro
+url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdy13enVhRWlSN3hvdFNFQjBtdHRHTl9pOU1HekJYd2d6SW5GSzBIZUQtb1Q0WTdhMEhZbDlmR3dpOEpySEx5aTVmQVFJd1hUTlpvR05fZ1g5am9TSTV2YzRkZWNqMmRCMzliRWYxNHZESDdnRUlLeHp3RXVXaWJpeDNIbnBvVmx4cHJ4ckZWTGNBNm9IYkJscl9Qb1ZreFdka2VoTU5OTDJQQ2cyek5PRzJ6ZVN6Z2E3cjlz?oc=5
+
+Mubadala Energy Takes Final Investment Decision on Tangkulo Offshore Gas Project in Indonesia    energynews.pro

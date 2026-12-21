@@ -1,0 +1,5 @@
+# AD Ports snaps up South Korean-owned container ship for regional liner arm
+source: TradeWinds News
+url: https://news.google.com/rss/articles/CBMixwFBVV95cUxNRVFNWDJGTFFlUzI1cERYRlpaUWwxV2NwZHZta2IybHRDcXM4NW9qaVlZcE1Dem1TbHFvdXBLS1Z5MkNrYlVYb1FKamhSdG1lb1dJN2F4ZXJXM3RuYkZYYVhzTkI0VHdVMTBTTTJoX1hrcjV4c3BOWTVSZkxMYVdmc0RrZld3cUVLdTQtdVBXZlNUdWdVbTRkRUtqVmd1NDhPY1BwYUtOQmtpcjZlTG16WlNVY1I5eXFxeXk5VVQ3QkstMS1HNDZV?oc=5
+
+AD Ports snaps up South Korean-owned container ship for regional liner arm    TradeWinds News

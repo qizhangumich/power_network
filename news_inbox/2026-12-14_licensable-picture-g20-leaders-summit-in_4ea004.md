@@ -1,0 +1,5 @@
+# Licensable picture: G20 Leaders' Summit in Florida
+source: Reuters Connect
+url: https://news.google.com/rss/articles/CBMivAFBVV95cUxQbGhraF9kNGJNeFYwOVdJVjUydlduOW9CZDVESDdUTnNramYyd1JDZEE5eXFoQUlxaHZOZGx2Rk5XWlNMNkJqd2FNX3lqNkFUeG54Szhjb2lwelRla3VINllZS0w2ZWdxNzhpdGtocTFwUFZ4cVRBdmZpdFc5Ry1xbVZhYXBBaDNVS0JmWGprWlIxcUdOOVlQYmNkVS05bHRfandOUlAyRldpUTJscWR1UXhUcEt3NVNOUElUNg?oc=5
+
+Licensable picture: G20 Leaders' Summit in Florida    Reuters Connect

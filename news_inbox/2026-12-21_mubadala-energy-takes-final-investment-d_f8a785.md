@@ -1,0 +1,5 @@
+# Mubadala Energy Takes Final Investment Decision as Operator of Tangkulo Deepwater Gas Development in Indonesia, with First Gas Targeted for Early 2029
+source: Times Argus
+url: https://news.google.com/rss/articles/CBMivwJBVV95cUxQclpXc0Q5MGZ2UXVlcW1Ed1FFemVMeGxEVTVPUUU0UzZhVk1yVmJWclMtMHVDSFg3czA2TGdxa3FNVXREbXN0SWF3TXFkRi1NR0h2NmV5b2RGZUkzSUtUQ0ZEdjJQM2UtYUxUV2M5MWxOX2huWk9WMndrQ3VCRF9xdnhJTFJfbXViRmtDaTVFWmtqNUtmTjlUdWRrRmNaNVppcl82c0w4NjFuU3pWcDhLODQ4dVUydFB5RDExcVpnOUhBTDBOMUJTODVaTjFDU2lycXpVYXkzN19TYVljYVRscnJmMGVYY2k5bEtHQmdaUF95UWpRRldfaFpPcWd0djlzbVNiNlVyMU5Xckt3VzM3NGpBSE5KRk0xMzlqQW5iT2ZGWUhtcjE3ZFVOMnVuSVloTjZEdWhoSDZHWUxZbkxF?oc=5
+
+Mubadala Energy Takes Final Investment Decision as Operator of Tangkulo Deepwater Gas Development in Indonesia, with First Gas Targeted for Early 2029    Times Argus
