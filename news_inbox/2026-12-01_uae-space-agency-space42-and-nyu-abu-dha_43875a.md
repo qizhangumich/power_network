@@ -1,0 +1,5 @@
+# UAE Space Agency, Space42, and NYU Abu Dhabi partner to
+source: GlobeNewswire
+url: https://news.google.com/rss/articles/CBMirgJBVV95cUxORm9abDE5cU1ocGRiTTBJT1Nab3d6UEh2RGYyR3l5WFR2Z1luT0FoekZzMVNVSWFaZkNDVGdmcjFPN0sxV0ZXZVNFRnRxdnNaQnJoQjZCczdLYVZiSzVwcDBKNkh5TC1yekJlYUlJWmh0QTVEdlVFU1pLUk5pN3JLVGhWbXl5SU9YTk1ER0EwT19tN3doakN4YVZrYXljUkV0STc5NFRyWjl2V2Rra0x1M21lQ25MY1J4Q1QtczhncDZPMzBRTHNzR2tROHVtc1JSUktHbV9XWlBzZ2Y0dnhKMHVQUHFGYnh2UTNSQnU3Wl9sV29TSG1tbVFIVW1abWpnWnZXdk1WRUEwS3Jabm16aF82Vzgxak05bGxZLXlGZTR3aXR2c1poOFNHRU1ZQQ?oc=5
+
+UAE Space Agency, Space42, and NYU Abu Dhabi partner to    GlobeNewswire

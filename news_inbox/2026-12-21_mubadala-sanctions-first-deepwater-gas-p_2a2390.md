@@ -1,0 +1,5 @@
+# Mubadala sanctions first deepwater gas project offshore Indonesia
+source: Offshore Magazine
+url: https://news.google.com/rss/articles/CBMizAFBVV95cUxPS001VnUxOExkVTJlQ09iWkx3cjFTYlZ0SXl4N3VRM0EwWUppX2lBM3NoVlRPSHk5MVY2MGV0UFFwYWoyNWdKdVUtaFd0YTVQeFVBaThyWUVPWTl5SEQzRl9yMG9LWWFaZEdjOHR6YWhmSFpOdHJ5VjVKelN4ZVd2MFRtWllfSXBHekNzQkp1dktuOXNVOWdvVzNLZ1NMb3MxNzNZeG15M084U0t4Z1J0ZWxBWldRUHJaVFRvQWhXYkUwUWh1SUlXdXI1UDM?oc=5
+
+Mubadala sanctions first deepwater gas project offshore Indonesia    Offshore Magazine

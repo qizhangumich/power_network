@@ -1,0 +1,5 @@
+# UAE President receives Foreign Minister of Brunei
+source: mohamedbinzayed.ae
+url: https://news.google.com/rss/articles/CBMisAFBVV95cUxQUDR2bDlaRXdFSFloT1NkQ2JPNHNITGpUd241NlBlQlUzVDBWS2ducDhOd1AzQXhPU1kxTlpUd0hBWnoyb1R6bE1CMk5GUFEyYlJuMlNxaXdpaTRodXdEbVViMzFpcFBaMVdFSVEwUHhHUXZKUV8yVzh1SlY0VXRmTi1nT1dsSUVVakZDcm9QWHlQTkJ1VzdiN01zbjhGZ2o1WnNETUVyQVhCNHM1eUh3Vw?oc=5
+
+UAE President receives Foreign Minister of Brunei    mohamedbinzayed.ae

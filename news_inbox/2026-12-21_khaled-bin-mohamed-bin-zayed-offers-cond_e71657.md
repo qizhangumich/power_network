@@ -1,0 +1,5 @@
+# Khaled bin Mohamed bin Zayed offers condolences on passing of Mohamed Abdulla Alalkeem Alzaabi
+source: برق الإمارات
+url: https://news.google.com/rss/articles/CBMizAFBVV95cUxNWUlOOEF2V1l0V0ZzZ3FBemJ5cUY0RkZmckVUbzVobUhzbEVxb2NLYmhyRFdHM3liZ0JKWXJoekpGUUFxMzBpNVoybXVfZFFlWFRHbFNNSTBsV2Y1QVJpd3F6RHRmRU0ySmc5dTl5TFA2bWRwSW1lSlY3aDRmemhIY3ktN2ZkZHo4S2NaY1hvTlVIOFFxa0paU3F6TlNHYWs0a1FjS3g5UE9iQ2lTVDFlSjY5YTk4WUE2TWRDdVRGYTBBVm1qTWxHdzV6Smk?oc=5
+
+Khaled bin Mohamed bin Zayed offers condolences on passing of Mohamed Abdulla Alalkeem Alzaabi    برق الإمارات

@@ -1,0 +1,5 @@
+# DOF starts preparing for one of its largest decommissioning campaigns
+source: Offshore Energy
+url: https://news.google.com/rss/articles/CBMisgFBVV95cUxQbDBzNkM5OU56b3czRzFTQnBpVnlzaVpRS1o4MG1MN3ltQW81ZExwaC1yWWMtT0JJZ1NqM3JQd0FiblEyQ2hJUWFYdHA5czk5M1pUVGVEWVdfTWF4XzVfTlNfVUh5eUVqRFEzWU5iSFJiSEJjWnZrcWtnenRLMjNkTWpBQzROeHFBSndhVjJWUVliQUpRZEpka2tKOUI5dklHWldFM3BNZ1RrT1RMeUZCUGhR?oc=5
+
+DOF starts preparing for one of its largest decommissioning campaigns    Offshore Energy

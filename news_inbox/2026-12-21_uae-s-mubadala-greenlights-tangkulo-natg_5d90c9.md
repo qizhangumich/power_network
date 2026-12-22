@@ -1,0 +1,5 @@
+# UAE's Mubadala greenlights Tangkulo natgas project in Indonesia
+source: Quantum Commodity Intelligence
+url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ0FKTzJrRmpQbkJBYkVVT3pYbHd2QXB1SUJwaWtiZ1E4SHNJRnVSamF6ODg2LTl3X2xFQk9PRWREWWhBVDFoVWdwWjFiRktiQ0N0T2cybHpJcjA2SkpRdllwZEpVYzJibXRwZzJzMmVGU0paT2xzSjlzajZaRzY1cEl0dE5MbVNtWkFjUjRwaElOSG54eWtDMk9XekRrNW9BSENnUm9rbTRPQQ?oc=5
+
+UAE's Mubadala greenlights Tangkulo natgas project in Indonesia    Quantum Commodity Intelligence

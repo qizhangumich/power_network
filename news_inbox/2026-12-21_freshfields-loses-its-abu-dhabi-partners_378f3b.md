@@ -1,0 +1,5 @@
+# Freshfields Loses Its Abu Dhabi Partnership After That Insulting Email About Middle Eastern Money
+source: Above the Law
+url: https://news.google.com/rss/articles/CBMiygFBVV95cUxNUTZSbFVPUmg0R3otZjJ3cldHdlNKcmZuaGZYbU9GZ184RXgtSi01QzFGMmpZbXE2Sl9wUVJFZXJnRUdLZ1hsdHdsc29fUGhYaU1MQUtpcUdoV3lseWVvUHlrTmt0Q1l1TmIyekZLb0kxWFJYcE1OMEY1V1FSQ3dONm5hY0pvMlRZcHJNNFNFeDBwbFNmTWVQRXFEQTlueDZXSm5xVkwwenAyTFZCZlpaaXhvY3hoQ0pHVEJHaW94bF9SX2RCLXMzNFhn?oc=5
+
+Freshfields Loses Its Abu Dhabi Partnership After That Insulting Email About Middle Eastern Money    Above the Law

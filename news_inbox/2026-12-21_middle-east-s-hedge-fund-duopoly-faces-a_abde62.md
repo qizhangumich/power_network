@@ -1,0 +1,5 @@
+# Middle East’s Hedge Fund Duopoly Faces an Unlikely Challenger
+source: Bloomberg.com
+url: https://news.google.com/rss/articles/CBMiugFBVV95cUxPbU5rYzR4NTNYRll0emVlSWpKMlNlV1ZvQ29TV3NmajRHclpYdmV1MUdIcV9EcUVaNTlHbjBFZkMzZnR4djVlVGJZSUVDQUdLeDhRVkRCVV94V2ZzWERsaTVSb2c5UlVQV2syWDJRa1VvNzhjQWxHNklWUGFxb25qUEhRTWNvQnhsUjZIbHExRHBmaGVBUzQyRUJSM3pRYlhWMkRiX2ZFeC1nS1hWWXJRMlhUaG5DdHp5Q2c?oc=5
+
+Middle East’s Hedge Fund Duopoly Faces an Unlikely Challenger    Bloomberg.com

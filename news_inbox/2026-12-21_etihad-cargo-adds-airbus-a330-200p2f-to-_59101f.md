@@ -1,0 +1,5 @@
+# Etihad Cargo Adds Airbus A330-200P2F To Freighter Fleet
+source: Aviation Week
+url: https://news.google.com/rss/articles/CBMirAFBVV95cUxNLVBWa3NLc3Z0ZEpzODM5dXk2UkV0azh4TVd4WlFYT1NxcWI5bm5xcVV3cDFHRTEzTDJ5SklRWHQ0bUw0c0xIay1MOGU5eFNYcXM4My14MEZnRFFPWTcyTTVFWDRNQUhseGZQU1FWNjh6dnZjNm1fdzlINjU0VkxRQ3d3bEpxTmpPQ3JQRFFlRE1CdXB6azZOc3poaEI2eXBUNUFyV2tkYnVZZkE4?oc=5
+
+Etihad Cargo Adds Airbus A330-200P2F To Freighter Fleet    Aviation Week

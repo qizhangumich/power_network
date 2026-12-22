@@ -1,0 +1,5 @@
+# Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia
+source: World Oil
+url: https://news.google.com/rss/articles/CBMivAFBVV95cUxOWjkxV29BcUdNSnZfTE80WmhoMk1uNlo3a0VIczQ4U2tOcEtleGQ5T1Z1U0RBSnV0dzNhMnNnZjJfSFBxQjA1NnFhU0Q1cW8xN0xqSDNFdUFKeU0ydTdOc0FQTFcwR1k5QXczSG85VzJPYW16TTdlbTFrcDlvRXVVUjVxb2dpa2FGdVR1OWFzd2xlMXVKRkMycmtEMVMybGJZNklsanV6ZUVJcE53TDhBNlZ2RjBVOXBFNTRZUA?oc=5
+
+Mubadala Energy takes FID on Tangkulo deepwater gas development offshore Indonesia    World Oil

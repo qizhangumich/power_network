@@ -1,0 +1,5 @@
+# Etihad Airways introduces converted A330-200 freighter to optimise 777F network
+source: FlightGlobal
+url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM0RfS3ZBQ1NzSFpYdWlFZ3dZd0RlcXJ0SkdJcHhRd3lHNzhkblRoWnZ3VDlSWV94UmhkOThGOWxxVjdCQXFubHVZUnpnOGN4UnZ0MVUxSUlGU1g2NDRrY2YxbXFTMFNpbDFGUmtnWUpLbW9wWGRmQ3hmZWdoZDlaUEQ3emZITEh6enZjTUdiVk5BcmdsZWNXRXhBbDJra0Fzd1phejh5SzZpN2hDOXVFYzIwNWZGaVk3NmdyTTFLOWEwUQ?oc=5
+
+Etihad Airways introduces converted A330-200 freighter to optimise 777F network    FlightGlobal
