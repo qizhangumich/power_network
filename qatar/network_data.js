@@ -2993,6 +2993,8 @@ const PEOPLE = [
     ["qdvc","Board Secretary","board","v"]]},
   {id:"amr_wahid", n:"Amr Wahid", t:2, p:60, s:"industry", roles:[
     ["qdvc","Chief Executive Officer","executive","v"]]},
+  {id:"abdul_rahman_al", n:"Abdul Rahman Al-Ansari", t:2, p:60, s:"materials", roles:[
+    ["lst_qimd","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

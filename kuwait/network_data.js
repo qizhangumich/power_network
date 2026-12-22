@@ -2809,11 +2809,18 @@ const PEOPLE = [
     ["nbk_capital","Managing Director, Structured Investments & Advisory","executive","v"]]},
   {id:"tariq_al_shehab", n:"Tariq Al-Shehab", t:2, p:58, s:"finance", roles:[
     ["nbk_capital","Executive Director, Brokerage","executive","v"]]},
+  {id:"rashid_al_ajmi", n:"Rashid Al-Ajmi", t:2, p:62, s:"gov", roles:[
+    ["kuwait_cpa","Chairman of the Board of Directors","board","ns"]]},
+  {id:"abdulaziz_rashed_al", n:"Abdulaziz Rashed Al Rashed", t:2, p:62, s:"materials", roles:[
+    ["lst_kcem","Chairman of the Board of Directors","board","ns"]]},
+  {id:"mishal_abdul_mohsen", n:"Mishal Abdul Mohsen Al-Rashed", t:2, p:60, s:"materials", roles:[
+    ["lst_kcem","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
   ["lst_alenma","kfh","majority shareholder (~55.67%, per Al Enma'a's own financial statements)","v"],
   ["lst_oulafuel","knpc","2 of 9 board seats represent KNPC (per Oula annual report)","v"],
+  ["lst_kcem","lst_nind","largest shareholder (~27.4%, per financial-data aggregator, not an official filing)","ns"],
   ["lst_taminv","lst_tam","majority shareholder (~80.09%, per financial-data aggregator, not an official filing)","ns"],
   ["lst_kmefic","al_thekair","majority owner (74.33%, acquired from Ahli United Bank Sept 2019)","v"],
   ["lst_urc","kipco","majority/controlling shareholder","v"],

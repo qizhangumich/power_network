@@ -435,7 +435,7 @@ const PEOPLE = [
     ["mashreq","Chairman","board","v"],
     ["dubaichambers","Chairman","board","v"]]},
   {id:"khalaf_habtoor", n:"Khalaf Al Habtoor", t:2, p:76, s:"conglomerate", roles:[
-    ["habtoor_hospitality","Founding Chairman","board","ns"],
+    ["habtoor_hospitality","Founding Chairman","board","v"],
     ["al_habtoor_real","Chairman","board","v"],
     ["alhabtoor","Founder & Chairman","board","v"]]},
   {id:"amit_kaushal", n:"Amit Kaushal", t:2, p:72, s:"sovereign", roles:[
@@ -3612,6 +3612,12 @@ const PEOPLE = [
     ["osn","Interim Chief Executive Officer, OSN Group","executive","ns"]]},
   {id:"hocine_sidi_said", n:"Hocine Sidi-Said", t:2, p:60, s:"health", roles:[
     ["kelix_bio","Chief Executive Officer and Co-founder","executive","v"]]},
+  {id:"rashid_thani_al", n:"Rashid Thani Al Matrooshi", t:2, p:58, s:"gov", roles:[
+    ["dubai_civil_defence","Commander-in-Chief of Dubai Civil Defence","executive","v"]]},
+  {id:"jamal_bin_aded", n:"Jamal bin Aded Al Muhairi", t:2, p:58, s:"gov", roles:[
+    ["dubai_civil_defence","Deputy Commander-in-Chief of Dubai Civil Defence","executive","v"]]},
+  {id:"mohamed_ali_bouabane", n:"Mohamed Ali Bouabane", t:2, p:60, s:"finance", roles:[
+    ["lst_salama","Group Chief Executive Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [

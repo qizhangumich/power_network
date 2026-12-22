@@ -12,7 +12,7 @@ qatar,qe_renewables,QatarEnergy Renewable Solutions,energy,62,0,skip
 abudhabi,cerebras,Cerebras Systems,tech,60,0,skip
 abudhabi,oxy,Occidental Petroleum,energy,60,0,skip
 abudhabi,etimad,Etimad Holding,tech,60,1,skip
-abudhabi,eca,Abu Dhabi Early Childhood Authority,gov,60,0,pending
+abudhabi,eca,Abu Dhabi Early Childhood Authority,gov,60,1,pending
 dubai,aither,Aither,tech,60,0,skip
 kuwait,capt,Central Agency for Public Tenders,gov,60,1,skip
 qatar,sinopec,Sinopec,energy,60,0,skip
@@ -30,15 +30,13 @@ abudhabi,gridora,Gridora,industry,58,1,skip
 abudhabi,wizz_air_ad,Wizz Air Abu Dhabi,industry,58,1,skip
 abudhabi,insead,INSEAD,education,58,0,skip
 abudhabi,orion_ad,Orion Abu Dhabi,materials,58,1,skip
-abudhabi,zho,Zayed Higher Organization for People of Determination,gov,58,0,pending
 dubai,arabtec,Arabtec Holding,industry,58,0,skip
 dubai,arab_media,Arab Media Group,comm,58,1,skip
 dubai,ahs_properties,AHS Properties,realestate,58,1,pending
 dubai,kelix_bio,Kelix Bio,health,58,1,pending
-dubai,dubai_civil_defence,Dubai Civil Defence General Command,gov,58,0,pending
 kuwait,farwaniya_hosp,Farwaniya Hospital,health,58,1,skip
 kuwait,cait,Central Agency for Information Technology,tech,58,1,skip
-kuwait,kuwait_cpa,Kuwait Competition Protection Authority,gov,58,0,pending
+kuwait,kuwait_cpa,Kuwait Competition Protection Authority,gov,58,1,pending
 northern,rak_municipality,Ras Al Khaimah Municipality,gov,58,1,skip
 northern,uaq_ded,Umm Al Quwain Department of Economic Development,gov,58,1,skip
 northern,al_bahar,Mohamed Abdulrahman Al-Bahar Co.,industry,58,1,skip
@@ -349,7 +347,6 @@ kuwait,lst_kbt,Kuwait Business Town Real Estate,realestate,50,0,pending
 kuwait,lst_manazel,Manazel Holding,finance,50,0,pending
 kuwait,lst_mena,Mena Real Estate,realestate,50,0,pending
 kuwait,lst_marakez,Marakez Real Estate Development Company K.P.S.C,realestate,50,0,pending
-kuwait,lst_kcem,Kuwait Cement K.P.S.C.,materials,50,0,skip
 kuwait,lst_pcem,Kuwait Portland Cement,materials,50,0,pending
 kuwait,lst_shuaiba,Shuaiba Industrial Co. K.S.P.C,materials,50,1,pending
 kuwait,lst_mrc,Metal and Recycling,materials,50,0,pending
@@ -408,7 +405,6 @@ oman,lst_mfci,Muscat Finance SAOG,finance,50,0,pending
 oman,lst_ochl,Oman Chlorine SAOG,materials,50,0,pending
 oman,lst_oric,Oman Reinsurance Company SAOG,finance,50,0,pending
 oman,lst_omif,Oman India Fertiliser Company SAOG,materials,50,0,pending
-qatar,lst_qimd,Qatar Industrial Manufacturing Company Q.P.S.C.,materials,50,1,pending
 qatar,lst_mhar,Al Mahhar Holding Company Q.P.S.C.,conglomerate,50,0,pending
 qatar,lst_nlcs,Alijarah Holding Q.P.S.C.,finance,50,1,pending
 qatar,lst_qcfs,Qatar Cinema and Film Distribution Co. Q.P.S.C.,consumer_disc,50,0,pending

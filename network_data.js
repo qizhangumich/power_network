@@ -2668,7 +2668,7 @@ const PEOPLE = [
     ["added","Director General of Economic Affairs","executive","v"],
     ]},
   {id:"ahmed_fadhel_almehairbi", n:"Ahmed Fadhel Almehairbi", t:2, p:58, s:"gov", roles:[
-    ["dmt","Director General of Abu Dhabi City Municipality","executive","ns"],
+    ["dmt","Director General of Abu Dhabi City Municipality","executive","v"],
     ]},
   {id:"abdulla_mohamed_al", n:"Abdulla Mohamed Al Blooshi", t:2, p:58, s:"gov", roles:[
     ["dmt","Director General of the Urban Planning & Permits Centre","executive","ns"],
@@ -5891,6 +5891,15 @@ const PEOPLE = [
     ]},
   {id:"ali_abdulrahman_alfahim", n:"Ali Abdulrahman Alfahim", t:2, p:52, s:"health", roles:[
     ["gmsc","Board Member, Mubadala Bio (parent of GMSC)","board","v"],
+    ]},
+  {id:"khalid_bin_zayed", n:"Khalid bin Zayed Al Nahyan", t:2, p:62, s:"gov", roles:[
+    ["zho","Chairman of the Board of Trustees","board","v"],
+    ]},
+  {id:"abdullah_abudalee_al", n:"Abdullah Abudalee Al Humaidan", t:2, p:58, s:"gov", roles:[
+    ["zho","Director General","executive","v"],
+    ]},
+  {id:"sana_mohamed_suhail", n:"Sana Mohamed Suhail", t:2, p:58, s:"gov", roles:[
+    ["eca","Director General","executive","v"],
     ]},
 ];
 
