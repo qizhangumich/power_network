@@ -1,0 +1,5 @@
+# ADIA Subsidiary Leads $1B Multi-Asset Continuation Vehicle
+source: Forbes Middle East
+url: https://news.google.com/rss/articles/CBMiugFBVV95cUxOSW5udW0tZy1ES011eFIzNGJ2QlkyV3J4R2hOcEJVTnNBeXNLQXZNa2RLeV9WUi1MN09uZU5VOU9wWkJySnpZTkNGZHYzekpCUVNnZjQ3N0FyN2FfNHF0OTZpS0RsbFpIdGNyeEIzcVVVOERYVEpvQzdiVks4RE5PRnlqT1BsOFpFeHZoZDJjeVQ3ampIekhYUEZiQmFkWmZtNVNlZmtyWGhBY3h6R1VqaFpmN3BBeF9mUnc?oc=5
+
+ADIA Subsidiary Leads $1B Multi-Asset Continuation Vehicle    Forbes Middle East

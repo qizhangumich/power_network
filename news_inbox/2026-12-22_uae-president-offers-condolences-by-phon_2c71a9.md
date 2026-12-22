@@ -1,0 +1,5 @@
+# UAE President offers condolences by phone to Greek Prime Minister over flood victims
+source: وزارة الخارجية الإماراتية
+url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTE41dmRGeFJOeDlUcWd3NFRHMkZUYzN6UmZIU1Yxc1JjWDluRDBocmh5TjRKc0o1cWIxVWIxZ3BkQzhybG1SRUVEeG5jdHVENXdvS3dDQ1lZLUVfbU9uVEdQdVNTMzN1Y0VYdmJtUXZ4bDdVNjhxU0VhaVZxWjU4WE12dFFvSEZRWDVuVWFDSm11TGRXOFVza3o1aGJhNW9nRlRqNnh2N1haVEFFTHBGaXRHdy1IVkdqLVdqT3h4TWc4XzZTNERGUFExMzFqWWRLZWdUVmtTZDk2Zw?oc=5
+
+UAE President offers condolences by phone to Greek Prime Minister over flood victims    وزارة الخارجية الإماراتية

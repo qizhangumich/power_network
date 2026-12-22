@@ -1,0 +1,5 @@
+# Etihad Cargo returns to A330 freighter amid OEM delays
+source: AeroMorning.com
+url: https://news.google.com/rss/articles/CBMi3wFBVV95cUxQOTZsbEdmTFh5S2dEQmgwems4cjEtNHFNbTRuZENsQ1ZsWVFWaDV6WFRvdTJ5UGd5UkJaZFRNRzRmdDAySE5kOGJ6VmNWMkVDbkNPbDBqNGc3c2ExamFRMTl3N2dKRUdkQm9Xcnc1SnB3cHdRR2xSSmNvQWpMel9XeXBMTGFsZXZrc2lSSDhXeWxmanE0djdWbHBqWkREZDFXVGh2eXBKZldwd2ZBUjM4bzZmTk9lSExPWFZPSWRVOXRoOGhkNXcxOGtvYmhhNGVOQ18tTTducWV1S1ZtVE44?oc=5
+
+Etihad Cargo returns to A330 freighter amid OEM delays    AeroMorning.com

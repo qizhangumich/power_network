@@ -1,0 +1,5 @@
+# Mubadala Energy Greenlights Indonesia's Tangkulo Deepwater Gas Project, Eyes 2029 Start
+source: Arageek
+url: https://news.google.com/rss/articles/CBMisgFBVV95cUxQRk1mT3lFZml0SGV5d3JobmU2VnRLMGRJekgteC1Ed25BdXhoSlQ4RS1wLWhzZGRocUl2LXJjbUl3MTBzNHpxeE9WWWlXeVluZHlWS3ZfcE0zWG1MVjJDQVI2eFh4elZsSzFyQy1qbmNMR1dwd0I4RTI3X3JPSllMWVItVGNFdGM4ZEpXTzMxUDVtQS0xRE5pRUUza21zUk9PQWNGYXZWaFJ2TmpEc3BNd3hR?oc=5
+
+Mubadala Energy Greenlights Indonesia's Tangkulo Deepwater Gas Project, Eyes 2029 Start    Arageek

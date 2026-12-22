@@ -1,0 +1,5 @@
+# Mubadala approves US$2 billion Tangkulo gas project in Indonesia’s South Andaman
+source: Indonesia Business Post
+url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcWtOMGJjZlA1U3VidWRQdUtVWUM0S3ptMWFUdnNlUmZlYVpPOTRlS1BkV0xiOGJfbkZGVmtxTnJLYnpOMEh0M2dmSWoyVmRiMEd4M2dCOXhhbHN5ZEVlTWhjMkZIRy14RHFQT1pZN3NqVHZxNlFNY2NjLW9SWlpqaDBJdGRNZXBpYmZrZXBxQ0FoNTNtSm9TcEF3dXlCekF1T1ZRbFdaRmpKTDJQLTlscjRubDBDT1ZKQ0c3OU1CdVFoYUlvZE9lMGpjNGtITThDbF9DaHZUaw?oc=5
+
+Mubadala approves US$2 billion Tangkulo gas project in Indonesia’s South Andaman    Indonesia Business Post

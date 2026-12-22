@@ -1,0 +1,5 @@
+# AD Ports Group buys South Korean containership for feeder routes
+source: Baird Maritime
+url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9vVWpERlJIeHZSRVJMRTA0U2MtRDBvWkhVZ050bnZUVWF0QWJQVUJsdjNKdy1jelFmeFQ5YThrMEo2aGtFdmpBaV9CTEUySFBGMEU1cXFKSlV1X1VGOVBZT1EydVpxaVV6cFIxUnBlaGxpYm9MN01aemZWc2lzNUXSAYwBQVVfeXFMTWJsTjZDYjRFcUloaGJWZEZoOXNRbFdpQ3owSWp2VkF6SHdyX01qOEt5Wk50cHhYMmE5TFlDc3V2VTNIUzhScUVUYjg1Z0xMcVZZRDhwUHRoOVFYVjFFbGtMaHBzNERFOHFwZ3FIeTdNSFU3WVlvcXNvd2d3bWJSeEN5VlA0VXV0S3NKSkY?oc=5
+
+AD Ports Group buys South Korean containership for feeder routes    Baird Maritime

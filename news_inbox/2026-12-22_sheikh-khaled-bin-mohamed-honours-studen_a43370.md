@@ -1,0 +1,5 @@
+# Sheikh Khaled bin Mohamed honours students at Air Force graduation
+source: thenationalnews.com
+url: https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDE3ZXZSZjFSa3VHOTczbHB0YVRieFFzRFpJdUlWaHhWU0owOC11dUMxR2Y4d3ZfNUxyRzI4b19YaE1ucDA4VjRBVzFGLWdDZW52M0hWZV9kWEZiSDNHX3kwejNfbjJYd2lMczFOb3VFUWZjUlhJYTNJTHlLOWN6T1FZQ3B0czFKXzNJYWFmQmRBQUltN1FjTWFtSGlENUtGd1Z4YlMtQi10R3BOOWxveDRDU3M?oc=5
+
+Sheikh Khaled bin Mohamed honours students at Air Force graduation    thenationalnews.com

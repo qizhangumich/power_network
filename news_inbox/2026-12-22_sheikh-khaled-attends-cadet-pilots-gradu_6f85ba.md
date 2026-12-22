@@ -1,0 +1,5 @@
+# Sheikh Khaled attends cadet pilots' graduation at Khalifa bin Zayed Air College
+source: The National
+url: https://news.google.com/rss/articles/CBMiywFBVV95cUxPWTF6UHFfbDR3NnVQRm9WQ3FhMGFuQXNCMlJHRUFzU2RhX3FJLWtVMVFkSzdSWnAwR1ZjTWFwWUpMV2hoOUttVmxhR0ItdmptbFBBWHJadjQxbEE2QWZLSUdPRXc2TVBaMWF2VjRGNlZucERyS0YtX1lEVUp6OVJlQU1YcHJuYkJEeUZwTm9DVWtlcWxHaWdwV2VUdGVaMUcxaG9HaXlHcEllVkpfRlR2UTNPNzF3YkFGY1FjVmh6WkI4dmJBb1FSRWRRUQ?oc=5
+
+Sheikh Khaled attends cadet pilots' graduation at Khalifa bin Zayed Air College    The National

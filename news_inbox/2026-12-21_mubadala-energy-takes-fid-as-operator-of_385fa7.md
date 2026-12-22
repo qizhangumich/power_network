@@ -1,0 +1,5 @@
+# Mubadala Energy Takes FID As Operator Of Tangkulo Deepwater Gas Development In Indonesia
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTW1GRzZ5OWc0WTJkNFNDOTBnb1ctM1BPNHNjcnBjd0c5Sk9mWkt0TjZiTEMyUnlnbnczck5DbkJua2otdXotdE00aWNrd3NlRnZZOHRUa1hsb21maWszQ0RTUWhsNDZ0bVdhODhIUlhPUGppXzZ6R2htYWNFMnozYkdNXzZza3ptYm5qSnNYUGlpOTVBNVQ2TDBUZnVSVG5CODRuM3YxN0lMa2NfUExLNmx1OGNMTFRLX3hpTXhpazB5SGkyTExiSWp1SEVPdXdlbWlUaUdIV1NESk1kM1BaU2piQWNRbFNjei0zcmZobw?oc=5
+
+Mubadala Energy Takes FID As Operator Of Tangkulo Deepwater Gas Development In Indonesia    TradingView

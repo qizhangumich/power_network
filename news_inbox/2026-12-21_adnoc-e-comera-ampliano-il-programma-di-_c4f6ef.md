@@ -1,0 +1,5 @@
+# ADNOC e Comera ampliano il programma di finanziamento dei fornitori per sostenere la crescita industriale degli Emirati Arabi Uniti
+source: The Joplin Globe
+url: https://news.google.com/rss/articles/CBMisgJBVV95cUxQT1RWWlhCNHVzdFdIVHJ3bDFkSkVxLW93dEJWUWhxdnlHbzZYSV96bGxiektKQXpHd29MSXV0bG11R2V4eFdNUXVPSGRJQTByLTg3TkM1Y0NWN2JkZVVyUTNsRF9UdXVGNlp1VF9XZUFYV09QbGJXRVRTaE1LM1c5Si1wanJ2OEtqcXZKRm1hbk9KTDlQMG9lVUxSSklfZDFBLVQ2Z29oRHI5WEsweWJWVjBkd2lPVEVuOExLSzFuc1hfcXQtQVAxbUtyREJPcFNRTUgzVHdkMFlqaHFlXy0zYVpta1E0R2IzbGw0bDdya2ZCUXZTVHRya1E4b1d2N0FkQUdodFM1Ymw3QkdKczFBYXNLYTNTVUFYbnR0bnJxYmQ0YmF4QW9Td05pbUkxLXJxM1E?oc=5
+
+ADNOC e Comera ampliano il programma di finanziamento dei fornitori per sostenere la crescita industriale degli Emirati Arabi Uniti    The Joplin Globe

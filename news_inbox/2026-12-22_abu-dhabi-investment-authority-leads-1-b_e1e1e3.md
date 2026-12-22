@@ -1,0 +1,5 @@
+# Abu Dhabi Investment Authority Leads $1 Bln Continuation Vehicle Managed By Primavera Capital
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi9AFBVV95cUxOT3B1UlphX2FuSkNmZmhrYWRQbXRqYmNwdHZ3T01xckFLTnFteUxNT3JKdGVXWWZKdFE4Yk9LTGlSMzJMNm9kX0lMSmJScUlSUXdwX3R3V0JSZGtuUHhXRGpVanZORlJSREZhSWlkc2dsVHZOMUt4NjJwbGRVaWJ1MHZ1V2NFQ1EwTG9yYUlqRVRLVEs5OXNCMmtHZHhkREdReTlYWG1ESlU0SVoyZEN1TjUxR1c3YmE2SVN4WGhGMU5ZVmd1WGViU3R1VWYxVDFXQUkwZTJ6Ni1HOUpOc0VqS2JnQU1KLXNTYXpCQ0sydWxNSm54?oc=5
+
+Abu Dhabi Investment Authority Leads $1 Bln Continuation Vehicle Managed By Primavera Capital    TradingView

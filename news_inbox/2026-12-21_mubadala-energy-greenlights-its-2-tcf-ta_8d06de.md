@@ -1,0 +1,5 @@
+# Mubadala Energy greenlights its 2 tcf Tangkulo gas field off Indonesia
+source: EnterpriseAM
+url: https://news.google.com/rss/articles/CBMivwFBVV95cUxQZUFyNWhyNDVuenJnSHFrcE42YjZzWWZFbEYzaTFVU0JSODZpYUpoQTJBbGRYTUVkVTBnU1NJVWs3Z0Fzdzc5TzBkblNJeGpLeGl4SVlTbjJveHhXS3dKd3VHSGFwckhldC1iOGhmTEMzbW5hSEstR2k0bUZwVnlMZkhPZTNZZzZXTmN2MU9Qc1dFR2UzbDR0dE1SaE1UcVZCRUlleWtiYTQ0Y3YtY1UwWXJjbE14ZGZPbzc1QjZNNA?oc=5
+
+Mubadala Energy greenlights its 2 tcf Tangkulo gas field off Indonesia    EnterpriseAM
