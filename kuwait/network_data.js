@@ -314,6 +314,7 @@ const INSTITUTIONS = [
   {id:"tap_payments", n:"Tap Payments", s:"tech", t:2, p:60, short:"Tap Payments"},
   {id:"behbehani_motors", n:"Behbehani Motors", s:"consumer_disc", t:3, p:52, short:"Behbehani Motors"},
   {id:"afesd", n:"Arab Fund for Economic and Social Development", s:"sovereign", t:2, p:62, short:"AFESD"},
+  {id:"kuwait_cpa", n:"Kuwait Competition Protection Authority", s:"gov", t:2, p:58, short:"Kuwait CPA"},
 ];
 
 const PEOPLE = [
@@ -2800,6 +2801,14 @@ const PEOPLE = [
     ["lst_alenma","Vice Chairman of the Board","board","v"]]},
   {id:"abdul_aziz_mutlaq", n:"Abdul Aziz Mutlaq Al-Osseimi", t:2, p:60, s:"realestate", roles:[
     ["lst_alenma","Chief Executive Officer","executive","ns"]]},
+  {id:"meshari_al_hajri", n:"Meshari Al-Hajri", t:2, p:62, s:"health", roles:[
+    ["dhaman","Chairman of the Board of Directors","board","ns"]]},
+  {id:"fares_hammami", n:"Fares Hammami", t:2, p:58, s:"finance", roles:[
+    ["nbk_capital","Executive Director, Investment Banking","executive","v"]]},
+  {id:"hazem_rasbeih", n:"Hazem Rasbeih", t:2, p:60, s:"finance", roles:[
+    ["nbk_capital","Managing Director, Structured Investments & Advisory","executive","v"]]},
+  {id:"tariq_al_shehab", n:"Tariq Al-Shehab", t:2, p:58, s:"finance", roles:[
+    ["nbk_capital","Executive Director, Brokerage","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -3014,6 +3023,7 @@ const OWNERSHIP = [
   ["shamalazzour","kia","portfolio company (5% anchor shareholder alongside PIFSS at IPO)","ns"],
   ["lst_kamco","lst_burg","subsidiary","v"],
   ["behbehani_motors","behbehani","automotive arm of the Morad Yousuf Behbehani Group; formed a 2006 joint venture with Al Mulla Group creating Al Mulla & Behbehani Motor Company","ns"],
+  ["kuwait_cpa","moci_kw","supervised by","ns"],
 ];
 
 const FAMILY = [
@@ -3107,4 +3117,5 @@ const AKA = {
   kio:["Kuwait Investment Office - London"],
   tap_payments:["Tap Company"],
   afesd:["Arab Fund"],
+  kuwait_cpa:["CPA"],
 };

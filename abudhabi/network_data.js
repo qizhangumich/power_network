@@ -381,6 +381,8 @@ const INSTITUTIONS = [
   {id:"invest_ad", n:"Invest AD (Abu Dhabi Investment Company)", s:"finance", t:2, p:60, short:"Invest AD"},
   {id:"nrl", n:"National Reference Laboratory", s:"health", t:3, p:54, short:"NRL"},
   {id:"gmsc", n:"Global Medical Supply Chain (GMSC)", s:"health", t:3, p:54, short:"GMSC"},
+  {id:"zho", n:"Zayed Higher Organization for People of Determination", s:"gov", t:2, p:58, short:"ZHO"},
+  {id:"eca", n:"Abu Dhabi Early Childhood Authority", s:"gov", t:2, p:60, short:"ECA"},
 ];
 
 const PEOPLE = [
@@ -844,6 +846,7 @@ const PEOPLE = [
     ["presight","Board Member","board","v"],
     ["lst_adaviation","Non-Executive Board Member","board","v"],
     ["space42","Director","board","v"],
+    ["gmsc","Board Member, Mubadala Bio (parent of GMSC)","board","v"],
     ], note:"Managing Director of Strata Manufacturing (formerly CEO; Sara Al Memari now Acting CEO); Executive Director of UAE Clusters at Mubadala."},
   {id:"zaghloul", n:"Yasser Zaghloul", t:2, p:68, s:"industry", roles:[
     ["nmdc","Group CEO","executive","v"],
@@ -1243,6 +1246,7 @@ const PEOPLE = [
   {id:"khalid_deemas_alsuwaidi", n:"Khalid Deemas Alsuwaidi", t:2, p:52, s:"finance", roles:[
     ["adcb","Board Member","board","v"],
     ["dasholding","Group Chief Executive Officer","executive","v"],
+    ["ad_national_takaful","Vice Chairman","board","v"],
     ]},
   {id:"aysha_al_hallami", n:"Aysha Al Hallami", t:2, p:52, s:"finance", roles:[
     ["adcb","Board Member","board","v"],
@@ -1748,6 +1752,7 @@ const PEOPLE = [
     ]},
   {id:"abdulla_al_shehhi", n:"Abdulla Al Shehhi", t:2, p:58, s:"finance", roles:[
     ["adib","Global Head International Business Group","executive","v"],
+    ["ad_national_takaful","Director","board","v"],
     ]},
   {id:"osaid_m_a", n:"Osaid M. A. Kailani", t:2, p:58, s:"finance", roles:[
     ["adib","Global Head Shari'a","executive","v"],
@@ -1859,6 +1864,7 @@ const PEOPLE = [
     ["space42","Vice Chairman of the Board","board","v"],
     ["dolphin_energy","Board Member","board","v"],
     ["mubadala_energy","Chairman","board","ns"],
+    ["gmsc","Chairman of the Board, Mubadala Bio (parent of GMSC)","board","v"],
     ]},
   {id:"hilal_bin_dhaher", n:"Hilal Bin Dhaher", t:2, p:52, s:"materials", roles:[
     ["ega","Board Member","board","v"],
@@ -2244,18 +2250,23 @@ const PEOPLE = [
     ]},
   {id:"alfred_stern", n:"Alfred Stern", t:2, p:52, s:"materials", roles:[
     ["borouge","Board Member, Borouge Group International Supervisory Board","board","v"],
+    ["borouge_intl","Supervisory Board Member","board","v"],
     ]},
   {id:"reinhard_florey", n:"Reinhard Florey", t:2, p:52, s:"materials", roles:[
     ["borouge","Board Member, Borouge Group International Supervisory Board","board","v"],
+    ["borouge_intl","Supervisory Board Member","board","v"],
     ]},
   {id:"martijn_van_koten", n:"Martijn van Koten", t:2, p:52, s:"materials", roles:[
     ["borouge","Board Member, Borouge Group International Supervisory Board","board","v"],
+    ["borouge_intl","Supervisory Board Member","board","v"],
     ]},
   {id:"edith_hlawati", n:"Edith Hlawati", t:2, p:52, s:"materials", roles:[
     ["borouge","Board Member, Borouge Group International Supervisory Board","board","v"],
+    ["borouge_intl","Supervisory Board Member","board","v"],
     ]},
   {id:"georg_knill", n:"Georg Knill", t:2, p:52, s:"materials", roles:[
     ["borouge","Board Member, Borouge Group International Supervisory Board","board","v"],
+    ["borouge_intl","Supervisory Board Member","board","v"],
     ]},
   {id:"roland_janssen", n:"Roland Janssen", t:2, p:58, s:"materials", roles:[
     ["borouge","Chief Marketing Officer, Borouge Plc","executive","v"],
@@ -3725,6 +3736,7 @@ const PEOPLE = [
     ]},
   {id:"michael_p_cleanis", n:"Michael P. Cleanis", t:2, p:52, s:"health", roles:[
     ["ccad","Executive Director, Growth & Value Creation, UAE Investments Platform, Mubadala Investment Company","board","v"],
+    ["gmsc","Board Member, Mubadala Bio (parent of GMSC)","board","v"],
     ]},
   {id:"mina_abdulla_hamoodi", n:"Mina Abdulla Hamoodi", t:2, p:52, s:"health", roles:[
     ["ccad","Head of Healthcare, Mubadala Investment Company","board","v"],
@@ -4244,6 +4256,7 @@ const PEOPLE = [
     ]},
   {id:"michael_simon_hindmarsh", n:"Michael Simon Hindmarsh", t:2, p:62, s:"education", roles:[
     ["rabdan_academy","Chairman of the Board of Trustees","board","v"],
+    ["zayed_military_univ","Lieutenant General, President of Zayed Military University","executive","v"],
     ]},
   {id:"nickolay_mladenov", n:"Nickolay Mladenov", t:2, p:58, s:"education", roles:[
     ["agda","Director-General","executive","v"],
@@ -4274,12 +4287,15 @@ const PEOPLE = [
     ]},
   {id:"essam_mohamed", n:"Essam Mohamed", t:2, p:60, s:"health", roles:[
     ["mubadala_bio","Chief Executive Officer (CEO)","executive","v"],
+    ["gmsc","Group Chief Executive Officer, Mubadala Bio (parent of GMSC)","executive","v"],
     ]},
   {id:"hamad_husein_al", n:"Hamad Husein Al Marzooqi", t:2, p:60, s:"health", roles:[
     ["mubadala_bio","Deputy CEO","executive","v"],
+    ["gmsc","Group Deputy Chief Executive Officer, Mubadala Bio (parent of GMSC)","executive","v"],
     ]},
   {id:"atif_azeem", n:"Atif Azeem", t:2, p:58, s:"health", roles:[
     ["mubadala_bio","Chief Financial Officer (CFO)","executive","v"],
+    ["gmsc","Group Chief Financial Officer, Mubadala Bio (parent of GMSC)","executive","v"],
     ]},
   {id:"dhwani_niranjan_shah", n:"Dhwani Niranjan Shah", t:2, p:58, s:"finance", roles:[
     ["mubadala_capital","Director, Credit","executive","v"],
@@ -4671,6 +4687,7 @@ const PEOPLE = [
     ]},
   {id:"naser_al_zaabi", n:"Naser Al Zaabi", t:2, p:58, s:"conglomerate", roles:[
     ["dasholding","Chief Operating Officer","executive","v"],
+    ["ad_national_takaful","Independent Director","board","v"],
     ]},
   {id:"nicholas_gleeson", n:"Nicholas Gleeson", t:2, p:58, s:"industry", roles:[
     ["adnoc_maritime","Chief Financial Officer","executive","v"],
@@ -5608,6 +5625,7 @@ const PEOPLE = [
     ]},
   {id:"mohamed_hamad_al", n:"Mohamed Hamad Al Kuwaiti", t:2, p:62, s:"gov", roles:[
     ["uae_csc","Chairman (Head of Cyber Security for the UAE Government)","board","v"],
+    ["nta","Board Member","board","v"],
     ]},
   {id:"khaled_zaabi_nimr", n:"Khaled Al Zaabi", t:2, p:58, s:"industry", roles:[
     ["nimr_automotive","Chief Commercial Officer","executive","v"],
@@ -5731,6 +5749,7 @@ const PEOPLE = [
     ]},
   {id:"mohammed_abdulla_jumaa", n:"Mohammed Abdulla Jumaa Alqubaisi", t:2, p:62, s:"finance", roles:[
     ["lst_fh","Vice Chairman of the Board","board","v"],
+    ["national_investor_pr","Director","board","v"],
     ]},
   {id:"raman_tirunelveli_kuppuswamy", n:"Raman Tirunelveli Kuppuswamy", t:2, p:60, s:"finance", roles:[
     ["lst_fh","Chief Executive Officer","executive","v"],
@@ -5749,6 +5768,129 @@ const PEOPLE = [
     ]},
   {id:"ronald_bakica", n:"Ronald Bakica", t:2, p:60, s:"finance", roles:[
     ["lst_alain","Chief Executive Officer","executive","ns"],
+    ]},
+  {id:"muralikrishnan_raman_pillai", n:"Muralikrishnan Raman Pillai", t:2, p:58, s:"finance", roles:[
+    ["awnic","Chief Financial Officer","executive","v"],
+    ]},
+  {id:"khalifa_saif_al", n:"Khalifa Saif Al Ketbi", t:2, p:52, s:"finance", roles:[
+    ["awnic","Director","board","v"],
+    ]},
+  {id:"rasheed_ali_al", n:"Rasheed Ali Al Omaira", t:2, p:52, s:"finance", roles:[
+    ["awnic","Director","board","v"],
+    ]},
+  {id:"mohamed_rashed_darwish", n:"Mohamed Rashed Darwish Ahmed Alketbi", t:2, p:52, s:"finance", roles:[
+    ["awnic","Director","board","v"],
+    ]},
+  {id:"fatima_khalifa_saif", n:"Fatima Khalifa Saif Darwish Alketbi", t:2, p:52, s:"finance", roles:[
+    ["awnic","Director","board","v"],
+    ]},
+  {id:"meitha_al_hashemi", n:"Meitha Al Hashemi", t:2, p:52, s:"finance", roles:[
+    ["ad_national_takaful","Director","board","v"],
+    ]},
+  {id:"abdullatif_abdulla_ahmed", n:"Abdullatif Abdulla Ahmed Al Mulla", t:2, p:52, s:"finance", roles:[
+    ["ad_national_takaful","Independent Director","board","v"],
+    ]},
+  {id:"ahmed_bin_mohammad", n:"Ahmed Bin Mohammad Bin Ahmad Alqassimi", t:2, p:52, s:"finance", roles:[
+    ["national_investor_pr","Director","board","v"],
+    ]},
+  {id:"sudhesh_bhaskaran", n:"Sudhesh Bhaskaran", t:2, p:60, s:"industry", roles:[
+    ["guardian_fire_svcs","Managing Director (shareholder)","executive","ns"],
+    ]},
+  {id:"tayeb_a_kamali", n:"Tayeb A. Kamali", t:2, p:52, s:"finance", roles:[
+    ["vision_bank","Independent Non-Executive Director","board","v"],
+    ]},
+  {id:"bryan_stirewalt", n:"Bryan Stirewalt", t:2, p:52, s:"finance", roles:[
+    ["vision_bank","Independent Non-Executive Director","board","v"],
+    ]},
+  {id:"vivek_pilania", n:"Vivek Pilania", t:2, p:58, s:"finance", roles:[
+    ["vision_bank","Interim Senior Executive Officer / Chief Strategy and Transformation Officer","executive","v"],
+    ]},
+  {id:"khawer_khaliq", n:"Khawer Khaliq", t:2, p:58, s:"finance", roles:[
+    ["vision_bank","Chief Operating Officer","executive","v"],
+    ]},
+  {id:"ahmed_abdullah_advani", n:"Ahmed Abdullah Advani", t:2, p:58, s:"finance", roles:[
+    ["vision_bank","Chief Financial Officer","executive","v"],
+    ]},
+  {id:"david_blake", n:"David Blake", t:2, p:58, s:"finance", roles:[
+    ["vision_bank","Chief Risk Officer","executive","ns"],
+    ]},
+  {id:"james_munce", n:"James Munce", t:2, p:60, s:"finance", roles:[
+    ["adcp","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"salamah_salem_alhajeri", n:"Salamah Salem Alhajeri", t:2, p:52, s:"gov", roles:[
+    ["nta","Board Member (Youth Representative)","board","v"],
+    ]},
+  {id:"ahmad_obaid_hilal", n:"Ahmad Obaid Hilal Aldhaheri", t:2, p:52, s:"gov", roles:[
+    ["nta","Board Member","board","v"],
+    ]},
+  {id:"ahmad_saeed_bin", n:"Ahmad Saeed bin Meshar", t:2, p:52, s:"gov", roles:[
+    ["nta","Board Member","board","v"],
+    ]},
+  {id:"ahmed_saif_al", n:"Ahmed Saif Al Neyadi", t:2, p:52, s:"gov", roles:[
+    ["nta","Board Member","board","v"],
+    ]},
+  {id:"ali_eid_al_b", n:"Ali Eid Al Mheiri", t:2, p:62, s:"finance", roles:[
+    ["invest_ad","Chairman of the Board","board","v"],
+    ]},
+  {id:"saoud_eissa_al", n:"Saoud Eissa Al Mulla", t:2, p:52, s:"finance", roles:[
+    ["invest_ad","Board Member","board","v"],
+    ]},
+  {id:"saif_ahmed_almehairbi", n:"Saif Ahmed Almehairbi", t:2, p:52, s:"finance", roles:[
+    ["invest_ad","Board Member","board","v"],
+    ]},
+  {id:"mohammad_behzad_saleemi", n:"Mohammad Behzad Saleemi", t:2, p:60, s:"finance", roles:[
+    ["invest_ad","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"vicente_perez", n:"Vicente Perez", t:2, p:46, s:"finance", roles:[
+    ["invest_ad","Head of Product and Business Development","executive","v"],
+    ]},
+  {id:"fatema_al_makheeti", n:"Fatema Al Makheeti", t:2, p:46, s:"finance", roles:[
+    ["invest_ad","Head of Operations","executive","v"],
+    ]},
+  {id:"danish_durrani", n:"Danish Durrani", t:2, p:46, s:"finance", roles:[
+    ["invest_ad","Head of Finance","executive","v"],
+    ]},
+  {id:"sachin_mohindra", n:"Sachin Mohindra", t:2, p:46, s:"finance", roles:[
+    ["invest_ad","Head of Special Situations","executive","v"],
+    ]},
+  {id:"carlos_sagra", n:"Carlos Sagra", t:2, p:46, s:"finance", roles:[
+    ["invest_ad","Head of Risk","executive","v"],
+    ]},
+  {id:"jamea_al_khameeri", n:"Jamea Al Khameeri", t:2, p:46, s:"finance", roles:[
+    ["invest_ad","Head of Services","executive","v"],
+    ]},
+  {id:"andrei_gudumac", n:"Andrei Gudumac", t:2, p:46, s:"finance", roles:[
+    ["invest_ad","Head of Internal Audit","executive","v"],
+    ]},
+  {id:"mohammed_al_qamzi", n:"Mohammed Al Qamzi", t:2, p:46, s:"finance", roles:[
+    ["invest_ad","Head of Information Technology","executive","v"],
+    ]},
+  {id:"kevin_cobb", n:"Kevin Cobb", t:2, p:46, s:"finance", roles:[
+    ["invest_ad","Head of Legal and Compliance","executive","v"],
+    ]},
+  {id:"sheikh_hamdan_bin", n:"Sheikh Hamdan Bin Suroor Al Sharqi", t:2, p:46, s:"finance", roles:[
+    ["invest_ad","Head of Stakeholder Management and Communication","executive","v"],
+    ]},
+  {id:"laila_abdelwareth", n:"Laila AbdelWareth", t:2, p:60, s:"health", roles:[
+    ["nrl","Chief Executive Officer, NRL","executive","v"],
+    ]},
+  {id:"shweta_narang", n:"Shweta Narang", t:2, p:58, s:"health", roles:[
+    ["nrl","Executive Director, Medical & Commercial Operations, NRL","executive","v"],
+    ]},
+  {id:"khalid_abdalla_alkaf", n:"Khalid Abdalla Alkaf", t:2, p:46, s:"health", roles:[
+    ["gmsc","General Manager, Pharma Logistics (GMSC vertical), Mubadala Bio","executive","v"],
+    ]},
+  {id:"abdulmajeed_alzubaidi", n:"Abdulmajeed Alzubaidi", t:2, p:52, s:"health", roles:[
+    ["gmsc","Board Member, Mubadala Bio (parent of GMSC)","board","v"],
+    ]},
+  {id:"muhannad_al_qudah", n:"Muhannad Al Qudah", t:2, p:52, s:"health", roles:[
+    ["gmsc","Board Member, Mubadala Bio (parent of GMSC)","board","v"],
+    ]},
+  {id:"abdulla_mohamed_shadid", n:"Abdulla Mohamed Shadid", t:2, p:52, s:"health", roles:[
+    ["gmsc","Board Member, Mubadala Bio (parent of GMSC)","board","v"],
+    ]},
+  {id:"ali_abdulrahman_alfahim", n:"Ali Abdulrahman Alfahim", t:2, p:52, s:"health", roles:[
+    ["gmsc","Board Member, Mubadala Bio (parent of GMSC)","board","v"],
     ]},
 ];
 
@@ -6075,6 +6217,8 @@ const OWNERSHIP = [
   ["invest_ad","mubadala","subsidiary","ns"],
   ["nrl","m42","subsidiary","ns"],
   ["gmsc","mubadala_bio","subsidiary","ns"],
+  ["zho","dcd","reports to","v"],
+  ["eca","execcouncil","follows","v"],
 ];
 
 const FAMILY = [
@@ -6194,4 +6338,5 @@ const AKA = {
   uae_csc:["UAE Cybersecurity Council","CSC"],
   reem_finance:["Reem Finance","Reem Finance PJSC"],
   invest_ad:["Abu Dhabi Investment Company"],
+  eca:["ADECA"],
 };

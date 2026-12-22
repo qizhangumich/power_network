@@ -315,6 +315,7 @@ const INSTITUTIONS = [
   {id:"meglobal", n:"MEGlobal", s:"materials", t:3, p:54, short:"MEGlobal"},
   {id:"al_ittihad_ids", n:"Al Ittihad Drug Store (IDS)", s:"health", t:3, p:54, short:"Al Ittihad (IDS)"},
   {id:"kelix_bio", n:"Kelix Bio", s:"health", t:2, p:58, short:"Kelix Bio"},
+  {id:"dubai_civil_defence", n:"Dubai Civil Defence General Command", s:"gov", t:2, p:58, short:"Dubai Civil Defence"},
 ];
 
 const PEOPLE = [
@@ -445,6 +446,7 @@ const PEOPLE = [
     ["tecom","Director","board","v"],
     ["dubaiholding","Group CEO","executive","v"]]},
   {id:"ismail_maf", n:"Ahmed Galal Ismail", t:2, p:74, s:"conglomerate", roles:[
+    ["vox_cinemas","Chief Executive Officer of Majid Al Futtaim Holding","executive","ns"],
     ["maf","Group CEO","executive","v"]]},
   {id:"alali_maf_chair", n:"Fadel Abdulbaqi Al Ali", t:2, p:72, s:"conglomerate", roles:[
     ["dib","Chairman of the Board of Directors","board","v"],
@@ -2276,6 +2278,7 @@ const PEOPLE = [
   {id:"wassim_eid", n:"Wassim Eid", t:2, p:58, s:"consumer_disc", roles:[
     ["chalhoub","President of People & Culture","executive","v"]]},
   {id:"david_vercruysse", n:"David Vercruysse", t:2, p:58, s:"consumer_disc", roles:[
+    ["level_shoes","President, Managed Companies Vertical (incl. Level Shoes), Chalhoub Group","executive","v"],
     ["chalhoub","President of Managed Companies Vertical","executive","v"]]},
   {id:"jasmina_banda", n:"Jasmina Banda", t:2, p:58, s:"consumer_disc", roles:[
     ["chalhoub","President of Joint Ventures","executive","v"]]},
@@ -3607,6 +3610,8 @@ const PEOPLE = [
     ["omnix_intl","Acting Chief Executive Officer","executive","ns"]]},
   {id:"meshal_abdullah_mohammad", n:"Meshal Abdullah Mohammad Ali", t:2, p:60, s:"comm", roles:[
     ["osn","Interim Chief Executive Officer, OSN Group","executive","ns"]]},
+  {id:"hocine_sidi_said", n:"Hocine Sidi-Said", t:2, p:60, s:"health", roles:[
+    ["kelix_bio","Chief Executive Officer and Co-founder","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -3930,4 +3935,5 @@ const AKA = {
   one_development:["One Real Estate Development"],
   al_ittihad_ids:["IDS"],
   kelix_bio:["KELIX bio"],
+  dubai_civil_defence:["CDGC","DCD"],
 };

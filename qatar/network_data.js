@@ -557,6 +557,7 @@ const PEOPLE = [
     ["moecc_q","Minister of Environment & Climate Change","political","v"]],
     note:"Appointed 8 January 2024."},
   {id:"ali_ahmed_al", n:"Ali Ahmed Al Kuwari", t:2, p:62, s:"finance", roles:[
+    ["es_hailsat","President and Chief Executive Officer","executive","v"],
     ["qnb","Chairman","board","v"]]},
   {id:"sheikh_fahad_bin", n:"Sheikh Fahad bin Faisal bin Thani Al Thani", t:2, p:62, s:"finance", roles:[
     ["qnb","Vice Chairman","board","v"]]},
@@ -1013,6 +1014,7 @@ const PEOPLE = [
     ["bein","Group Chief Executive Officer","executive","v"],
     ["ooredoo","Board Member","board","v"]]},
   {id:"essa_bin_hilal", n:"Essa Bin Hilal Al Kuwari", t:2, p:52, s:"comm", roles:[
+    ["es_hailsat","Chairman of the Board of Directors","board","v"],
     ["gbi","Chairman","board","v"],
     ["qnbn","Chairman","board","v"],
     ["cabinet","Minister of State","executive","ns"],
@@ -2122,6 +2124,7 @@ const PEOPLE = [
   {id:"ibrahim_saleh_al", n:"Ibrahim Saleh Al-Naimi", t:2, p:52, s:"education", roles:[
     ["udst","Member, Board of Trustees","board","v"]]},
   {id:"saad_bin_ahmed", n:"Saad bin Ahmed Al-Mohannadi", t:2, p:52, s:"education", roles:[
+    ["mowasalat","Chairman of the Board of Directors","board","v"],
     ["udst","Member, Board of Trustees","board","v"]]},
   {id:"noura_ghanem_al", n:"Noura Ghanem Al-Hajeri", t:2, p:52, s:"education", roles:[
     ["udst","Member, Board of Trustees","board","v"]]},
@@ -2253,6 +2256,7 @@ const PEOPLE = [
   {id:"bryan_crawford", n:"Bryan Crawford", t:2, p:60, s:"finance", roles:[
     ["alrayan_investment","Chief Executive Officer","executive","ns"]]},
   {id:"abdulrahman_bin_ali", n:"Abdulrahman bin Ali Al-Malki", t:2, p:58, s:"tech", roles:[
+    ["es_hailsat","Board Member","board","v"],
     ["ncsa_qatar","President","executive","v"]]},
   {id:"dana_al_abdullah", n:"Dana Al Abdullah", t:2, p:58, s:"tech", roles:[
     ["ncsa_qatar","Director of Governance and National Assurance Affairs","executive","ns"]]},
@@ -2965,6 +2969,30 @@ const PEOPLE = [
     ["positron_ai","Chief Scientist and Co-Founder","executive","ns"]]},
   {id:"barrett_woodside", n:"Barrett Woodside", t:2, p:46, s:"tech", roles:[
     ["positron_ai","VP Sales and Business Development","executive","ns"]]},
+  {id:"abdul_aziz_bin", n:"Abdul Aziz bin Falah Al Dosari", t:2, p:62, s:"comm", roles:[
+    ["es_hailsat","Vice Chairman of the Board of Directors","board","v"]]},
+  {id:"khalid_neamalla_al", n:"Khalid Neamalla Al Hashmi", t:2, p:52, s:"comm", roles:[
+    ["es_hailsat","Board Member","board","v"]]},
+  {id:"zoubair_kachri", n:"Zoubair Kachri", t:2, p:58, s:"comm", roles:[
+    ["es_hailsat","Vice President - Technical","executive","v"]]},
+  {id:"maryam_alkuwari", n:"Maryam Alkuwari", t:2, p:58, s:"comm", roles:[
+    ["es_hailsat","General Counsel and Board Secretary","executive","v"]]},
+  {id:"mohamed_waleed_al", n:"Mohamed Waleed Al Sayed", t:2, p:58, s:"comm", roles:[
+    ["es_hailsat","Acting Vice President - Commercial","executive","v"]]},
+  {id:"waleed_al_saadi", n:"Waleed Al-Saadi", t:2, p:62, s:"industry", roles:[
+    ["qdvc","Chairman of the Board of Directors","board","v"]]},
+  {id:"patrick_kadri", n:"Patrick Kadri", t:2, p:62, s:"industry", roles:[
+    ["qdvc","Vice Chairman of the Board of Directors","board","v"]]},
+  {id:"mohammed_al_marri", n:"Mohammed Al-Marri", t:2, p:52, s:"industry", roles:[
+    ["qdvc","Board Member","board","v"]]},
+  {id:"jean_jacques_favretto", n:"Jean-Jacques Favretto", t:2, p:52, s:"industry", roles:[
+    ["qdvc","Board Member","board","v"]]},
+  {id:"philippe_tavernier", n:"Philippe Tavernier", t:2, p:52, s:"industry", roles:[
+    ["qdvc","Board Member","board","v"]]},
+  {id:"toni_tannous", n:"Toni Tannous", t:2, p:52, s:"industry", roles:[
+    ["qdvc","Board Secretary","board","v"]]},
+  {id:"amr_wahid", n:"Amr Wahid", t:2, p:60, s:"industry", roles:[
+    ["qdvc","Chief Executive Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [
