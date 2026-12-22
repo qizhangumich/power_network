@@ -1,0 +1,5 @@
+# With an 80% stake.. Mubadala Energy decides to invest in Tangkulu gas development in Indonesia
+source: صوت الإمارات
+url: https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTUQxclVKLVB4UUNlZV82MTVhZWl0eTJ4bDBqZHg0d2lPaFZZZ19oT3dQd3Z0TDRNb0JycElOR3ZaelFuWVRhRWlsVjNFcy1PUUxsTkh3ZkVWU0Z1VjZPZ20zak5RSWkza1FrRzN2THd6cGlNSEtqYmhBRUh4RE9FYXpWOHRXRm1uNXVVZVZjUFUwVWp2bUxKdE16cnZuczhTN29JX2t0ZGh3dC1reVl5SmZVM2FXb0xxTTJJTEg2WWo4VEM4aHBHaGpVRTRxS3VWYS1wN3U4VWZ1dExsV3kxdWg0d0w5dXhQY2syMGkxV0FiOGRXMllr?oc=5
+
+With an 80% stake.. Mubadala Energy decides to invest in Tangkulu gas development in Indonesia    صوت الإمارات

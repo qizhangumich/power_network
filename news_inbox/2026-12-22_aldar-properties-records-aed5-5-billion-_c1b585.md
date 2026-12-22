@@ -1,0 +1,5 @@
+# Aldar Properties Records AED5.5 Billion in Sales at Dubai's The Grounds Project Launch
+source: www.marketscreener.com
+url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNazByTzFOWHVYYWNYV0FuQnhFTkFwQ0tieVR0NC15a0Vxd2piSXZmRmlPa3k0aVpCQVk0U0NuYnhCVTlpQVBZMEdjR3NLRjExT21ud05NUmlFamlHeTN3Q3Q4TXFTeGJjSGJaczg0MnhrXzJqLXIybkU0M0RvNkYzVDJ6RXR6OHdMSmtMYlJrdGpydWY2cXFyLVFhbk5Sa1MxWHN6Q0ZQNFhYS0NmUTV2c3JjcE1rYUQ0Z21idzV3dThUQUp6aUFTczQ2LTBmbDZ1ZmozN09R?oc=5
+
+Aldar Properties Records AED5.5 Billion in Sales at Dubai's The Grounds Project Launch    www.marketscreener.com

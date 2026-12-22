@@ -1,0 +1,5 @@
+# Mubadala Energy takes FID on major Southeast Asia offshore gas development
+source: Upstream Online
+url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSHdJMm9haHFEc043dGlVQWcxNDUyN1VHQU5NVVhVS1pjdUFnMFZWM0dKcTk4dkRjdERqbzhmOHh0NGNFUWh6Q1lTZGdRR2dsLW8tNG9ScDhWSDYzRkNqUE1Sa1FjQTBVZnMwNm1Gd0ViRmdYZmlJcTBBR3RmWHhwR2s4RU91RTk0Q0pweUs4YmlscF9tdnVMcjNudkxOSEpIUkQ3Z0hoU244YzhHVmNiUmtSZm11SDdwRy1wUldhU3BHd3M5WnlrNHAtN1dyeVJh?oc=5
+
+Mubadala Energy takes FID on major Southeast Asia offshore gas development    Upstream Online

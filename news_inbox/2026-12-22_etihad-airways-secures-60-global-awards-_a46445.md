@@ -1,0 +1,5 @@
+# Etihad Airways Secures 60 Global Awards In 2026 Across Four Key Business Categories
+source: aviationtoday.in
+url: https://news.google.com/rss/articles/CBMizAFBVV95cUxOVUs5SFNxZ0RDT3FEaEpQMjN0SEJ4ajBNeXkzWnFxMHNXRkJLMTM5NmlJUEFWX3p1TWFWZFlGbFRJUmYyM1FlSWIzVHhDU0JENDR0VmhpM2NESVJETDdLam9LbnlxSXhrdlUxRHltRm03RnRLejVHbmpXWl9LY1RZWmE0ZDhWd3BoYWYxQVJPTzk3MExpYm12N2IyelVVWEJqLVlCZzZGUkN2d2dPdHJyT3Q2SzVwWVBJS0lBb0NZUzBkc0Rpakp0NDdJVjY?oc=5
+
+Etihad Airways Secures 60 Global Awards In 2026 Across Four Key Business Categories    aviationtoday.in

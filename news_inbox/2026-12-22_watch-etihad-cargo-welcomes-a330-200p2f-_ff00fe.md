@@ -1,0 +1,5 @@
+# WATCH: Etihad Cargo welcomes A330-200P2F to freighter fleet
+source: Aviation Business News
+url: https://news.google.com/rss/articles/CBMisgFBVV95cUxNV2c0WExXSVVLUUM3RkJWZDlja2dmMmRmTExfc01JeHhMRjZnb0hnbXNKWVhGczd0d24ySFRrc19VZzRVenFnRXJ0S01RUDBGYktUSTFNMm42OERYOGt1OXhXT28xNzJCMnF1REU0aURmZ01oeUt3bmxGRldEYjBWU0JVY0JZaldxc3lsOWRxdVNaT3ZzVFNiVmkzNXZMMDBrYzBjRFJmMlFnaXJ3S0VxRC1R?oc=5
+
+WATCH: Etihad Cargo welcomes A330-200P2F to freighter fleet    Aviation Business News

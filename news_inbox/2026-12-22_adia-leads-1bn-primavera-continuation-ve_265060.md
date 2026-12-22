@@ -1,0 +1,5 @@
+# ADIA leads $1bn Primavera continuation vehicle targeting Chinese assets
+source: Private Equity Wire
+url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMXlxSUV6bWhPMnpHeXBpQ09QLUxrQ2oyRWlMbmRfUEd1aG92Y1RuSHkzUzdmMk1Sc25UYXJjSmNOQnozMkFrRlN2aXhDdHJPd0VIWUtRRENqSmtianlQNUFWZndISzhSUkJTQnFwTTBZLVk5QVE2S19pMlRVeEIwa2VjTGYyOEZ6S2l1cU5xZXB4X2xyWm00UHhEX3B4SzRrYk1kRVAtRTE?oc=5
+
+ADIA leads $1bn Primavera continuation vehicle targeting Chinese assets    Private Equity Wire

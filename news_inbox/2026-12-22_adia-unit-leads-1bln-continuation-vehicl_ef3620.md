@@ -1,0 +1,5 @@
+# ADIA unit leads $1bln continuation vehicle managed by Primavera Capital
+source: Zawya
+url: https://news.google.com/rss/articles/CBMisgFBVV95cUxONjVxbGM4a1Fyai1RTUdBSHhJWjU5eXZad0R5SmMtNzdfbEVDQUxuNWJaMHFFbFpNWTM3Q1RTSG9NMEd2N1JyZ2lMcnAyUkJtV1pRRTNvRjlJWXBUOEU3QUZpTTNIdUk2bVJVdFdGYkN0eXJpdnRKX2xuN3BrLUNqRk5KZXkxV3duUWhoTHllQlRFemo3MDhDc1Y5U1BBVTQ3UDdlTUt4emgtSkZfbF9WY2RR?oc=5
+
+ADIA unit leads $1bln continuation vehicle managed by Primavera Capital    Zawya

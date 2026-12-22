@@ -1,0 +1,5 @@
+# Mubadala Greenlights Indonesia's 2 Tcf Tangkulo Gas Project, Targets 2029 Start
+source: ChemAnalyst
+url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZmFGMmh4VWNrWWJFaFJLRTJ1Rl96SXJ6MllPdzh3Qmh2STZpMnNsM21TVjZ1eUJzWTdQMFdzb0xjeDhUOFdrd2pkVFh1SWlSQXBfY1ZCR3ZyeFdjaHFYT0VHdDdWa3RRd0pPMmVReUUxWGVUT3dDT1RWVFBLOE41RWFRdHFPRVdZYk9ObTRNTEphenpPa2pqb3NMa3F3TEZ1TVNGOFVKTHBQZFZyTWxuVE1DU3F6eVpi?oc=5
+
+Mubadala Greenlights Indonesia's 2 Tcf Tangkulo Gas Project, Targets 2029 Start    ChemAnalyst

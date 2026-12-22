@@ -1,0 +1,5 @@
+# Etihad Cargo adds Airbus A330-200P2F, strengthening fleet flexibility and regional connectivity
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNDV6N21XYmw0UWRobXpWTzBPU3MxMTR0Q29Pa3VuS2M0RF8wVDl2elNGZlhXdVBXcEZjWElEb2FIRUM2OE9DS3Bfd3dSZGg5RFNXVlVnYV9SNW95S2t0LXZxWjYyR2RJM2FFdUY2b2dieHE2b1E1akVlamV3Z3YzS2Y5cWJQZDVHWDl5SjJkMk1LTU5sdGp4eE5QbjJSVW4wMDBNRFViYTBUR080V1VwMlQzMlJKb3VjdHh6MVNoMkhhdTBkTUc5OVZraVpIRE01aUhqdVZxXy1rT2djbzUzY2N3UnluNVRMMjEzdw?oc=5
+
+Etihad Cargo adds Airbus A330-200P2F, strengthening fleet flexibility and regional connectivity    Zawya

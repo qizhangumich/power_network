@@ -1,0 +1,5 @@
+# Abu Dhabi Crown Prince highlights UAE military readiness at graduation ceremony
+source: ARN News Centre
+url: https://news.google.com/rss/articles/CBMivgFBVV95cUxQeU9feFYtMkk2d0wwek5wVGgyMVhQamNwdU1iZXdjZlJDSkdlbU9ZOE16el9ac2hoUnpWV0M0blVpMW9YSFZ1LXlJY2Z2SUh4M2ZxNFBtcjZMVEhjWVZjaFJtTnFIcVA1dmJhV3NRZDNhQWh3LUY2eTcxNXBJa3BWTlZnUTlPZURueTRXT3pXclBRc29DZUV4RVZhVV9GMDZVS2I0U0I4V3hVZmVuTEJXVS1iaTUtUFpOTWVSNjV3?oc=5
+
+Abu Dhabi Crown Prince highlights UAE military readiness at graduation ceremony    ARN News Centre
