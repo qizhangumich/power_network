@@ -1,0 +1,5 @@
+# ADNOC, TAQA Achieve First Water at Treatment Plant
+source: Rigzone
+url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNC1Gc2RRZU1OMUs4NnNRbHVsSThnY3RYVl9JeVVjZ09lVFR4YmR6TG1IVXprTlhQVF91c0VSbmlqS1ZGemEyU1VaWDFfY19EQi1JMDNvNWYyNHNoYnNuTkppNHV1OGdTNGZjS0o4NVFRak56MmQ1TGFFbmtOa0I3WERtbWVPWnQ4c0oxUndDaHFwTEgyX2Z5cFdTZVluU0VoNTJyQmdVeHI2Zw?oc=5
+
+ADNOC, TAQA Achieve First Water at Treatment Plant    Rigzone

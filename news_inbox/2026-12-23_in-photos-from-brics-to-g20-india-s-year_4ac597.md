@@ -1,0 +1,5 @@
+# In Photos | From BRICS To G20, India’s Year On The World Stage
+source: Outlook India
+url: https://news.google.com/rss/articles/CBMinAFBVV95cUxOaFVhWjBjckQwai1LdEZzVW9qWXBLRmRDTi0yUkpUT2hjd05qZGw4dlhIcTg4QzQ2emhCTUFha3hmWnZveFlpQlJuRGJ5NmxUWURCMmJUNEFFUHpCOHhZVkpSa0ZnakphTFc1N0FaNVpUZHpnUGF0TkUwcnlIZkVJcXJJcnBIOVg4MDRIMTZtek94d3FZLWRSc3N2QWrSAaoBQVVfeXFMTjhzWWtKUlBCM1RpOG95Ty0zUDRENWdxa29ldFVKNWtoUE9VUnRfLV9MS210cWFKS1NjMGlFRmg4Q3doVjl1eVh6NzBEVjZVMlZmNE9lemJRb0NTXzlsVlJ0QVJ6blJSX1FqRENsd2ZFT2dqMVM5Tnd1MW9ERjhJdUFfclM4dzJIOGYzOFhqeTc3cmtXNjNhbnZvR1BXR3NFU1I1WkdWcjktSFE?oc=5
+
+In Photos | From BRICS To G20, India’s Year On The World Stage    Outlook India

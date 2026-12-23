@@ -1,0 +1,5 @@
+# Adnoc Drilling secures first major Drill-to-Operate contract worth $1.2bn
+source: The National
+url: https://news.google.com/rss/articles/CBMiywFBVV95cUxQY3haRDVMR1BGcnZwLTQ3MDBxZUc1ZUxwVzJnemlKMVRSTmFIYTF3UDhqTjZQbmtWajBQM2VpSm9Rcks0Zm8xenF1RTRXbEM3ZUszaU5kb0w1bzJfbFUyeFpubkxQZHQ0SGdfUmVKRGt2VGhRVDgwUFRwTE5HdmV1Uk9QeDZDbnVNMkM2cmxqYnFwTFF6TU0zVFpPZ3k2czR5aDlpTTQtakdpYUtQSWFMeFAyME0xMDA4XzVVZzBYWlg2Q0kyam1NcmJtQQ?oc=5
+
+Adnoc Drilling secures first major Drill-to-Operate contract worth $1.2bn    The National

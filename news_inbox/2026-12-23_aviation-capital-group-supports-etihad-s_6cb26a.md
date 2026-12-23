@@ -1,0 +1,5 @@
+# Aviation Capital Group Supports Etihad's Fleet Expansion with Lease of Two Airbus A320neo Aircraft
+source: PR Newswire
+url: https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd1Fsb2ZoVDdxelJQMHZ0YU01YXlEWWNjcVJmT0NqMXROcFo1eHFuSEo0VHlHeV83bXBCdHJGNzkxNXRwYTdNc1hkRXNGTHZ2YURLU2ZwcnlMRzQxdGtDTkZfX3ItUl85OXlaOGU5TzB4aWZTRnVKV25pcWlKSDIxTG5PYkNDc3NVTFVTMURYT1pTd3A2NkhISXRZNC1UMlhCejRfT0tMYXlSTW14YUZnNTM2elRmU2t1a2VxQ1cwWHgtdVB5RnEzUVhCaW5EakprZ0lXNXg3T2NfV2hxSVV4cGN2cV9FV29K?oc=5
+
+Aviation Capital Group Supports Etihad's Fleet Expansion with Lease of Two Airbus A320neo Aircraft    PR Newswire
