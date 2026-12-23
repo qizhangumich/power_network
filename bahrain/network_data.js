@@ -1198,6 +1198,7 @@ const PEOPLE = [
     ["nbb","Director","board","v"],
     ["nbb","Director","board","v"]]},
   {id:"mohamed_farooq_yusuf", n:"Mohamed Farooq Yusuf Almoayyed", t:2, p:52, s:"finance", roles:[
+    ["banader_hotels","Director","board","v"],
     ["nbb","Director","board","v"]]},
   {id:"alaa_abulkhaleq_saeed", n:"Alaa Abulkhaleq Saeed", t:2, p:52, s:"finance", roles:[
     ["nbb","Director","board","v"]]},
@@ -1376,6 +1377,7 @@ const PEOPLE = [
     ["tamkeen","Board Member (BCCI Representative)","board","v"],
     ["bmmi","Vice-Chairman","board","v"]]},
   {id:"suhail_mohamed_hajee", n:"Suhail Mohamed Hajee", t:2, p:52, s:"consumer_stap", roles:[
+    ["banader_hotels","Director","board","v"],
     ["bfc","Director","board","ns"],
     ["bmmi","Director","board","v"]]},
   {id:"ahmed_hussain_yateem", n:"Ahmed Hussain Yateem", t:2, p:52, s:"consumer_stap", roles:[
@@ -1399,6 +1401,7 @@ const PEOPLE = [
   {id:"ghassan_qassim_fakhroo", n:"Ghassan Qassim Fakhroo", t:2, p:62, s:"finance", roles:[
     ["lst_bnh","Vice Chairman","board","v"]]},
   {id:"jehad_yusuf_abdulla", n:"Jehad Yusuf Abdulla Amin", t:2, p:52, s:"finance", roles:[
+    ["banader_hotels","Vice Chairman","board","v"],
     ["lst_bnh","Director","board","v"]]},
   {id:"ayad_saad_k", n:"Ayad Saad K Al Gosaibi", t:2, p:52, s:"finance", roles:[
     ["lst_bnh","Director","board","v"]]},
@@ -3983,6 +3986,7 @@ const PEOPLE = [
     ["foulath","Chairman of the Board","board","ns"],
     ["bahrain_steel","Chairman of the Board","board","ns"]]},
   {id:"dilip_george", n:"Dilip George", t:2, p:60, s:"materials", roles:[
+    ["sulb","Group CEO","executive","v"],
     ["usco","Group Chief Executive Officer (Foulath Holding)","executive","v"],
     ["bahrain_steel","Group Chief Executive Officer (Foulath Holding)","executive","v"],
     ["foulath","Group Chief Executive Officer","executive","ns"]]},
@@ -4128,6 +4132,7 @@ const PEOPLE = [
   {id:"nayef_tawfeeq_al", n:"Nayef Tawfeeq Al Alawi", t:2, p:60, s:"tech", roles:[
     ["eazypay","Founder, Managing Director and CEO","executive","v"]]},
   {id:"talal_al_zain", n:"Talal Al Zain", t:2, p:52, s:"tech", roles:[
+    ["tanami_capital","Chairman (Non-executive)","board","v"],
     ["rain","Board Member","board","v"]]},
   {id:"john_robson", n:"John Robson", t:2, p:60, s:"industry", roles:[
     ["lst_basrec","Chief Executive Officer","executive","v"]]},
@@ -4242,6 +4247,30 @@ const PEOPLE = [
     ["midal_cables","Managing Director and Board Member","board","ns"]]},
   {id:"rashid_hamid_alzayani", n:"Rashid Hamid Alzayani", t:2, p:60, s:"materials", roles:[
     ["gulf_closures","Managing Director of Zayani Industries (Gulf Closures parent/JV partner)","executive","ns"]]},
+  {id:"faisal_al_roomi", n:"Faisal Al Roomi", t:2, p:62, s:"materials", roles:[
+    ["sulb","Chairman","board","v"]]},
+  {id:"ahmed_sabt_kalifa", n:"Ahmed Sabt Kalifa", t:2, p:62, s:"materials", roles:[
+    ["sulb","Vice Chairman","board","v"]]},
+  {id:"bader_al_hamad", n:"Bader Al Hamad", t:2, p:52, s:"materials", roles:[
+    ["sulb","Board Member","board","v"]]},
+  {id:"ravi_singh", n:"Ravi Singh", t:2, p:60, s:"materials", roles:[
+    ["sulb","Chief Executive Officer","executive","v"]]},
+  {id:"abdulla_hasan_abdulla", n:"Abdulla Hasan Abdulla Buhindi", t:2, p:62, s:"consumer_disc", roles:[
+    ["banader_hotels","Chairman","board","v"]]},
+  {id:"ahmed_mohamed_husain", n:"Ahmed Mohamed Husain Ali Yateem", t:2, p:52, s:"consumer_disc", roles:[
+    ["banader_hotels","Director","board","v"]]},
+  {id:"redha_abdulla_ali", n:"Redha Abdulla Ali Faraj", t:2, p:52, s:"consumer_disc", roles:[
+    ["banader_hotels","Director","board","v"]]},
+  {id:"nael_jamil_issa", n:"Nael Jamil Issa Hashweh", t:2, p:52, s:"consumer_disc", roles:[
+    ["banader_hotels","Director","board","v"]]},
+  {id:"jad_moukheiber", n:"Jad Moukheiber", t:2, p:46, s:"consumer_disc", roles:[
+    ["banader_hotels","General Manager","executive","ns"]]},
+  {id:"khalid_alyahya", n:"Khalid Alyahya", t:2, p:52, s:"finance", roles:[
+    ["tanami_capital","Board Member","board","v"]]},
+  {id:"nawaf_almaskati", n:"Nawaf Almaskati", t:2, p:60, s:"finance", roles:[
+    ["tanami_capital","CEO (KSA), Head of Asset Management, Board Member","executive","v"]]},
+  {id:"mohamed_sharaf", n:"Mohamed Sharaf", t:2, p:58, s:"finance", roles:[
+    ["tanami_capital","Chief Technology Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

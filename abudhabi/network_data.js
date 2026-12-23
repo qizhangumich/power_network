@@ -5901,6 +5901,9 @@ const PEOPLE = [
   {id:"sana_mohamed_suhail", n:"Sana Mohamed Suhail", t:2, p:58, s:"gov", roles:[
     ["eca","Director General","executive","v"],
     ]},
+  {id:"mohammed_abdul_hamid", n:"Mohammed Abdul Hamid Mohammed Ismail Al Askar", t:2, p:58, s:"gov", roles:[
+    ["adda","Director-General of Abu Dhabi Digital Authority","executive","v"],
+    ]},
 ];
 
 const OWNERSHIP = [

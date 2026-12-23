@@ -904,6 +904,7 @@ const PEOPLE = [
     ["julphar","Board Member","board","v"],
     ["al_hamra","Group Chief Financial Officer","executive","ns"]]},
   {id:"abdulrahman_mohamed_nassir", n:"Abdulrahman Mohamed Nassir Salem Alowais", t:2, p:62, s:"finance", roles:[
+    ["arab_heavy_industries","Director","board","v"],
     ["sharjah_islamic_bk","Chairman","board","v"]]},
   {id:"othman_mohamed_sharif", n:"Othman Mohamed Sharif Abdalla Zaman", t:2, p:62, s:"finance", roles:[
     ["sharjah_islamic_bk","Vice Chairman","board","ns"]]},
@@ -2069,6 +2070,39 @@ const PEOPLE = [
     ["mantis_sharjah","General Manager - Sharjah Collection (Mantis-managed","executive","ns"]]},
   {id:"puneet_khurana", n:"Puneet Khurana", t:2, p:60, s:"materials", roles:[
     ["fujairah_gold","CEO - Copper Business (covers Fujairah Gold FZC and Silvassa operations)","executive","ns"]]},
+  {id:"omar_habtoor_al", n:"Omar Habtoor Al Darei", t:2, p:62, s:"gov", roles:[
+    ["rak_awqaf_authority","Chairman of the General Authority of Islamic Affairs, Endowments and Zakat","board","v"]]},
+  {id:"ahmed_rashid_saeed", n:"Ahmed Rashid Saeed Al Neyadi", t:2, p:58, s:"gov", roles:[
+    ["rak_awqaf_authority","Director-General of the General Authority of Islamic Affairs, Endowments and Zakat","executive","v"]]},
+  {id:"khater_massaad", n:"Khater Massaad", t:2, p:62, s:"materials", roles:[
+    ["rak_minerals","Chairman","board","ns"]]},
+  {id:"madhu_koneru", n:"Madhu Koneru", t:2, p:60, s:"materials", roles:[
+    ["rak_minerals","Managing Director","executive","ns"]]},
+  {id:"obaid_ali_obaid", n:"Obaid Ali Obaid Al Mheiri", t:2, p:62, s:"industry", roles:[
+    ["arab_heavy_industries","Chairman","board","v"]]},
+  {id:"ali_abdulla_ali", n:"Ali Abdulla Ali Al Hamrani", t:2, p:62, s:"industry", roles:[
+    ["arab_heavy_industries","Deputy Chairman","board","v"]]},
+  {id:"khalid_abdulla_al", n:"Khalid Abdulla Al Futtaim", t:2, p:52, s:"industry", roles:[
+    ["arab_heavy_industries","Director","board","v"]]},
+  {id:"ahmed_zaky_haroun", n:"Ahmed Zaky Haroun", t:2, p:52, s:"industry", roles:[
+    ["arab_heavy_industries","Director","board","v"]]},
+  {id:"rashed_humaid_ali", n:"Rashed Humaid Ali Al Mazroei", t:2, p:52, s:"industry", roles:[
+    ["arab_heavy_industries","Director","board","v"]]},
+  {id:"saleh_saeed_obaid", n:"Saleh Saeed Obaid Al Matrooshi", t:2, p:52, s:"industry", roles:[
+    ["arab_heavy_industries","Director","board","v"]]},
+  {id:"nelson_yeo_chien", n:"Nelson Yeo Chien Sheng", t:2, p:52, s:"industry", roles:[
+    ["arab_heavy_industries","Director","board","v"]]},
+  {id:"abu_bakar_bin", n:"Abu Bakar Bin Mohd Nor", t:2, p:52, s:"industry", roles:[
+    ["arab_heavy_industries","Director","board","v"]]},
+  {id:"loh_soon_fah", n:"Loh Soon Fah", t:2, p:60, s:"industry", roles:[
+    ["arab_heavy_industries","Director","board","v"],
+    ["arab_heavy_industries","Managing Director","executive","v"]]},
+  {id:"chia_hock_chye", n:"Chia Hock Chye Michael", t:2, p:52, s:"industry", roles:[
+    ["arab_heavy_industries","Director","board","v"]]},
+  {id:"saif_abdulla_ahmad", n:"Saif Abdulla Ahmad Al Ghurair", t:2, p:52, s:"industry", roles:[
+    ["arab_heavy_industries","Director","board","v"]]},
+  {id:"l_h_chan", n:"L.H. Chan", t:2, p:46, s:"industry", roles:[
+    ["arab_heavy_industries","General Manager","executive","v"]]},
 ];
 
 const OWNERSHIP = [

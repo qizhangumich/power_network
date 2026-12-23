@@ -2599,6 +2599,8 @@ const PEOPLE = [
     ["carillion_alawi","Commercial Consultant","executive","ns"]]},
   {id:"stephen_cowgill", n:"Stephen Cowgill", t:2, p:58, s:"industry", roles:[
     ["carillion_alawi","Senior Leadership Team","executive","ns"]]},
+  {id:"rashid_bin_saif", n:"Rashid bin Saif al Mardhoof al Saadi", t:2, p:62, s:"consumer_stap", roles:[
+    ["nakheel_oman_dev","Vice-Chairman of Nakheel Oman Development Company","board","ns"]]},
 ];
 
 const OWNERSHIP = [

@@ -321,6 +321,7 @@ const PEOPLE = [
     ["qgov","Father Emir (Emir 1995–2013)","political","v"]],
     note:"Architect of modern Qatar: LNG expansion, Al Jazeera, QIA and Qatar Foundation all date to his reign."},
   {id:"moza", n:"H.H. Sheikha Moza bint Nasser", t:0, p:92, s:"education", roles:[
+    ["silatech","Chairperson of the Board of Trustees","board","v"],
     ["education_above_all","Chairperson and Founder","board","v"],
     ["qf","Chairperson","board","v"]],
     note:"Co-founder and chair of Qatar Foundation; the education, science and social-development pillar of the state."},
@@ -2995,6 +2996,10 @@ const PEOPLE = [
     ["qdvc","Chief Executive Officer","executive","v"]]},
   {id:"abdul_rahman_al", n:"Abdul Rahman Al-Ansari", t:2, p:60, s:"materials", roles:[
     ["lst_qimd","Chief Executive Officer","executive","ns"]]},
+  {id:"hassan_al_mulla", n:"Hassan Al Mulla", t:2, p:60, s:"gov", roles:[
+    ["silatech","Chief Executive Officer","executive","ns"]]},
+  {id:"abdul_rahman_abdul", n:"Abdul Rahman Abdul Jaleel Al-Abdul Ghani", t:2, p:62, s:"finance", roles:[
+    ["lst_qisi","Deputy Chairman","board","ns"]]},
 ];
 
 const OWNERSHIP = [

@@ -5002,6 +5002,30 @@ const PEOPLE = [
     ["lst_1834","Chairman","board","ns"]]},
   {id:"saad_nahar_al", n:"Saad Nahar Al Badah Al Mutairi", t:2, p:62, s:"industry", roles:[
     ["lst_1834","Vice Chairman","board","ns"]]},
+  {id:"naif_al_harbi", n:"Naif Al-Harbi", t:2, p:62, s:"gov", roles:[
+    ["madinah_chamber","First Deputy Chairman","board","v"]]},
+  {id:"fahad_al_sahli", n:"Fahad Al-Sahli", t:2, p:62, s:"gov", roles:[
+    ["madinah_chamber","Second Deputy Chairman","board","v"]]},
+  {id:"ahmed_al_zughaibi", n:"Ahmed Al-Zughaibi", t:2, p:52, s:"gov", roles:[
+    ["madinah_chamber","Board Member","board","v"]]},
+  {id:"ghazi_qutb", n:"Ghazi Qutb", t:2, p:52, s:"gov", roles:[
+    ["madinah_chamber","Board Member","board","v"]]},
+  {id:"fouad_al_jarbou", n:"Fouad Al-Jarbou", t:2, p:52, s:"gov", roles:[
+    ["madinah_chamber","Board Member","board","v"]]},
+  {id:"saleh_al_khalef", n:"Saleh Al-Khalef", t:2, p:52, s:"gov", roles:[
+    ["madinah_chamber","Board Member","board","v"]]},
+  {id:"naif_al_jaberi", n:"Naif Al-Jaberi", t:2, p:52, s:"gov", roles:[
+    ["madinah_chamber","Board Member","board","v"]]},
+  {id:"issam_al_hilali", n:"Issam Al-Hilali", t:2, p:52, s:"gov", roles:[
+    ["madinah_chamber","Board Member","board","v"]]},
+  {id:"abdullah_al_juhani", n:"Abdullah Al-Juhani", t:2, p:52, s:"gov", roles:[
+    ["madinah_chamber","Board Member","board","v"]]},
+  {id:"khalid_al_saadi", n:"Khalid Al-Saadi", t:2, p:52, s:"gov", roles:[
+    ["madinah_chamber","Board Member","board","v"]]},
+  {id:"hazem_al_saqeeri", n:"Hazem Al-Saqeeri", t:2, p:52, s:"gov", roles:[
+    ["madinah_chamber","Board Member","board","v"]]},
+  {id:"nayef_al_hazmi", n:"Nayef Al-Hazmi", t:2, p:58, s:"gov", roles:[
+    ["madinah_chamber","Secretary General","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
