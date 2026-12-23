@@ -1,0 +1,5 @@
+# Adia returns to Chinese private equity secondaries with USD 1 bn Primavera transaction
+source: EnterpriseAM
+url: https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2VpYW9tQ3dscjE4ZU52UE1SUHVFdlpyU0NEN1UxUS1lNUo2SlA5SmhnZldHUWUtV3RZTlFnWnRxd2FjNmNINWUtVWFfTTgyOUs0SGFvSnNLRUp0UFdfUmdEaGVBRFd0QUR2NnZOd0JfenV1X0RWMFgyOHU5WU41NWc5ekFSdlNnV09IcHV1VVFlcUtLa0dLREExeXNQT1Q2NXd1STdLZFh1czFYeHlNM3FjOVR5cTM5am5fZlN4SDkycFJmbEE?oc=5
+
+Adia returns to Chinese private equity secondaries with USD 1 bn Primavera transaction    EnterpriseAM

@@ -1,0 +1,5 @@
+# Mubadala relaunches hunt for South Andaman deepwater rig
+source: Petromindo
+url: https://news.google.com/rss/articles/CBMinAFBVV95cUxNTmZ2aldfSmw4M1pwNFhOeS1GNlZuMndaRWItUDRKNm51WDB5a294cUdVMzA1ekpjMk1rSDl0SldMdmZfVUxUbS0xX0tkS0R2MkZlclBVcEEyVjFNQUVaMGhMZUFNUzVOVUVOTGMwR3JTeTVCSlhqRW1Pd1RzTW9Tc2VEOVhSUE1Da00yUjN6ZXJ0bGhkUC14SnpLOEM?oc=5
+
+Mubadala relaunches hunt for South Andaman deepwater rig    Petromindo

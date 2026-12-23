@@ -1,0 +1,5 @@
+# Etihad, Databricks Partner To Expand AI Adoption Across Airline Operations
+source: Independent Newspaper Nigeria
+url: https://news.google.com/rss/articles/CBMingFBVV95cUxQTDd5SHpRalZYNGp1UWp3RXozQWRKMEh0dWRUMmgtUlJGdXl4WnlmdlQ5RjNESmJTZzNHdVl4U2xQUnR4OGhHLXd0QndEbVV3Y1hXZGUyTUZwX29XOWF4NTRkdTVnLVd2a2puUjZqUi1qSzZBcXE2M2h4eHN1WXNEaVpYWkt4Z0pyaS0xSUZQS21tMVoyLWpObklyWHExQQ?oc=5
+
+Etihad, Databricks Partner To Expand AI Adoption Across Airline Operations    Independent Newspaper Nigeria
