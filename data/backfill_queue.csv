@@ -2,6 +2,7 @@
 kuwait,national_assembly,National Assembly,gov,72,0,skip
 bahrain,defence_affairs,Ministry of Defence Affairs,gov,66,1,done
 qatar,sjc,Supreme Judiciary Council,gov,66,1,skip
+abudhabi,ad_power,Abu Dhabi Power Corporation,utilities,64,0,pending
 qatar,eni,Eni,energy,64,0,skip
 saudi,psmmc,Prince Sultan Military Medical City,health,64,0,skip
 abudhabi,omv,OMV,energy,62,0,skip
@@ -70,6 +71,7 @@ saudi,motiva,Motiva Enterprises LLC,energy,58,0,pending
 saudi,rikaz,Rikaz Properties,realestate,58,1,pending
 saudi,saudi_bus_machines,Saudi Business Machines,tech,58,1,pending
 saudi,zamil_air_cond,Zamil Air Conditioners,industry,58,1,pending
+saudi,sadafco,Saudia Dairy and Foodstuff Company,consumer_stap,58,0,pending
 bahrain,sbpc,Saudi Bahrain Pipeline Company,energy,57,0,skip
 saudi,alesayi,Alesayi Holding,conglomerate,57,1,pending
 saudi,maaden_bauxite,Ma'aden Bauxite and Alumina Company,materials,57,0,pending
@@ -132,6 +134,7 @@ abudhabi,adi_foundation,ADI Foundation,tech,55,1,pending
 dubai,imtiaz_developments,Imtiaz Developments,realestate,55,1,pending
 oman,al_nahdha_hospital,Al Nahdha Hospital,health,55,1,skip
 oman,oman_rail,Oman Rail Company,industry,55,0,skip
+oman,takamul_invest,Takamul Investment Company,materials,55,0,pending
 saudi,al_othman,Al Othman Holding,conglomerate,55,0,pending
 saudi,bsf_capital,BSF Capital,finance,55,0,pending
 saudi,solutions_by_stc,Specialized Business Solutions Company,tech,55,1,pending
@@ -148,6 +151,7 @@ abudhabi,peko,Peko Holdings Limited,tech,54,1,pending
 abudhabi,fab_islamic_fin,First Abu Dhabi Islamic Finance,finance,54,0,pending
 abudhabi,mannesmann_energy,Mannesmann Energy LLC,energy,54,1,pending
 abudhabi,tbx_nexxia,TBX Nexxia,industry,54,1,pending
+abudhabi,sweihan_pv_power,Sweihan PV Power Company,utilities,54,0,pending
 bahrain,gulf_handling,Gulf Handling Company,industry,54,0,skip
 bahrain,insead,INSEAD,education,54,0,pending
 bahrain,blboc,Bahrain Lube Base Oil Company,energy,54,0,skip
@@ -162,6 +166,7 @@ dubai,emirates_snack_foods,Emirates Snack Foods LLC,consumer_stap,54,1,pending
 dubai,omnix_intl,Omnix International,tech,54,1,pending
 dubai,meglobal,MEGlobal,materials,54,0,pending
 dubai,al_ittihad_ids,Al Ittihad Drug Store (IDS),health,54,0,pending
+dubai,al_mal_capital,Al Mal Capital PSC,finance,54,0,pending
 kuwait,al_sagar,Al Sagar Group,conglomerate,54,1,skip
 kuwait,enertech,EnerTech Holding Company,energy,54,1,pending
 kuwait,insead,INSEAD,education,54,0,pending
@@ -181,6 +186,7 @@ oman,oman_jordan_inv,Omani-Jordanian Investment Company,finance,54,0,skip
 oman,al_roya,Al Roya,comm,54,1,pending
 oman,natl_fund_emerg,National Fund for Emergencies,finance,54,0,skip
 oman,muscat_pharmacy,Muscat Pharmacy and Stores LLC,health,54,0,pending
+oman,topaz_energy,Topaz Energy and Marine,energy,54,0,pending
 qatar,insead,INSEAD,education,54,0,pending
 qatar,al_rayyan_tv,Al Rayyan TV,comm,54,0,pending
 qatar,x2_ventures,X2 Ventures,finance,54,1,pending
@@ -222,7 +228,10 @@ saudi,red_sea_aluminium,Red Sea Aluminium Industrial Company,materials,54,0,pend
 saudi,united_jubail,Jubail United Petrochemical Company,materials,54,0,pending
 saudi,daman_projects,Daman Projects Real Estate Company,realestate,54,0,pending
 saudi,wadaie,Wadaie,tech,54,0,pending
+saudi,nhc,National Housing Company,gov,54,0,pending
+saudi,al_rajhi_takaful,Al Rajhi Company for Cooperative Insurance,finance,54,0,pending
 abudhabi,lst_manazel,Manazel PJSC,realestate,53,1,pending
+kuwait,ikarus_petroleum,Ikarus Petroleum Industries Company,energy,53,0,pending
 northern,cim_steel_industry,CIM Steel Industry LLC,materials,53,0,skip
 northern,beam_education,Bukhatir Education Advancement and Management International,education,53,1,skip
 qatar,qsalt,Qatar Salt Products Company,materials,53,0,pending
@@ -244,6 +253,7 @@ dubai,gdrfa_dubai,General Directorate of Residency and Foreigners Affairs Dubai,
 dubai,diamondlease,Diamondlease LLC,consumer_disc,52,1,pending
 dubai,dubai_national_ins,Dubai National Insurance & Reinsurance Co. P.S.C.,finance,52,1,pending
 dubai,trudoc,TruDoc Healthcare,health,52,1,pending
+dubai,takaful_emarat,Takaful Emarat Insurance PJSC,finance,52,0,pending
 kuwait,ekuity,Ekuity Holding,finance,52,0,skip
 kuwait,odc,Oil Development Company,energy,52,0,skip
 northern,uaq_municipality,Umm Al Quwain Municipality,gov,52,1,skip
@@ -316,6 +326,7 @@ abudhabi,scad,Statistics Centre Abu Dhabi,gov,50,1,pending
 abudhabi,adqcc,Abu Dhabi Quality and Conformity Council,gov,50,0,pending
 dubai,lst_unikai,Unikai Foods P.J.S.C.,consumer_stap,50,1,pending
 dubai,dubai_statistics,Dubai Statistics Center,gov,50,1,pending
+dubai,daman_inv,Daman Investments PSC,finance,50,0,pending
 kuwait,lst_sokouk,Sokouk Holding,realestate,50,1,pending
 kuwait,lst_emirates,Kuwait Emirates Holding Company K.S.C.P,finance,50,0,pending
 kuwait,lst_asiya,Asiya Capital Investments Co,finance,50,0,pending
@@ -396,6 +407,7 @@ oman,lst_mfci,Muscat Finance SAOG,finance,50,0,pending
 oman,lst_ochl,Oman Chlorine SAOG,materials,50,0,pending
 oman,lst_oric,Oman Reinsurance Company SAOG,finance,50,0,pending
 oman,lst_omif,Oman India Fertiliser Company SAOG,materials,50,0,pending
+oman,fsci_oman,Financial Services Company SAOG,finance,50,0,pending
 qatar,lst_mhar,Al Mahhar Holding Company Q.P.S.C.,conglomerate,50,0,pending
 qatar,lst_nlcs,Alijarah Holding Q.P.S.C.,finance,50,1,pending
 qatar,lst_qcfs,Qatar Cinema and Film Distribution Co. Q.P.S.C.,consumer_disc,50,0,pending
@@ -544,3 +556,4 @@ saudi,lst_7211,Saudi Azm for Communication and Information Technology Co.,tech,5
 saudi,lst_4165,Almajed for Oud Co.,consumer_stap,50,0,pending
 saudi,modern_food_industries,Modern Food Industries Company,consumer_stap,50,0,pending
 saudi,h_alireza,Haji Husein Alireza & Co. Ltd.,consumer_disc,50,0,pending
+oman,oifc,Oman Investment & Finance Co. SAOG,finance,48,0,pending

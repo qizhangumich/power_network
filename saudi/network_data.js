@@ -641,6 +641,9 @@ const INSTITUTIONS = [
   {id:"alesayi_electronics", n:"Alesayi Electronics", s:"consumer_disc", t:3, p:52, short:"Alesayi Electronics"},
   {id:"initial_saudi", n:"Initial Saudi Group", s:"industry", t:2, p:56, short:"Initial Saudi Group"},
   {id:"erada_adv_projects", n:"Erada Advanced Projects", s:"tech", t:3, p:52, short:"Erada Adv. Projects"},
+  {id:"nhc", n:"National Housing Company", s:"gov", t:2, p:54, short:"NHC"},
+  {id:"sadafco", n:"Saudia Dairy and Foodstuff Company", s:"consumer_stap", t:3, p:58, short:"SADAFCO"},
+  {id:"al_rajhi_takaful", n:"Al Rajhi Company for Cooperative Insurance", s:"finance", t:3, p:54, short:"Al Rajhi Takaful"},
 ];
 
 const PEOPLE = [

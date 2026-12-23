@@ -323,3 +323,6 @@ nrl,National Reference Laboratory,m42,M42,subsidiary,ns
 gmsc,Global Medical Supply Chain (GMSC),mubadala_bio,Mubadala Bio,subsidiary,ns
 zho,Zayed Higher Organization for People of Determination,dcd,Department of Community Development,reports to,v
 eca,Abu Dhabi Early Childhood Authority,execcouncil,Abu Dhabi Executive Council,follows,v
+ad_power,Abu Dhabi Power Corporation,adq,ADQ,wholly-owned subsidiary; holds 90.03% of TAQA,v
+adnh,Abu Dhabi National Hotels,alphadhabi,Alpha Dhabi Holding,majority shareholder,v
+sweihan_pv_power,Sweihan PV Power Company,ad_power,Abu Dhabi Power Corporation,60% shareholder (JV with Marubeni 20%/JinkoSolar 20%); operates Noor Abu Dhabi,v

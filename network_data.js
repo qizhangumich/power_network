@@ -383,6 +383,8 @@ const INSTITUTIONS = [
   {id:"gmsc", n:"Global Medical Supply Chain (GMSC)", s:"health", t:3, p:54, short:"GMSC"},
   {id:"zho", n:"Zayed Higher Organization for People of Determination", s:"gov", t:2, p:58, short:"ZHO"},
   {id:"eca", n:"Abu Dhabi Early Childhood Authority", s:"gov", t:2, p:60, short:"ECA"},
+  {id:"ad_power", n:"Abu Dhabi Power Corporation", s:"utilities", t:2, p:64, short:"AD Power"},
+  {id:"sweihan_pv_power", n:"Sweihan PV Power Company", s:"utilities", t:3, p:54, short:"Sweihan PV Power"},
 ];
 
 const PEOPLE = [
@@ -6231,6 +6233,9 @@ const OWNERSHIP = [
   ["gmsc","mubadala_bio","subsidiary","ns"],
   ["zho","dcd","reports to","v"],
   ["eca","execcouncil","follows","v"],
+  ["ad_power","adq","wholly-owned subsidiary; holds 90.03% of TAQA","v"],
+  ["adnh","alphadhabi","majority shareholder","v"],
+  ["sweihan_pv_power","ad_power","60% shareholder (JV with Marubeni 20%/JinkoSolar 20%); operates Noor Abu Dhabi","v"],
 ];
 
 const FAMILY = [
@@ -6351,4 +6356,6 @@ const AKA = {
   reem_finance:["Reem Finance","Reem Finance PJSC"],
   invest_ad:["Abu Dhabi Investment Company"],
   eca:["ADECA"],
+  ad_power:["ADPC"],
+  sweihan_pv_power:["Noor Abu Dhabi SPV"],
 };

@@ -315,6 +315,7 @@ const INSTITUTIONS = [
   {id:"behbehani_motors", n:"Behbehani Motors", s:"consumer_disc", t:3, p:52, short:"Behbehani Motors"},
   {id:"afesd", n:"Arab Fund for Economic and Social Development", s:"sovereign", t:2, p:62, short:"AFESD"},
   {id:"kuwait_cpa", n:"Kuwait Competition Protection Authority", s:"gov", t:2, p:58, short:"Kuwait CPA"},
+  {id:"ikarus_petroleum", n:"Ikarus Petroleum Industries Company", s:"energy", t:3, p:53, short:"Ikarus Petroleum"},
 ];
 
 const PEOPLE = [
@@ -3031,6 +3032,7 @@ const OWNERSHIP = [
   ["lst_kamco","lst_burg","subsidiary","v"],
   ["behbehani_motors","behbehani","automotive arm of the Morad Yousuf Behbehani Group; formed a 2006 joint venture with Al Mulla Group creating Al Mulla & Behbehani Motor Company","ns"],
   ["kuwait_cpa","moci_kw","supervised by","ns"],
+  ["ikarus_petroleum","lst_nind","72% owned subsidiary","ns"],
 ];
 
 const FAMILY = [
@@ -3125,4 +3127,5 @@ const AKA = {
   tap_payments:["Tap Company"],
   afesd:["Arab Fund"],
   kuwait_cpa:["CPA"],
+  ikarus_petroleum:["Ikarus"],
 };

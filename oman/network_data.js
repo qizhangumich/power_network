@@ -296,6 +296,10 @@ const INSTITUTIONS = [
   {id:"oman_catering", n:"Oman Catering Company LLC", s:"industry", t:3, p:52, short:"Oman Catering Co."},
   {id:"muscat_pharmacy", n:"Muscat Pharmacy and Stores LLC", s:"health", t:3, p:54, short:"Muscat Pharmacy"},
   {id:"lbh_zawawi_shipping", n:"LBH Zawawi Shipping and Logistics LLC", s:"industry", t:3, p:52, short:"LBH Zawawi Shipping"},
+  {id:"fsci_oman", n:"Financial Services Company SAOG", s:"finance", t:3, p:50, short:"FSCI Oman"},
+  {id:"topaz_energy", n:"Topaz Energy and Marine", s:"energy", t:3, p:54, short:"Topaz Energy"},
+  {id:"takamul_invest", n:"Takamul Investment Company", s:"materials", t:3, p:55, short:"Takamul Invest"},
+  {id:"oifc", n:"Oman Investment & Finance Co. SAOG", s:"finance", t:3, p:48, short:"OIFC"},
 ];
 
 const PEOPLE = [
@@ -2800,6 +2804,9 @@ const OWNERSHIP = [
   ["muscat_pharmacy","zawawi","Zawawi Group healthcare-distribution portfolio company","v"],
   ["lbh_zawawi_shipping","zawawi","Zawawi Group shipping & logistics portfolio company","v"],
   ["lst_sahs","zawawi","Zawawi Group hospitality company listed on the Muscat Securities Market since 2000; builds/operates PDO contractor accommodation","v"],
+  ["topaz_energy","lst_rnss","wholly-owned subsidiary","ns"],
+  ["takamul_invest","oq","wholly-owned subsidiary","ns"],
+  ["lst_omif","oq","50% shareholder / joint venture partner","v"],
 ];
 
 const FAMILY = [
@@ -2911,4 +2918,7 @@ const AKA = {
   zubair_automotive:["ZAG"],
   bahwan_cybertek:["BCT","BCT Digital"],
   lbh_zawawi_shipping:["LBH Zawawi"],
+  fsci_oman:["FSCI"],
+  topaz_energy:["Topaz"],
+  takamul_invest:["Takamul"],
 };

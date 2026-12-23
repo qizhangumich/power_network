@@ -316,6 +316,9 @@ const INSTITUTIONS = [
   {id:"al_ittihad_ids", n:"Al Ittihad Drug Store (IDS)", s:"health", t:3, p:54, short:"Al Ittihad (IDS)"},
   {id:"kelix_bio", n:"Kelix Bio", s:"health", t:2, p:58, short:"Kelix Bio"},
   {id:"dubai_civil_defence", n:"Dubai Civil Defence General Command", s:"gov", t:2, p:58, short:"Dubai Civil Defence"},
+  {id:"takaful_emarat", n:"Takaful Emarat Insurance PJSC", s:"finance", t:3, p:52, short:"Takaful Emarat"},
+  {id:"daman_inv", n:"Daman Investments PSC", s:"finance", t:3, p:50, short:"Daman Inv"},
+  {id:"al_mal_capital", n:"Al Mal Capital PSC", s:"finance", t:3, p:54, short:"Al Mal Capital"},
 ];
 
 const PEOPLE = [
@@ -3800,6 +3803,7 @@ const OWNERSHIP = [
   ["gfh_partners","lst_gfh","wholly owned","ns"],
   ["dubaiinv","dubaiholding","wholly owned","v"],
   ["dubai_residential","dubai_asset_mgmt","subsidiary","v"],
+  ["al_mal_capital","dubaiinv","majority-owned subsidiary (83.95%)","v"],
 ];
 
 const FAMILY = [
@@ -3942,4 +3946,5 @@ const AKA = {
   al_ittihad_ids:["IDS"],
   kelix_bio:["KELIX bio"],
   dubai_civil_defence:["CDGC","DCD"],
+  daman_inv:["Daman"],
 };
