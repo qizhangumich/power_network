@@ -1,0 +1,5 @@
+# Gulf SWF, Investment House To Acquire Canada-Owned Canaccord Wealth
+source: Family Wealth Report
+url: https://news.google.com/rss/articles/CBMitwFBVV95cUxOYThheVk3MHJOakhhemMwaDFnY2dOaVhHVEFZaEQxMUNqYk9ScnRXTnFuSVBSbWtIYTBSSWxKaUJFLUZmaHVBQWF0TlpraWEyRnMxUXBEY01Qb0ljRDRxY3k3YzR5UFcxWjVMS2p4bWpPY1Q2MVdOamJnVFpNdW9odmVNUm41SEd1M1NKQUxENXZsSkpaOVBjNUZfVm5kTHg0QURxR20ta1N5RDAtNk9LQ0JpN0J2cUk?oc=5
+
+Gulf SWF, Investment House To Acquire Canada-Owned Canaccord Wealth    Family Wealth Report

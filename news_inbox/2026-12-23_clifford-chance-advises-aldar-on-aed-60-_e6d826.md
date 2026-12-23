@@ -1,0 +1,5 @@
+# Clifford Chance advises Aldar on AED 60+ billion expansion of Abu Dhabi's Al Maryah Island through a joint venture with Mubadala
+source: Clifford Chance
+url: https://news.google.com/rss/articles/CBMijAJBVV95cUxQYWowZk1ucDhEbGxJMzUxQjAwSHhNWkUtMTdXeHgzT2swaUJhUnd0T1JBRFk3LVhPYmVwOERJczdOalVpbURBUzdvejdJOW4zRWFkenVpTWluRk1aZmkwNnV5bXRrczhjeWhaUlhaV3laTzRTM0ZJXzlnZEhxTDFmUE1KR2U4UUtXcTZmNi0tam03YnVrQVNSS0xBZU9HU2tPOXdEMm1ZcjBhVzdKYWxwWmd4cU54cGptdEZPcHk3T0trZjA0V3lVd29mWmRVZTZ4SmN4el9Ga09WMkRBSWdrcTBBTmg1cjdLU0JUblk2dnU2cThub2tzaGlzZWZJUzNoU3BfQWRSb0kyeEhV?oc=5
+
+Clifford Chance advises Aldar on AED 60+ billion expansion of Abu Dhabi's Al Maryah Island through a joint venture with Mubadala    Clifford Chance

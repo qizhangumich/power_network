@@ -1,0 +1,5 @@
+# ADNOC Drilling wins $1.2bln milestone contract, the first for drill-to-operate strategy
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPams2MTF6dGxsbXVpUkg2MF9FMXFlLVU0NGYtSWd0bHhrUHNBbmh5V3o1ZFZmMU1RQ29jSDB6cXVwT3laQ28xZk15ZFNzVklrb3lXZW9mYXFYM1VRVzV4NWFRUFJUVzNWVGVET0RPcHlaUWlYRnJrUUktU2lqbnB6RDBNclVxdVd2djloRUFZTTAyRDduUGVuTHNLUWlKRnVDN19SREczc3JiMzlUUXZFN2JFRTZiclc3Mnk2WUluVU1jSkFWcGdWd2ppUENDYXBrSm14WjFnOXYxNzFpNDc1TQ?oc=5
+
+ADNOC Drilling wins $1.2bln milestone contract, the first for drill-to-operate strategy    Zawya

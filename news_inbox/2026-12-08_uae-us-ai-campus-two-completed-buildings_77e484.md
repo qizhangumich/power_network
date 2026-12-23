@@ -1,0 +1,5 @@
+# UAE–US AI Campus: Two completed buildings to generate 200 megawatts
+source: The National
+url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGFxNUhEdktzX19ta2pHRnlZc2lXaWdjbHBVSm9qNE5lUU9PM1dRLW9EV3dpM0VUN200eU5LVEo5aUxjMG9ZRTFiM0hDUHlYU1AyRG8wc2lnYkxXVlc4cjNlT3lVVnMzTE5uM1JwVnBuSDg2LWhpNXVfVTcxRGx2MEhwV3ZOVWE0aTFFZUtGUlZJZ3ZFaHplWThPSFg3bGtjOXpGa1B6OUdnNEFKQ1ZZWDRpczdPUWVfTi1LVi1XZ1JPa2s?oc=5
+
+UAE–US AI Campus: Two completed buildings to generate 200 megawatts    The National

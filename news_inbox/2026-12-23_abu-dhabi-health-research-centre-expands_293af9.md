@@ -1,0 +1,5 @@
+# Abu Dhabi Health Research Centre expands active clinical trials and research into AI, digital health, and robotics
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMi7AFBVV95cUxPWl9ndHNKWEJKQXZHMUhOWmFMOHJRNmx4RngzMC1NUlR4VzFLOFZGWXQ4Q3hUYm1qTXZDUjdSZlhvczAwSV91WHNVcHNrcFY0OVVpeHZqbU1wc1BnLUlSQW83NkkyZTBNdy12dExONVBMYkVKNzFTLXlvUHJnM211bS10amplUFR2WU45bEI0ZjJDUE81ZTRRZHk4OUhZdHZmQnFqcjdMT0ZCd2FscUtrWjRmaUZ6eEh0cGlRZWp4UUhEbTJxYlYwX1BmdFkydjFTNkRVd3RMVi1sdjFlVjNUbjRNQ254R3p4Ukp2eA?oc=5
+
+Abu Dhabi Health Research Centre expands active clinical trials and research into AI, digital health, and robotics    مكتب أبوظبي الإعلامي

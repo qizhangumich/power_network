@@ -1,0 +1,5 @@
+# Cyril Amarchand Mangaldas advises Platinum Invictus B 2025 RSC Limited (a wholly owned subsidiary of Abu Dhabi Investment Authority) in its proposed further investment in IDFC FIRST Bank Limi
+source: BW Legal World
+url: https://news.google.com/rss/articles/CBMi1wJBVV95cUxNZFhLYzl2aG4zM2JlOWZrQUtfLXhoeGx3NGc1NVpJZFhmRUI4WnVxR21taF9GNUhjcGJMM3dra0hkc1ZjTGcyUWI5d1pmWm1ZbldmZ3V0R1RMcmxvU0d6eHR4OUJFeDBqMnc1aFlhVzlqcTFWZWx3OWQzYzZnaVFsNVd2LXFnNUNWcTZscmNRelJ4ekNqWUV5X25tSnRRby1GUndOYXBzLTJzVE56Z0xBaTdfZ0hQM0dmQndhYm1JVndWZW93RWxWUTVISlVWN1hBQjh3QUlqN3VhMnp4V3d3YmpGNGRMNzd4TnVNcDZEX0RVNTAtaTJvWVp4bklhN3c1UVlQVGlHMklKSkxQT2oycVF1ZkFKUVRoQ3lzUXhEOUsyeW9lbTVfcGpuSTRnVkVIZzJrMnFvbXZfOHBySXU3NTh1Mkt6VFF6Ylh0RWFhQklUbXZ2M2Zv?oc=5
+
+Cyril Amarchand Mangaldas advises Platinum Invictus B 2025 RSC Limited (a wholly owned subsidiary of Abu Dhabi Investment Authority) in its proposed further investment in IDFC FIRST Bank Limi    BW Legal World
