@@ -1,0 +1,5 @@
+# Masdar and SOCAR Green inaugurate Azerbaijan’s largest solar plant
+source: Azərtac
+url: https://news.google.com/rss/articles/CBMiowFBVV95cUxQeHZrT1VBaXNVRDVyc0xxelNFckp3VW5lczhFbEVMbmlYM3U1SVF6dV9NTzlLRjJyN0RnNEFFV0c3MnBOQVdVOWhFMjZwUXRTN1M0YmhiakxOdmZZcVhMUzBLSDVuX0szM0RxOV9DX3c4NU84SWxkemphMUZ5NlNBWWhIdmItME04M2VhcGs1bmpneXU1dXdpY0ZFTzBBRUZVbEgw?oc=5
+
+Masdar and SOCAR Green inaugurate Azerbaijan’s largest solar plant    Azərtac

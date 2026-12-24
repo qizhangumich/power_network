@@ -1,0 +1,5 @@
+# President Ilham Aliyev and First Lady Mehriban Aliyeva attended inauguration of Bilasuvar Solar Power Plant VIDEO
+source: Azərtac
+url: https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQzhDd1RDNXB5elpDdDJGQm1qcl9kNlh6MGgwM0pxWHJwV2tZbncybUw0aUtyUFpsWHUyNEVoc0tBVktFMXBzZ2lFckFySll0TWRfUlp0bU9DRDF2ZmRtMHFfaXhGZVVpRU9RNjJ3eF8xSWpQb0NOdjFGbHF5Z2Z4eldsX09oMklwQW5zeFBUSlhUOU82UnJIbzl1Szc4NzZNaFM1MlhyeEtweHhjN1RIMjlmUXoyYUpIQkhRcE12Xy1ka3c1RGw2RVpGOGZsekwzMWhvTWtNY2w2My1MWnl0aUpYVQ?oc=5
+
+President Ilham Aliyev and First Lady Mehriban Aliyeva attended inauguration of Bilasuvar Solar Power Plant VIDEO    Azərtac

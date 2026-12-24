@@ -1,0 +1,5 @@
+# Mubadala Energy targets 2029 gas production at Indonesia deepwater project
+source: Zawya
+url: https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmNOQXBEeVRKSXpwcnFWem52aU1QU3F2Q1VJWnZHQ3lfT0pzaE15VHRmVnNMeTh4VkJGclFoZlBrYlVLN3R5cGFaSjFtUGpMc00wclI0SWVpenF0M3BqaDJ6Z204Z2xuN3ZBclZ6VEdLU05OWEtfT3pXSHZPU3BPU2d2RHd1X2l0cF8wa21Ja1FsY3hqU1ZDb2ttcHl5bnlOd3VsUXd2eHlYNnNTaEpYc3o0Q3NEMWM?oc=5
+
+Mubadala Energy targets 2029 gas production at Indonesia deepwater project    Zawya

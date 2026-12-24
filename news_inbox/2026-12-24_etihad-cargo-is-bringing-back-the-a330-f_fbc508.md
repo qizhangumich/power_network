@@ -1,0 +1,5 @@
+# Etihad Cargo is bringing back the A330 freighter, nine years after taking it out of service, to relieve pressure on its fleet of Boeing 777Fs. Etihad Cargo has introduced an Airbus A330-200 converted into a freighter, capable of carrying up to 60 tonnes. The aircra
+source: Air Journal
+url: https://news.google.com/rss/articles/CBMi6gJBVV95cUxOTld4UGZIYl9tMFVqZ3FMRzNFRXRRQVhiRDZ1LTNkeUtuVkJsVW1QeDBtRm1wU2oyeW8zbWltMlU5Y1lSSFcydndDRTE5MGdkQzdsSEpKeDRzSXVvWXVwMHNfWS1CcTNLX2hsSmxOV1ZadklXQzg4RXJjY0RXaG1JNlF1TzJKNmRTWTVSLUt2SmNidWMyVnk1aUMwNFhkVml1U1QtV2RPZk8wVUhUdWdiYzAwNzZQeno4c1JQenhzbFVuOXZJZzZnWEN3bFRKQU9oUlpuMWR4bzRmQ1BjYW41bG1RZ2h0QTM2TkhGTFgwWUsyREZOS3FhaGM5R29Hd1FUS29kaVFSNVRBUWhldGF3eC0zSDRlLWFrMmRwSXlBaGxsSFkyZmRoOG95bFZIMDcwWUF5N1I4SV9XTnU5bzNxMFBsVE9IUFFRMTctcGNHVmVVTHBMb0pfQkEtbXRLUkh6Njg5ODVPUDRJZw?oc=5
+
+Etihad Cargo is bringing back the A330 freighter, nine years after taking it out of service, to relieve pressure on its fleet of Boeing 777Fs. Etihad Cargo has introduced an Airbus A330-200 converted into a freighter, capable of carrying up to 60 tonnes. The aircra    Air Journal

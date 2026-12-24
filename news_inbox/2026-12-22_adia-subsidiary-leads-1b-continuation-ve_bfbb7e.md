@@ -1,0 +1,5 @@
+# ADIA Subsidiary Leads $1B Continuation Vehicle Targeting China Assets
+source: Forbes Middle East
+url: https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGhmVlNKbmNIVzNMOWRieVBpb0J0X3RuRWQ5RWEtVURzdHZ6YzFsY3RuckRwQjRzanI3MHZaQXJIVjBMOXhENlpDT2Vvd09TcWJlYlN5ZDhrM3lDWkJWUEdnVDZlX1EzWS1LMVgxYnUxUDdSd2JDd290Z1l2dU9oSTNhU2RLOVRUR0tRWFdtamlndmh3TlpxS3NDb29waVhxVGpFMlNOUnlsSWZ3UUg1S0RrOGlZdE1KdDVzekFuVQ?oc=5
+
+ADIA Subsidiary Leads $1B Continuation Vehicle Targeting China Assets    Forbes Middle East
