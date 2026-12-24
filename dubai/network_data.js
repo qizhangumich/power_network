@@ -3011,7 +3011,7 @@ const PEOPLE = [
   {id:"saif_al_seiari", n:"Saif Al Seiari", t:2, p:58, s:"education", roles:[
     ["amity_univ_dubai","Vice Chancellor","executive","v"]]},
   {id:"souri_banerjee", n:"Souri Banerjee", t:2, p:58, s:"education", roles:[
-    ["bits_pilani_dubai","Director","executive","ns"]]},
+    ["bits_pilani_dubai","Director","executive","v"]]},
   {id:"awad_hader_al", n:"Awad Hader Al Muhairi", t:2, p:62, s:"gov", roles:[
     ["desc","Chairman of the Board","board","v"]]},
   {id:"heather_mcgregor", n:"Heather McGregor", t:2, p:58, s:"education", roles:[

@@ -109,7 +109,6 @@ const INSTITUTIONS = [
   {id:"mannaicorp", n:"Mannai Corporation",           s:"conglomerate", t:3, p:60, short:"Mannai"},
   {id:"alfardan",  n:"Alfardan Group",                s:"conglomerate", t:3, p:62, short:"Alfardan"},
   {id:"almana",    n:"Al Mana Group",                 s:"conglomerate", t:3, p:60, short:"Al Mana"},
-  {id:"jaidah",    n:"Jaidah Group",                  s:"conglomerate", t:3, p:56, short:"Jaidah"},
   // — International energy partners (North Field / LNG)
   {id:"exxonmobil", n:"ExxonMobil",                   s:"energy", t:3, p:70, short:"ExxonMobil"},
   {id:"shell",     n:"Shell",                         s:"energy", t:3, p:70, short:"Shell"},
@@ -308,6 +307,9 @@ const INSTITUTIONS = [
   {id:"qdvc", n:"Qatari Diar Vinci Construction", s:"industry", t:2, p:60, short:"QDVC"},
   {id:"qpm", n:"Qatar Project Management", s:"industry", t:3, p:54, short:"QPM"},
   {id:"es_hailsat", n:"Es'hailSat (Qatar Satellite Company)", s:"comm", t:2, p:62, short:"Es'hailSat"},
+  {id:"al_jazi_real", n:"Al Jazi Real Estate Investment Company", s:"realestate", t:3, p:52, short:"Al Jazi Real Estate"},
+  {id:"al_farman_investment", n:"Al Farman Investment and International Trading", s:"finance", t:3, p:50, short:"Al Farman Investment"},
+  {id:"intl_financial_sec", n:"International Financial Securities", s:"finance", t:3, p:50, short:"Intl Financial Sec."},
 ];
 
 const PEOPLE = [
@@ -864,7 +866,7 @@ const PEOPLE = [
     ["milaha","Board Member","board","v"]]},
   {id:"dr_mazen_jassim", n:"Dr. Mazen Jassim Jaidah", t:2, p:52, s:"industry", roles:[
     ["qf","Member","board","v"],
-    ["jaidah","Chairman of the Executive Board","executive","ns"],
+    ["al_jaidah","Chairman of the Executive Board","executive","ns"],
     ["milaha","Board Member","board","v"]]},
   {id:"hitmi_ali_khalifa", n:"Hitmi Ali Khalifa Al Hitmi", t:2, p:52, s:"industry", roles:[
     ["milaha","Board Member","board","v"]]},
@@ -1541,15 +1543,13 @@ const PEOPLE = [
   {id:"abdulla_mohamed_al", n:"Abdulla Mohamed Al Khanji", t:2, p:60, s:"industry", roles:[
     ["mwani","Chief Executive Officer","executive","v"]]},
   {id:"jassim_mohammed_jaidah", n:"Jassim Mohammed Jaidah", t:2, p:62, s:"conglomerate", roles:[
-    ["al_jaidah","Chairman","board","ns"],
-    ["jaidah","Chairman","board","ns"]]},
+    ["al_jaidah","Chairman","board","ns"]]},
   {id:"mohamed_jaidah", n:"Mohamed Jaidah", t:2, p:58, s:"conglomerate", roles:[
-    ["al_jaidah","Group Executive Director","executive","ns"],
-    ["jaidah","Group Executive Director","executive","ns"]]},
+    ["al_jaidah","Group Executive Director","executive","ns"]]},
   {id:"ali_mohammed_jaidah", n:"Ali Mohammed Jaidah", t:2, p:52, s:"conglomerate", roles:[
-    ["jaidah","Board Member","board","ns"]]},
+    ["al_jaidah","Board Member","board","ns"]]},
   {id:"nawaf_jassim_jaidah", n:"Nawaf Jassim Jaidah", t:2, p:52, s:"conglomerate", roles:[
-    ["jaidah","Board Member","board","ns"]]},
+    ["al_jaidah","Board Member","board","ns"]]},
   {id:"khalid_bin_khalifa_b", n:"Khalid bin Khalifa Al-Thani", t:2, p:60, s:"energy", roles:[
     ["laffan_refinery","Vice Chairman and Chief Executive Officer","executive","ns"],
     ["lst_giss","Chairman","board","v"],
@@ -3172,12 +3172,15 @@ const OWNERSHIP = [
   ["alfardan_automobiles","alfardan","Alfardan Group automotive division; BMW Group distributor in Qatar since 1996","ns"],
   ["alfardan_jewellery","alfardan","Alfardan Group's founding jewellery and watches business (est. 1954)","ns"],
   ["alfardan_exchange","alfardan","Alfardan Group currency-exchange house; Qatar's first exchange house (est. 1971)","ns"],
-  ["jaidah_motors","jaidah","Jaidah Group automotive arm; Chevrolet/Hyundai/Genesis distributor in Qatar","ns"],
-  ["jaidah_energy","jaidah","Jaidah Group oil & gas services arm (mechanical/instrumentation","ns"],
+  ["jaidah_motors","al_jaidah","Jaidah Group automotive arm; Chevrolet/Hyundai/Genesis distributor in Qatar","ns"],
+  ["jaidah_energy","al_jaidah","Jaidah Group oil & gas services arm (mechanical/instrumentation","ns"],
   ["qcri","hbku","research institute operated within HBKU","v"],
   ["qdvc","qatariddiar","jv","ns"],
   ["qpm","barwa","subsidiary","ns"],
   ["es_hailsat","qia","subsidiary","ns"],
+  ["al_jazi_real","alfaisal","subsidiary of Al Faisal Holding","ns"],
+  ["al_farman_investment","alfaisal","subsidiary of Al Faisal Holding","ns"],
+  ["intl_financial_sec","alfaisal","subsidiary of Al Faisal Holding","ns"],
 ];
 
 const FAMILY = [
@@ -3320,5 +3323,6 @@ const AKA = {
   qnb_finansbank:["Finansbank","QNBFB"],
   jaidah_motors:["JMTC"],
   jaidah_energy:["ns"],
+  al_jaidah:["Jaidah Group"],
   es_hailsat:["Qatar Satellite Company"],
 };

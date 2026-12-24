@@ -257,6 +257,8 @@ const INSTITUTIONS = [
   {id:"alosra", n:"Alosra W.L.L.", s:"consumer_stap", t:3, p:52, short:"Alosra"},
   {id:"banader_hotels", n:"Banader Hotels Company B.S.C.", s:"consumer_disc", t:3, p:50, short:"Banader Hotels"},
   {id:"tanami_capital", n:"Tanami Capital", s:"finance", t:3, p:52, short:"Tanami Capital"},
+  {id:"investcorp_fin_svcs", n:"Investcorp Financial Services B.S.C. (c)", s:"finance", t:3, p:54, short:"Investcorp Fin. Svcs"},
+  {id:"dallah_albaraka_hldg", n:"Dallah Albaraka Holding Company", s:"finance", t:2, p:58, short:"Dallah Albaraka Hldg"},
 ];
 
 const PEOPLE = [
@@ -2607,8 +2609,8 @@ const PEOPLE = [
     ["kanoo","Board Member","board","v"]]},
   {id:"ali_abdulla_kanoo", n:"Ali Abdulla Kanoo", t:2, p:62, s:"conglomerate", roles:[
     ["kanoo","Board Member","board","v"],
-    ["kanoo_machinery","Chairman, Kanoo Industrial & Energy","board","ns"],
-    ["kanoo_energy","Chairman, Kanoo Industrial & Energy","board","ns"],
+    ["kanoo_machinery","President, Kanoo Industrial & Energy","executive","ns"],
+    ["kanoo_energy","President, Kanoo Industrial & Energy","executive","ns"],
     ["kanoo_travel","Chairman, SBU Trading Divisions","board","ns"]]},
   {id:"nandi_mehta", n:"Nandi Mehta", t:2, p:52, s:"conglomerate", roles:[
     ["kanoo","Board Member","board","v"]]},
@@ -4327,6 +4329,7 @@ const OWNERSHIP = [
   ["lst_nass","bhb","listed on Bahrain Bourse","ns"],
   ["lst_ebrit","bhb","listed on Bahrain Bourse","ns"],
   ["lst_abraaj","bhb","listed on Bahrain Bourse","ns"],
+  ["lst_barka","dallah_albaraka_hldg","controlling shareholder, 63.15% per Bahrain Bourse major-shareholder disclosure","v"],
   ["lst_barka","bhb","listed on Bahrain Bourse","ns"],
   ["bahrain_airport","gulfair","wholly owned subsidiary (airport operator)","v"],
   ["bahrain_golf_course","mumtalakat","Mumtalakat portfolio company","v"],
@@ -4426,6 +4429,7 @@ const OWNERSHIP = [
   ["alosra","bmmi","subsidiary (supermarket chain)","v"],
   ["banader_hotels","bmmi","subsidiary (hospitality arm)","v"],
   ["tanami_capital","mumtalakat","portfolio","ns"],
+  ["investcorp_fin_svcs","investcorp","Bahrain-incorporated subsidiary of Investcorp Holdings; licensed by the Central Bank of Bahrain as a Category 1 investment business firm","v"],
 ];
 
 const FAMILY = [
@@ -4531,4 +4535,5 @@ const AKA = {
   eazypay:["Eazy Financial Services","EazyPay.com"],
   rain:["Rain Management"],
   al_baraka_islamic:["AIB"],
+  investcorp_fin_svcs:["IFS","c"],
 };

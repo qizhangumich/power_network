@@ -300,6 +300,10 @@ const INSTITUTIONS = [
   {id:"topaz_energy", n:"Topaz Energy and Marine", s:"energy", t:3, p:54, short:"Topaz Energy"},
   {id:"takamul_invest", n:"Takamul Investment Company", s:"materials", t:3, p:55, short:"Takamul Invest"},
   {id:"oifc", n:"Oman Investment & Finance Co. SAOG", s:"finance", t:3, p:48, short:"OIFC"},
+  {id:"national_ferries", n:"National Ferries Company", s:"industry", t:3, p:54, short:"National Ferries Co"},
+  {id:"oq_alt_energy", n:"OQ Alternative Energy", s:"energy", t:2, p:58, short:"OQ Alt. Energy"},
+  {id:"ocs_infotech", n:"OCS Infotech", s:"tech", t:3, p:50, short:"OCS Infotech"},
+  {id:"abq_education", n:"ABQ Education Group", s:"education", t:3, p:52, short:"ABQ Education Group"},
 ];
 
 const PEOPLE = [
@@ -2785,7 +2789,7 @@ const OWNERSHIP = [
   ["al_masarra_hospital","moh_om","Ministry of Health hospital (sole national psychiatric hospital; renamed from Ibn Sina Hospital in 2013)","v"],
   ["vision_2040_unit","com_om","subordinate unit established by Royal Decree 100/2020","v"],
   ["imco","natl_univ_sci","constituent maritime college (branded NUST-IMCO)","ns"],
-  ["oman_rail","asyad","subsidiary","ns"],
+  ["oman_rail","asyad","subsidiary","v"],
   ["infoline","omantel","subsidiary","v"],
   ["fincorp","lst_oeio","subsidiary","ns"],
   ["al_wadi_al","madayn","industrial zone operated by","ns"],
@@ -2807,6 +2811,10 @@ const OWNERSHIP = [
   ["topaz_energy","lst_rnss","wholly-owned subsidiary","ns"],
   ["takamul_invest","oq","wholly-owned subsidiary","ns"],
   ["lst_omif","oq","50% shareholder / joint venture partner","v"],
+  ["national_ferries","asyad","principal subsidiary of Asyad Group per 2025 results reporting","ns"],
+  ["oq_alt_energy","oq","wholly-owned OQ Group subsidiary; Oman's designated national champion for renewable energy","ns"],
+  ["ocs_infotech","zubair","digitization/IT arm of The Zubair Corporation","ns"],
+  ["abq_education","zubair","education arm of The Zubair Corporation (operates three international schools in Oman)","ns"],
 ];
 
 const FAMILY = [
@@ -2921,4 +2929,6 @@ const AKA = {
   fsci_oman:["FSCI"],
   topaz_energy:["Topaz"],
   takamul_invest:["Takamul"],
+  national_ferries:["NFC"],
+  oq_alt_energy:["OQAE"],
 };

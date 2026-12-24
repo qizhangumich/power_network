@@ -1,7 +1,8 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
-Primavera Capital,3,abudhabi,pending,2026-12-22,2026-12-22,ADIA unit leads $1bln continuation vehicle managed by Primavera Capital
-Operator Of Tangkulo Deepwater Gas Development,2,abudhabi,pending,2026-12-21,2026-12-21,Mubadala Energy Takes FID As Operator Of Tangkulo Deepwater Gas Development In Indonesia
-Korea Gas Corporation,2,qatar,pending,2026-12-22,2026-12-23,QatarEnergy signs three-year LNG supply with Korea Gas Corporation
+Essar Group,2,abudhabi,pending,2026-12-23,2026-12-23,Abu Dhabi’s IRH to invest $1.25 billion in Essar Group's energy business
+IRH Global Trading,2,abudhabi,pending,2026-12-23,2026-12-23,UAE’s IRH Global Trading to Invest $1.25 Bn in Energy Unit of India’s Essar Group
+Berkeley Street Capital,2,abudhabi,pending,2026-12-22,2026-12-23,"KSH Investments, Berkeley Street Capital Joint Venture to launch $500 million systematic hedge fund in Abu Dhabi"
+Scientific Center,2,kuwait,pending,2026-12-13,2026-12-24,Scientific Center premieres Kuwaiti nature documentary series 'Mawael'
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
 Abu Dhabi Investment,4,abudhabi,rejected,2026-09-28,2026-10-11,A subsidiary holds the shares behind Abu Dhabi Investment Authority’s Eikon Therapeutics (EIKN) stake.
@@ -9,8 +10,9 @@ Than Financial,4,abudhabi,rejected,2026-09-26,2026-09-26,Man City chairman Khald
 Airport and King Khalid International Airport,4,saudi,rejected,2026-10-08,2026-10-08,text-parsing fragment of two headline-adjacent airport names
 Hamad University for Military and Technology,4,qatar,rejected,2026-09-29,2026-09-30,"HH the Amir Issues Amiri Decision Establishing, Organizing Tamim bin Hamad University for Military and Technology Sciences"
 HERE Technologies,3,abudhabi,rejected,2026-12-16,2026-12-18,Space42 signs MoU with HERE Technologies for mapping projects in UAE and Africa
+Primavera Capital,3,abudhabi,rejected,2026-12-22,2026-12-22,ADIA unit leads $1bln continuation vehicle managed by Primavera Capital
 Space42 Partners,3,abudhabi,rejected,2026-12-07,2026-12-07,Space42 Partners with Amazon Leo to Launch LEO Broadband Services in UAE by Q4 2027
-Meteorology Department,3,qatar,rejected,2026-12-02,2026-12-17,Meteorology Department warns of poor horizontal visibility
+Meteorology Department,3,qatar,rejected,2026-12-08,2026-12-24,Meteorology Department warns of poor horizontal visibility
 Action Energy,3,kuwait,added,2026-12-20,2026-12-21,"Action Energy secures preliminary approval for UAE, China expansion"
 AWR Logistics,3,dubai,added,2026-12-07,2026-12-07,AWR Logistics and AD Ports Group to Strengthen Automotive Logistics at Fujairah Terminals
 Abha International Airport,3,saudi,rejected,2026-10-08,2026-10-08,Saudi Arabia: Attacks target facilities at Abha International Airport and King Khalid International Airport
@@ -30,15 +32,17 @@ La Renon Healthcare,2,abudhabi,rejected,2026-12-18,2026-12-18,"Blackstone, ADIA 
 Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-14,DEWA Picks Masdar for $2.98 Billion Solar Park Phase Pairing 3.2 GW of PV With 9.6 GWh of Storage
 President of World Bank Group,2,abudhabi,rejected,2026-12-03,2026-12-03,Khaled bin Mohamed meets President of World Bank Group
 Space42 and HERE Technologies,2,abudhabi,rejected,2026-12-16,2026-12-19,Space42 and HERE Technologies Team Up on HD Maps for Self-Driving Cars
+Operator Of Tangkulo Deepwater Gas Development,2,abudhabi,rejected,2026-12-21,2026-12-21,Mubadala Energy Takes FID As Operator Of Tangkulo Deepwater Gas Development In Indonesia
 Rashid Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-12,DEWA Awards Seventh Phase of Mohammed bin Rashid Solar Park to Masdar at World's Lowest Electricity Cost
 Offshore Energy,2,abudhabi,rejected,2026-12-21,2026-12-21,DOF starts preparing for one of its largest decommissioning campaigns
 Hutchison Ports,2,abudhabi,added,2026-12-10,2026-12-13,AD Ports Group teams up with Hutchison Ports
 Coventry City,2,oman,rejected,2026-12-05,2026-12-06,Man United v Coventry ​City delayed after protest at Carrington training ground
+Transitional Sovereignty Council,2,oman,rejected,2026-12-03,2026-12-23,HM sends written message to Sudan’s Transitional Sovereignty Council Chairman
 York City,2,oman,rejected,2026-12-05,2026-12-07,New York City chef dies after being beaten by teens in subway station
 Transport Ministry,2,qatar,rejected,2026-12-11,2026-12-16,Transport Ministry launches drawing competition for National Day celebrations
+Korea Gas Corporation,2,qatar,rejected,2026-12-22,2026-12-23,QatarEnergy signs three-year LNG supply with Korea Gas Corporation
 Carlyle Group,2,qatar,rejected,2026-12-10,2026-12-16,"Doha Bank, Carlyle Group explore new opportunities for strategic collaboration"
 Liberty Strategic Capital,2,qatar,rejected,2026-12-10,2026-12-11,QCB governor meets Liberty Strategic Capital founder
-Gujarat Energy,2,qatar,rejected,2026-12-02,2026-12-02,QatarEnergy signs 10-year LNG supply agreement with India’s Gujarat Energy Limited
 Qatar-Uzbekistan Joint Business Council,2,qatar,rejected,2026-12-06,2026-12-07,Qatar-Uzbekistan Joint Business Council focuses on expanding trade opportunities
 Bank of Japan,2,qatar,rejected,2026-12-18,2026-12-22,Bank of Japan's rate-hike push faces political test in 2027
 Chamber of Commerce,2,qatar,rejected,2026-12-10,2026-12-16,"Qatari Businessmen Association meets with Spanish Chamber of Commerce, leading Spanish companies operating in Qatar"
@@ -47,6 +51,7 @@ RAK Water City,2,northern,rejected,2026-12-03,2026-12-03,Gotion signs MoU for RA
 Moon World Resorts,2,bahrain,rejected,2026-12-13,2026-12-20,Moon World Resorts signs up Tricon as F&B consultant
 Envision Energy,2,bahrain,rejected,2026-12-10,2026-12-10,Envision Energy nears 1GW of grid-connected wind capacity in Egypt
 Oman Al-Thuraya City,2,oman,rejected,2026-12-08,2026-12-08,MEED EXCLUSIVE Lowest bidder emerges for Oman Al-Thuraya City works
+Gujarat Energy,2,qatar,rejected,2026-12-02,2026-12-02,QatarEnergy signs 10-year LNG supply agreement with India’s Gujarat Energy Limited
 Asia Motors,2,bahrain,rejected,2026-12-15,2026-12-20,Asia Motors supports Forever Green tree-planting campaign
 Two American Airlines,2,oman,rejected,2026-11-28,2026-11-28,Two American Airlines planes clip wings at airport
 Canadian Finance,2,abudhabi,rejected,2026-11-25,2026-11-25,Canadian Finance Minister says his country and the UAE are 'open for business'
@@ -154,7 +159,6 @@ Qatar Investment,2,qatar,rejected,2026-09-10,2026-09-21,Qatar Investment Authori
 Southern Cement,2,saudi,rejected,2026-09-10,2026-09-21,Southern Cement: Q2 performance overview
 Dubai Parks and Resorts,2,dubai,rejected,2026-09-18,2026-09-18,Dubai Parks and Resorts theme parks to reopen after six-month closure
 Justice Ministry,2,qatar,rejected,2026-09-15,2026-09-18,Justice Ministry welcomes Qatar's accession to Hague Conference on Private International Law
-World Liberty Financial,2,abudhabi,rejected,2026-08-28,2026-08-28,Is Abu Dhabi’s Sheikh Tahnoon Taking a 49% Stake in Donald Trump’s World Liberty Financial?
 Apparel Group,2,,added,2026-09-03,2026-09-18,"Apparel Group, Carrefour launch hypermarket in India3m read"
 Environment Authority,2,oman,added,2026-09-14,2026-09-16,Oman aims for net-zero emissions by 2050: Chairman of Environment Authority
 Mohammed Al Habib Real Estate Company,2,saudi,added,2026-09-14,2026-09-15,"Expo 2030 Riyadh, Mohammed Al Habib Real Estate sign $853m JV deal for Expo Village"
@@ -179,12 +183,11 @@ Saudi Investment Bank,2,saudi,rejected,2026-09-03,2026-09-04,Saudi Investment Ba
 BlueFive Capital,2,abudhabi,added,2026-09-11,2026-09-12,Abu Dhabi’s BlueFive Capital acquires 30% stake in supercar producer Bugatti Rimac
 Deputy Group,1,abudhabi,rejected,2026-12-08,2026-12-08,"Panel - Remarks by Deputy Group CEO, Mubadala Investment Company Waleed Al Mokarrab Al Muhairi"
 African Energy,1,abudhabi,rejected,2026-12-17,2026-12-17,Morocco: New details of wind IPP finance and procurement
+World Liberty Financial,1,abudhabi,rejected,2026-12-23,2026-12-23,Emirati royal pulls out of Trump crypto-venture World Liberty Financial
 Port Technology,1,abudhabi,rejected,2026-12-16,2026-12-16,AD Ports Group delists from ADX after ADQ takeover
 Energies Media,1,abudhabi,rejected,2026-12-20,2026-12-20,Masdar secures power deal for 400 MW floating solar farm at Murum hydroelectric reservoir
-Adnoc Logistics,1,abudhabi,rejected,2026-12-02,2026-12-02,Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze
 Al Seer Marine,1,abudhabi,added,2026-12-14,2026-12-14,Abu Dhabi's Al Seer Marine becomes majority investor in global yachting fund
 Singapore Airlines,1,,rejected,2026-12-16,2026-12-16,Middle East flights: Singapore Airlines and Cathay Pacific extend suspensions
-Transitional Sovereignty Council,1,oman,rejected,2026-12-03,2026-12-03,HM sends written message to Sudan’s Transitional Sovereignty Council Chairman
 Mexico City,1,oman,rejected,2026-12-18,2026-12-18,A person dressed as the Grinch holds a gingerbread man decoration amid Christmas lights at Zocalo Square in Mexico City. - AFP
 Labour Ministry,1,oman,added,2026-12-22,2026-12-22,"Labour Ministry warns of service suspension over unpaid dues, violations"
 Executive Council,1,qatar,rejected,2026-12-20,2026-12-20,Qatar Hosts 97th Meeting of Executive Council of Arab Bureau of Education for Gulf States
@@ -195,10 +198,12 @@ Awqaf Ministry,1,qatar,rejected,2026-12-16,2026-12-16,Awqaf Ministry Performs 26
 Houthi Group,1,saudi,rejected,2026-12-11,2026-12-11,"Coalition Announces Interception, Destruction of Two Drones Launched by Houthi Group Toward Riyadh Region, South of the Kingdom."
 Ebara Elliott Energy,1,bahrain,rejected,2026-12-04,2026-12-04,Ebara Elliott Energy secures compressor order for Brazil renewable fuels project
 Dell Technologies,1,bahrain,rejected,2026-12-18,2026-12-18,"Inception42, Dell Technologies to explore AI solutions for industrial sector"
+European Commission,1,,rejected,2026-12-23,2026-12-23,Brussels moves to ‘reset’ ties with Israel
 Siemens Energy,1,saudi,rejected,2026-12-04,2026-12-04,Siemens Energy signs $1.5bn Saudi grid deal
 Oman Investment,1,oman,rejected,2026-12-17,2026-12-17,Oman Investment Authority launches third Spanish-Omani fund targeting $224mln
 OPEC Fund,1,kuwait,rejected,2026-12-05,2026-12-05,"Kuwait's ambassador to Austria, OPEC Fund chief discuss cooperation"
 Bank of England,1,kuwait,rejected,2026-12-15,2026-12-15,UK unemployment unexpectedly rises ahead of Bank of England rate decision
+Adnoc Logistics,1,abudhabi,rejected,2026-12-02,2026-12-02,Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze
 Taweelah C Power,1,abudhabi,rejected,2026-12-01,2026-12-01,Linklaters advises TAQA on landmark US$2.1bn Taweelah C Power Project in Abu Dhabi
 Communications and Information Technology,1,qatar,rejected,2026-12-01,2026-12-01,Minister of Communications and Information Technology Discusses PP-26 Outcomes with ITU Secretary-General
 UAE Ministry,1,,rejected,2026-12-01,2026-12-01,UAE postpones new music-licensing fees for businesses due to start December 1
@@ -293,7 +298,6 @@ Euromoney Foreign Exchange,1,qatar,rejected,2026-10-07,2026-10-07,QNB named Qata
 FX Bank,1,qatar,rejected,2026-10-07,2026-10-07,QNB named Qatar’s Best FX Bank at Euromoney Foreign Exchange Awards
 Saudi Construction,1,saudi,rejected,2026-10-07,2026-10-07,Saudi Construction Index drops to 54.4 points in September
 GCC Petroleum,1,qatar,rejected,2026-10-06,2026-10-06,Al-Kaabi leads Qatar’s delegation to GCC Petroleum Cooperation Committee meeting
-European Commission,1,kuwait,rejected,2026-10-06,2026-10-06,STRASBOURG: European Commission President Ursula von der Leyen warned on Tuesday against a push by Germany and other member states for 'larg
 London House Exchange,1,,rejected,2026-10-02,2026-10-02,UAE investor GII acquires majority stake in UK’s London House Exchange
 US Treasury Department,1,,rejected,2026-10-02,2026-10-02,US widens Iran sanctions to automotive and rail sectors
 Liveability and Investment,1,abudhabi,rejected,2026-10-01,2026-10-01,Sheikh Khaled tours Liveability and Investment Exhibition | Gulf Today - newspaper
