@@ -1,0 +1,5 @@
+# UAE President establishes Abu Dhabi Urban Planning Council, chaired by Khaled Bin Mohamed
+source: Gulf Today
+url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVE5wYUt5dmgtY2lJR2NjV0k5c2Y4dHdOdUVUWWU3MU9RczFwYm1GTVhNZXhsZkdwVmltaTZEaUpBajlhZ3M1TGtHdmxyOXA1Vm1SUE1mSlhDNFBFU21lb0p1QTVNUmxtTzFtVzYzRDRsMHdtTEk3TFJZdm5td3RiN21XSGczWWVheGJxZXJCLUh0QmctdzZRcHl2VUxvd1JaTkZNU2Frb3FfUGk4Vk1oMFhOX3liNHNPZmEtZzc5RHNVV01DN2xFeg?oc=5
+
+UAE President establishes Abu Dhabi Urban Planning Council, chaired by Khaled Bin Mohamed    Gulf Today

@@ -1,0 +1,5 @@
+# Adnoc wants older LNG carriers for its Hormuz runs as war risk keeps Gulf shipping costs high
+source: EnterpriseAM
+url: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZHNHWkh4Y1VnVTR3dzZnRjNEcEZXZ1gzaWRETUJENDBwQjZsYkpUaGtOUlc5bl92eDV4T2JoZmxvaFdiejZnMHVDUl9WcGE3Mld1aDFFbXNVUlBoVmxLMzFiaDlsMDZBZGpHS2JmQUxyVTN2a2JOS2o0V3pPX1pKeHpabnNXeklRSVpQWDBjdEdFVlhteWF3dFM4c1Y0X0kwVTA5T0NFd0x2UU1VdzBBaWtGdl9JWFJCUUxWTkpiVlk3dFluV2xLUnJmWEo3LUoxU25sdzBRS3pTVjBDNVE?oc=5
+
+Adnoc wants older LNG carriers for its Hormuz runs as war risk keeps Gulf shipping costs high    EnterpriseAM

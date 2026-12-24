@@ -1,0 +1,5 @@
+# NIIF Signs A $1 Billion Investment Agreement With Abu Dhabi Investment Authority
+source: Legal 500
+url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxOM2kwT2U0V05sN2RXRlBWSHc1bU94Zzk3REFtcF91NFBfcFR2WUxYMjE0TkZuZS1wUGV2bkdNYzdxY3FITDdqTDhsOG1RSVo1RmVMa2ZyVkZnOUJhQ21XSXN3a2FxMVNzQkR5QUdfTi1Fb0lnNkh5cGlveFRoamYwY2R2WGpteE84LWpUVmhKdG4yXzRiWEp6ZGpVWkJvRHpGaWMtYVlXZHJGdGxhYzdkbmhQcVV5MWJ4emk3d0g0OXpmYnBfZ0pDajQ2VlEyVDMxMGZfTE9odVAxMmNQSjlKNjRPUWUydw?oc=5
+
+NIIF Signs A $1 Billion Investment Agreement With Abu Dhabi Investment Authority    Legal 500

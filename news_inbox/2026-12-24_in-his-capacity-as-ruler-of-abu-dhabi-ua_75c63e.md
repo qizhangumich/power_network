@@ -1,0 +1,5 @@
+# In his capacity as Ruler of Abu Dhabi, UAE President issues Emiri decree establishing Abu Dhabi Urban Planning Council, chaired by Khaled bin Mohamed bin Zayed
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMiuAJBVV95cUxOSzg4VWJFQnFtS05lTTdaZTZWdUFSVjNFWnNNWnllckNTU2hTc0Y2Qk1ORlFBcVhYcndFeURZR1RRVC04d2dNWVM3aFA0VUlGR215ZmJCNUFwTTBIckRfcENyX3VYYkhoUXVUMDlmWUNYUzNMbkk0TDFYZ3ZZUU5yQkV1QkNUSUxoeGxwd1htVnpMdDlrdEVZUVJCQ29hZjZOZ29aS091Zy12cjBjdXhMWkozcVNidURXb2NMelRyUUxoRFNIYkNKYXh0RURpeTNVVk1ILWJRWHFDN0NHRDN3VnBLVzNVQzBVTjVzS2U0V2lMSzBrQVdIckxJcnZWTGFPWGVBWjc0ZXVjWkxvbGJGb0lVV0doWEZybk9kc0VpWE1lVDZ4WU9aZE5DaV9vaVV6dGNxaF92TzE?oc=5
+
+In his capacity as Ruler of Abu Dhabi, UAE President issues Emiri decree establishing Abu Dhabi Urban Planning Council, chaired by Khaled bin Mohamed bin Zayed    مكتب أبوظبي الإعلامي
