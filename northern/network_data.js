@@ -1898,7 +1898,7 @@ const PEOPLE = [
   {id:"jihad_tayara", n:"Jihad Tayara", t:2, p:60, s:"tech", roles:[
     ["evoteq","Chief Executive Officer","executive","v"]]},
   {id:"issa_ataya", n:"Issa Ataya", t:2, p:60, s:"realestate", roles:[
-    ["alef","Chief Executive Officer","executive","ns"]]},
+    ["alef","Chief Executive Officer (until Sep 2026)","executive","ns","former:until Sep 2026"]]},
   {id:"noreen_nasralla", n:"Noreen Nasralla", t:2, p:58, s:"realestate", roles:[
     ["alef","Group Chief Marketing Officer","executive","ns"]]},
   {id:"tim_senior", n:"Tim Senior", t:2, p:46, s:"materials", roles:[
@@ -2104,6 +2104,12 @@ const PEOPLE = [
     ["arab_heavy_industries","Director","board","v"]]},
   {id:"l_h_chan", n:"L.H. Chan", t:2, p:46, s:"industry", roles:[
     ["arab_heavy_industries","General Manager","executive","v"]]},
+  {id:"raed_kajoor_al", n:"Raed Kajoor Al Nuaimi", t:2, p:60, s:"realestate", roles:[
+    ["alef","Chief Executive Officer","executive","ns"]]},
+  {id:"abdel_razzak_dajani", n:"Abdel Razzak Dajani", t:2, p:60, s:"materials", roles:[
+    ["fujairah_building_indust","Chief Executive Officer","executive","ns"]]},
+  {id:"souhil_garouge", n:"Souhil Garouge", t:2, p:60, s:"finance", roles:[
+    ["sharjah_insurance","Chief Executive Officer and General Manager","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

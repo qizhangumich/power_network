@@ -3621,6 +3621,24 @@ const PEOPLE = [
     ["dubai_civil_defence","Deputy Commander-in-Chief of Dubai Civil Defence","executive","v"]]},
   {id:"mohamed_ali_bouabane", n:"Mohamed Ali Bouabane", t:2, p:60, s:"finance", roles:[
     ["lst_salama","Group Chief Executive Officer","executive","v"]]},
+  {id:"alhadi_alwazir", n:"Alhadi Alwazir", t:2, p:58, s:"health", roles:[
+    ["kelix_bio","Co-Founder","executive","ns"]]},
+  {id:"francisco_veloso", n:"Francisco Veloso", t:2, p:58, s:"education", roles:[
+    ["insead","Dean of INSEAD","executive","v"]]},
+  {id:"mark_mortensen", n:"Mark Mortensen", t:2, p:58, s:"education", roles:[
+    ["insead","Associate Dean, INSEAD Middle East Campus","executive","v"]]},
+  {id:"noor_aldeen_atatreh", n:"Noor Aldeen Atatreh", t:2, p:62, s:"finance", roles:[
+    ["takaful_emarat","Chairman of the Board","board","ns"]]},
+  {id:"hisham_hammoud", n:"Hisham Hammoud", t:2, p:62, s:"finance", roles:[
+    ["takaful_emarat","Vice Chairman of the Board of Directors","board","ns"]]},
+  {id:"adnan_sab_a", n:"Adnan Sab'a El Aish", t:2, p:60, s:"finance", roles:[
+    ["takaful_emarat","Chief Executive Officer","executive","ns"]]},
+  {id:"sanjay_vig", n:"Sanjay Vig", t:2, p:60, s:"finance", roles:[
+    ["al_mal_capital","Chief Executive Officer","executive","v"]]},
+  {id:"naser_al_nabulsi", n:"Naser Al Nabulsi", t:2, p:62, s:"finance", roles:[
+    ["al_mal_capital","Vice Chairman and Chief Executive Officer (2003–April 2026)","executive","ns","former:until Apr 2026"]]},
+  {id:"ahmed_khizer_khan", n:"Ahmed Khizer Khan", t:2, p:60, s:"finance", roles:[
+    ["daman_inv","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

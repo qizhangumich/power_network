@@ -3000,6 +3000,8 @@ const PEOPLE = [
     ["silatech","Chief Executive Officer","executive","ns"]]},
   {id:"abdul_rahman_abdul", n:"Abdul Rahman Abdul Jaleel Al-Abdul Ghani", t:2, p:62, s:"finance", roles:[
     ["lst_qisi","Deputy Chairman","board","ns"]]},
+  {id:"hamad_mubarak_al", n:"Hamad Mubarak Al-Hajri", t:2, p:60, s:"finance", roles:[
+    ["x2_ventures","Lead Investor of X2 Ventures (Founder & CEO of Snoonu Group)","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

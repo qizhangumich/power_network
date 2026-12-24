@@ -412,6 +412,7 @@ const PEOPLE = [
   {id:"haitham_sulaiman_al", n:"Haitham Sulaiman Al-Khaled", t:2, p:52, s:"finance", roles:[
     ["nbk","Board Member","board","v"]]},
   {id:"emad_mohamed_al", n:"Emad Mohamed Al-Bahar", t:2, p:52, s:"finance", roles:[
+    ["lst_ains","Deputy Chairman","board","ns"],
     ["nbk","Board Member","board","v"]]},
   {id:"huda_mohammad_al", n:"Huda Mohammad Al-Refaei", t:2, p:52, s:"finance", roles:[
     ["nbk","Board Member","board","v"]]},
@@ -616,6 +617,7 @@ const PEOPLE = [
   {id:"ahmad_mohammad_al", n:"Ahmad Mohammad Al Bahar", t:2, p:62, s:"finance", roles:[
     ["gulfbank","Chairman of the Board of Directors","board","v"]]},
   {id:"ali_morad_yusuf", n:"Ali Morad Yusuf Behbehani", t:2, p:62, s:"finance", roles:[
+    ["lst_kins","Chairman of the Board of Directors","board","ns"],
     ["behbehani_motors","President","executive","v"],
     ["behbehani","Company President","executive","v"],
     ["gulfbank","Deputy Chairman of the Board of Directors","board","v"]]},
@@ -2816,6 +2818,40 @@ const PEOPLE = [
     ["lst_kcem","Chairman of the Board of Directors","board","ns"]]},
   {id:"mishal_abdul_mohsen", n:"Mishal Abdul Mohsen Al-Rashed", t:2, p:60, s:"materials", roles:[
     ["lst_kcem","Chief Executive Officer","executive","ns"]]},
+  {id:"riyadh_salem_ali_b", n:"Riyadh Salem Ali Ahmed Al-Edrissi", t:2, p:62, s:"energy", roles:[
+    ["ikarus_petroleum","Chairman & Chief Executive Officer","board","ns"]]},
+  {id:"khaled_ahmad_al", n:"Khaled Ahmad Al-Saad", t:2, p:62, s:"energy", roles:[
+    ["ikarus_petroleum","Deputy Chairman","board","ns"]]},
+  {id:"abdulla_mohamad_naser", n:"Abdulla Mohamad Naser Al-Hajery", t:2, p:52, s:"energy", roles:[
+    ["ikarus_petroleum","Board Member","board","ns"]]},
+  {id:"eid_abdullah_ryes", n:"Eid Abdullah Ryes Al Rasheedi", t:2, p:62, s:"realestate", roles:[
+    ["lst_mazaya","Vice Chairman","board","ns"]]},
+  {id:"yousef_saad_al", n:"Yousef Saad Al-Saad", t:2, p:60, s:"finance", roles:[
+    ["lst_ains","Chief Executive Officer","executive","ns"]]},
+  {id:"abdul_aziz_abdurazzak", n:"Abdul Aziz Abdurazzak Al Jassar", t:2, p:52, s:"finance", roles:[
+    ["lst_ains","Board Member","board","ns"]]},
+  {id:"abdullah_mohamad_abdullah", n:"Abdullah Mohamad Abdullah Al Saad", t:2, p:52, s:"finance", roles:[
+    ["lst_ains","Board Member","board","ns"]]},
+  {id:"ahmed_yousef_ebrahim", n:"Ahmed Yousef Ebrahim Al Ghanim", t:2, p:52, s:"finance", roles:[
+    ["lst_ains","Board Member","board","ns"]]},
+  {id:"adel_mohamed_ahmed", n:"Adel Mohamed Ahmed Al Ghanam", t:2, p:52, s:"finance", roles:[
+    ["lst_ains","Board Member","board","ns"]]},
+  {id:"imad_gasem_hamad", n:"Imad Gasem Hamad Al Saqar", t:2, p:52, s:"finance", roles:[
+    ["lst_ains","Board Member","board","ns"]]},
+  {id:"barrak_abdulmohsen_barrak", n:"Barrak Abdulmohsen Barrak Al-Sabeeh", t:2, p:52, s:"finance", roles:[
+    ["lst_kins","Independent Director / Board Member","board","ns"]]},
+  {id:"anwar_fozan_abdullah", n:"Anwar Fozan Abdullah Al-Sabej", t:2, p:60, s:"finance", roles:[
+    ["lst_winsre","Chief Executive Officer","executive","ns"]]},
+  {id:"meshari_al_nasheet", n:"Meshari Al-Nasheet", t:2, p:60, s:"finance", roles:[
+    ["lst_winsre","Deputy Chief Executive Officer","executive","ns"]]},
+  {id:"mohammed_al_mubaraki", n:"Mohammed Al-Mubaraki", t:2, p:52, s:"finance", roles:[
+    ["lst_winsre","Independent Non-Executive Director","board","ns"]]},
+  {id:"rafid_al_rifai", n:"Rafid Al-Rifai", t:2, p:52, s:"finance", roles:[
+    ["lst_winsre","Director/Board Member","board","ns"]]},
+  {id:"abdulmajeed_h_al", n:"AbdulMajeed H. Al Shatti", t:2, p:52, s:"realestate", roles:[
+    ["lst_argan","Independent Director","board","ns"]]},
+  {id:"mark_mortensen", n:"Mark Mortensen", t:2, p:58, s:"education", roles:[
+    ["insead","Associate Dean, Middle East Campus","executive","v"]]},
 ];
 
 const OWNERSHIP = [

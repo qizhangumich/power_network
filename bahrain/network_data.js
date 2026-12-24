@@ -1393,6 +1393,7 @@ const PEOPLE = [
   {id:"abbas_radhi", n:"Abbas Radhi", t:2, p:52, s:"consumer_stap", roles:[
     ["bmmi","Director","board","v"]]},
   {id:"ayachi_jomaa", n:"Ayachi Jomaa", t:2, p:46, s:"consumer_stap", roles:[
+    ["alosra","Head of Alosra & FPU (Alosra Director)","executive","v"],
     ["bmmi","Head of Alosra & FPU","executive","v"]]},
   {id:"sami_haji", n:"Sami Haji", t:2, p:46, s:"consumer_stap", roles:[
     ["bmmi","Senior Manager of Facilities Management","executive","v"]]},
@@ -4273,6 +4274,12 @@ const PEOPLE = [
     ["tanami_capital","CEO (KSA), Head of Asset Management, Board Member","executive","v"]]},
   {id:"mohamed_sharaf", n:"Mohamed Sharaf", t:2, p:58, s:"finance", roles:[
     ["tanami_capital","Chief Technology Officer","executive","ns"]]},
+  {id:"mark_mortensen", n:"Mark Mortensen", t:2, p:58, s:"education", roles:[
+    ["insead","Associate Dean, Middle East Campus","executive","v"]]},
+  {id:"ali_mohsen", n:"Ali Mohsen", t:2, p:60, s:"tech", roles:[
+    ["doo","Chief Executive Officer & Co-Founder","executive","ns"]]},
+  {id:"mohammed_alkhabbaz", n:"Mohammed Alkhabbaz", t:2, p:58, s:"tech", roles:[
+    ["doo","Co-Founder","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

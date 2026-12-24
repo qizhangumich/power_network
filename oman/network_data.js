@@ -2609,6 +2609,14 @@ const PEOPLE = [
     ["carillion_alawi","Senior Leadership Team","executive","ns"]]},
   {id:"rashid_bin_saif", n:"Rashid bin Saif al Mardhoof al Saadi", t:2, p:62, s:"consumer_stap", roles:[
     ["nakheel_oman_dev","Vice-Chairman of Nakheel Oman Development Company","board","ns"]]},
+  {id:"najla_zuhair_al", n:"Najla Zuhair Al Jamali", t:2, p:60, s:"materials", roles:[
+    ["takamul_invest","Acting Executive Managing Director (since 2016)","executive","ns"]]},
+  {id:"alawi_zawawi", n:"Alawi Zawawi", t:2, p:62, s:"materials", roles:[
+    ["zawawi_minerals","Chairman","board","ns"]]},
+  {id:"siham_zawawi", n:"Siham Zawawi", t:2, p:52, s:"materials", roles:[
+    ["zawawi_minerals","Board Member","board","ns"]]},
+  {id:"rama_ramachandran", n:"Rama Ramachandran", t:2, p:60, s:"materials", roles:[
+    ["zawawi_minerals","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
