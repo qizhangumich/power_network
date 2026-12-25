@@ -1,0 +1,5 @@
+# The Price of Dependence
+source: Atalayar
+url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVFOQzhuelBSa0lvam1YMVk2VHhnNXgyUlg2bjl6WkFjOEdfYTQzbjY1Y3pHYlU4WEtfbHJ4bjhYdXpvQWFCUkdIUXRWR1FHU3FQOVZWcTNSQVE2cTBMOHNzZ0hiWW1IYlR1YUdNcFlLV1ZmVFFmX3hwM3ZPbTVFOXJfdmdrdy0tY2FPdXR0OXpSenQ3TEJBVDN1aFRSd1dpeDlRbW1DSlNQRTQ?oc=5
+
+The Price of Dependence    Atalayar

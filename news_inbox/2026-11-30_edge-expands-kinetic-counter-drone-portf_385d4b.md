@@ -1,0 +1,5 @@
+# EDGE expands kinetic counter-drone portfolio with SHAHEEN Interceptor
+source: Zawya
+url: https://news.google.com/rss/articles/CBMiywFBVV95cUxNX1B2dGQ4OGRXNjNlcExsY2ZiblYxejQ5eVJCRFlRUVBMODFWWFNZNC1LM1pNVTFzSnoxbHJJN29DSXBULUg2b1lCbUU1dVhIb1hEdHhFVE5pWFRzRG10ZDNSZm1CYXh0X0dwTmUxZ3Q4STU4cUVQV3FYaWs0clQwek93YU5KOW9VZUhrMFFNOUd6WkVYQ2lfUXh0ZFE0NGF6WkV3MFZ2TEI1VEZwMkQ3cGtCeDVZcVRwSjRyUmpoMHdJLTFIYTdUV2VNOA?oc=5
+
+EDGE expands kinetic counter-drone portfolio with SHAHEEN Interceptor    Zawya

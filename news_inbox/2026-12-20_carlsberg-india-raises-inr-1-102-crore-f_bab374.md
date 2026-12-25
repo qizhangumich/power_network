@@ -1,0 +1,5 @@
+# Carlsberg India raises INR 1,102 crore from anchor investors
+source: PropNewsTime
+url: https://news.google.com/rss/articles/CBMisgFBVV95cUxPWXVnUUYxTFA4Skt0ZTFDVDJReWs2RC1LVEpiZ0xLRDZET1pkTFk1WlVQS0Nwd1R5dzlNYV8yVjg4SUxvZUlHTmxveFpaVU52cEpEWWI2N05mNlowWWVjbW1iOTVKWVAyVlNaZVlpZGlMU0l6Q2gwbFd4Q1gtUkhEMURjbEdYRjdlV05ITTFEREVoTHU1aUhCY05LNm41OFRvN1VlZDFtSGU0cnZSY2Fpa1dR?oc=5
+
+Carlsberg India raises INR 1,102 crore from anchor investors    PropNewsTime

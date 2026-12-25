@@ -1,0 +1,5 @@
+# UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension
+source: Gulf Business
+url: https://news.google.com/rss/articles/CBMizgFBVV95cUxQXzVKRld5UUtYTXZ0Mlo5T0lUbVhpLXhqYjNFZHVrQzFhTnY3cFVud1ctQjN3bDdCbmtmQ3hZeWZKOGxpM0djSk9sRldELUtDcGs0RUhxdG5ndnpBZmNRUE80X282NW9rLVI1RGhsRmJ6SExEeWI0S0g1QkR6MkFBSUlyNm0wT3Fza1B4YXdUMnN0RldEcXRKa1N5djlJQzVfNEJhMGVodHNBb1ZyTHdUNzg2aWZ0d2lFLUxkNWQybFdobXNqMndQSWxxbFFsZw?oc=5
+
+UAE-Saudi travel alert: Etihad cancels Riyadh and Dammam flights as IndiGo extends suspension    Gulf Business
