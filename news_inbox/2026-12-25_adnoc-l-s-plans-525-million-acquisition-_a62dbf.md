@@ -1,0 +1,5 @@
+# ADNOC L&S Plans $525 Million Acquisition of Four Very Large Gas Carriers
+source: TradingView
+url: https://news.google.com/rss/articles/CBMizwFBVV95cUxOeWVhSUxTQ3IwN2tVSlRaeFJRQXFkaUtQVUROU216VFE3Nnc1b29HRXF5QThqS1VnVWxWVl9uMEJPNjNHZFpEaUo2NmZpeTVVcThEVHlpMjY1YkprRDBCVGtJLXlXZV9ZbXplblBpWDlXZnFZRnVpSUVFdS1fVmhPVklrTlNXR2xsV0tuNzFlSVNpQ3NpdDFUZkJXb2xHOUhEVnpkQVFtSmM5MWM4SnpjU0FCck5LZjlxOVFmdjRVb1lKR2pUWHlETjdRUEdEZWc?oc=5
+
+ADNOC L&S Plans $525 Million Acquisition of Four Very Large Gas Carriers    TradingView

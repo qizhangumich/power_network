@@ -1,0 +1,5 @@
+# Aldar Properties records AED 5.5 billion in sales from launch of Grounds residential project in Dubai
+source: PropNewsTime
+url: https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWVdINTBfV0prS1JPYVRrX3Q5bjljeTJHWmFKNWxqRHVGMVdXREZWRjA4YW5weFB3R2VvLTBicnhxdHJtWWUwMHUtTnY4UHVmcDJqUXZ1WXJPQ3o1WkhYazVsV2xrRHVKMnVrNWFnX2pNOW42eXdaRlJSdW0yejcxcFV4MFFSTThrU2xvOURycjJCcHFTWVI3bUtrZThqLWgxdVVxR2J0WWJYYlBndXNMdE1HZGpaeEpYOG43ZVBWeHluRGVybkpGbmpTSEtRSDBtOWZrUXo2SGZtZnctZmtBSjN0Y2NUOXY1?oc=5
+
+Aldar Properties records AED 5.5 billion in sales from launch of Grounds residential project in Dubai    PropNewsTime

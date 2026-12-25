@@ -1,0 +1,5 @@
+# Masdar And SOCAR Green Inaugurate 445 MW Bilasuvar Solar Plant In Azerbaijan
+source: Trending Now Sustainable Construction
+url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU2t0eDY0X1h6cmNVQTRTTjByRUZsWVhlcXQzQVpQQ3JOc1FNbFR1dnpzWTd0b1VLRVlIVk1fMGhOa1RsU3dyblVkZVRTWGh6d0NrdzNnQ2Z1WHpSbGY3SktINFFNNTdEbngtR25QMTItbnlLMWdKRmRPM0sxeUNRT3Z2T0JDWGN1ejNuMUJtQXYxQ2pCblBCaVI2QU9Ea084elFzQWhyZEdCWGhLRjBvMmtuZVVnVFJoemFCY1QzV2UwOEJzaDAyeDVKUnZxNHMt?oc=5
+
+Masdar And SOCAR Green Inaugurate 445 MW Bilasuvar Solar Plant In Azerbaijan    Trending Now Sustainable Construction
