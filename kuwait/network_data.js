@@ -316,6 +316,7 @@ const INSTITUTIONS = [
   {id:"afesd", n:"Arab Fund for Economic and Social Development", s:"sovereign", t:2, p:62, short:"AFESD"},
   {id:"kuwait_cpa", n:"Kuwait Competition Protection Authority", s:"gov", t:2, p:58, short:"Kuwait CPA"},
   {id:"ikarus_petroleum", n:"Ikarus Petroleum Industries Company", s:"energy", t:3, p:53, short:"Ikarus Petroleum"},
+  {id:"scientific_center", n:"The Scientific Center", s:"education", t:3, p:52, short:"Scientific Center"},
 ];
 
 const PEOPLE = [
@@ -3069,6 +3070,7 @@ const OWNERSHIP = [
   ["behbehani_motors","behbehani","automotive arm of the Morad Yousuf Behbehani Group; formed a 2006 joint venture with Al Mulla Group creating Al Mulla & Behbehani Motor Company","ns"],
   ["kuwait_cpa","moci_kw","supervised by","ns"],
   ["ikarus_petroleum","lst_nind","72% owned subsidiary","ns"],
+  ["scientific_center","kfas","subsidiary","ns"],
 ];
 
 const FAMILY = [
@@ -3164,4 +3166,5 @@ const AKA = {
   afesd:["Arab Fund"],
   kuwait_cpa:["CPA"],
   ikarus_petroleum:["Ikarus"],
+  scientific_center:["TSCK"],
 };

@@ -32,6 +32,7 @@ abudhabi,gridora,Gridora,industry,58,1,skip
 abudhabi,wizz_air_ad,Wizz Air Abu Dhabi,industry,58,1,skip
 abudhabi,insead,INSEAD,education,58,0,skip
 abudhabi,orion_ad,Orion Abu Dhabi,materials,58,1,skip
+abudhabi,irh_global_trading,IRH Global Trading,energy,58,0,pending
 bahrain,dallah_albaraka_hldg,Dallah Albaraka Holding Company,finance,58,0,pending
 dubai,arabtec,Arabtec Holding,industry,58,0,skip
 dubai,arab_media,Arab Media Group,comm,58,1,skip
@@ -84,6 +85,7 @@ abudhabi,fatima_college,Fatima College of Health Sciences,education,56,0,skip
 abudhabi,e_enterprise,e& enterprise,tech,56,1,pending
 abudhabi,halcon,Halcon,industry,56,1,pending
 abudhabi,image_nation_ad,Image Nation Abu Dhabi,comm,56,1,pending
+abudhabi,ksh_investments,KSH Investments,finance,56,0,pending
 bahrain,synergy_shared_svcs,Synergy Shared Services Company W.L.L.,industry,56,1,skip
 bahrain,gbcorp,GBCORP B.S.C.(c),finance,56,1,skip
 dubai,dh_community_mgmt,Dubai Holding Community Management,realestate,56,1,pending
@@ -255,6 +257,7 @@ dubai,dubai_national_ins,Dubai National Insurance & Reinsurance Co. P.S.C.,finan
 dubai,trudoc,TruDoc Healthcare,health,52,1,pending
 kuwait,ekuity,Ekuity Holding,finance,52,0,skip
 kuwait,odc,Oil Development Company,energy,52,0,skip
+kuwait,scientific_center,The Scientific Center,education,52,0,pending
 northern,uaq_municipality,Umm Al Quwain Municipality,gov,52,1,skip
 northern,air_arabia_holidays,Air Arabia Holidays,consumer_disc,52,0,skip
 northern,menacool,Mena Cool Transportation,industry,52,0,skip

@@ -1,8 +1,5 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
-Essar Group,2,abudhabi,pending,2026-12-23,2026-12-23,Abu Dhabi’s IRH to invest $1.25 billion in Essar Group's energy business
-IRH Global Trading,2,abudhabi,pending,2026-12-23,2026-12-23,UAE’s IRH Global Trading to Invest $1.25 Bn in Energy Unit of India’s Essar Group
-Berkeley Street Capital,2,abudhabi,pending,2026-12-22,2026-12-23,"KSH Investments, Berkeley Street Capital Joint Venture to launch $500 million systematic hedge fund in Abu Dhabi"
-Scientific Center,2,kuwait,pending,2026-12-13,2026-12-24,Scientific Center premieres Kuwaiti nature documentary series 'Mawael'
+Essar Energy,2,abudhabi,pending,2026-12-24,2026-12-24,IRH Global Trading to invest $1.25 billion in Essar Energy Platform
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
 Abu Dhabi Investment,4,abudhabi,rejected,2026-09-28,2026-10-11,A subsidiary holds the shares behind Abu Dhabi Investment Authority’s Eikon Therapeutics (EIKN) stake.
@@ -29,15 +26,15 @@ Masdar City,3,abudhabi,added,2026-08-26,2026-09-03,"Masdar City Launches Emirati
 Dubai Healthcare City,3,dubai,added,2026-09-10,2026-09-11,"Dubai Healthcare City begins work on Dh3b Creek GardensMore than 1,400 homes planned in a 127,000-square-metre community overlooking Dubai C"
 SNB Capital,3,saudi,added,2026-09-03,2026-09-05,SNB Capital North America Index Fund
 La Renon Healthcare,2,abudhabi,rejected,2026-12-18,2026-12-18,"Blackstone, ADIA compete in final round for La Renon Healthcare stake sale"
+Essar Group,2,abudhabi,rejected,2026-12-23,2026-12-23,Abu Dhabi’s IRH to invest $1.25 billion in Essar Group's energy business
 Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-14,DEWA Picks Masdar for $2.98 Billion Solar Park Phase Pairing 3.2 GW of PV With 9.6 GWh of Storage
-President of World Bank Group,2,abudhabi,rejected,2026-12-03,2026-12-03,Khaled bin Mohamed meets President of World Bank Group
 Space42 and HERE Technologies,2,abudhabi,rejected,2026-12-16,2026-12-19,Space42 and HERE Technologies Team Up on HD Maps for Self-Driving Cars
 Operator Of Tangkulo Deepwater Gas Development,2,abudhabi,rejected,2026-12-21,2026-12-21,Mubadala Energy Takes FID As Operator Of Tangkulo Deepwater Gas Development In Indonesia
 Rashid Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-12,DEWA Awards Seventh Phase of Mohammed bin Rashid Solar Park to Masdar at World's Lowest Electricity Cost
 Offshore Energy,2,abudhabi,rejected,2026-12-21,2026-12-21,DOF starts preparing for one of its largest decommissioning campaigns
+Berkeley Street Capital,2,abudhabi,rejected,2026-12-22,2026-12-23,"KSH Investments, Berkeley Street Capital Joint Venture to launch $500 million systematic hedge fund in Abu Dhabi"
 Hutchison Ports,2,abudhabi,added,2026-12-10,2026-12-13,AD Ports Group teams up with Hutchison Ports
 Coventry City,2,oman,rejected,2026-12-05,2026-12-06,Man United v Coventry ​City delayed after protest at Carrington training ground
-Transitional Sovereignty Council,2,oman,rejected,2026-12-03,2026-12-23,HM sends written message to Sudan’s Transitional Sovereignty Council Chairman
 York City,2,oman,rejected,2026-12-05,2026-12-07,New York City chef dies after being beaten by teens in subway station
 Transport Ministry,2,qatar,rejected,2026-12-11,2026-12-16,Transport Ministry launches drawing competition for National Day celebrations
 Korea Gas Corporation,2,qatar,rejected,2026-12-22,2026-12-23,QatarEnergy signs three-year LNG supply with Korea Gas Corporation
@@ -46,11 +43,14 @@ Liberty Strategic Capital,2,qatar,rejected,2026-12-10,2026-12-11,QCB governor me
 Qatar-Uzbekistan Joint Business Council,2,qatar,rejected,2026-12-06,2026-12-07,Qatar-Uzbekistan Joint Business Council focuses on expanding trade opportunities
 Bank of Japan,2,qatar,rejected,2026-12-18,2026-12-22,Bank of Japan's rate-hike push faces political test in 2027
 Chamber of Commerce,2,qatar,rejected,2026-12-10,2026-12-16,"Qatari Businessmen Association meets with Spanish Chamber of Commerce, leading Spanish companies operating in Qatar"
-Chair of Siemens Energy,2,qatar,rejected,2026-12-03,2026-12-03,QFZ CEO meets with Chair of Siemens Energy Supervisory Board
-RAK Water City,2,northern,rejected,2026-12-03,2026-12-03,Gotion signs MoU for RAK Water City unlocking Mena green value
 Moon World Resorts,2,bahrain,rejected,2026-12-13,2026-12-20,Moon World Resorts signs up Tricon as F&B consultant
 Envision Energy,2,bahrain,rejected,2026-12-10,2026-12-10,Envision Energy nears 1GW of grid-connected wind capacity in Egypt
 Oman Al-Thuraya City,2,oman,rejected,2026-12-08,2026-12-08,MEED EXCLUSIVE Lowest bidder emerges for Oman Al-Thuraya City works
+IRH Global Trading,2,abudhabi,added,2026-12-23,2026-12-23,added as subsidiary of International Resources Holding (irh) -- commodities trading arm
+Scientific Center,2,kuwait,added,2026-12-13,2026-12-24,added as subsidiary of Kuwait Foundation for the Advancement of Sciences (kfas) per tsck.org.kw
+President of World Bank Group,2,abudhabi,rejected,2026-12-03,2026-12-03,Khaled bin Mohamed meets President of World Bank Group
+Chair of Siemens Energy,2,qatar,rejected,2026-12-03,2026-12-03,QFZ CEO meets with Chair of Siemens Energy Supervisory Board
+RAK Water City,2,northern,rejected,2026-12-03,2026-12-03,Gotion signs MoU for RAK Water City unlocking Mena green value
 Gujarat Energy,2,qatar,rejected,2026-12-02,2026-12-02,QatarEnergy signs 10-year LNG supply agreement with India’s Gujarat Energy Limited
 Asia Motors,2,bahrain,rejected,2026-12-15,2026-12-20,Asia Motors supports Forever Green tree-planting campaign
 Two American Airlines,2,oman,rejected,2026-11-28,2026-11-28,Two American Airlines planes clip wings at airport
@@ -184,6 +184,7 @@ BlueFive Capital,2,abudhabi,added,2026-09-11,2026-09-12,Abu Dhabi’s BlueFive C
 Deputy Group,1,abudhabi,rejected,2026-12-08,2026-12-08,"Panel - Remarks by Deputy Group CEO, Mubadala Investment Company Waleed Al Mokarrab Al Muhairi"
 African Energy,1,abudhabi,rejected,2026-12-17,2026-12-17,Morocco: New details of wind IPP finance and procurement
 World Liberty Financial,1,abudhabi,rejected,2026-12-23,2026-12-23,Emirati royal pulls out of Trump crypto-venture World Liberty Financial
+Woodside Energy,1,abudhabi,rejected,2026-12-24,2026-12-24,Adnoc's XRG to Buy Minority Stake in Woodside Energy's Browse JV
 Port Technology,1,abudhabi,rejected,2026-12-16,2026-12-16,AD Ports Group delists from ADX after ADQ takeover
 Energies Media,1,abudhabi,rejected,2026-12-20,2026-12-20,Masdar secures power deal for 400 MW floating solar farm at Murum hydroelectric reservoir
 Al Seer Marine,1,abudhabi,added,2026-12-14,2026-12-14,Abu Dhabi's Al Seer Marine becomes majority investor in global yachting fund
@@ -192,12 +193,15 @@ Mexico City,1,oman,rejected,2026-12-18,2026-12-18,A person dressed as the Grinch
 Labour Ministry,1,oman,added,2026-12-22,2026-12-22,"Labour Ministry warns of service suspension over unpaid dues, violations"
 Executive Council,1,qatar,rejected,2026-12-20,2026-12-20,Qatar Hosts 97th Meeting of Executive Council of Arab Bureau of Education for Gulf States
 Qatar Financial,1,qatar,rejected,2026-12-17,2026-12-17,"National Day/ CEO of Qatar Financial Centre to QNA: National Day is Exceptional, Cherished Occasion to Reflect Qatar's Journey, Achievements"
+Transitional Sovereignty Council,1,qatar,rejected,2026-12-23,2026-12-23,HH the Amir Sends Condolences to Chairman of Transitional Sovereignty Council in Sudan
 Social Development,1,qatar,rejected,2026-12-05,2026-12-05,Doha Forum 2026: Minister of Social Development and Family Calls for Greater Inclusion of Women and Girls with Disabilities
 Hamad International Airport,1,qatar,rejected,2026-12-15,2026-12-15,Hamad International Airport shares baggage packing tips for holiday travellers
 Awqaf Ministry,1,qatar,rejected,2026-12-16,2026-12-16,Awqaf Ministry Performs 26 Cochlear Implant Surgeries for Children with Hearing Loss in Syria
 Houthi Group,1,saudi,rejected,2026-12-11,2026-12-11,"Coalition Announces Interception, Destruction of Two Drones Launched by Houthi Group Toward Riyadh Region, South of the Kingdom."
 Ebara Elliott Energy,1,bahrain,rejected,2026-12-04,2026-12-04,Ebara Elliott Energy secures compressor order for Brazil renewable fuels project
+Saudi Steel,1,saudi,rejected,2026-12-24,2026-12-24,Saudi Steel Pipe seals major Aramco supply order
 Dell Technologies,1,bahrain,rejected,2026-12-18,2026-12-18,"Inception42, Dell Technologies to explore AI solutions for industrial sector"
+Avalon Pharma,1,saudi,rejected,2026-12-24,2026-12-24,A strategic Saudi-Egyptian alliance: Avalon Pharma and Gennvax Egypt sign MoU
 European Commission,1,,rejected,2026-12-23,2026-12-23,Brussels moves to ‘reset’ ties with Israel
 Siemens Energy,1,saudi,rejected,2026-12-04,2026-12-04,Siemens Energy signs $1.5bn Saudi grid deal
 Oman Investment,1,oman,rejected,2026-12-17,2026-12-17,Oman Investment Authority launches third Spanish-Omani fund targeting $224mln
@@ -226,7 +230,6 @@ Sempra Infrastructure Partners,1,abudhabi,rejected,2026-11-14,2026-11-14,Sempra:
 Briefs Finance,1,abudhabi,rejected,2026-11-13,2026-11-13,Adnoc in talks to route more offshore crude to traders in 2027
 TIZA Global Mark Start of Construction,1,abudhabi,rejected,2026-11-13,2026-11-13,"Masdar, Citaglobal and TIZA Global Mark Start of Construction for Floating Solar Projects"
 Mekdam Holding,1,qatar,rejected,2026-11-13,2026-11-13,"Mekdam Holding, MEEZA and Quandela sign MoU to accelerate quantum computing deployment across Gulf"
-Avalon Pharma,1,saudi,rejected,2026-11-13,2026-11-13,Avalon Pharma maintains 2026 targets
 Quality Infrastructure for Sustainable Development,1,bahrain,rejected,2026-11-13,2026-11-13,UAE ranks fifth in Quality Infrastructure for Sustainable Development Index
 British Airways,1,bahrain,rejected,2026-11-13,2026-11-13,British Airways plane’s tail strikes runway during landing
 Thai Trade Center,1,dubai,rejected,2026-11-12,2026-11-12,Thai Trade Center Dubai launches new campaign 2m read
@@ -248,7 +251,6 @@ International Monetary Fund,1,oman,rejected,2026-11-02,2026-11-02,OCCI receives 
 Gateway Gulf Investment,1,bahrain,rejected,2026-11-02,2026-11-02,GOLDEN GATEWAY: HRH Prince Salman inaugurates Gateway Gulf Investment Forum 2026
 Fourth Qatar Real Estate,1,qatar,rejected,2026-11-01,2026-11-01,"Fourth Qatar Real Estate Forum Tops QAR 1 Billion in Sales, Doubles Last Year's Total"
 Secretary-General of Ministry,1,qatar,rejected,2026-11-01,2026-11-01,Secretary-General of Ministry of Foreign Affairs Meets Finland’s Under-Secretary of State for Foreign and Security Policy
-Woodside Energy,1,,rejected,2026-10-31,2026-10-31,QatarEnergy signs LNG purchase deal with Woodside Energy
 Met Department,1,kuwait,rejected,2026-10-30,2026-10-30,"Met Department warns of thundery rain, dust and rough seas"
 Sharjah Airport,1,northern,rejected,2026-10-29,2026-10-29,"Sharjah Airport plans integrated check-in, VIP services2m read"
 Estithmar Holding,1,qatar,rejected,2026-10-28,2026-10-28,Estithmar Holding Q.P.S.C. posts stronger Q3 earnings while advancing QAR 1.4bn in growth investments
@@ -283,7 +285,6 @@ Tahnoun International Airport,1,abudhabi,rejected,2026-10-14,2026-10-14,Al Ain I
 Bank of America,1,,rejected,2026-10-14,2026-10-14,US hits Bank of America with $1.2 billion fine1h ago1m read
 Industry Ministry,1,saudi,rejected,2026-10-14,2026-10-14,Industry Ministry issues 438 licenses in July
 WPC Energy,1,bahrain,rejected,2026-10-14,2026-10-14,SABIC highlights of cooperation at WPC Energy Congress 2026
-Saudi Steel,1,saudi,rejected,2026-10-14,2026-10-14,Saudi Steel Pipe wins key Aramco supply contract
 UN Human Rights Council,1,kuwait,rejected,2026-10-14,2026-10-14,Kuwait re-elected to UN Human Rights Council with 173 votes
 Jindal Steel,1,oman,added,2026-10-13,2026-10-13,Jindal Steel Oman and Oman Cement Company sign strategic partnership to advance sustainable cement production
 Al Yamamah Steel,1,saudi,rejected,2026-10-13,2026-10-13,Al Yamamah Steel’s contracts backlog hits SAR 1.1B: CEO
