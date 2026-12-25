@@ -1,0 +1,5 @@
+# Etihad Airways will launch a route between Abu Dhabi and Gothenburg in December 2026
+source: Air Journal
+url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc2tyNlE4djV5RWVkeURvN1ZZYjhSTVk5amswWkNRRDd2dmpwODRKbkQ4RWJLTGNEZWtiX0FtT0dycGdUU3lsQUNxQWJDZkxyQ1RWZFVDVTNCcDBocDNEV05mSDY5UXR3bUt4UXJ2RDlNMEtfV1NQb2pQTlZQbE11dWROVVFQaXdkbS1LZTJHcUV1emtVMi15TjVhazRRWTRFZERiVzVFU2V5M3ROeVh2S3gwRWxoZF9neUpXeHNjUEg3VlM5MVJ3ODI4QjE4eUhValpPTw?oc=5
+
+Etihad Airways will launch a route between Abu Dhabi and Gothenburg in December 2026    Air Journal

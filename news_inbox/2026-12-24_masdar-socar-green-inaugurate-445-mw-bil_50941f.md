@@ -1,0 +1,5 @@
+# Masdar, SOCAR Green inaugurate 445 MW Bilasuvar solar plant in Azerbaijan
+source: TradeArabia
+url: https://news.google.com/rss/articles/CBMisgFBVV95cUxQR0RmREZ3WjRHZ2VpNHoxeE8xbG51U19YVUVaLTFfOUNQbDI4RWhjQUY0ek44QnRKTlZpaFlnTVFPdEpzb0VlUGp4TDJtYzBqU09Ndm15RE81SGhKdmxkS3dZQUJVVmlMdzl4T2EyN09vS2pCTVRIX09YVXVROEt5RWN4ZVdrX29MYlpncHpVSEhweVZ0ZDZVLXByWmh2VGVDMEZJalpMY2IxZ1M4dzQzaWh3?oc=5
+
+Masdar, SOCAR Green inaugurate 445 MW Bilasuvar solar plant in Azerbaijan    TradeArabia

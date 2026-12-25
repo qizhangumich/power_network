@@ -1,0 +1,5 @@
+# Sinokor and Adnoc face further Hormuz blacklist additions as tanker attacks continue
+source: Lloyd's List
+url: https://news.google.com/rss/articles/CBMivgFBVV95cUxQMlFRTGpBZjZ3dnNma3NLTDRxLUlzbWhBa3A3TDNNU2ZkWGdUcExGTmU0U2FkVFFjUFExQWFWNTlLWFh3TGFNWDZmWnRrNHdHckZoZ2NXX1JubVdLV1Y0ekJJdlRFVGRMUmo3RFFKdE9MUUNhbldCRXpndnBVcmdwQ3dDWS1DdUV5TXlOYlpmTFVHVGZrcnh2NVpqTDVnUlhaUVVzLW56cGxndm5aS0RNOUxsRXo1T0RUdm5Nak13?oc=5
+
+Sinokor and Adnoc face further Hormuz blacklist additions as tanker attacks continue    Lloyd's List

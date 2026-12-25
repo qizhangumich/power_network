@@ -1,0 +1,5 @@
+# ACG Supports Etihad's Fleet Expansion with Lease of 2 Airbus A320neo Aircraft
+source: ASDNews
+url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUURnb19sMUd3X2tyT1F3U25GY19BelB0LXpwM2ZQa0lYYlVsZWEtU3ZZcnkxenNJUThhV09ZQUlqNlV3NmFjOGdTUzAwTXRvNVRVbTJ6SERyU1RnMGtIUzRjay1WMWZwRmZkYmt0Zy0xbVRPZjZUdHZ4WHg1bzFtOWxVMkMzSVNTdnYtNWdjQUViQWRMMkNHMDAxSjViNFFLdXUzaXIwb24zTDdxQzZiVVBOWWpPNV96UzgtT1RkdXk?oc=5
+
+ACG Supports Etihad's Fleet Expansion with Lease of 2 Airbus A320neo Aircraft    ASDNews

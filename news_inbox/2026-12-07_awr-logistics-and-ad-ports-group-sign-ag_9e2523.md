@@ -1,0 +1,5 @@
+# AWR Logistics and AD Ports Group sign agreement to strengthen automotive logistics capabilities at Fujairah Terminals
+source: Zawya
+url: https://news.google.com/rss/articles/CBMiiwJBVV95cUxNNlAxOHhqVmJvRllSbzJ0MVFFVTJ0RHI2VmxhNV95YXFUM2ZxZHB0bl9PZjMxU2E5alVxSURuS01fYXF5Z3E2X1lBS25yZGoyc0djWklnTzF5Rnd2Q1ZiUzVvVHQwbmRvdFhzTkNPcWtXWDBySzhmOFUwX0RwNjVlQTZYSFpIR2dSOFp3Q1VuQTRtYmhCb3o0UjNlQjlqTmxmQ1F6ckEtd3hlZXNDZ0hGQlphUXJHWGxLZEVobjB3WWdVc3JSMzhlVk5qQlFjWnVCMXFNOU1BSXdfSnFHR1VmeU5xYmM2RXRBWGZUc29RcXNGaWhocVRGRXZuOGpHakhGUTkzM0tvM2hFeVE?oc=5
+
+AWR Logistics and AD Ports Group sign agreement to strengthen automotive logistics capabilities at Fujairah Terminals    Zawya
