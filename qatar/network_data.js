@@ -310,6 +310,15 @@ const INSTITUTIONS = [
   {id:"al_jazi_real", n:"Al Jazi Real Estate Investment Company", s:"realestate", t:3, p:52, short:"Al Jazi Real Estate"},
   {id:"al_farman_investment", n:"Al Farman Investment and International Trading", s:"finance", t:3, p:50, short:"Al Farman Investment"},
   {id:"intl_financial_sec", n:"International Financial Securities", s:"finance", t:3, p:50, short:"Intl Financial Sec."},
+  {id:"ucc", n:"UCC Holding", s:"industry", t:3, p:64, short:"UCC Holding"},
+  {id:"aura", n:"Aura Group", s:"consumer_disc", t:3, p:58, short:"Aura Group"},
+  {id:"artic", n:"Al Rayyan Tourism Investment Company", s:"realestate", t:3, p:55, short:"ARTIC"},
+  {id:"jaidah_heavy_equip", n:"Jaidah Heavy Equipment", s:"industry", t:3, p:56, short:"Jaidah Heavy Equip."},
+  {id:"aba_medical", n:"Ali Bin Ali Medical W.L.L.", s:"health", t:3, p:57, short:"ABA Medical"},
+  {id:"nbk_heavy_equip", n:"Nasser Bin Khaled Heavy Equipment", s:"industry", t:3, p:55, short:"NBK Heavy Equip."},
+  {id:"nbk_service_ctrs", n:"Nasser Bin Khaled Service Centers", s:"industry", t:3, p:53, short:"NBK Service Ctrs"},
+  {id:"qatar_auto", n:"Qatar Automobile Company", s:"consumer_disc", t:3, p:55, short:"Qatar Auto Co."},
+  {id:"urbacon", n:"UrbaCon Trading & Contracting Company", s:"industry", t:3, p:56, short:"Urbacon"},
 ];
 
 const PEOPLE = [
@@ -2923,7 +2932,7 @@ const PEOPLE = [
   {id:"ye_im_g", n:"Yeşim Güra", t:2, p:52, s:"finance", roles:[
     ["qnb_finansbank","Board Member","board","v"]]},
   {id:"essa_al_kaldari", n:"Essa Al Kaldari", t:2, p:60, s:"realestate", roles:[
-    ["lusail_real_estate","Chief Executive Officer of Lusail Real Estate Development Company","executive","ns"]]},
+    ["lusail_real_estate","Chief Executive Officer of Lusail Real Estate Development Company (until 2018)","executive","ns","former:until May 2018"]]},
   {id:"yousef_bin_ali", n:"Yousef bin Ali Al-Khater", t:2, p:62, s:"health", roles:[
     ["qatar_red_crescent","President and Chairman of the Board of Directors","board","ns"]]},
   {id:"ibrahim_bin_hashim", n:"Ibrahim bin Hashim Al-Sada", t:2, p:60, s:"health", roles:[
@@ -3002,6 +3011,10 @@ const PEOPLE = [
     ["lst_qisi","Deputy Chairman","board","ns"]]},
   {id:"hamad_mubarak_al", n:"Hamad Mubarak Al-Hajri", t:2, p:60, s:"finance", roles:[
     ["x2_ventures","Lead Investor of X2 Ventures (Founder & CEO of Snoonu Group)","executive","ns"]]},
+  {id:"ahmed_aref", n:"Ahmed Aref", t:2, p:58, s:"gov", roles:[
+    ["difi","Director, Family Research & Policy, DIFI","executive","v"]]},
+  {id:"khalid_al_naama", n:"Khalid Al-Naama", t:2, p:58, s:"gov", roles:[
+    ["difi","Director, Advocacy and Outreach, DIFI","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -3183,6 +3196,15 @@ const OWNERSHIP = [
   ["al_jazi_real","alfaisal","subsidiary of Al Faisal Holding","ns"],
   ["al_farman_investment","alfaisal","subsidiary of Al Faisal Holding","ns"],
   ["intl_financial_sec","alfaisal","subsidiary of Al Faisal Holding","ns"],
+  ["ucc","pih","subsidiary","v"],
+  ["aura","pih","subsidiary","ns"],
+  ["artic","alfaisal","subsidiary","ns"],
+  ["jaidah_heavy_equip","al_jaidah","subsidiary","ns"],
+  ["aba_medical","ali_bin_ali","subsidiary","v"],
+  ["nbk_heavy_equip","nbk","subsidiary","ns"],
+  ["nbk_service_ctrs","nbk","subsidiary","ns"],
+  ["qatar_auto","nbk","subsidiary","ns"],
+  ["urbacon","ucc","subsidiary","ns"],
 ];
 
 const FAMILY = [
@@ -3327,4 +3349,8 @@ const AKA = {
   jaidah_energy:["ns"],
   al_jaidah:["Jaidah Group"],
   es_hailsat:["Qatar Satellite Company"],
+  aura:["AURA Lifestyle"],
+  jaidah_heavy_equip:["Jaidah Equipment"],
+  nbk_service_ctrs:["NBK Bosch"],
+  qatar_auto:["QAC"],
 };

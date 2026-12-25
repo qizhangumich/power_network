@@ -2400,6 +2400,7 @@ const PEOPLE = [
   {id:"nadeya_ahmed_aqeel", n:"Nadeya Ahmed Aqeel Mohamed Al Awadhi", t:2, p:58, s:"comm", roles:[
     ["lst_zainbh","Chief Legal, Regulatory & Compliance Officer","executive","v"]]},
   {id:"shaikh_abdulla_saleh", n:"Shaikh Abdulla Saleh Kamel", t:2, p:62, s:"finance", roles:[
+    ["dallah_albaraka_hldg","Chairman of the Board","board","v"],
     ["lst_barka","Chairman","board","v"]]},
   {id:"mohamed_ebrahim_alshroogi", n:"Mohamed Ebrahim Alshroogi", t:2, p:62, s:"finance", roles:[
     ["lst_barka","Vice Chairman","board","v"]]},
@@ -4280,6 +4281,16 @@ const PEOPLE = [
     ["doo","Chief Executive Officer & Co-Founder","executive","ns"]]},
   {id:"mohammed_alkhabbaz", n:"Mohammed Alkhabbaz", t:2, p:58, s:"tech", roles:[
     ["doo","Co-Founder","executive","ns"]]},
+  {id:"mohyedin_saleh_kamel", n:"Mohyedin Saleh Kamel", t:2, p:62, s:"finance", roles:[
+    ["dallah_albaraka_hldg","Vice Chairman of the Board","board","v"]]},
+  {id:"hadeel_saleh_kamel", n:"Hadeel Saleh Kamel", t:2, p:52, s:"finance", roles:[
+    ["dallah_albaraka_hldg","Board Member","board","v"]]},
+  {id:"abdulellah_sabahi", n:"Abdulellah Sabahi", t:2, p:52, s:"finance", roles:[
+    ["dallah_albaraka_hldg","Board Member","board","v"]]},
+  {id:"osama_baryyan", n:"Osama Baryyan", t:2, p:52, s:"finance", roles:[
+    ["dallah_albaraka_hldg","Board Member","board","v"]]},
+  {id:"abdulaziz_yamani", n:"Abdulaziz Yamani", t:2, p:60, s:"finance", roles:[
+    ["dallah_albaraka_hldg","Chief Executive Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [

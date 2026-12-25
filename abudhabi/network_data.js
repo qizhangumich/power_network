@@ -387,6 +387,14 @@ const INSTITUTIONS = [
   {id:"sweihan_pv_power", n:"Sweihan PV Power Company", s:"utilities", t:3, p:54, short:"Sweihan PV Power"},
   {id:"irh_global_trading", n:"IRH Global Trading", s:"energy", t:2, p:58, short:"IRH Global Trading"},
   {id:"ksh_investments", n:"KSH Investments", s:"finance", t:3, p:56, short:"KSH Investments"},
+  {id:"emirates_motor", n:"Emirates Motor Company", s:"consumer_disc", t:3, p:60, short:"Emirates Motor Co."},
+  {id:"eastern_motors", n:"Eastern Motors", s:"consumer_disc", t:3, p:55, short:"Eastern Motors"},
+  {id:"al_fahim_re", n:"Al Fahim Real Estate", s:"realestate", t:3, p:54, short:"Al Fahim RE"},
+  {id:"marjan_industrial", n:"MARJAN Industrial Development LLC", s:"energy", t:3, p:55, short:"Marjan Industrial"},
+  {id:"western_motors", n:"Western Motors", s:"consumer_disc", t:3, p:52, short:"Western Motors"},
+  {id:"bin_hamoodah_auto", n:"Bin Hamoodah Auto", s:"consumer_disc", t:3, p:54, short:"Bin Hamoodah Auto"},
+  {id:"hamoodah_sons_hldg", n:"Hamoodah Sons Holding", s:"conglomerate", t:3, p:54, short:"Hamoodah Sons Hldg"},
+  {id:"petromal", n:"Petromal", s:"energy", t:3, p:56, short:"Petromal"},
 ];
 
 const PEOPLE = [
@@ -459,6 +467,7 @@ const PEOPLE = [
   {id:"theyab", n:"H.H. Sheikh Theyab bin Mohamed bin Zayed Al Nahyan", t:0, p:91, s:"gov", roles:[
     ["prescourt","Deputy Chairman (Development & Fallen Heroes' Affairs)","political","v"],
     ["etihadrail","Chairman","board","v"],
+    ["eca","Chairman of the Board of Trustees","board","v"],
     ]},
   {id:"nahyan_bm", n:"H.H. Sheikh Nahyan bin Mubarak Al Nahyan", t:0, p:80, s:"gov", roles:[
     ["fedgov","Minister of Tolerance & Coexistence","political","v"],
@@ -589,6 +598,7 @@ const PEOPLE = [
     ["presight","Chairman","board","v"],
     ["space42","Chairman of the Board","board","v"],
     ["bayanat_ai","Chairman","board","v"],
+    ["eca","Member of the Board of Trustees (Chairman, Department of Health – Abu Dhabi)","board","v"],
     ]},
   {id:"sara_musallam", n:"Sara Awadh Musallam", t:1, p:84, s:"education", roles:[
     ["adek","Chairman","government","v"],
@@ -613,6 +623,7 @@ const PEOPLE = [
     ["miral","Chairman","board","v"],
     ["execcouncil","Member","political","v"],
     ["louvre","Chairman, Louvre Abu Dhabi / Chairman, DCT Abu Dhabi","board","v"],
+    ["image_nation_ad","Chairman","board","v"],
     ], note:"Brother of Khaldoon; controls the culture–tourism–real-estate triangle."},
   {id:"mugheer_khaili", n:"Dr. Mugheer Khamis Al Khaili", t:1, p:80, s:"gov", roles:[
     ["dcd","Chairman (–Jan 2026)","government","v","former:until Jan 2026"],
@@ -5908,6 +5919,54 @@ const PEOPLE = [
   {id:"mohammed_abdul_hamid", n:"Mohammed Abdul Hamid Mohammed Ismail Al Askar", t:2, p:58, s:"gov", roles:[
     ["adda","Director-General of Abu Dhabi Digital Authority","executive","v"],
     ]},
+  {id:"mariam_bint_mohamed", n:"Mariam bint Mohamed bin Zayed Al Nahyan", t:2, p:62, s:"gov", roles:[
+    ["eca","Member of the Board of Trustees (Chair of the Higher Committee)","board","v"],
+    ]},
+  {id:"shamsa_bint_mohamed", n:"Shamsa bint Mohamed bin Zayed Al Nahyan", t:2, p:52, s:"gov", roles:[
+    ["eca","Member of the Board of Trustees","board","v"],
+    ]},
+  {id:"mouteih_chaghlil", n:"Mouteih Chaghlil", t:2, p:58, s:"tech", roles:[
+    ["e_enterprise","Chief Cloud Officer","executive","v"],
+    ]},
+  {id:"saahil_malik", n:"Saahil Malik", t:2, p:46, s:"tech", roles:[
+    ["e_enterprise","VP of Strategy, Growth and Performance","executive","v"],
+    ]},
+  {id:"stephan_berner", n:"Stephan Berner", t:2, p:58, s:"tech", roles:[
+    ["e_enterprise","CEO, Help AG (an e& enterprise company)","executive","v"],
+    ]},
+  {id:"enrique_estalayo", n:"Enrique Estalayo", t:2, p:58, s:"tech", roles:[
+    ["e_enterprise","Senior Director, Digital Consulting and Strategic Deals","executive","v"],
+    ]},
+  {id:"ahmed_omer", n:"Ahmed Omer", t:2, p:46, s:"tech", roles:[
+    ["e_enterprise","VP of Customer Experience","executive","v"],
+    ]},
+  {id:"ahmed_al_hammadi", n:"Ahmed Al Hammadi", t:2, p:46, s:"tech", roles:[
+    ["e_enterprise","VP of Cloud & Digital Infrastructure","executive","v"],
+    ]},
+  {id:"alp_ba_r", n:"Alp Bağrıaçık", t:2, p:58, s:"tech", roles:[
+    ["e_enterprise","CEO, GlassHouse (an e& enterprise company)","executive","v"],
+    ]},
+  {id:"majd_coussa", n:"Majd Coussa", t:2, p:58, s:"tech", roles:[
+    ["e_enterprise","Acting Chief Revenue Officer","executive","v"],
+    ]},
+  {id:"nischal_kapoor", n:"Nischal Kapoor", t:2, p:58, s:"tech", roles:[
+    ["e_enterprise","Chief Revenue Officer","executive","v"],
+    ]},
+  {id:"yasser_helmy", n:"Yasser Helmy", t:2, p:46, s:"tech", roles:[
+    ["e_enterprise","VP of IoT, Systems Integration, and Sustainability","executive","v"],
+    ]},
+  {id:"haitham_afifi", n:"Haitham Afifi", t:2, p:58, s:"tech", roles:[
+    ["e_enterprise","Chief Financial Officer","executive","v"],
+    ]},
+  {id:"mariam_minhas", n:"Mariam Minhas", t:2, p:58, s:"tech", roles:[
+    ["e_enterprise","Chief Human Resources Officer","executive","v"],
+    ]},
+  {id:"wim_strydom", n:"Wim Strydom", t:2, p:58, s:"industry", roles:[
+    ["halcon","Vice President of Operations, HALCON","executive","v"],
+    ]},
+  {id:"talal_al_asmani", n:"Talal Al Asmani", t:2, p:46, s:"comm", roles:[
+    ["image_nation_ad","Head of Local Content","executive","v"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -6239,6 +6298,14 @@ const OWNERSHIP = [
   ["adnh","alphadhabi","majority shareholder","v"],
   ["sweihan_pv_power","ad_power","60% shareholder (JV with Marubeni 20%/JinkoSolar 20%); operates Noor Abu Dhabi","v"],
   ["irh_global_trading","irh","subsidiary","ns"],
+  ["emirates_motor","alfahim","subsidiary","v"],
+  ["eastern_motors","alfahim","subsidiary","v"],
+  ["al_fahim_re","alfahim","subsidiary","v"],
+  ["marjan_industrial","alfahim","subsidiary","v"],
+  ["western_motors","alfahim","subsidiary","ns"],
+  ["bin_hamoodah_auto","binhamoodah","subsidiary","ns"],
+  ["hamoodah_sons_hldg","binhamoodah","constituent holding company","ns"],
+  ["petromal","thenational","subsidiary","ns"],
 ];
 
 const FAMILY = [
@@ -6362,4 +6429,8 @@ const AKA = {
   ad_power:["ADPC"],
   sweihan_pv_power:["Noor Abu Dhabi SPV"],
   irh_global_trading:["IRHGT"],
+  emirates_motor:["EMC"],
+  marjan_industrial:["MARJAN"],
+  bin_hamoodah_auto:["Bin Hamoodah Automotive","BHA"],
+  petromal:["Petromal Sole Proprietorship LLC"],
 };

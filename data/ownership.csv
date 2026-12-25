@@ -327,3 +327,11 @@ ad_power,Abu Dhabi Power Corporation,adq,ADQ,wholly-owned subsidiary; holds 90.0
 adnh,Abu Dhabi National Hotels,alphadhabi,Alpha Dhabi Holding,majority shareholder,v
 sweihan_pv_power,Sweihan PV Power Company,ad_power,Abu Dhabi Power Corporation,60% shareholder (JV with Marubeni 20%/JinkoSolar 20%); operates Noor Abu Dhabi,v
 irh_global_trading,IRH Global Trading,irh,International Resources Holding PJSC,subsidiary,ns
+emirates_motor,Emirates Motor Company,alfahim,Al Fahim Group,subsidiary,v
+eastern_motors,Eastern Motors,alfahim,Al Fahim Group,subsidiary,v
+al_fahim_re,Al Fahim Real Estate,alfahim,Al Fahim Group,subsidiary,v
+marjan_industrial,MARJAN Industrial Development LLC,alfahim,Al Fahim Group,subsidiary,v
+western_motors,Western Motors,alfahim,Al Fahim Group,subsidiary,ns
+bin_hamoodah_auto,Bin Hamoodah Auto,binhamoodah,Bin Hamoodah Group,subsidiary,ns
+hamoodah_sons_hldg,Hamoodah Sons Holding,binhamoodah,Bin Hamoodah Group,constituent holding company,ns
+petromal,Petromal,thenational,The National,subsidiary,ns

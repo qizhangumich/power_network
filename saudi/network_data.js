@@ -644,6 +644,19 @@ const INSTITUTIONS = [
   {id:"nhc", n:"National Housing Company", s:"gov", t:2, p:54, short:"NHC"},
   {id:"sadafco", n:"Saudia Dairy and Foodstuff Company", s:"consumer_stap", t:3, p:58, short:"SADAFCO"},
   {id:"al_rajhi_takaful", n:"Al Rajhi Company for Cooperative Insurance", s:"finance", t:3, p:54, short:"Al Rajhi Takaful"},
+  {id:"mebco", n:"Middle East Batteries Company", s:"industry", t:3, p:56, short:"MEBCO"},
+  {id:"zamil_offshore_svcs", n:"Zamil Offshore Services Company", s:"energy", t:3, p:57, short:"Zamil Offshore Svcs"},
+  {id:"zamil_plastic", n:"Zamil Plastic Industries", s:"materials", t:3, p:56, short:"Zamil Plastic"},
+  {id:"arabian_amines", n:"Arabian Amines Company", s:"materials", t:3, p:55, short:"Arabian Amines Co"},
+  {id:"jaco_chemicals", n:"Juffali Arabian Chemical Company", s:"materials", t:3, p:58, short:"JACO Chemicals"},
+  {id:"jteco", n:"Juffali Technical Equipment Company", s:"industry", t:3, p:55, short:"JTECO"},
+  {id:"juffali_electro_mech", n:"Juffali Electro Mechanical", s:"industry", t:3, p:54, short:"Juffali Electro Mech"},
+  {id:"juffali_rental", n:"Juffali Rental Company", s:"consumer_disc", t:3, p:53, short:"Juffali Rental Co"},
+  {id:"al_jomaih_beverages", n:"Al Jomaih Beverages Company", s:"consumer_stap", t:3, p:57, short:"Al Jomaih Beverages"},
+  {id:"uci_al_jomaih", n:"United Company for Industry", s:"materials", t:3, p:56, short:"UCI (Al Jomaih)"},
+  {id:"al_jomaih_cans", n:"Al Jomaih Cans and Ends Making Plants Company", s:"materials", t:3, p:54, short:"Al Jomaih Cans&Ends"},
+  {id:"binzagr_logistics", n:"Binzagr Logistics Company", s:"industry", t:3, p:55, short:"Binzagr Logistics"},
+  {id:"naghi_motors", n:"Mohamed Yousuf Naghi Motors", s:"consumer_disc", t:3, p:58, short:"Naghi Motors"},
 ];
 
 const PEOPLE = [
@@ -1332,6 +1345,7 @@ const PEOPLE = [
   {id:"dr_paul_marshall", n:"Dr Paul Marshall", t:2, p:46, s:"realestate", roles:[
     ["neom","Head of Nature Region","executive","v"]]},
   {id:"majid_mufti", n:"Majid Mufti", t:2, p:60, s:"realestate", roles:[
+    ["nif","NEOM Investment Fund CEO","executive","v"],
     ["neom","NEOM Investment Fund CEO","executive","v"]]},
   {id:"vishal_wanchoo", n:"Vishal Wanchoo", t:2, p:60, s:"realestate", roles:[
     ["neom","OXAGON CEO","executive","v"]]},
@@ -3515,6 +3529,7 @@ const PEOPLE = [
   {id:"osamah_basamh", n:"Osamah Basamh", t:2, p:52, s:"consumer_stap", roles:[
     ["basamh","Board Member","board","ns"]]},
   {id:"saied_ahmed_basamh", n:"Saied Ahmed Basamh", t:2, p:52, s:"consumer_stap", roles:[
+    ["sadafco","Vice Chairman","board","v"],
     ["basamh","Board Member","board","ns"]]},
   {id:"saad_bin_abdullah", n:"Saad bin Abdullah Alkhorayef", t:2, p:62, s:"industry", roles:[
     ["alkhorayef_2","Chairman","board","v"]]},
@@ -5029,6 +5044,32 @@ const PEOPLE = [
     ["madinah_chamber","Board Member","board","v"]]},
   {id:"nayef_al_hazmi", n:"Nayef Al-Hazmi", t:2, p:58, s:"gov", roles:[
     ["madinah_chamber","Secretary General","executive","ns"]]},
+  {id:"hamad_sabah_al", n:"Hamad Sabah Al-Ahmad Al-Sabah", t:2, p:62, s:"consumer_stap", roles:[
+    ["sadafco","Chairman","board","v"]]},
+  {id:"sabah_mohammed_abdulaziz", n:"Sabah Mohammed Abdulaziz Al-Sabah", t:2, p:52, s:"consumer_stap", roles:[
+    ["sadafco","Board Member (Independent)","board","v"]]},
+  {id:"ahmed_mohammed_hamed", n:"Ahmed Mohammed Hamed Al-Marzouki", t:2, p:52, s:"consumer_stap", roles:[
+    ["sadafco","Board Member","board","v"]]},
+  {id:"mussad_abdullah_abdulaziz", n:"Mussad Abdullah Abdulaziz Al-Nassar", t:2, p:52, s:"consumer_stap", roles:[
+    ["sadafco","Board Member (Executive)","board","v"]]},
+  {id:"hani_abdulaziz_ahmed", n:"Hani Abdulaziz Ahmed Saab", t:2, p:52, s:"consumer_stap", roles:[
+    ["sadafco","Board Member","board","v"]]},
+  {id:"ihab_ibrahim_mohamed", n:"Ihab Ibrahim Mohamed Osman", t:2, p:52, s:"consumer_stap", roles:[
+    ["sadafco","Board Member","board","v"]]},
+  {id:"essam_saleh_ahmed", n:"Essam Saleh Ahmed Al-Thukair", t:2, p:62, s:"consumer_stap", roles:[
+    ["sadafco","Board Member (chairs Remuneration & Nomination Committee)","board","v"]]},
+  {id:"faisal_hamad_al", n:"Faisal Hamad Al-Ayyar", t:2, p:52, s:"consumer_stap", roles:[
+    ["sadafco","Board Member","board","v"]]},
+  {id:"patrick_stillhart", n:"Patrick Stillhart", t:2, p:60, s:"consumer_stap", roles:[
+    ["sadafco","Chief Executive Officer","executive","v"]]},
+  {id:"subir_dhawan", n:"Subir Dhawan", t:2, p:58, s:"consumer_stap", roles:[
+    ["sadafco","Chief Financial Officer","executive","v"]]},
+  {id:"sultan_al_ghamdi", n:"Sultan Al-Ghamdi", t:2, p:58, s:"consumer_stap", roles:[
+    ["sadafco","Chief Legal GRC Officer and Board Secretary","executive","v"]]},
+  {id:"ahmed_alomair", n:"Ahmed Alomair", t:2, p:58, s:"consumer_disc", roles:[
+    ["adeera","Chief Brands Officer","executive","v"]]},
+  {id:"michael_shannon", n:"Michael Shannon", t:2, p:58, s:"consumer_disc", roles:[
+    ["adeera","Chief Operating Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -5493,6 +5534,19 @@ const OWNERSHIP = [
   ["alesayi_electronics","alesayi","electronics distribution arm of Alesayi Holding (TCL/Hoover/Whirlpool partner)","ns"],
   ["initial_saudi","alesayi","Alesayi Holding acquired 85% stake (Sept 2023); parent of Initial Facilities Management and Workforce Saudia","ns"],
   ["erada_adv_projects","alesayi","technology-solutions subsidiary of Alesayi Holding (with sub-units E2/Enjaz/Masaar)","ns"],
+  ["mebco","zamil","portfolio company","v"],
+  ["zamil_offshore_svcs","zamil","portfolio company","v"],
+  ["zamil_plastic","zamil","subsidiary","v"],
+  ["arabian_amines","zamil","portfolio company","v"],
+  ["jaco_chemicals","juffali","portfolio company","v"],
+  ["jteco","juffali","subsidiary","v"],
+  ["juffali_electro_mech","juffali","subsidiary","v"],
+  ["juffali_rental","juffali","subsidiary","v"],
+  ["al_jomaih_beverages","al_jomaih","subsidiary","v"],
+  ["uci_al_jomaih","al_jomaih","subsidiary","v"],
+  ["al_jomaih_cans","al_jomaih","subsidiary","v"],
+  ["binzagr_logistics","binzagr","subsidiary","v"],
+  ["naghi_motors","naghi","subsidiary","v"],
 ];
 
 const FAMILY = [
@@ -5693,4 +5747,9 @@ const AKA = {
   saudi_bus_machines:["SBM"],
   zamil_air_cond:["ZAC"],
   initial_saudi:["ISG"],
+  juffali_rental:["JRC"],
+  al_jomaih_beverages:["ABC"],
+  uci_al_jomaih:["UCI"],
+  al_jomaih_cans:["CMP"],
+  binzagr_logistics:["BLC"],
 };
