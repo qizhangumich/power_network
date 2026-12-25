@@ -1723,6 +1723,7 @@ eddy_farhat,Eddy Farhat,e_capital,,Executive Director - CVC,executive,v
 mohammed_humooda_ali,Mohammed Humooda Ali Binhamouda Aldhaheri,binhamoodah,,Board Member,board,v
 hamad_ghanim_ali,Hamad Ghanim Ali Binhamooda Aldhaheri,binhamoodah,,Board Member,board,v
 ali_hamooda_ali,Ali Hamooda Ali Bin Hamooda Aldhaheri,binhamoodah,,Board Member,board,v
+ali_hamooda_ali,Ali Hamooda Ali Bin Hamooda Aldhaheri,bin_hamoodah_auto,,Chairman,board,v
 fayez_al_abeini,Fayez Al Abeini,binhamoodah,,Independent Board Member,board,v
 moncef_ben_hamida,Moncef Ben Hamida,binhamoodah,,General Manager,executive,v
 yaqdhan_al_sadoon,Yaqdhan Al Sadoon,binhamoodah,,Group Legal Director,executive,v
@@ -2198,3 +2199,6 @@ haitham_afifi,Haitham Afifi,e_enterprise,,Chief Financial Officer,executive,v
 mariam_minhas,Mariam Minhas,e_enterprise,,Chief Human Resources Officer,executive,v
 wim_strydom,Wim Strydom,halcon,,"Vice President of Operations, HALCON",executive,v
 talal_al_asmani,Talal Al Asmani,image_nation_ad,,Head of Local Content,executive,v
+mohammad_ghazi_al,Mohammad Ghazi Al Momani,emirates_motor,,General Manager,executive,ns
+eyas_alhomouz,Eyas Alhomouz,petromal,,CEO,executive,ns
+ahmed_mansour,Ahmed Mansour,ksh_investments,,CEO and Managing Director,executive,ns

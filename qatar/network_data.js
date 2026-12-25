@@ -498,6 +498,8 @@ const PEOPLE = [
   {id:"mansoor_alkhater_qfc", n:"Mansoor Rashid Al-Khater", t:2, p:70, s:"finance", roles:[
     ["qfc","Chief Executive Officer","executive","v"]]},
   {id:"moutaz", n:"Moutaz Al-Khayyat", t:2, p:72, s:"conglomerate", roles:[
+    ["aura","Group Chairman","board","ns"],
+    ["ucc","Chairman","board","v"],
     ["assets","Chairman","board","v"],
     ["lst_igrd","Chairman","board","v"],
     ["pih","Chairman","board","v"],
@@ -939,6 +941,7 @@ const PEOPLE = [
   {id:"gokhan_ozkan", n:"Gokhan Ozkan", t:2, p:46, s:"conglomerate", roles:[
     ["aamal","General Manager of Aamal Medical","executive","v"]]},
   {id:"ramez_al_khayyat", n:"Ramez Al-Khayyat", t:2, p:52, s:"consumer_stap", roles:[
+    ["ucc","President & Group CEO","executive","v"],
     ["assets","President","executive","v"],
     ["assets","Vice Chairman","board","v"],
     ["pih","President & Group CEO","executive","v"],
@@ -1636,6 +1639,7 @@ const PEOPLE = [
   {id:"mohammad_ramahi", n:"Mohammad Ramahi", t:2, p:52, s:"conglomerate", roles:[
     ["alfaisal","Board Member and Group Chief Financial Officer","board","ns"]]},
   {id:"tarek_mahmoud_el", n:"Tarek Mahmoud El Sayed", t:2, p:52, s:"conglomerate", roles:[
+    ["artic","CEO and Managing Director","executive","ns"],
     ["alfaisal","Director and Chief Operating Officer","board","ns"]]},
   {id:"saleh_bin_mohammed", n:"Saleh bin Mohammed Al Nabit", t:2, p:52, s:"finance", roles:[
     ["psa_qatar","President (–May 2024; PSA dissolved, succeeded by National Planning Council)","executive","v","former:until May 2024"],
@@ -2030,6 +2034,7 @@ const PEOPLE = [
   {id:"leandro_mereu", n:"Leandro Mereu", t:2, p:60, s:"conglomerate", roles:[
     ["pih","Group CEO UCC Mining","executive","v"]]},
   {id:"boyd_henry_merett", n:"Boyd Henry Merett", t:2, p:60, s:"conglomerate", roles:[
+    ["urbacon","Group CEO","executive","v"],
     ["pih","Group CEO UCC Contracting","executive","v"]]},
   {id:"ibrahim_janahi", n:"Ibrahim Janahi", t:2, p:58, s:"health", roles:[
     ["sidra","Chief Medical Officer","executive","v"]]},
@@ -3015,6 +3020,14 @@ const PEOPLE = [
     ["difi","Director, Family Research & Policy, DIFI","executive","v"]]},
   {id:"khalid_al_naama", n:"Khalid Al-Naama", t:2, p:58, s:"gov", roles:[
     ["difi","Director, Advocacy and Outreach, DIFI","executive","v"]]},
+  {id:"monzer_abdel_samad", n:"Monzer Abdel Samad", t:2, p:46, s:"health", roles:[
+    ["aba_medical","General Manager","executive","ns"]]},
+  {id:"eyad_rashid", n:"Eyad Rashid", t:2, p:46, s:"industry", roles:[
+    ["nbk_heavy_equip","General Manager","executive","ns"]]},
+  {id:"ihab_el_feky", n:"Ihab El Feky", t:2, p:58, s:"industry", roles:[
+    ["nbk_service_ctrs","Chief Operations Officer – Auto","executive","ns"]]},
+  {id:"frank_zauner", n:"Frank Zauner", t:2, p:46, s:"consumer_disc", roles:[
+    ["qatar_auto","General Manager","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

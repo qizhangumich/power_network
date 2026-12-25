@@ -2853,6 +2853,10 @@ const PEOPLE = [
     ["lst_argan","Independent Director","board","ns"]]},
   {id:"mark_mortensen", n:"Mark Mortensen", t:2, p:58, s:"education", roles:[
     ["insead","Associate Dean, Middle East Campus","executive","v"]]},
+  {id:"musaed_al_yaseen", n:"Musaed Al-Yaseen", t:2, p:46, s:"education", roles:[
+    ["scientific_center","General Manager","executive","v"]]},
+  {id:"mohammad_al_sanousi", n:"Mohammad Al Sanousi", t:2, p:46, s:"education", roles:[
+    ["scientific_center","Deputy General Manager","executive","v"]]},
 ];
 
 const OWNERSHIP = [

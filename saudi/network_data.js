@@ -2563,6 +2563,7 @@ const PEOPLE = [
   {id:"mansour_al_sagheer", n:"Mansour Al-Sagheer", t:2, p:62, s:"consumer_stap", roles:[
     ["lst_6050","Chairman of the Board (2026–)","board","v"]]},
   {id:"mohamed_yousuf_naghi", n:"Mohamed Yousuf Naghi", t:2, p:62, s:"conglomerate", roles:[
+    ["naghi_motors","Chairman","board","ns"],
     ["jeddah_chamber","Chairman of the Board of Directors","board","ns"],
     ["naghi","Chairman","board","v"]]},
   {id:"yaser_yousuf_naghi", n:"Yaser Yousuf Naghi", t:2, p:62, s:"conglomerate", roles:[
@@ -5070,6 +5071,8 @@ const PEOPLE = [
     ["adeera","Chief Brands Officer","executive","v"]]},
   {id:"michael_shannon", n:"Michael Shannon", t:2, p:58, s:"consumer_disc", roles:[
     ["adeera","Chief Operating Officer","executive","v"]]},
+  {id:"david_mcgoldrick", n:"David McGoldrick", t:2, p:60, s:"consumer_disc", roles:[
+    ["naghi_motors","Managing Director","executive","v"]]},
 ];
 
 const OWNERSHIP = [

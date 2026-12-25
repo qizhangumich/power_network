@@ -4809,6 +4809,7 @@ const PEOPLE = [
     ]},
   {id:"ali_hamooda_ali", n:"Ali Hamooda Ali Bin Hamooda Aldhaheri", t:2, p:52, s:"conglomerate", roles:[
     ["binhamoodah","Board Member","board","v"],
+    ["bin_hamoodah_auto","Chairman","board","v"],
     ]},
   {id:"fayez_al_abeini", n:"Fayez Al Abeini", t:2, p:52, s:"conglomerate", roles:[
     ["binhamoodah","Independent Board Member","board","v"],
@@ -5966,6 +5967,15 @@ const PEOPLE = [
     ]},
   {id:"talal_al_asmani", n:"Talal Al Asmani", t:2, p:46, s:"comm", roles:[
     ["image_nation_ad","Head of Local Content","executive","v"],
+    ]},
+  {id:"mohammad_ghazi_al", n:"Mohammad Ghazi Al Momani", t:2, p:46, s:"consumer_disc", roles:[
+    ["emirates_motor","General Manager","executive","ns"],
+    ]},
+  {id:"eyas_alhomouz", n:"Eyas Alhomouz", t:2, p:60, s:"energy", roles:[
+    ["petromal","CEO","executive","ns"],
+    ]},
+  {id:"ahmed_mansour", n:"Ahmed Mansour", t:2, p:60, s:"finance", roles:[
+    ["ksh_investments","CEO and Managing Director","executive","ns"],
     ]},
 ];
 
