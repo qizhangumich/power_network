@@ -1,0 +1,5 @@
+# Adnoc L&S to acquire 4 LPG-carrying tankers worth around Dh1.9 billion
+source: Khaleej Times
+url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc0V1OXNhcm9vYzRYTlEwaWtGMzRFeHoxdUd0R0tiNUNTcUhWM2dlNWpQSkFfMllyYVNWMmlZYTlJeWJoVlpqZms1ZWx6ZElQZHlPWVRmdzVPX05GNjF5OThDNzBKamdSZEJvMTNpZksyenlja2RrVHZzcFFMU2x3UW9QczBOYVpDOVNz0gGTAUFVX3lxTE9uV3lYWjZtbUF1eXBPazA5Zl9lU2tIS05oX1N4cjVqdHpCTmNPenR0cWphcDZYUmNVVmpFZFZzOER2WkdCUDdDRDhqSDBmYzdINzZDMDlOdTBVRWVQSUVwYmJQN3RZdW11M0VvcTN1M0lUR0MyQU5HcjhBbW44emxpXzdWSndpYktROHVid2xzY3dDZw?oc=5
+
+Adnoc L&S to acquire 4 LPG-carrying tankers worth around Dh1.9 billion    Khaleej Times

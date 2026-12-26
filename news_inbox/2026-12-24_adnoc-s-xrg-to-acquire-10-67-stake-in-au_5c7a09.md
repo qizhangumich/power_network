@@ -1,0 +1,5 @@
+# ADNOC's XRG to acquire 10.67% stake in Australia's Browse gas project
+source: Khaleej Times
+url: https://news.google.com/rss/articles/CBMipgFBVV95cUxOamc2SUFabDAzMWJZelB0VzNOR05VZnk4U2Z0VmttX29aQ0VIalB2cUtfN3JJRkMwRnZQN1BjYzZrSjdQRE1Eei1aWW92VUtpRDZvRXdxNlA2MU5QRE5jNHBMek1FeV82OHZiTkdWbTd4V2NNUjJQanFJWEVJbFVza0JnbTZ2RFhlWmt4NDBsWWhOUWtIeFNyLXFvNGwwM2lHS2ItRW530gGuAUFVX3lxTFBRZEM0RkNJNXcwdzByRGtJZWRFY0hpenBKbHJXalVVZnowclZ3SW1Edk9IenoweW4tcWZTTVh4MElXSkI5RmR2cnZXYzBuX0ZWTmJmZnB0MXlHdDBaZmxYYmZ1YU1USU91aWY5RTJ5d213aF90aHJaV3A2UGJzZ3ZpVmltemdncEhZQ0Vrc1g2SnhuR3dYMlNnS01ZTE5OcVZLc2d3SWtDWF9KUUlXQQ?oc=5
+
+ADNOC's XRG to acquire 10.67% stake in Australia's Browse gas project    Khaleej Times

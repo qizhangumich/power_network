@@ -1,0 +1,5 @@
+# Former AD Ports boss leads takeover of old employer Gulf Energy Maritime
+source: TradeWinds News
+url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeExtbm9KMXZWR1V1aDNwYXAtbzZhQncxUDVHTkxlRUdxUmtoY1B3ZnBkQlo5ZjBPTmhRM2dfU2M5Z0U0emxfZ0tuc296b0NISGdqLU44YWFlbVpnWTZnamJMWXQ0UHVWdUQ1QmVLNVVTT0g1TjUwbUpFemZ5MC1yX0l5UmdMc293czNzNHNyRVpsQnpqOHF4WWJtYkdESkRDZE4wLS1LT1NkZGxjTWZlZUNnOHB5Smc0S0JrVWVfOG8?oc=5
+
+Former AD Ports boss leads takeover of old employer Gulf Energy Maritime    TradeWinds News
