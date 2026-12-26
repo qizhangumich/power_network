@@ -127,12 +127,12 @@ const INSTITUTIONS = [
   {id:"lst_mcde", n:"Muscat City Desalination Company SAOG", s:"utilities", t:2, p:50, short:"MCDE"},
   {id:"lst_mgmc", n:"Muscat Gases Company SAOG", s:"materials", t:2, p:50, short:"MGMC"},
   {id:"lst_mtmi", n:"Muscat Thread Mills SAOG", s:"materials", t:2, p:50, short:"MTMI"},
-  {id:"lst_ndti", n:"The National Detergent Company SAOG", s:"materials", t:2, p:50, short:"NDTI"},
+  {id:"lst_ndti", n:"The National Detergent Company SAOG", s:"materials", t:2, p:54, short:"NDTI"},
   {id:"lst_liva", n:"Liva Group SAOG", s:"finance", t:2, p:60, short:"Liva Group SAOG"},
   {id:"lst_oeti", n:"Oman Education & Training Investment Company SAOG", s:"industry", t:2, p:50, short:"OETI"},
   {id:"lst_opci", n:"Omani Packaging Company SAOG", s:"materials", t:2, p:50, short:"OPCI"},
-  {id:"lst_oqic", n:"Oman Qatar Insurance Company SAOG", s:"finance", t:2, p:50, short:"OQIC"},
-  {id:"lst_orci", n:"Oman Refreshment Company SAOG", s:"consumer_stap", t:2, p:50, short:"ORCI"},
+  {id:"lst_oqic", n:"Oman Qatar Insurance Company SAOG", s:"finance", t:2, p:54, short:"OQIC"},
+  {id:"lst_orci", n:"Oman Refreshment Company SAOG", s:"consumer_stap", t:2, p:56, short:"ORCI"},
   {id:"lst_somp", n:"Shell Oman Marketing Company SAOG (Preferred)", s:"energy", t:2, p:50, short:"SOMP"},
   {id:"lst_nfci", n:"National Finance Company SAOG", s:"finance", t:2, p:50, short:"NFCI"},
   {id:"lst_amci", n:"Al Maha Ceramics SAOG", s:"materials", t:2, p:50, short:"AMCI"},
@@ -2229,7 +2229,7 @@ const PEOPLE = [
   {id:"khalid_abdullah_al_b", n:"Khalid Abdullah Al-Eisri", t:2, p:60, s:"finance", roles:[
     ["lst_aaic","Chief Executive Officer","executive","ns"]]},
   {id:"shabir_moosa_abdullah", n:"Shabir Moosa Abdullah Al-Yousef", t:2, p:62, s:"finance", roles:[
-    ["lst_amci","Deputy Chairman","board","ns"],
+    ["lst_amci","Deputy Chairman","board","v"],
     ["lst_aaic","Deputy Chairman","board","ns"]]},
   {id:"fahar_bin_fatik", n:"Fahar bin Fatik Al-Said", t:2, p:52, s:"finance", roles:[
     ["lst_aaic","Director","board","ns"]]},
@@ -2692,7 +2692,7 @@ const PEOPLE = [
   {id:"mohammed_mahmood_al", n:"Mohammed Mahmood Al Balushi", t:2, p:60, s:"energy", roles:[
     ["lst_somp","Chief Executive Officer (Managing Director since 2016)","executive","ns"]]},
   {id:"masoud_al_harthy", n:"Masoud Al Harthy", t:2, p:62, s:"materials", roles:[
-    ["lst_amci","Chairman","board","ns"]]},
+    ["lst_amci","Chairman","board","v"]]},
   {id:"rajeev_ranjan_singh", n:"Rajeev Ranjan Singh", t:2, p:60, s:"materials", roles:[
     ["lst_amci","Chief Executive Officer","executive","ns"]]},
   {id:"pramod_kumar_hiran", n:"Pramod Kumar Hiran", t:2, p:62, s:"finance", roles:[
