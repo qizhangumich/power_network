@@ -304,6 +304,9 @@ const INSTITUTIONS = [
   {id:"oq_alt_energy", n:"OQ Alternative Energy", s:"energy", t:2, p:58, short:"OQ Alt. Energy"},
   {id:"ocs_infotech", n:"OCS Infotech", s:"tech", t:3, p:50, short:"OCS Infotech"},
   {id:"abq_education", n:"ABQ Education Group", s:"education", t:3, p:52, short:"ABQ Education Group"},
+  {id:"ria_oman", n:"Research and Innovation Authority", s:"gov", t:1, p:66, short:"RIA Oman"},
+  {id:"numa_health", n:"Numa Health", s:"health", t:3, p:55, short:"Numa Health"},
+  {id:"omsb", n:"Oman Medical Specialty Board", s:"education", t:2, p:58, short:"OMSB"},
 ];
 
 const PEOPLE = [
@@ -567,6 +570,7 @@ const PEOPLE = [
     ["oia","Manager - Economic Diversification Investments","executive","v"],
     ["asyad","Board Member","board","v"]]},
   {id:"dr_musallam_mahad", n:"Dr. Musallam Mahad Qatan", t:2, p:62, s:"industry", roles:[
+    ["lst_oqic","Deputy Chairman of the Board","board","v"],
     ["asyad_ports","Chairman","board","v"],
     ["asyad","Chairman","board","v"]]},
   {id:"saif_said_al", n:"Saif Said Al Hamhami", t:2, p:62, s:"industry", roles:[
@@ -876,6 +880,7 @@ const PEOPLE = [
   {id:"cinzia_faris", n:"Cinzia Farisè", t:2, p:62, s:"industry", roles:[
     ["lst_ocai","Chairperson","board","v"]]},
   {id:"mohamed_al_lawati", n:"Mohamed Al Lawati", t:2, p:62, s:"industry", roles:[
+    ["lst_ndti","Chairman","board","v"],
     ["lst_ocai","Vice Chairperson","board","v"]]},
   {id:"sayyid_shabib_al", n:"Sayyid Shabib Al Busaidi", t:2, p:52, s:"industry", roles:[
     ["spf","Deputy CEO for Social Protection Affairs","executive","ns"],
@@ -1504,6 +1509,7 @@ const PEOPLE = [
   {id:"mohamed_musa_al", n:"Mohamed Musa Al-Yousef", t:2, p:62, s:"conglomerate", roles:[
     ["al_yousef","Chairman","board","v"]]},
   {id:"faisal_mohamed_al", n:"Faisal Mohamed Al-Yousef", t:2, p:58, s:"conglomerate", roles:[
+    ["lst_mfci","Chairman","board","ns"],
     ["lst_nbii","Vice Chairman","board","ns"],
     ["lst_aaic","Director","board","ns"],
     ["al_yousef","Chief Operating Officer and Director","executive","v"]]},
@@ -1707,6 +1713,7 @@ const PEOPLE = [
   {id:"laila_bint_ahmed", n:"Laila bint Ahmed Al Najjar", t:2, p:58, s:"gov", roles:[
     ["min_social_dev","Minister","executive","v"]]},
   {id:"ghada_mohammed_al", n:"Ghada Mohammed Al Yousef", t:2, p:52, s:"conglomerate", roles:[
+    ["lst_ndti","Deputy Chairman","board","v"],
     ["al_yousef","Board Member","board","ns"]]},
   {id:"abdul_latheef_uppala", n:"Abdul Latheef Uppala", t:2, p:60, s:"health", roles:[
     ["badr_al_samaa","Managing Director","executive","v"]]},
@@ -2222,6 +2229,7 @@ const PEOPLE = [
   {id:"khalid_abdullah_al_b", n:"Khalid Abdullah Al-Eisri", t:2, p:60, s:"finance", roles:[
     ["lst_aaic","Chief Executive Officer","executive","ns"]]},
   {id:"shabir_moosa_abdullah", n:"Shabir Moosa Abdullah Al-Yousef", t:2, p:62, s:"finance", roles:[
+    ["lst_amci","Deputy Chairman","board","ns"],
     ["lst_aaic","Deputy Chairman","board","ns"]]},
   {id:"fahar_bin_fatik", n:"Fahar bin Fatik Al-Said", t:2, p:52, s:"finance", roles:[
     ["lst_aaic","Director","board","ns"]]},
@@ -2617,6 +2625,88 @@ const PEOPLE = [
     ["zawawi_minerals","Board Member","board","ns"]]},
   {id:"rama_ramachandran", n:"Rama Ramachandran", t:2, p:60, s:"materials", roles:[
     ["zawawi_minerals","Chief Executive Officer","executive","ns"]]},
+  {id:"ghalib_al_maamari", n:"Ghalib Al Maamari", t:2, p:60, s:"energy", roles:[
+    ["oq_alt_energy","Acting Chief Executive Officer","executive","v"]]},
+  {id:"rene_kofod_olsen", n:"Rene Kofod-Olsen", t:2, p:60, s:"energy", roles:[
+    ["topaz_energy","Chief Executive Officer","executive","ns"]]},
+  {id:"martin_helweg", n:"Martin Helweg", t:2, p:58, s:"energy", roles:[
+    ["topaz_energy","Chief Operating Officer","executive","ns"]]},
+  {id:"robert_desai", n:"Robert Desai", t:2, p:58, s:"energy", roles:[
+    ["topaz_energy","Chief Commercial Officer","executive","ns"]]},
+  {id:"hicham_hachkal", n:"Hicham Hachkal", t:2, p:58, s:"energy", roles:[
+    ["topaz_energy","HR Director","executive","ns"]]},
+  {id:"mehdi_bin_mohammed", n:"Mehdi bin Mohammed Al Abduwani", t:2, p:60, s:"industry", roles:[
+    ["national_ferries","Chief Executive Officer","executive","ns"]]},
+  {id:"vairali_mehta", n:"Vairali Mehta", t:2, p:58, s:"health", roles:[
+    ["muscat_pharmacy","Chief Operating Officer","executive","ns"]]},
+  {id:"faisal_al_balushi", n:"Faisal Al-Balushi", t:2, p:46, s:"health", roles:[
+    ["muscat_pharmacy","Head of People and Culture","executive","ns"]]},
+  {id:"humayun_kabir", n:"Humayun Kabir", t:2, p:60, s:"education", roles:[
+    ["abq_education","Chief Executive Officer","executive","v"]]},
+  {id:"anu_cherian_philip", n:"Anu Cherian Philip", t:2, p:46, s:"tech", roles:[
+    ["ocs_infotech","General Manager","executive","ns"]]},
+  {id:"balwinder_singh_panesar", n:"Balwinder Singh Panesar", t:2, p:62, s:"utilities", roles:[
+    ["lst_mcde","Chairman of the Board (temporary)","board","v"]]},
+  {id:"syahrunizam_bin_samsudin", n:"Syahrunizam bin Samsudin", t:2, p:62, s:"utilities", roles:[
+    ["lst_mcde","Deputy Chairman of the Board (temporary)","board","v"]]},
+  {id:"mohammed_bin_yahya", n:"Mohammed bin Yahya bin Mohammed Al-Kamali", t:2, p:52, s:"utilities", roles:[
+    ["lst_mcde","Board Member (elected AGM 23 March 2025)","board","v"]]},
+  {id:"megumi_kikuta", n:"Megumi Kikuta", t:2, p:60, s:"utilities", roles:[
+    ["lst_mcde","Chief Executive Officer (effective 1 May 2025)","executive","ns"]]},
+  {id:"omar_ahmed_salim", n:"Omar Ahmed Salim Qatan", t:2, p:62, s:"materials", roles:[
+    ["lst_mgmc","Chairman","board","ns"]]},
+  {id:"khaldoun_dib", n:"Khaldoun Dib", t:2, p:60, s:"materials", roles:[
+    ["lst_mgmc","Chief Executive Officer (appointed effective 9 April 2026)","executive","ns"]]},
+  {id:"mukhtar_hasan", n:"Mukhtar Hasan", t:2, p:62, s:"materials", roles:[
+    ["lst_mtmi","Chairman","board","ns"]]},
+  {id:"balachandran_t_chatoth", n:"Balachandran T Chatoth", t:2, p:62, s:"materials", roles:[
+    ["lst_mtmi","Deputy Chairman","board","ns"]]},
+  {id:"mithilesh_kumar_singh", n:"Mithilesh Kumar Singh", t:2, p:46, s:"materials", roles:[
+    ["lst_mtmi","General Manager","executive","ns"]]},
+  {id:"murali_sundar", n:"Murali Sundar", t:2, p:60, s:"materials", roles:[
+    ["lst_ndti","Chief Executive Officer","executive","ns"]]},
+  {id:"major_general_ret", n:"Major General (Ret.) Hassan bin Ihsan bin Naseeb Al-Naseeb", t:2, p:62, s:"industry", roles:[
+    ["lst_oeti","Chairman of the Board","board","v"]]},
+  {id:"jamal_bin_saeed", n:"Jamal bin Saeed bin Rajab Al-Ojeili", t:2, p:62, s:"industry", roles:[
+    ["lst_oeti","Vice Chairman of the Board","board","v"]]},
+  {id:"anis_mohammed_marhoun", n:"Anis Mohammed Marhoun Al-Mamaari", t:2, p:60, s:"industry", roles:[
+    ["lst_oeti","Chief Executive Officer","executive","ns"]]},
+  {id:"surya_arora", n:"Surya Arora", t:2, p:60, s:"materials", roles:[
+    ["lst_opci","Chief Executive Officer","executive","ns"]]},
+  {id:"h_ramakrishnan", n:"H. Ramakrishnan", t:2, p:46, s:"materials", roles:[
+    ["lst_opci","General Manager & Company Secretary","executive","ns"]]},
+  {id:"salem_khalaf_al", n:"Salem Khalaf Al Mannai", t:2, p:62, s:"finance", roles:[
+    ["lst_oqic","Chairman of the Board of Directors","board","v"]]},
+  {id:"hasan_al_lawati", n:"Hasan Al-Lawati", t:2, p:60, s:"finance", roles:[
+    ["lst_oqic","Chief Executive Officer","executive","ns"]]},
+  {id:"buti_obaid_al", n:"Buti Obaid Al Mulla", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_orci","Chairman of the Board","board","v"]]},
+  {id:"hamoud_ahmed_mohamed", n:"Hamoud Ahmed Mohamed Al Hinai", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_orci","Vice Chairman of the Board","board","v"]]},
+  {id:"youssef_ezzikhe", n:"Youssef Ezzikhe", t:2, p:60, s:"consumer_stap", roles:[
+    ["lst_orci","Chief Executive Officer","executive","v"]]},
+  {id:"walid_abdul_hadi", n:"Walid Abdul Hadi Hamad", t:2, p:62, s:"energy", roles:[
+    ["lst_somp","Chairman of the Board","board","ns"]]},
+  {id:"ghalib_fawzi_salim", n:"Ghalib Fawzi Salim Al Busaidy", t:2, p:62, s:"energy", roles:[
+    ["lst_somp","Deputy Chairman of the Board","board","ns"]]},
+  {id:"mohammed_mahmood_al", n:"Mohammed Mahmood Al Balushi", t:2, p:60, s:"energy", roles:[
+    ["lst_somp","Chief Executive Officer (Managing Director since 2016)","executive","ns"]]},
+  {id:"masoud_al_harthy", n:"Masoud Al Harthy", t:2, p:62, s:"materials", roles:[
+    ["lst_amci","Chairman","board","ns"]]},
+  {id:"rajeev_ranjan_singh", n:"Rajeev Ranjan Singh", t:2, p:60, s:"materials", roles:[
+    ["lst_amci","Chief Executive Officer","executive","ns"]]},
+  {id:"pramod_kumar_hiran", n:"Pramod Kumar Hiran", t:2, p:62, s:"finance", roles:[
+    ["lst_mfci","Deputy Chairman of the Board","board","ns"]]},
+  {id:"bikram_singh_rishi", n:"Bikram Singh Rishi", t:2, p:60, s:"finance", roles:[
+    ["lst_mfci","Chief Executive Officer","executive","ns"]]},
+  {id:"shankar_sharma", n:"Shankar Sharma", t:2, p:60, s:"finance", roles:[
+    ["lst_mfci","Deputy Chief Executive Officer - Finance (effective 1 May 2023)","executive","ns"]]},
+  {id:"rajesh_bansal", n:"Rajesh Bansal", t:2, p:58, s:"finance", roles:[
+    ["lst_mfci","Chief Financial Officer (effective 3 September 2023)","executive","ns"]]},
+  {id:"said_mohamed_ahmed", n:"Said Mohamed Ahmed Al Harthy", t:2, p:62, s:"materials", roles:[
+    ["lst_ochl","Chairman","board","v"]]},
+  {id:"shabir_moosa_al", n:"Shabir Moosa Al Yousuf", t:2, p:62, s:"materials", roles:[
+    ["lst_ochl","Deputy Chairman","board","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2823,6 +2913,7 @@ const OWNERSHIP = [
   ["oq_alt_energy","oq","wholly-owned OQ Group subsidiary; Oman's designated national champion for renewable energy","ns"],
   ["ocs_infotech","zubair","digitization/IT arm of The Zubair Corporation","ns"],
   ["abq_education","zubair","education arm of The Zubair Corporation (operates three international schools in Oman)","ns"],
+  ["ria_oman","com_om","regulated_by","v"],
 ];
 
 const FAMILY = [
@@ -2939,4 +3030,6 @@ const AKA = {
   takamul_invest:["Takamul"],
   national_ferries:["NFC"],
   oq_alt_energy:["OQAE"],
+  ria_oman:["RIA"],
+  numa_health:["NMC Oman"],
 };

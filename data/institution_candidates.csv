@@ -1,4 +1,6 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
+Tangkulo Deepwater Gas Development,2,abudhabi,pending,2026-12-21,2026-12-21,Mubadala Energy takes Final Investment Decision as operator of Indonesia’s Tangkulo Deepwater Gas Development
+Tripoli International Airport,2,bahrain,pending,2026-12-25,2026-12-25,Libya reopens Tripoli International Airport after more than 12-year closure
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
 Abu Dhabi Investment,4,abudhabi,rejected,2026-09-28,2026-10-11,A subsidiary holds the shares behind Abu Dhabi Investment Authority’s Eikon Therapeutics (EIKN) stake.
@@ -11,7 +13,6 @@ Space42 Partners,3,abudhabi,rejected,2026-12-07,2026-12-07,Space42 Partners with
 Meteorology Department,3,qatar,rejected,2026-12-08,2026-12-24,Meteorology Department warns of poor horizontal visibility
 Action Energy,3,kuwait,added,2026-12-20,2026-12-21,"Action Energy secures preliminary approval for UAE, China expansion"
 AWR Logistics,3,dubai,added,2026-12-07,2026-12-07,AWR Logistics and AD Ports Group to Strengthen Automotive Logistics at Fujairah Terminals
-Abha International Airport,3,saudi,rejected,2026-10-08,2026-10-08,Saudi Arabia: Attacks target facilities at Abha International Airport and King Khalid International Airport
 Civil Defence and Ambulance Authority,3,oman,added,2026-10-14,2026-10-14,HM inaugurates new identity of Civil Defence and Ambulance Authority
 Hanwha Systems,3,abudhabi,rejected,2026-09-17,2026-09-17,Hanwha Systems to work with UAE’s Edge Group on integrated air defense network
 QNB Capital,3,qatar,added,2026-09-29,2026-09-30,QNB Capital acts as global coordinator on Qatar’s $3bn dual-tranche bond issuance
@@ -27,6 +28,7 @@ SNB Capital,3,saudi,added,2026-09-03,2026-09-05,SNB Capital North America Index 
 La Renon Healthcare,2,abudhabi,rejected,2026-12-18,2026-12-18,"Blackstone, ADIA compete in final round for La Renon Healthcare stake sale"
 Essar Group,2,abudhabi,rejected,2026-12-23,2026-12-23,Abu Dhabi’s IRH to invest $1.25 billion in Essar Group's energy business
 Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-14,DEWA Picks Masdar for $2.98 Billion Solar Park Phase Pairing 3.2 GW of PV With 9.6 GWh of Storage
+Adnoc Logistics,2,abudhabi,rejected,2026-12-25,2026-12-25,Adnoc Logistics & Services to Invest $525 Million in Four Vessels
 Essar Energy,2,abudhabi,rejected,2026-12-24,2026-12-24,IRH Global Trading to invest $1.25 billion in Essar Energy Platform
 Space42 and HERE Technologies,2,abudhabi,rejected,2026-12-16,2026-12-19,Space42 and HERE Technologies Team Up on HD Maps for Self-Driving Cars
 Operator Of Tangkulo Deepwater Gas Development,2,abudhabi,rejected,2026-12-21,2026-12-21,Mubadala Energy Takes FID As Operator Of Tangkulo Deepwater Gas Development In Indonesia
@@ -191,6 +193,7 @@ Al Seer Marine,1,abudhabi,added,2026-12-14,2026-12-14,Abu Dhabi's Al Seer Marine
 Singapore Airlines,1,,rejected,2026-12-16,2026-12-16,Middle East flights: Singapore Airlines and Cathay Pacific extend suspensions
 Mexico City,1,oman,rejected,2026-12-18,2026-12-18,A person dressed as the Grinch holds a gingerbread man decoration amid Christmas lights at Zocalo Square in Mexico City. - AFP
 Labour Ministry,1,oman,added,2026-12-22,2026-12-22,"Labour Ministry warns of service suspension over unpaid dues, violations"
+Municipal Council,1,oman,rejected,2026-12-25,2026-12-25,Oman goes to polls to elect Municipal Council members on Sunday
 Executive Council,1,qatar,rejected,2026-12-20,2026-12-20,Qatar Hosts 97th Meeting of Executive Council of Arab Bureau of Education for Gulf States
 Qatar Financial,1,qatar,rejected,2026-12-17,2026-12-17,"National Day/ CEO of Qatar Financial Centre to QNA: National Day is Exceptional, Cherished Occasion to Reflect Qatar's Journey, Achievements"
 Transitional Sovereignty Council,1,qatar,rejected,2026-12-23,2026-12-23,HH the Amir Sends Condolences to Chairman of Transitional Sovereignty Council in Sudan
@@ -198,16 +201,16 @@ Social Development,1,qatar,rejected,2026-12-05,2026-12-05,Doha Forum 2026: Minis
 Hamad International Airport,1,qatar,rejected,2026-12-15,2026-12-15,Hamad International Airport shares baggage packing tips for holiday travellers
 Awqaf Ministry,1,qatar,rejected,2026-12-16,2026-12-16,Awqaf Ministry Performs 26 Cochlear Implant Surgeries for Children with Hearing Loss in Syria
 Houthi Group,1,saudi,rejected,2026-12-11,2026-12-11,"Coalition Announces Interception, Destruction of Two Drones Launched by Houthi Group Toward Riyadh Region, South of the Kingdom."
-Ebara Elliott Energy,1,bahrain,rejected,2026-12-04,2026-12-04,Ebara Elliott Energy secures compressor order for Brazil renewable fuels project
 Saudi Steel,1,saudi,rejected,2026-12-24,2026-12-24,Saudi Steel Pipe seals major Aramco supply order
 Dell Technologies,1,bahrain,rejected,2026-12-18,2026-12-18,"Inception42, Dell Technologies to explore AI solutions for industrial sector"
 Avalon Pharma,1,saudi,rejected,2026-12-24,2026-12-24,A strategic Saudi-Egyptian alliance: Avalon Pharma and Gennvax Egypt sign MoU
+Abha International Airport,1,saudi,rejected,2026-12-25,2026-12-25,Saudi Arabia awards new Abha International Airport PPP project
 European Commission,1,,rejected,2026-12-23,2026-12-23,Brussels moves to ‘reset’ ties with Israel
-Siemens Energy,1,saudi,rejected,2026-12-04,2026-12-04,Siemens Energy signs $1.5bn Saudi grid deal
 Oman Investment,1,oman,rejected,2026-12-17,2026-12-17,Oman Investment Authority launches third Spanish-Omani fund targeting $224mln
 OPEC Fund,1,kuwait,rejected,2026-12-05,2026-12-05,"Kuwait's ambassador to Austria, OPEC Fund chief discuss cooperation"
 Bank of England,1,kuwait,rejected,2026-12-15,2026-12-15,UK unemployment unexpectedly rises ahead of Bank of England rate decision
-Adnoc Logistics,1,abudhabi,rejected,2026-12-02,2026-12-02,Adnoc Logistics & Services swoops on Sinokor VLCCs amid Iran war squeeze
+Ebara Elliott Energy,1,bahrain,rejected,2026-12-04,2026-12-04,Ebara Elliott Energy secures compressor order for Brazil renewable fuels project
+Siemens Energy,1,saudi,rejected,2026-12-04,2026-12-04,Siemens Energy signs $1.5bn Saudi grid deal
 Taweelah C Power,1,abudhabi,rejected,2026-12-01,2026-12-01,Linklaters advises TAQA on landmark US$2.1bn Taweelah C Power Project in Abu Dhabi
 Communications and Information Technology,1,qatar,rejected,2026-12-01,2026-12-01,Minister of Communications and Information Technology Discusses PP-26 Outcomes with ITU Secretary-General
 UAE Ministry,1,,rejected,2026-12-01,2026-12-01,UAE postpones new music-licensing fees for businesses due to start December 1
@@ -225,7 +228,6 @@ Commerce Ministry,1,oman,rejected,2026-11-19,2026-11-19,"ROP, Commerce Ministry 
 Mubadala and Centerbridge Partners,1,abudhabi,rejected,2026-11-17,2026-11-17,Mubadala and Centerbridge Partners Move to Acquire Canaccord Genuity Wealth Business in the UK and Crown World
 Space42 and IEC Telecom,1,abudhabi,rejected,2026-11-16,2026-11-16,Space42 and IEC Telecom open a new chapter for L-band
 ADNOC Partners,1,abudhabi,rejected,2026-11-16,2026-11-16,ADNOC Partners With OpenAI and G42 to Expand AI in Energy Operations
-Municipal Council,1,oman,rejected,2026-11-15,2026-11-15,Contract signed to provide technical services for Municipal Council elections
 Sempra Infrastructure Partners,1,abudhabi,rejected,2026-11-14,2026-11-14,Sempra: Sale Of 45% Stake In Sempra Infrastructure Partners To KKR-Led Consortium Completed
 Briefs Finance,1,abudhabi,rejected,2026-11-13,2026-11-13,Adnoc in talks to route more offshore crude to traders in 2027
 TIZA Global Mark Start of Construction,1,abudhabi,rejected,2026-11-13,2026-11-13,"Masdar, Citaglobal and TIZA Global Mark Start of Construction for Floating Solar Projects"

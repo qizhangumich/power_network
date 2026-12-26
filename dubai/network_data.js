@@ -319,6 +319,15 @@ const INSTITUTIONS = [
   {id:"takaful_emarat", n:"Takaful Emarat Insurance PJSC", s:"finance", t:3, p:52, short:"Takaful Emarat"},
   {id:"daman_inv", n:"Daman Investments PSC", s:"finance", t:3, p:50, short:"Daman Inv"},
   {id:"al_mal_capital", n:"Al Mal Capital PSC", s:"finance", t:3, p:54, short:"Al Mal Capital"},
+  {id:"natl_univ_dubai", n:"National University of Dubai", s:"education", t:2, p:64, short:"Natl Univ Dubai"},
+  {id:"hbmsu", n:"Hamdan Bin Mohammed Smart University", s:"education", t:2, p:58, short:"HBMSU"},
+  {id:"buid", n:"British University in Dubai", s:"education", t:3, p:56, short:"BUiD"},
+  {id:"didi", n:"Dubai Institute of Design and Innovation", s:"education", t:3, p:52, short:"DIDI"},
+  {id:"jumeira_univ", n:"Jumeira University", s:"education", t:3, p:50, short:"Jumeira Univ"},
+  {id:"arn", n:"Arabian Radio Network", s:"comm", t:2, p:58, short:"ARN"},
+  {id:"kch_dubai", n:"King's College Hospital London - Dubai", s:"health", t:3, p:56, short:"KCH Dubai"},
+  {id:"saudi_german_hosp", n:"Saudi German Hospital Dubai", s:"health", t:3, p:56, short:"Saudi German Hosp"},
+  {id:"mbrf", n:"Mohammed bin Rashid Al Maktoum Knowledge Foundation", s:"gov", t:2, p:58, short:"MBRF"},
 ];
 
 const PEOPLE = [
@@ -1294,6 +1303,7 @@ const PEOPLE = [
   {id:"mohamed_alshamari", n:"Mohamed Alshamari", t:2, p:60, s:"health", roles:[
     ["aster","Chief Executive Officer, Aster Hospitals & Clinics, KSA","executive","v"]]},
   {id:"kumar_k_v", n:"Kumar K V", t:2, p:58, s:"health", roles:[
+    ["bits_pilani_dubai","Associate Dean - Infrastructure & Planning","executive","ns"],
     ["aster","Group Chief Information Officer","executive","v"]]},
   {id:"faisal_juma_khalfan", n:"Faisal Juma Khalfan Belhoul", t:2, p:52, s:"gov", roles:[
     ["dubaichambers","Member of the Board","board","v"]]},
@@ -3639,6 +3649,38 @@ const PEOPLE = [
     ["al_mal_capital","Vice Chairman and Chief Executive Officer (2003–April 2026)","executive","ns","former:until Apr 2026"]]},
   {id:"ahmed_khizer_khan", n:"Ahmed Khizer Khan", t:2, p:60, s:"finance", roles:[
     ["daman_inv","Chief Executive Officer","executive","ns"]]},
+  {id:"essam_mohamed", n:"Essam Mohamed", t:2, p:60, s:"health", roles:[
+    ["al_ittihad_ids","Group Chief Executive Officer, Mubadala Bio","executive","v"]]},
+  {id:"hamad_husein_al", n:"Hamad Husein Al Marzooqi", t:2, p:60, s:"health", roles:[
+    ["al_ittihad_ids","Deputy Chief Executive Officer, Mubadala Bio","executive","v"]]},
+  {id:"atif_azeem", n:"Atif Azeem", t:2, p:58, s:"health", roles:[
+    ["al_ittihad_ids","Chief Financial Officer, Mubadala Bio","executive","v"]]},
+  {id:"khalid_abdallah_al", n:"Khalid Abdallah Al-Kaf", t:2, p:46, s:"health", roles:[
+    ["al_ittihad_ids","General Manager, Pharma Logistics (incl. IDS)","executive","v"]]},
+  {id:"majid_saif_al", n:"Majid Saif Al Ghurair", t:2, p:60, s:"materials", roles:[
+    ["gulf_extrusions","Managing Director","executive","v"]]},
+  {id:"swarnalatha_rajaguru", n:"Swarnalatha Rajaguru", t:2, p:58, s:"education", roles:[
+    ["bits_pilani_dubai","Associate Dean - Admissions & Marketing","executive","ns"]]},
+  {id:"shashank_khurana", n:"Shashank Khurana", t:2, p:58, s:"education", roles:[
+    ["bits_pilani_dubai","Associate Dean, International Programmes and Collaboration Division","executive","ns"]]},
+  {id:"r_karthikeyan", n:"R. Karthikeyan", t:2, p:58, s:"education", roles:[
+    ["bits_pilani_dubai","Associate Dean, Faculty Affairs Division","executive","ns"]]},
+  {id:"prakash_kumar_b", n:"Prakash Kumar B.G.", t:2, p:58, s:"education", roles:[
+    ["bits_pilani_dubai","Associate Dean - Administration","executive","ns"]]},
+  {id:"trupti_swarup_gokhale", n:"Trupti Swarup Gokhale", t:2, p:58, s:"education", roles:[
+    ["bits_pilani_dubai","Associate Dean, Alumni Relations","executive","ns"]]},
+  {id:"s_ramachandran", n:"S. Ramachandran", t:2, p:58, s:"education", roles:[
+    ["bits_pilani_dubai","Associate Dean, Academic Graduate Studies and Research","executive","ns"]]},
+  {id:"a_somasundaram", n:"A. Somasundaram", t:2, p:58, s:"education", roles:[
+    ["bits_pilani_dubai","Associate Dean, Academic Undergraduate Studies Division","executive","ns"]]},
+  {id:"gomathi_bhavani_rajagopalan", n:"Gomathi Bhavani Rajagopalan", t:2, p:58, s:"education", roles:[
+    ["bits_pilani_dubai","Associate Dean, Practice School and Industry Engagement","executive","ns"]]},
+  {id:"geetha_kannan", n:"Geetha Kannan", t:2, p:58, s:"education", roles:[
+    ["bits_pilani_dubai","Associate Dean, Student Welfare Division","executive","ns"]]},
+  {id:"v_ramgopal_rao", n:"V. Ramgopal Rao", t:2, p:58, s:"education", roles:[
+    ["bits_pilani_dubai","Group Vice-Chancellor, BITS Pilani","executive","ns"]]},
+  {id:"kumar_mangalam_birla", n:"Kumar Mangalam Birla", t:2, p:52, s:"education", roles:[
+    ["bits_pilani_dubai","Chancellor, BITS Pilani","board","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3822,6 +3864,13 @@ const OWNERSHIP = [
   ["dubaiinv","dubaiholding","wholly owned","v"],
   ["dubai_residential","dubai_asset_mgmt","subsidiary","v"],
   ["al_mal_capital","dubaiinv","majority-owned subsidiary (83.95%)","v"],
+  ["natl_univ_dubai","dxbgov","founded_by","v"],
+  ["hbmsu","dxbgov","founded_by","v"],
+  ["buid","dxbgov","founded_by","v"],
+  ["didi","tecom","subsidiary","v"],
+  ["arn","arab_media","subsidiary","v"],
+  ["kch_dubai","al_tayer","subsidiary","v"],
+  ["mbrf","dxbgov","founded_by","v"],
 ];
 
 const FAMILY = [
@@ -3965,4 +4014,9 @@ const AKA = {
   kelix_bio:["KELIX bio"],
   dubai_civil_defence:["CDGC","DCD"],
   daman_inv:["Daman"],
+  natl_univ_dubai:["NUD","Dubai National University"],
+  hbmsu:["Hamdan Bin Mohammed e-University"],
+  jumeira_univ:["Jumeira - The Professions University"],
+  saudi_german_hosp:["SGH Dubai"],
+  mbrf:["Mohammed bin Rashid Al Maktoum Foundation"],
 };

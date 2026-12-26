@@ -253,6 +253,9 @@ const INSTITUTIONS = [
   {id:"souq_al_jubail", n:"Souq Al Jubail", s:"consumer_stap", t:3, p:54, short:"Souq Al Jubail"},
   {id:"mantis_sharjah", n:"Mantis Sharjah", s:"consumer_disc", t:3, p:52, short:"Mantis Sharjah"},
   {id:"bnw_developments", n:"BNW Developments", s:"realestate", t:3, p:56, short:"BNW Developments"},
+  {id:"sharjah_24", n:"Sharjah 24", s:"comm", t:3, p:52, short:"Sharjah 24"},
+  {id:"sih", n:"Sharjah Institute for Heritage", s:"gov", t:2, p:56, short:"SIH"},
+  {id:"au_medical_center", n:"Ajman University Medical Center", s:"health", t:2, p:56, short:"AU Medical Center"},
 ];
 
 const PEOPLE = [
@@ -340,6 +343,7 @@ const PEOPLE = [
   {id:"alhamoudi_foiz", n:"Capt. Salem Al Hamoudi", t:2, p:60, s:"energy", roles:[
     ["fujoilzone","Director","executive","v"]]},
   {id:"alsuwaidi_sewa", n:"Saeed Sultan Al Suwaidi", t:2, p:64, s:"utilities", roles:[
+    ["sharjah_holding","Board Member","board","v"],
     ["sewa","Chairman","board","v"]]},
   {id:"abdullah_mubarak_sp", n:"Lt. Gen. Abdullah Mubarak bin Amer", t:1, p:72, s:"gov", roles:[
     ["shj_execco","Member (Commander-in-Chief of Sharjah Police)","board","v"],
@@ -400,6 +404,7 @@ const PEOPLE = [
   {id:"sheikh_khalid_bin", n:"Sheikh Khalid Bin Issam Al Qassimi", t:2, p:52, s:"industry", roles:[
     ["airarabia","Independent Director","board","v"]]},
   {id:"waleed_al_sayegh", n:"Waleed Al Sayegh", t:2, p:52, s:"industry", roles:[
+    ["sharjah_holding","Chairman of the Board","board","v"],
     ["bank_of_sharjah","Director","board","v"],
     ["airarabia","Independent Member","board","v"]]},
   {id:"matar_al_blooshi", n:"Matar Al Blooshi", t:2, p:52, s:"industry", roles:[
@@ -2110,6 +2115,14 @@ const PEOPLE = [
     ["fujairah_building_indust","Chief Executive Officer","executive","ns"]]},
   {id:"souhil_garouge", n:"Souhil Garouge", t:2, p:60, s:"finance", roles:[
     ["sharjah_insurance","Chief Executive Officer and General Manager","executive","ns"]]},
+  {id:"sherif_ragab", n:"Sherif Ragab", t:2, p:62, s:"realestate", roles:[
+    ["sharjah_holding","Acting Vice Chairman","board","v"]]},
+  {id:"waseem_rabbah", n:"Waseem Rabbah", t:2, p:52, s:"realestate", roles:[
+    ["sharjah_holding","Board Member","board","v"]]},
+  {id:"walid_al_hashimi", n:"Walid Al Hashimi", t:2, p:60, s:"realestate", roles:[
+    ["sharjah_holding","Chief Executive Officer","executive","v"]]},
+  {id:"mohammed_al_dukmawi", n:"Mohammed Al Dukmawi", t:2, p:52, s:"realestate", roles:[
+    ["sharjah_holding","Board Secretary","board","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2248,6 +2261,9 @@ const OWNERSHIP = [
   ["rafid","sharjah_asset_mgmt","subsidiary","v"],
   ["souq_al_jubail","sharjah_asset_mgmt","subsidiary","v"],
   ["mantis_sharjah","shurooq","joint venture","ns"],
+  ["sharjah_24","sgmb","subsidiary","v"],
+  ["sih","shjgov","subsidiary","v"],
+  ["au_medical_center","ajman_university","subsidiary","v"],
 ];
 
 const FAMILY = [
@@ -2407,4 +2423,5 @@ const AKA = {
   rak_academy:["Ras Al Khaimah Academy"],
   beam_education:["BEAM"],
   mantis_sharjah:["Mantis Hotels Sharjah JV"],
+  au_medical_center:["AUMC"],
 };
