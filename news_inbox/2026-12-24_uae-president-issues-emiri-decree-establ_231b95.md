@@ -1,0 +1,5 @@
+# UAE President issues Emiri decree establishing Abu Dhabi… | 24/12/2026
+source: mohamedbinzayed.ae
+url: https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaDdHelVBMjF2LWVqR0FMTDhLTUFxcHd2bFM2OXN4NTZfYjhCS0hiRnlOTjEwM1Myc19tYXdiMGtUZ1I2WHhSQ2VNNU1VTDZVVzktTDRKMDZLMmpYR01UZEZQbkJUWlZRMVJlSTVvMmNvMXdvLXQ1MjZaSFFOa0gzWll4VC1iMVFsTm94bDdRYmlfMFJiNWc5RzFrTzRVNUFSckdHakN6amhiOXVFdHhaOWVzNzNqODIzcjBRRHlTNThsRGIwQzlYamo2aEI5dVFvaWUwZ3FTb0M?oc=5
+
+UAE President issues Emiri decree establishing Abu Dhabi… | 24/12/2026    mohamedbinzayed.ae
