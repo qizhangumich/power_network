@@ -351,6 +351,7 @@ const PEOPLE = [
     ["difc","President","political","v"]],
     note:"Dubai's financial-markets czar: DIFC, the IPO program and federal finance."},
   {id:"ahmed_saeed", n:"H.H. Sheikh Ahmed bin Saeed Al Maktoum", t:0, p:92, s:"industry", roles:[
+    ["natl_univ_dubai","Chairman of the Board of Trustees","board","v"],
     ["dwtca","Chairman","board","v"],
     ["dh_investments","Chairman","board","v"],
     ["dhre","Chairman","board","v"],
@@ -377,6 +378,7 @@ const PEOPLE = [
     ["dubaiholding","Chairman","board","v"]],
     note:"The aviation patriarch — Emirates, the airport system and the emirate's biggest bank."},
   {id:"ahmed_moh", n:"H.H. Sheikh Ahmed bin Mohammed Al Maktoum", t:0, p:84, s:"comm", roles:[
+    ["mbrf","Chairman","board","v"],
     ["execco","Deputy Chairman","board","v"],
     ["dxbgov","Second Deputy Ruler of Dubai","political","v"],
     ["dxbgov","Chairman, Dubai Media Council","government","v"]]},
@@ -398,6 +400,7 @@ const PEOPLE = [
     ["dewa","Managing Director & CEO","executive","v"],
     ["enoc","Chairman","board","v"]]},
   {id:"mattar_tayer", n:"Mattar Al Tayer", t:1, p:78, s:"gov", roles:[
+    ["hbmsu","Chairman of the Board of Trustees/Governors","board","v"],
     ["dubai_future_fdn","Board Member (Chairman and Executive Director, RTA)","board","v"],
     ["execco","Member (Director General of RTA)","board","v"],
     ["lst_salik","Chairman","board","v"],
@@ -975,6 +978,7 @@ const PEOPLE = [
   {id:"salem_al_sharhan", n:"Salem Al Sharhan", t:2, p:52, s:"finance", roles:[
     ["difc","Board Member (DIFC Authority Board of Directors)","board","v"]]},
   {id:"khalfan_belhoul", n:"Khalfan Belhoul", t:2, p:52, s:"finance", roles:[
+    ["hbmsu","Board of Trustees Member","board","ns"],
     ["dubai_sports_council","Vice Chairman","board","v"],
     ["dubai_future_fdn","Chief Executive Officer","executive","v"],
     ["difc","Board Member (DIFC Authority Board of Directors)","board","v"]]},
@@ -1785,6 +1789,7 @@ const PEOPLE = [
   {id:"khalifa_al_zaffin", n:"Khalifa Al Zaffin", t:2, p:62, s:"gov", roles:[
     ["dubai_south","Executive Chairman","board","v"]]},
   {id:"raja_easa_al", n:"Raja Easa Al Gurg", t:2, p:62, s:"conglomerate", roles:[
+    ["hbmsu","Deputy Chairperson of the Board of Trustees","board","v"],
     ["heriot_watt_dubai","Pro-Chancellor","board","v"],
     ["scientechnic","Chairperson & Managing Director, ESAG (parent group of Scientechnic)","board","ns"],
     ["univ_of_dubai","Vice Chairperson, Board of Trustees","board","ns"],
@@ -3681,6 +3686,12 @@ const PEOPLE = [
     ["bits_pilani_dubai","Group Vice-Chancellor, BITS Pilani","executive","ns"]]},
   {id:"kumar_mangalam_birla", n:"Kumar Mangalam Birla", t:2, p:52, s:"education", roles:[
     ["bits_pilani_dubai","Chancellor, BITS Pilani","board","ns"]]},
+  {id:"victor_van_der", n:"Victor Van der Chijs", t:2, p:58, s:"education", roles:[
+    ["natl_univ_dubai","President (inaugural)","executive","v"]]},
+  {id:"mansoor_al_awar", n:"Mansoor Al Awar", t:2, p:58, s:"education", roles:[
+    ["hbmsu","Chancellor","executive","v"]]},
+  {id:"jamal_bin_huwaireb", n:"Jamal bin Huwaireb", t:2, p:60, s:"gov", roles:[
+    ["mbrf","Chief Executive Officer / Managing Director","executive","v"]]},
 ];
 
 const OWNERSHIP = [

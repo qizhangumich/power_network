@@ -256,6 +256,15 @@ const INSTITUTIONS = [
   {id:"sharjah_24", n:"Sharjah 24", s:"comm", t:3, p:52, short:"Sharjah 24"},
   {id:"sih", n:"Sharjah Institute for Heritage", s:"gov", t:2, p:56, short:"SIH"},
   {id:"au_medical_center", n:"Ajman University Medical Center", s:"health", t:2, p:56, short:"AU Medical Center"},
+  {id:"sifs", n:"Sharjah Islamic Financial Services LLC", s:"finance", t:3, p:54, short:"SIFS"},
+  {id:"nbf_fin_services", n:"NBF Financial Services FZC", s:"finance", t:3, p:52, short:"NBF Fin Services"},
+  {id:"nbf_capital", n:"NBF Capital Limited", s:"finance", t:3, p:52, short:"NBF Capital"},
+  {id:"nbf_markets", n:"NBF Markets (Cayman) Limited", s:"finance", t:3, p:50, short:"NBF Markets"},
+  {id:"twin_towns_mktg", n:"Twin Towns Marketing Management Company", s:"finance", t:3, p:50, short:"Twin Towns Mktg"},
+  {id:"emirates_lebanon_bk", n:"Emirates Lebanon Bank SAL", s:"finance", t:3, p:52, short:"Emirates Lebanon Bk"},
+  {id:"fujairah_terminals", n:"Fujairah Terminals", s:"industry", t:2, p:60, short:"Fujairah Terminals"},
+  {id:"barjeel_geojit", n:"Barjeel Geojit Financial Services LLC", s:"finance", t:3, p:50, short:"Barjeel Geojit"},
+  {id:"invest_in_sharjah", n:"Sharjah FDI Office (Invest in Sharjah)", s:"gov", t:2, p:58, short:"Invest in Sharjah"},
 ];
 
 const PEOPLE = [
@@ -1420,6 +1429,7 @@ const PEOPLE = [
   {id:"mohammad_in_airat", n:"Mohammad In'airat", t:2, p:58, s:"education", roles:[
     ["skyline_univ","Vice Chancellor","executive","ns"]]},
   {id:"sheikh_omar_saqr", n:"Sheikh Omar Saqr Khaled Al Qasimi", t:2, p:62, s:"finance", roles:[
+    ["gulf_cement","Chairman","board","v"],
     ["raknic","Chairman (Independent, Non-Executive)","board","ns"]]},
   {id:"sheikh_faisal_bin", n:"Sheikh Faisal bin Khalid Sultan Al Qasimi", t:2, p:62, s:"finance", roles:[
     ["al_buhaira_ins","Chairman","board","ns"]]},
@@ -2123,6 +2133,10 @@ const PEOPLE = [
     ["sharjah_holding","Chief Executive Officer","executive","v"]]},
   {id:"mohammed_al_dukmawi", n:"Mohammed Al Dukmawi", t:2, p:52, s:"realestate", roles:[
     ["sharjah_holding","Board Secretary","board","v"]]},
+  {id:"abdulaziz_mubarak_al", n:"Abdulaziz Mubarak Al Balooshi", t:2, p:60, s:"industry", roles:[
+    ["fujairah_terminals","CEO - Fujairah Terminals","executive","v"]]},
+  {id:"mohamed_juma_al", n:"Mohamed Juma Al Musharrkh", t:2, p:60, s:"gov", roles:[
+    ["invest_in_sharjah","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -2264,6 +2278,14 @@ const OWNERSHIP = [
   ["sharjah_24","sgmb","subsidiary","v"],
   ["sih","shjgov","subsidiary","v"],
   ["au_medical_center","ajman_university","subsidiary","v"],
+  ["sifs","sharjah_islamic_bk","subsidiary","v"],
+  ["nbf_fin_services","nbf","subsidiary","v"],
+  ["nbf_capital","nbf","subsidiary","v"],
+  ["nbf_markets","nbf","subsidiary","v"],
+  ["twin_towns_mktg","nbq","subsidiary","v"],
+  ["emirates_lebanon_bk","bank_of_sharjah","majority-owned subsidiary (~80%)","ns"],
+  ["invest_in_sharjah","shurooq","unit/office","ns"],
+  ["sharjah_health_auth","rak_hospitality","subsidiary (advisory arm)","ns"],
 ];
 
 const FAMILY = [
@@ -2424,4 +2446,7 @@ const AKA = {
   beam_education:["BEAM"],
   mantis_sharjah:["Mantis Hotels Sharjah JV"],
   au_medical_center:["AUMC"],
+  nbf_markets:["Cayman"],
+  emirates_lebanon_bk:["ELBank","ELB"],
+  barjeel_geojit:["Barjeel Geojit Securities"],
 };

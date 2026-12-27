@@ -206,7 +206,7 @@ const INSTITUTIONS = [
   {id:"lst_dhafra", n:"Al Dhafra Insurance Company P.S.C.", s:"finance", t:2, p:50, short:"DHAFRA"},
   {id:"lst_scidc", n:"Sharjah Cement and Industrial Development Co. PJSC", s:"materials", t:2, p:50, short:"SCIDC"},
   {id:"lst_manazel", n:"Manazel PJSC", s:"realestate", t:2, p:53, short:"Manazel PJSC"},
-  {id:"lst_sudatel", n:"Sudatel Telecom Group Limited", s:"comm", t:2, p:50, short:"SUDATEL"},
+  {id:"lst_sudatel", n:"Sudatel Telecom Group Limited", s:"comm", t:2, p:60, short:"SUDATEL"},
   {id:"lst_qic", n:"Umm Al Qaiwain General Investments Company P.S.C.", s:"finance", t:2, p:50, short:"QIC"},
   {id:"lst_easylease", n:"Easy Lease Motor Cycle Rental P.S.C.", s:"industry", t:2, p:50, short:"EASYLEASE"},
   {id:"lst_fh", n:"Finance House PJSC", s:"finance", t:2, p:58, short:"Finance House PJSC"},
@@ -215,7 +215,7 @@ const INSTITUTIONS = [
   {id:"lst_alain", n:"Al Ain Ahlia Insurance Company P.S.C.", s:"finance", t:2, p:55, short:"ALAIN"},
   {id:"lst_gcem", n:"Gulf Cement Company P.S.C.", s:"materials", t:2, p:50, short:"GCEM"},
   {id:"lst_fbi", n:"Fujairah Building Industries PJSC", s:"materials", t:2, p:50, short:"FBI"},
-  {id:"lst_rpm", n:"Response Plus Holding PJSC", s:"health", t:2, p:50, short:"RPM"},
+  {id:"lst_rpm", n:"Response Plus Holding PJSC", s:"health", t:2, p:56, short:"RPM"},
   {id:"lst_sawaeed", n:"Sawaeed Holding PJSC", s:"industry", t:2, p:50, short:"Sawaeed Holding PJSC"},
   {id:"lst_union", n:"Union Insurance Company PJSC", s:"finance", t:2, p:50, short:"UNION"},
   {id:"lst_hh", n:"Hily Holding PJSC", s:"conglomerate", t:2, p:50, short:"Hily Holding PJSC"},
@@ -512,7 +512,7 @@ const PEOPLE = [
     ["e_and","Chairman","board","v"],
     ["execcouncil","Member","political","v"],
     ["taqa","Chairman","board","v"],
-    ["adq","Vice Chairman (until Jan 2026)","board","ns","former:until Jan 2026"],
+    ["adq","Vice Chairman (until Jan 2026)","board","v","former:until Jan 2026"],
     ["limad","Managing Director & CEO","executive","v"],
     ["modon","Chairman","board","v"],
     ["enec","Chairman","board","v"],
@@ -1482,7 +1482,7 @@ const PEOPLE = [
     ]},
   {id:"khaleefa_almheiri", n:"Khaleefa Almheiri", t:2, p:58, s:"utilities", roles:[
     ["masdar","Acting Chief Operating Officer","executive","v"],
-    ["masdar_americas","President and CEO","executive","ns"],
+    ["masdar_americas","President and CEO","executive","v"],
     ]},
   {id:"rapha_l_barreau", n:"Raphaël Barreau", t:2, p:58, s:"utilities", roles:[
     ["masdar","Chief Investment Officer","executive","v"],
@@ -1826,6 +1826,7 @@ const PEOPLE = [
     ]},
   {id:"omran_al_khoori", n:"Omran Al Khoori", t:2, p:58, s:"health", roles:[
     ["burjeel","Executive Director and President Business Development","executive","v"],
+    ["lst_rpm","Chairman","board","v"],
     ]},
   {id:"muhammed_shihabuddin", n:"Muhammed Shihabuddin", t:2, p:58, s:"health", roles:[
     ["burjeel","Chief Financial Officer (until Sep 2026)","executive","v","former:until Sep 2026"],
@@ -2986,7 +2987,7 @@ const PEOPLE = [
     ["adia","Board Member and Chairman of the Investment Committee","board","v"],
     ]},
   {id:"abdulrahman_saleh_al", n:"Abdulrahman Saleh Al Saleh", t:2, p:62, s:"finance", roles:[
-    ["cbuae","Vice Chairman of the Board of Directors","board","ns"],
+    ["cbuae","Vice Chairman of the Board of Directors","board","v"],
     ]},
   {id:"jassem_mohammad_buatabah", n:"Jassem Mohammad Buatabah Al Zaabi", t:2, p:62, s:"finance", roles:[
     ["cbuae","Vice Chairman of the Board of Directors","board","v"],
@@ -5976,6 +5977,18 @@ const PEOPLE = [
     ]},
   {id:"ahmed_mansour", n:"Ahmed Mansour", t:2, p:60, s:"finance", roles:[
     ["ksh_investments","CEO and Managing Director","executive","ns"],
+    ]},
+  {id:"vineet_j_mehra", n:"Vineet J. Mehra", t:2, p:60, s:"energy", roles:[
+    ["irh_global_trading","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"ivo_seehann", n:"Ivo Seehann", t:2, p:58, s:"industry", roles:[
+    ["etihad","Director of Cargo Operations (Etihad Cargo)","executive","ns"],
+    ]},
+  {id:"rohil_raghavan", n:"Rohil Raghavan", t:2, p:60, s:"health", roles:[
+    ["lst_rpm","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"magdi_taha", n:"Magdi Taha", t:2, p:60, s:"comm", roles:[
+    ["lst_sudatel","President & CEO","executive","v"],
     ]},
 ];
 

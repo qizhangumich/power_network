@@ -496,7 +496,7 @@ abdulla_ateya_messabi,Abdulla Ateya Al Messabi,adnocdrill,ADNOC Drilling,Chief E
 ahmed_khalifa_mehairi,Ahmed Khalifa Al Mehairi,waha,Waha Capital,Chief Executive Officer,executive,v,
 sara_al_memari,Sara Al Memari,strata,Strata Manufacturing,Acting Chief Executive Officer,executive,v,
 mansoori_doh,Mansoor Ibrahim Al Mansoori,e_and,e& (Etisalat Group),Board Member,board,v,
-jassem_zaabi,Jassem Mohamed Bu Ataba Al Zaabi,adq,ADQ,Vice Chairman (until Jan 2026),board,ns,former:until Jan 2026
+jassem_zaabi,Jassem Mohamed Bu Ataba Al Zaabi,adq,ADQ,Vice Chairman (until Jan 2026),board,v,former:until Jan 2026
 jassem_zaabi,Jassem Mohamed Bu Ataba Al Zaabi,limad,L'IMAD Holding Company,Managing Director & CEO,executive,v,
 khaled,H.H. Sheikh Khaled bin Mohamed bin Zayed Al Nahyan,limad,L'IMAD Holding Company,Chairman,board,v,
 khaldoon,Khaldoon Khalifa Al Mubarak,limad,L'IMAD Holding Company,Board Member,board,v,
@@ -906,7 +906,7 @@ khalil_mohammed_sharif,Khalil Mohammed Sharif Foulathi,adia,,Board Member; Senio
 hamad_mohammed_al,Hamad Mohammed Al Hurr Al Suwaidi,adia,,Board Member,board,v,
 majed_salem_khalifa,Majed Salem Khalifa Rashed Alromaithi,adia,,Executive Director Strategy & Planning; Deputy Chairman of the Investment Committee,executive,v,
 sheikh_mohammed_bin_b_b,Sheikh Mohammed bin Khalifa bin Zayed Al Nahyan,adia,,Board Member and Chairman of the Investment Committee,board,v,
-abdulrahman_saleh_al,Abdulrahman Saleh Al Saleh,cbuae,,Vice Chairman of the Board of Directors,board,ns,
+abdulrahman_saleh_al,Abdulrahman Saleh Al Saleh,cbuae,,Vice Chairman of the Board of Directors,board,v,
 jassem_mohammad_buatabah,Jassem Mohammad Buatabah Al Zaabi,cbuae,,Vice Chairman of the Board of Directors,board,v,
 younis_haji_al,Younis Haji Al Khoori,cbuae,,Board Member,board,ns,
 sami_dhaen_al,Sami Dhaen Al Qamzi,cbuae,,Board Member,board,ns,
@@ -1176,7 +1176,7 @@ arsjad_rasjid,Arsjad Rasjid,bluefive_capital,,Board Member,board,v
 j_r_me,Jérôme Guiraud,lst_oras,,Independent Non-Executive Chairman,board,v
 osama_bishai,Osama Bishai,lst_oras,,Chief Executive Officer & Executive Director,executive,v
 miral_zaabi,Mohamed Abdalla Al Zaabi,dct,Department of Culture & Tourism,Undersecretary,executive,ns,
-khaleefa_almheiri,Khaleefa Almheiri,masdar_americas,Masdar Americas,President and CEO,executive,ns,
+khaleefa_almheiri,Khaleefa Almheiri,masdar_americas,Masdar Americas,President and CEO,executive,v,
 ahmed_jasim_zaabi,Ahmed Jasim Al Zaabi,hub71,Hub71,Chairman,board,v,
 sultan_jaber,Dr. Sultan Ahmed Al Jaber,fertiglobe,Fertiglobe,Chairman,board,v,
 mohamed_al_aryani,Mohamed Al Aryani,fertiglobe,Fertiglobe,Director,board,v,
@@ -2202,3 +2202,8 @@ talal_al_asmani,Talal Al Asmani,image_nation_ad,,Head of Local Content,executive
 mohammad_ghazi_al,Mohammad Ghazi Al Momani,emirates_motor,,General Manager,executive,ns
 eyas_alhomouz,Eyas Alhomouz,petromal,,CEO,executive,ns
 ahmed_mansour,Ahmed Mansour,ksh_investments,,CEO and Managing Director,executive,ns
+omran_al_khoori,Omran Al Khoori,lst_rpm,Response Plus Holding PJSC,Chairman,board,v,
+vineet_j_mehra,Vineet J. Mehra,irh_global_trading,,Chief Executive Officer,executive,v
+ivo_seehann,Ivo Seehann,etihad,,Director of Cargo Operations (Etihad Cargo),executive,ns
+rohil_raghavan,Rohil Raghavan,lst_rpm,,Chief Executive Officer,executive,v
+magdi_taha,Magdi Taha,lst_sudatel,,President & CEO,executive,v

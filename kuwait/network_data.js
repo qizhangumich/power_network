@@ -2857,6 +2857,8 @@ const PEOPLE = [
     ["scientific_center","General Manager","executive","v"]]},
   {id:"mohammad_al_sanousi", n:"Mohammad Al Sanousi", t:2, p:46, s:"education", roles:[
     ["scientific_center","Deputy General Manager","executive","v"]]},
+  {id:"rakan_al_ajmi", n:"Rakan Al-Ajmi", t:2, p:58, s:"gov", roles:[
+    ["kuwait_cpa","Acting Executive Director","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

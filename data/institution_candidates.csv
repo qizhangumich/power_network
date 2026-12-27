@@ -1,5 +1,6 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
 Tangkulo Deepwater Gas Development,2,abudhabi,pending,2026-12-21,2026-12-21,Mubadala Energy takes Final Investment Decision as operator of Indonesia’s Tangkulo Deepwater Gas Development
+Combined Group,2,kuwait,pending,2026-12-26,2026-12-27,"Combined Group Contracting lands key Kuwait road maintenance work Sat, 26 Dec 2026"
 Tripoli International Airport,2,bahrain,pending,2026-12-25,2026-12-25,Libya reopens Tripoli International Airport after more than 12-year closure
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
@@ -36,14 +37,14 @@ Rashid Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-12,DEWA Awards Seventh 
 Offshore Energy,2,abudhabi,rejected,2026-12-21,2026-12-21,DOF starts preparing for one of its largest decommissioning campaigns
 Berkeley Street Capital,2,abudhabi,rejected,2026-12-22,2026-12-23,"KSH Investments, Berkeley Street Capital Joint Venture to launch $500 million systematic hedge fund in Abu Dhabi"
 Hutchison Ports,2,abudhabi,added,2026-12-10,2026-12-13,AD Ports Group teams up with Hutchison Ports
-Coventry City,2,oman,rejected,2026-12-05,2026-12-06,Man United v Coventry ​City delayed after protest at Carrington training ground
-York City,2,oman,rejected,2026-12-05,2026-12-07,New York City chef dies after being beaten by teens in subway station
+Municipal Council,2,oman,rejected,2026-12-25,2026-12-26,Municipal Council elections Media Centre launched
 Transport Ministry,2,qatar,rejected,2026-12-11,2026-12-16,Transport Ministry launches drawing competition for National Day celebrations
 Korea Gas Corporation,2,qatar,rejected,2026-12-22,2026-12-23,QatarEnergy signs three-year LNG supply with Korea Gas Corporation
 Carlyle Group,2,qatar,rejected,2026-12-10,2026-12-16,"Doha Bank, Carlyle Group explore new opportunities for strategic collaboration"
 Liberty Strategic Capital,2,qatar,rejected,2026-12-10,2026-12-11,QCB governor meets Liberty Strategic Capital founder
 Qatar-Uzbekistan Joint Business Council,2,qatar,rejected,2026-12-06,2026-12-07,Qatar-Uzbekistan Joint Business Council focuses on expanding trade opportunities
 Bank of Japan,2,qatar,rejected,2026-12-18,2026-12-22,Bank of Japan's rate-hike push faces political test in 2027
+Hamad International Airport,2,qatar,rejected,2026-12-15,2026-12-26,‘Colour the Orchard’ activity underway at Hamad International Airport
 Chamber of Commerce,2,qatar,rejected,2026-12-10,2026-12-16,"Qatari Businessmen Association meets with Spanish Chamber of Commerce, leading Spanish companies operating in Qatar"
 Moon World Resorts,2,bahrain,rejected,2026-12-13,2026-12-20,Moon World Resorts signs up Tricon as F&B consultant
 Envision Energy,2,bahrain,rejected,2026-12-10,2026-12-10,Envision Energy nears 1GW of grid-connected wind capacity in Egypt
@@ -191,24 +192,25 @@ Port Technology,1,abudhabi,rejected,2026-12-16,2026-12-16,AD Ports Group delists
 Energies Media,1,abudhabi,rejected,2026-12-20,2026-12-20,Masdar secures power deal for 400 MW floating solar farm at Murum hydroelectric reservoir
 Al Seer Marine,1,abudhabi,added,2026-12-14,2026-12-14,Abu Dhabi's Al Seer Marine becomes majority investor in global yachting fund
 Singapore Airlines,1,,rejected,2026-12-16,2026-12-16,Middle East flights: Singapore Airlines and Cathay Pacific extend suspensions
+Coventry City,1,oman,rejected,2026-12-06,2026-12-06,Premier League: Manchester United overcome Carrington protests to beat Coventry City 3-1
+York City,1,oman,rejected,2026-12-07,2026-12-07,Trump says US can help New York City tackle crime 'almost overnight' after subway killing of Jacky Liang
 Mexico City,1,oman,rejected,2026-12-18,2026-12-18,A person dressed as the Grinch holds a gingerbread man decoration amid Christmas lights at Zocalo Square in Mexico City. - AFP
 Labour Ministry,1,oman,added,2026-12-22,2026-12-22,"Labour Ministry warns of service suspension over unpaid dues, violations"
-Municipal Council,1,oman,rejected,2026-12-25,2026-12-25,Oman goes to polls to elect Municipal Council members on Sunday
 Executive Council,1,qatar,rejected,2026-12-20,2026-12-20,Qatar Hosts 97th Meeting of Executive Council of Arab Bureau of Education for Gulf States
 Qatar Financial,1,qatar,rejected,2026-12-17,2026-12-17,"National Day/ CEO of Qatar Financial Centre to QNA: National Day is Exceptional, Cherished Occasion to Reflect Qatar's Journey, Achievements"
 Transitional Sovereignty Council,1,qatar,rejected,2026-12-23,2026-12-23,HH the Amir Sends Condolences to Chairman of Transitional Sovereignty Council in Sudan
-Social Development,1,qatar,rejected,2026-12-05,2026-12-05,Doha Forum 2026: Minister of Social Development and Family Calls for Greater Inclusion of Women and Girls with Disabilities
-Hamad International Airport,1,qatar,rejected,2026-12-15,2026-12-15,Hamad International Airport shares baggage packing tips for holiday travellers
 Awqaf Ministry,1,qatar,rejected,2026-12-16,2026-12-16,Awqaf Ministry Performs 26 Cochlear Implant Surgeries for Children with Hearing Loss in Syria
 Houthi Group,1,saudi,rejected,2026-12-11,2026-12-11,"Coalition Announces Interception, Destruction of Two Drones Launched by Houthi Group Toward Riyadh Region, South of the Kingdom."
 Saudi Steel,1,saudi,rejected,2026-12-24,2026-12-24,Saudi Steel Pipe seals major Aramco supply order
 Dell Technologies,1,bahrain,rejected,2026-12-18,2026-12-18,"Inception42, Dell Technologies to explore AI solutions for industrial sector"
+Kuwait Airport,1,kuwait,added,2026-12-26,2026-12-26,Burgan Bank opens new location at Kuwait Airport’s Terminal 1
 Avalon Pharma,1,saudi,rejected,2026-12-24,2026-12-24,A strategic Saudi-Egyptian alliance: Avalon Pharma and Gennvax Egypt sign MoU
 Abha International Airport,1,saudi,rejected,2026-12-25,2026-12-25,Saudi Arabia awards new Abha International Airport PPP project
 European Commission,1,,rejected,2026-12-23,2026-12-23,Brussels moves to ‘reset’ ties with Israel
 Oman Investment,1,oman,rejected,2026-12-17,2026-12-17,Oman Investment Authority launches third Spanish-Omani fund targeting $224mln
-OPEC Fund,1,kuwait,rejected,2026-12-05,2026-12-05,"Kuwait's ambassador to Austria, OPEC Fund chief discuss cooperation"
 Bank of England,1,kuwait,rejected,2026-12-15,2026-12-15,UK unemployment unexpectedly rises ahead of Bank of England rate decision
+Social Development,1,qatar,rejected,2026-12-05,2026-12-05,Doha Forum 2026: Minister of Social Development and Family Calls for Greater Inclusion of Women and Girls with Disabilities
+OPEC Fund,1,kuwait,rejected,2026-12-05,2026-12-05,"Kuwait's ambassador to Austria, OPEC Fund chief discuss cooperation"
 Ebara Elliott Energy,1,bahrain,rejected,2026-12-04,2026-12-04,Ebara Elliott Energy secures compressor order for Brazil renewable fuels project
 Siemens Energy,1,saudi,rejected,2026-12-04,2026-12-04,Siemens Energy signs $1.5bn Saudi grid deal
 Taweelah C Power,1,abudhabi,rejected,2026-12-01,2026-12-01,Linklaters advises TAQA on landmark US$2.1bn Taweelah C Power Project in Abu Dhabi
@@ -262,7 +264,6 @@ Bandhan Bank,1,abudhabi,rejected,2026-10-28,2026-10-28,India’s Bandhan Bank de
 ABRAJ Energy,1,oman,rejected,2026-10-27,2026-10-27,"ABRAJ Energy Services Signs Five-Year PDO Contract to Deploy Nine Workover Hoists, Including Six New-Build Units"
 Crafts Council,1,qatar,added,2026-10-27,2026-10-27,"Chairperson of QM Announces Establishment of Qatar Fashion, Crafts Council"
 Qatar Real Estate,1,qatar,rejected,2026-10-27,2026-10-27,Minister of Municipality inaugurates 4th Qatar Real Estate Forum 2026
-Kuwait Airport,1,kuwait,added,2026-10-27,2026-10-27,Customs foils attempt to smuggle 33.5 kg of tumbak through Kuwait Airport
 Balkan Green Energy,1,abudhabi,rejected,2026-10-26,2026-10-26,"Masdar buys giant solar farm in Greece, signs data center development MoU"
 IMF World Bank,1,kuwait,rejected,2026-10-26,2026-10-26,Chairman-led Burgan Bank delegation reinforces Kuwait’s global financial connections at 2026 IMF–World Bank Annual Meetings
 Go Energy,1,saudi,rejected,2026-10-25,2026-10-25,"Go Energy, SARCO partner on low-carbon fuels project in Saudi Arabia"

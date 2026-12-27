@@ -315,6 +315,7 @@ const PEOPLE = [
     ["omgov","Sultan of Oman","political","v"]],
     note:"Also holds the PM, defence, finance and central-bank chairmanships in the Omani system."},
   {id:"theyazin", n:"H.H. Sayyid Theyazin bin Haitham Al Said", t:0, p:80, s:"gov", roles:[
+    ["ria_oman","Chairman of the Board of Directors","board","ns"],
     ["ifc_oman","Chairman of the Board; Deputy Prime Minister for Economic Affairs","board","v"],
     ["omgov","Crown Prince","political","v"],
     ["com_om","Minister of Culture, Sports & Youth","political","v"]]},
@@ -395,6 +396,7 @@ const PEOPLE = [
     ["tra_oman","Chairman of the Board (ex officio, as Minister of Transport, Communications & IT)","board","v"],
     ["mtcit_om","Minister of Transport, Communications & IT","political","v"]]},
   {id:"alsabti_health", n:"Dr. Hilal bin Ali bin Hilal Al Sabti", t:1, p:70, s:"health", roles:[
+    ["omsb","Chairman of the Board of Trustees (Minister of Health)","board","v"],
     ["univ_medical_city","Minister of Health and Chairman of the Board, University Medical City","board","v"],
     ["cdaa","Board Member, ex officio (Minister of Health)","board","ns"],
     ["moh_om","Minister of Health","political","v"]],
@@ -2626,7 +2628,7 @@ const PEOPLE = [
   {id:"rama_ramachandran", n:"Rama Ramachandran", t:2, p:60, s:"materials", roles:[
     ["zawawi_minerals","Chief Executive Officer","executive","ns"]]},
   {id:"ghalib_al_maamari", n:"Ghalib Al Maamari", t:2, p:60, s:"energy", roles:[
-    ["oq_alt_energy","Acting Chief Executive Officer","executive","v"]]},
+    ["oq_alt_energy","Acting Chief Executive Officer (Oct 2025\u20132026)","executive","v","former:until Sep 2026"]]},
   {id:"rene_kofod_olsen", n:"Rene Kofod-Olsen", t:2, p:60, s:"energy", roles:[
     ["topaz_energy","Chief Executive Officer","executive","ns"]]},
   {id:"martin_helweg", n:"Martin Helweg", t:2, p:58, s:"energy", roles:[
@@ -2707,6 +2709,12 @@ const PEOPLE = [
     ["lst_ochl","Chairman","board","v"]]},
   {id:"shabir_moosa_al", n:"Shabir Moosa Al Yousuf", t:2, p:62, s:"materials", roles:[
     ["lst_ochl","Deputy Chairman","board","v"]]},
+  {id:"fatma_bint_mohammed", n:"Fatma bint Mohammed bin Baqir Al-Ajmi", t:2, p:58, s:"education", roles:[
+    ["omsb","Executive President","executive","v"]]},
+  {id:"saif_bin_abdullah_b", n:"Saif bin Abdullah Al Haddabi", t:2, p:58, s:"gov", roles:[
+    ["ria_oman","President","executive","v"]]},
+  {id:"salim_al_kamyani", n:"Salim Al Kamyani", t:2, p:60, s:"energy", roles:[
+    ["oq_alt_energy","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
