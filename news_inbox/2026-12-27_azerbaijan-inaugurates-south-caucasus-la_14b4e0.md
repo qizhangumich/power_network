@@ -1,0 +1,5 @@
+# Azerbaijan Inaugurates South Caucasus’ Largest Solar Power Plant
+source: caspiannews.com
+url: https://news.google.com/rss/articles/CBMitAFBVV95cUxQcnBqNjRLTGVqTkpGdi1zcEFzZ2o0cUt6blRSV2NTSjZNSGx4SWtFQ3RaRmU1WTIyWlZmLWh3SkQxbTlUNjhZT2ItdTNFWnY5X1ZoamlwVG1MUWRQa1Mta2loQjU0T2dwNEh3OWZxeFlPQjJlcWc1bUlKZ0NrRGZIcEMtQzBfemhvLTN6WWRXSXRyWjhCakxEZG1LT29rdFFtLV9lWElIRlZiek15cVdmakl3S3I?oc=5
+
+Azerbaijan Inaugurates South Caucasus’ Largest Solar Power Plant    caspiannews.com
