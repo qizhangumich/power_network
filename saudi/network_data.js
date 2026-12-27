@@ -657,6 +657,7 @@ const INSTITUTIONS = [
   {id:"al_jomaih_cans", n:"Al Jomaih Cans and Ends Making Plants Company", s:"materials", t:3, p:54, short:"Al Jomaih Cans&Ends"},
   {id:"binzagr_logistics", n:"Binzagr Logistics Company", s:"industry", t:3, p:55, short:"Binzagr Logistics"},
   {id:"naghi_motors", n:"Mohamed Yousuf Naghi Motors", s:"consumer_disc", t:3, p:58, short:"Naghi Motors"},
+  {id:"zodcon", n:"Advanced Construction Solutions Company for Projects (ZODCON)", s:"materials", t:3, p:55, short:"ZODCON"},
 ];
 
 const PEOPLE = [
@@ -1007,6 +1008,7 @@ const PEOPLE = [
   {id:"ganesh_kishore", n:"Ganesh Kishore", t:2, p:52, s:"materials", roles:[
     ["maaden","Board Member","board","v"]]},
   {id:"mohammed_al_qahtani", n:"Mohammed Al-Qahtani", t:2, p:52, s:"materials", roles:[
+    ["motiva","Chairman","board","v"],
     ["s_oil","Non-standing Director","board","v"],
     ["aramco_trading","Chairman","board","v"],
     ["maaden","Board Member","board","v"]]},
@@ -5073,6 +5075,10 @@ const PEOPLE = [
     ["adeera","Chief Operating Officer","executive","v"]]},
   {id:"david_mcgoldrick", n:"David McGoldrick", t:2, p:60, s:"consumer_disc", roles:[
     ["naghi_motors","Managing Director","executive","v"]]},
+  {id:"jeff_rinker", n:"Jeff Rinker", t:2, p:60, s:"energy", roles:[
+    ["motiva","President & Chief Executive Officer","executive","v"]]},
+  {id:"niccolo_maisto", n:"Niccolo Maisto", t:2, p:60, s:"tech", roles:[
+    ["esl_faceit","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -5550,6 +5556,7 @@ const OWNERSHIP = [
   ["al_jomaih_cans","al_jomaih","subsidiary","v"],
   ["binzagr_logistics","binzagr","subsidiary","v"],
   ["naghi_motors","naghi","subsidiary","v"],
+  ["zodcon","lst_2240","subsidiary (2025 merger of Zamil Steel Construction and Zamil Projects; MEP/construction arm of SENAAT)","ns"],
 ];
 
 const FAMILY = [

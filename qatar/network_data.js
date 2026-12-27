@@ -864,7 +864,7 @@ const PEOPLE = [
   {id:"h_e_sheikh_b_b", n:"H.E. Sheikh Abdulrahman bin Saud Al Thani", t:2, p:52, s:"industry", roles:[
     ["milaha","Board Member","board","v"]]},
   {id:"h_e_sheikh_b_b_b", n:"H.E. Sheikh Suhaim bin Khaled bin Hamad Al-Thani", t:2, p:52, s:"industry", roles:[
-    ["qnb","Board Member (private sector)","board","ns"],
+    ["qnb","Board Member (private sector)","board","v"],
     ["qewc","Board Member","board","v"],
     ["milaha","Board Member","board","v"]]},
   {id:"h_e_sheikh_b_b_b_b", n:"H.E. Sheikh Hamad bin Mohammed Khalid Al-Thani", t:2, p:52, s:"industry", roles:[
