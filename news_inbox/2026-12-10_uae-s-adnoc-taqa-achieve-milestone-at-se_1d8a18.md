@@ -1,0 +1,5 @@
+# UAE's ADNOC, TAQA achieve milestone at seawater treatment plant
+source: ALCHEMPro
+url: https://news.google.com/rss/articles/CBMiywFBVV95cUxPUTV4UEhWUjNwRDA2aDU5YjFNcTVhVmNzcklSaFZEeWRiOFRZVGxwWnh0ZndkWFpKMWp5d1J4X1FYeWd3dng5LVpIamctWDc0UUpiUmQ1Q3VZM0I1M2p4TER6TkNVYmVHRkxybmEzY3A5clk1U1pYbUgwZTR4akl2WEx6YzJHalRUcHFpOXpFajRBWnpsbmNycmQ5MEt2SVFSRjJ0YmNhQi1zRGQtOW9wZm1peHJQc0ttX1Z2LXB1c1R2akEwNnpMd0xBSQ?oc=5
+
+UAE's ADNOC, TAQA achieve milestone at seawater treatment plant    ALCHEMPro
