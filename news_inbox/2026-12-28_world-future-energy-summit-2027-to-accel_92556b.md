@@ -1,0 +1,5 @@
+# World Future Energy Summit 2027 to accelerate investment and innovation across the global energy sector
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi_gFBVV95cUxOemJFZ01WclFQWlc3LS1uSElKLTRyc0pVYnE4UWFCeHl4VURrd2stRmVrSjhId21PeVpranpSRUZKNnNlYnRsRVQyY0hlSTJINzNtdktXUzFsSlNLeWRzTXFZM0lUVkgtWm1DSGRyc0tmVEYxUFhYU3RmZkVDaThvU0laOXpmUm9zLU90cnF3RjVCV2swbVRQeEVCNjJHcmlsR20wM0pydHdfUWhuVFkxUUlqNlp1OTZrbmx4aThVUGtmbThMT3FmZ1owejRkNHZzSGtUMkk5V3M1R1BsRmRlcDJQTjhCTTlvb2R1VzhrcndXNXNzNklGbWl0V3REQQ?oc=5
+
+World Future Energy Summit 2027 to accelerate investment and innovation across the global energy sector    Zawya

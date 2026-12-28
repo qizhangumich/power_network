@@ -1,0 +1,5 @@
+# ADNOC Drilling to deliver contract in line with well lifecycle strategies
+source: Oil Review Middle East
+url: https://news.google.com/rss/articles/CBMixwFBVV95cUxQa0JMdkpwM0xTd21JNkNVZHhKd1JwUkFYX3pkOXdMTUQ2NjdKVE1FbzdlYmx3LTFPRFRtSXdnUEtsN3lneUppenQ4eE9saGNBZ3ViX2N4UENLNFdjM0FjV3IyRWx6a0E4UFhKcHRTMEhSVThhN3hxaWxkcFh3WFVyenRxX3RxMkgzaXA3aGlDaGFqcmd2MnYxUjdwcHhNbFYxQlphVWVzM1AzUlRVVUc4TnBqMEdzRXZTc19XNTNzTlpPLUp2bWVZ?oc=5
+
+ADNOC Drilling to deliver contract in line with well lifecycle strategies    Oil Review Middle East

@@ -1,0 +1,5 @@
+# Telangana Partners With IIFA 2027 To Showcase Investment & Tourism Opportunities Globally
+source: Everything Experiential
+url: https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSXhOUExqVVBEUTF1VXV5RVh1bGNlYlk1MERDeGtSQ0s5TlpUbUZqeW5aNWozMl9sbWg1MHFUbmFmZnFnSFBTZ1luM1F6Nm9xdEtBS2ZlQWNwaTB3b0FNYlp4S1BpRFVYazgwU0g5M3JYR2czSm9zMVctZ0RpUnVaeUNIaVpOaU9NWjNKVlNZWEpnS0w3OFN1angyZUx5QW9rb1B4NmZLNFliNC1XVHJBU05WSUJlc1lSMnhJZ01vRkxFcFpwcEMwVVNFNkNIekpRS2Nv?oc=5
+
+Telangana Partners With IIFA 2027 To Showcase Investment & Tourism Opportunities Globally    Everything Experiential

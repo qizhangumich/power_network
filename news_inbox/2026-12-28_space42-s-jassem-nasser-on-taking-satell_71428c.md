@@ -1,0 +1,5 @@
+# Space42’s Jassem Nasser on taking satellite connectivity to the mass market
+source: Gulf Business
+url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ3RmZUZnZlN2bGRnRW9nUjFWeGxuaFlVbGFnaEZGc0t2alcxc184ZkpINmhQVkNXejhVU2NOUGVleHZWVGx5UHBXdnV6UDRvSHMxXzl1MmIzc3BMYVlwNWMxMUJXa1NHdzIwSHRXLUw1bjFyTXlzSUM2d1NwT05UdVJCc05nN2RURXpxZUxIY0NmSUxiX0lrRXo1cjBOYUU5Q251S3RIMGwtT2VnMnNjbXVoaU9wOWpi?oc=5
+
+Space42’s Jassem Nasser on taking satellite connectivity to the mass market    Gulf Business

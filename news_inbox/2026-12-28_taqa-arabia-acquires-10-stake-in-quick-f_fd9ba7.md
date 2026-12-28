@@ -1,0 +1,5 @@
+# TAQA Arabia acquires 10% stake in Quick Fuel as NSPO finalises partnership agreements
+source: Zawya
+url: https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNFNyU2dxZS0zTEtScTVBaWdJcnZObTJtY09vOFh4ajU0anVCSFdpY09jR1lZWVFnWGV3bDhOUXVUS2l6ZF9nNzJORzZyblh0bUJ5M2I3T0M2d3lBS0hGS0NleVF2clN5VEp2QXEzdEJBbjBEbFJvUTQ2ZjdlSy1vTjhkLXlvM2FoQm03OWZGWlIxUEZMV2JyRTY3SlFBSjJreV95UEZSQlVTS1Zyd3ctRWowdWtuRXlySHpvcGc4dFYtRVRtUXNJV2hZUVJkWnY4YzhyYW9xR04?oc=5
+
+TAQA Arabia acquires 10% stake in Quick Fuel as NSPO finalises partnership agreements    Zawya

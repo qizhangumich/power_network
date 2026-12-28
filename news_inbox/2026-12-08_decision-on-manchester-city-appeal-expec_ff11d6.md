@@ -1,0 +1,5 @@
+# Decision on Manchester City appeal expected in new year after full financial judgement released
+source: HeraldLIVE
+url: https://news.google.com/rss/articles/CBMixAFBVV95cUxPV1NDa0l4SVJDTFZwbURKN1RtOVRzd1l4OVV6azNIOS1VSURuX0xzV2s0aUdYajhrTGs0bW1pNjlGTVB4WjFwWnE5OVdvMy1XM0FFcDV3cXRhRjEyR19kMW1Zd010ZXRyWTZsWmF4UnUzUmRKd0RtMnl2WnlMb3d5Z1UybU1YbHhQX2J4QUtkMzNwSzg4Rmdodm02Umx0TnRNbUZkZ2ZxQ1Z5YWJmSnV3dkdKQTY1QWRCZEFiMlZLdlpfZzhD?oc=5
+
+Decision on Manchester City appeal expected in new year after full financial judgement released    HeraldLIVE

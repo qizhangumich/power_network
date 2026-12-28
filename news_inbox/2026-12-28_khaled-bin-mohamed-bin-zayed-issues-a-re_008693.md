@@ -1,0 +1,5 @@
+# Khaled bin Mohamed bin Zayed issues a resolution to restructure Abu Dhabi Global Market Board of Directors
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTWRpR19YVEh4X1dtS215M01TZDBIam9iMW5TWi1iakJfVG1YaFpqd0haNnRrTFhuUWlvZWQzOXJvX1lzVGhsczduZE9jX0hVTk9UdnlUMld2Y19GWXhSeEt1N1Y3VE9Lb2c3X2NpLUxjWlhGbGUwM3JfZkVpdzJXclhxOFQ5cUR4U1E5bjBEcTNuaG1nR2lDREVXVko5bjUzdERMT3B2SE5qVDlybGtwY3VUT3ZqeGdwSDRZZ0hESmtrRm1yOGtBcnFIVDJmVmVwTEY0ZnZnNEdCaksxcUN4MTVXSEhaVFhoWmRsWm9nbUJnOG9Y?oc=5
+
+Khaled bin Mohamed bin Zayed issues a resolution to restructure Abu Dhabi Global Market Board of Directors    مكتب أبوظبي الإعلامي
