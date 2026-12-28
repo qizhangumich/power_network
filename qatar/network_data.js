@@ -2061,7 +2061,7 @@ const PEOPLE = [
   {id:"clare_selway", n:"Clare Selway", t:2, p:60, s:"health", roles:[
     ["sidra","Executive Director of the CEO Office","executive","v"]]},
   {id:"usman_ahmed", n:"Usman Ahmed", t:2, p:60, s:"finance", roles:[
-    ["masraf","Group Chief Executive Officer (incoming; QCB-approved, succeeding Fahad Al Khalifa)","executive","ns"]]},
+    ["masraf","Group Chief Executive Officer (incoming; QCB-approved, succeeding Fahad Al Khalifa)","executive","v"]]},
   {id:"omar_al_emadi", n:"Omar Al Emadi", t:2, p:60, s:"finance", roles:[
     ["masraf","Acting Group Chief Executive Officer (effective 1 Oct 2026; concurrent with Group Chief Operations and Administration Officer)","executive","v"]]},
   {id:"yahya_saeed_al", n:"Yahya Saeed Al Jafali Al Nuaimi", t:2, p:52, s:"gov", roles:[
@@ -2239,7 +2239,7 @@ const PEOPLE = [
   {id:"sheikh_khalid_bin_b_b_b", n:"Sheikh Khalid bin Abdulaziz bin Jassim Al Thani", t:2, p:60, s:"comm", roles:[
     ["qatar_media","Chief Executive Officer","executive","ns"]]},
   {id:"jassim_bin_saif", n:"Jassim bin Saif Al Sulaiti", t:2, p:62, s:"industry", roles:[
-    ["mwani","Chairman (also Minister of Transport)","board","ns"]]},
+    ["mwani","Chairman","board","ns"]]},
   {id:"mohammed_al_marzooqi", n:"Mohammed Al-Marzooqi", t:2, p:58, s:"industry", roles:[
     ["qcaa","Director of the President's Office","executive","ns"]]},
   {id:"darren_woods", n:"Darren Woods", t:2, p:62, s:"energy", roles:[
@@ -2810,7 +2810,7 @@ const PEOPLE = [
   {id:"sharifa_noaman_al", n:"Sharifa Noaman Al Emadi", t:2, p:58, s:"gov", roles:[
     ["difi","Executive Director of Doha International Family Institute","executive","v"]]},
   {id:"hemyan_mansour_rashid", n:"Hemyan Mansour Rashid Al Khater", t:2, p:52, s:"finance", roles:[
-    ["qnb","Independent Board Member","board","ns"]]},
+    ["qnb","Independent Board Member","board","v"]]},
   {id:"hamad_othman_al", n:"Hamad Othman Al Duhaimi", t:2, p:58, s:"gov", roles:[
     ["civil_defence","Director-General of Civil Defence","executive","v"]]},
   {id:"ghanem_salem_al", n:"Ghanem Salem Al Nuaimi", t:2, p:58, s:"gov", roles:[

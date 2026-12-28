@@ -65,13 +65,13 @@ const INSTITUTIONS = [
   {id:"lst_arig", n:"Arab Insurance Group B.S.C.", s:"finance", t:2, p:58, short:"ARIG"},
   {id:"lst_solid", n:"Solidarity Bahrain B.S.C.", s:"finance", t:2, p:66, short:"Solidarity Bahrain"},
   {id:"lst_bkic", n:"Bahrain Kuwait Insurance Company B.S.C.", s:"finance", t:2, p:58, short:"BKIC"},
-  {id:"lst_bnh", n:"Bahrain National Holding Company B.S.C.", s:"finance", t:2, p:58, short:"BNH"},
+  {id:"lst_bnh", n:"Bahrain National Holding Company B.S.C.", s:"finance", t:2, p:64, short:"BNH"},
   {id:"lst_seef", n:"Seef Properties B.S.C.", s:"realestate", t:2, p:58, short:"Seef Properties"},
   {id:"lst_dutyf", n:"Bahrain Duty Free Shop Complex B.S.C.", s:"consumer_disc", t:2, p:56, short:"DUTYF"},
   {id:"lst_bcfc", n:"Bahrain Commercial Facilities Company B.S.C.", s:"finance", t:2, p:58, short:"BCFC"},
   {id:"lst_zainbh", n:"Zain Bahrain B.S.C.", s:"comm", t:2, p:62, short:"Zain Bahrain"},
   {id:"lst_inovest", n:"Inovest B.S.C.", s:"finance", t:2, p:54, short:"Inovest"},
-  {id:"lst_esterad", n:"Esterad Investment Company B.S.C.", s:"finance", t:2, p:58, short:"ESTERAD"},
+  {id:"lst_esterad", n:"Esterad Investment Company B.S.C.", s:"finance", t:2, p:55, short:"ESTERAD"},
   {id:"lst_nhotel", n:"National Hotels Company B.S.C.", s:"consumer_disc", t:2, p:53, short:"NHOTEL"},
   {id:"lst_ithmr", n:"Ithmaar Holding B.S.C.", s:"finance", t:2, p:62, short:"Ithmaar"},
   {id:"lst_basrec", n:"The Bahrain Ship Repairing and Engineering Company B.S.C.", s:"industry", t:2, p:50, short:"BASREC"},
@@ -2817,11 +2817,11 @@ const PEOPLE = [
   {id:"adel_bin_khalifa", n:"Adel bin Khalifa Al Fadhel", t:2, p:58, s:"gov", roles:[
     ["moi_bh","Deputy Interior Minister","executive","v"]]},
   {id:"sheikh_nasser_bin", n:"Sheikh Nasser bin Abdulrahman Al Khalifa", t:2, p:58, s:"gov", roles:[
-    ["moi_bh","Interior Ministry Undersecretary","executive","ns"]]},
+    ["moi_bh","Interior Ministry Undersecretary","executive","v"]]},
   {id:"sheikh_hisham_bin", n:"Sheikh Hisham bin Abdulrahman Al Khalifa", t:2, p:58, s:"gov", roles:[
     ["moi_bh","Undersecretary for Nationality Passports and Residence Affairs (NPRA)","executive","ns"]]},
   {id:"tariq_al_hassan", n:"Tariq Al Hassan", t:2, p:58, s:"gov", roles:[
-    ["moi_bh","Chief of Public Security","executive","ns"]]},
+    ["moi_bh","Chief of Public Security","executive","v"]]},
   {id:"elham_almajed", n:"Elham AlMajed", t:2, p:52, s:"finance", roles:[
     ["sico_bank","Director","board","ns"]]},
   {id:"dana_raees", n:"Dana Raees", t:2, p:52, s:"finance", roles:[

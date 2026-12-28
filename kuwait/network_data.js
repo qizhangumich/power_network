@@ -1356,7 +1356,7 @@ const PEOPLE = [
   {id:"abdul_wahab_al", n:"Abdul Wahab Al-Shatti", t:2, p:60, s:"industry", roles:[
     ["kuwaitairways","Chief Executive Officer (2025–Dec 2026)","executive","ns","former:until Dec 2026"]]},
   {id:"con_korfiatis", n:"Con Korfiatis", t:2, p:60, s:"industry", roles:[
-    ["kuwaitairways","Chief Executive Officer","executive","ns"]]},
+    ["kuwaitairways","Chief Executive Officer","executive","v"]]},
   {id:"faisal_bader_al", n:"Faisal Bader Al-Sayer", t:2, p:62, s:"conglomerate", roles:[
     ["alsayer","Chairman","board","v"]]},
   {id:"musaed_bader_al", n:"Musaed Bader Al-Sayer", t:2, p:62, s:"conglomerate", roles:[
