@@ -334,3 +334,5 @@ western_motors,Western Motors,alfahim,Al Fahim Group,subsidiary,ns
 bin_hamoodah_auto,Bin Hamoodah Auto,binhamoodah,Bin Hamoodah Group,subsidiary,ns
 hamoodah_sons_hldg,Hamoodah Sons Holding,binhamoodah,Bin Hamoodah Group,constituent holding company,ns
 petromal,Petromal,thenational,The National,subsidiary,ns
+kelix_bio,Kelix Bio,mubadala,Mubadala Investment Company,wholly owned subsidiary; specialty pharma (generics/biosimilars) platform acquired 2024,v
+wellpharma,Wellpharma,kelix_bio,Kelix Bio,subsidiary acquired from GlobalOne Healthcare Holding (Oct 2024); manufactures hemodialysis solutions in Abu Dhabi,v

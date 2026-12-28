@@ -1,8 +1,7 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
-Tangkulo Deepwater Gas Development,2,abudhabi,pending,2026-12-21,2026-12-21,Mubadala Energy takes Final Investment Decision as operator of Indonesia’s Tangkulo Deepwater Gas Development
-Combined Group,2,kuwait,pending,2026-12-26,2026-12-27,"Combined Group Contracting lands key Kuwait road maintenance work Sat, 26 Dec 2026"
-Tripoli International Airport,2,bahrain,pending,2026-12-25,2026-12-25,Libya reopens Tripoli International Airport after more than 12-year closure
+Salman Industrial City,2,bahrain,pending,2026-12-25,2026-12-28,Salman Industrial City expansion on way
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
+Municipal Council,5,oman,rejected,2026-12-25,2026-12-27,"Broad community participation, an easy electronic voting experience in Municipal Council elections"
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
 Abu Dhabi Investment,4,abudhabi,rejected,2026-09-28,2026-10-11,A subsidiary holds the shares behind Abu Dhabi Investment Authority’s Eikon Therapeutics (EIKN) stake.
 Than Financial,4,abudhabi,rejected,2026-09-26,2026-09-26,Man City chairman Khaldoon Al Mubarak responds to reports surrounding 115 charges in Premier League financial probe
@@ -29,6 +28,7 @@ SNB Capital,3,saudi,added,2026-09-03,2026-09-05,SNB Capital North America Index 
 La Renon Healthcare,2,abudhabi,rejected,2026-12-18,2026-12-18,"Blackstone, ADIA compete in final round for La Renon Healthcare stake sale"
 Essar Group,2,abudhabi,rejected,2026-12-23,2026-12-23,Abu Dhabi’s IRH to invest $1.25 billion in Essar Group's energy business
 Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-14,DEWA Picks Masdar for $2.98 Billion Solar Park Phase Pairing 3.2 GW of PV With 9.6 GWh of Storage
+Tangkulo Deepwater Gas Development,2,abudhabi,rejected,2026-12-21,2026-12-21,Mubadala Energy takes Final Investment Decision as operator of Indonesia’s Tangkulo Deepwater Gas Development
 Adnoc Logistics,2,abudhabi,rejected,2026-12-25,2026-12-25,Adnoc Logistics & Services to Invest $525 Million in Four Vessels
 Essar Energy,2,abudhabi,rejected,2026-12-24,2026-12-24,IRH Global Trading to invest $1.25 billion in Essar Energy Platform
 Space42 and HERE Technologies,2,abudhabi,rejected,2026-12-16,2026-12-19,Space42 and HERE Technologies Team Up on HD Maps for Self-Driving Cars
@@ -37,17 +37,17 @@ Rashid Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-12,DEWA Awards Seventh 
 Offshore Energy,2,abudhabi,rejected,2026-12-21,2026-12-21,DOF starts preparing for one of its largest decommissioning campaigns
 Berkeley Street Capital,2,abudhabi,rejected,2026-12-22,2026-12-23,"KSH Investments, Berkeley Street Capital Joint Venture to launch $500 million systematic hedge fund in Abu Dhabi"
 Hutchison Ports,2,abudhabi,added,2026-12-10,2026-12-13,AD Ports Group teams up with Hutchison Ports
-Municipal Council,2,oman,rejected,2026-12-25,2026-12-26,Municipal Council elections Media Centre launched
 Transport Ministry,2,qatar,rejected,2026-12-11,2026-12-16,Transport Ministry launches drawing competition for National Day celebrations
 Korea Gas Corporation,2,qatar,rejected,2026-12-22,2026-12-23,QatarEnergy signs three-year LNG supply with Korea Gas Corporation
 Carlyle Group,2,qatar,rejected,2026-12-10,2026-12-16,"Doha Bank, Carlyle Group explore new opportunities for strategic collaboration"
 Liberty Strategic Capital,2,qatar,rejected,2026-12-10,2026-12-11,QCB governor meets Liberty Strategic Capital founder
-Qatar-Uzbekistan Joint Business Council,2,qatar,rejected,2026-12-06,2026-12-07,Qatar-Uzbekistan Joint Business Council focuses on expanding trade opportunities
 Bank of Japan,2,qatar,rejected,2026-12-18,2026-12-22,Bank of Japan's rate-hike push faces political test in 2027
 Hamad International Airport,2,qatar,rejected,2026-12-15,2026-12-26,‘Colour the Orchard’ activity underway at Hamad International Airport
 Chamber of Commerce,2,qatar,rejected,2026-12-10,2026-12-16,"Qatari Businessmen Association meets with Spanish Chamber of Commerce, leading Spanish companies operating in Qatar"
 Moon World Resorts,2,bahrain,rejected,2026-12-13,2026-12-20,Moon World Resorts signs up Tricon as F&B consultant
+Combined Group,2,kuwait,rejected,2026-12-26,2026-12-27,"Combined Group Contracting lands key Kuwait road maintenance work Sat, 26 Dec 2026"
 Envision Energy,2,bahrain,rejected,2026-12-10,2026-12-10,Envision Energy nears 1GW of grid-connected wind capacity in Egypt
+Tripoli International Airport,2,bahrain,rejected,2026-12-25,2026-12-25,Libya reopens Tripoli International Airport after more than 12-year closure
 Oman Al-Thuraya City,2,oman,rejected,2026-12-08,2026-12-08,MEED EXCLUSIVE Lowest bidder emerges for Oman Al-Thuraya City works
 IRH Global Trading,2,abudhabi,added,2026-12-23,2026-12-23,added as subsidiary of International Resources Holding (irh) -- commodities trading arm
 Scientific Center,2,kuwait,added,2026-12-13,2026-12-24,added as subsidiary of Kuwait Foundation for the Advancement of Sciences (kfas) per tsck.org.kw
@@ -192,10 +192,11 @@ Port Technology,1,abudhabi,rejected,2026-12-16,2026-12-16,AD Ports Group delists
 Energies Media,1,abudhabi,rejected,2026-12-20,2026-12-20,Masdar secures power deal for 400 MW floating solar farm at Murum hydroelectric reservoir
 Al Seer Marine,1,abudhabi,added,2026-12-14,2026-12-14,Abu Dhabi's Al Seer Marine becomes majority investor in global yachting fund
 Singapore Airlines,1,,rejected,2026-12-16,2026-12-16,Middle East flights: Singapore Airlines and Cathay Pacific extend suspensions
-Coventry City,1,oman,rejected,2026-12-06,2026-12-06,Premier League: Manchester United overcome Carrington protests to beat Coventry City 3-1
+Coventry City,1,oman,rejected,2026-12-28,2026-12-28,Premier League: Joao Pedro's hat-trick powers Chelsea to 3-1 win over Coventry City
 York City,1,oman,rejected,2026-12-07,2026-12-07,Trump says US can help New York City tackle crime 'almost overnight' after subway killing of Jacky Liang
 Mexico City,1,oman,rejected,2026-12-18,2026-12-18,A person dressed as the Grinch holds a gingerbread man decoration amid Christmas lights at Zocalo Square in Mexico City. - AFP
 Labour Ministry,1,oman,added,2026-12-22,2026-12-22,"Labour Ministry warns of service suspension over unpaid dues, violations"
+Qatar-Uzbekistan Joint Business Council,1,qatar,rejected,2026-12-07,2026-12-07,Qatar-Uzbekistan Joint Business Council focuses on expanding trade opportunities
 Executive Council,1,qatar,rejected,2026-12-20,2026-12-20,Qatar Hosts 97th Meeting of Executive Council of Arab Bureau of Education for Gulf States
 Qatar Financial,1,qatar,rejected,2026-12-17,2026-12-17,"National Day/ CEO of Qatar Financial Centre to QNA: National Day is Exceptional, Cherished Occasion to Reflect Qatar's Journey, Achievements"
 Transitional Sovereignty Council,1,qatar,rejected,2026-12-23,2026-12-23,HH the Amir Sends Condolences to Chairman of Transitional Sovereignty Council in Sudan

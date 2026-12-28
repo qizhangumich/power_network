@@ -394,6 +394,8 @@ const INSTITUTIONS = [
   {id:"bin_hamoodah_auto", n:"Bin Hamoodah Auto", s:"consumer_disc", t:3, p:54, short:"Bin Hamoodah Auto"},
   {id:"hamoodah_sons_hldg", n:"Hamoodah Sons Holding", s:"conglomerate", t:3, p:54, short:"Hamoodah Sons Hldg"},
   {id:"petromal", n:"Petromal", s:"energy", t:3, p:56, short:"Petromal"},
+  {id:"kelix_bio", n:"Kelix Bio", s:"health", t:2, p:58, short:"Kelix Bio"},
+  {id:"wellpharma", n:"Wellpharma", s:"health", t:3, p:54, short:"Wellpharma"},
 ];
 
 const PEOPLE = [
@@ -6327,6 +6329,8 @@ const OWNERSHIP = [
   ["bin_hamoodah_auto","binhamoodah","subsidiary","ns"],
   ["hamoodah_sons_hldg","binhamoodah","constituent holding company","ns"],
   ["petromal","thenational","subsidiary","ns"],
+  ["kelix_bio","mubadala","wholly owned subsidiary; specialty pharma (generics/biosimilars) platform acquired 2024","v"],
+  ["wellpharma","kelix_bio","subsidiary acquired from GlobalOne Healthcare Holding (Oct 2024); manufactures hemodialysis solutions in Abu Dhabi","v"],
 ];
 
 const FAMILY = [

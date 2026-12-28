@@ -259,6 +259,11 @@ const INSTITUTIONS = [
   {id:"tanami_capital", n:"Tanami Capital", s:"finance", t:3, p:52, short:"Tanami Capital"},
   {id:"investcorp_fin_svcs", n:"Investcorp Financial Services B.S.C. (c)", s:"finance", t:3, p:54, short:"Investcorp Fin. Svcs"},
   {id:"dallah_albaraka_hldg", n:"Dallah Albaraka Holding Company", s:"finance", t:2, p:58, short:"Dallah Albaraka Hldg"},
+  {id:"safa", n:"Safa", s:"tech", t:3, p:52, short:"Safa"},
+  {id:"bh_maritime_hldg", n:"Bahrain Maritime Holding Company", s:"industry", t:2, p:58, short:"BH Maritime Hldg"},
+  {id:"mazad", n:"Mazad", s:"consumer_disc", t:3, p:54, short:"Mazad"},
+  {id:"masar", n:"Masar Group", s:"consumer_disc", t:3, p:54, short:"Masar Group"},
+  {id:"al_dhaen_boats", n:"H. Al Dhaen Boats", s:"industry", t:3, p:52, short:"Al Dhaen Boats"},
 ];
 
 const PEOPLE = [
@@ -437,6 +442,7 @@ const PEOPLE = [
   {id:"jeremy_ghose", n:"Jeremy Ghose", t:2, p:58, s:"finance", roles:[
     ["investcorp","Leader - Credit","executive","v"]]},
   {id:"yusef_al_yusef", n:"Yusef Al-Yusef", t:2, p:58, s:"finance", roles:[
+    ["investcorp_fin_svcs","Global Head of Distribution, Investcorp; Board Member, Investcorp Financial Services B.S.C.(c)","board","v"],
     ["investcorp","Leader - Global Distribution Platform","executive","v"]]},
   {id:"shaikh_abdulla_bin", n:"Shaikh Abdulla bin Khalifa Al Khalifa", t:2, p:62, s:"comm", roles:[
     ["beyon_money","Board Member, Beyon Money Investments B.S.C. (Closed)","board","v"],
@@ -2987,6 +2993,7 @@ const PEOPLE = [
   {id:"salman_bin_ateyatalla", n:"Salman bin Ateyatalla Al Khalifa", t:2, p:60, s:"health", roles:[
     ["king_hamad_univ","Chief Executive Officer","executive","v"]]},
   {id:"ghassan_qasim_fakhroo", n:"Ghassan Qasim Fakhroo", t:2, p:62, s:"consumer_stap", roles:[
+    ["lst_bnh","Vice Chairman","board","v"],
     ["general_poultry","Vice Chairman","board","v"]]},
   {id:"wael_itani", n:"Wael Itani", t:2, p:60, s:"consumer_stap", roles:[
     ["general_poultry","Chief Executive Officer","executive","v"]]},
@@ -4291,6 +4298,8 @@ const PEOPLE = [
     ["dallah_albaraka_hldg","Board Member","board","v"]]},
   {id:"abdulaziz_yamani", n:"Abdulaziz Yamani", t:2, p:60, s:"finance", roles:[
     ["dallah_albaraka_hldg","Chief Executive Officer","executive","v"]]},
+  {id:"abdullah_alhumaidhi", n:"Abdullah Alhumaidhi", t:2, p:62, s:"finance", roles:[
+    ["investcorp_fin_svcs","Chairman of the Board of Investcorp Financial Services B.S.C.(c)","board","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -4448,6 +4457,11 @@ const OWNERSHIP = [
   ["banader_hotels","bmmi","subsidiary (hospitality arm)","v"],
   ["tanami_capital","mumtalakat","portfolio","ns"],
   ["investcorp_fin_svcs","investcorp","Bahrain-incorporated subsidiary of Investcorp Holdings; licensed by the Central Bank of Bahrain as a Category 1 investment business firm","v"],
+  ["safa","mumtalakat","wholly owned subsidiary; voluntary carbon-offsetting platform launched Dec 2023","v"],
+  ["bh_maritime_hldg","mumtalakat","newly established wholly owned entity under Mumtalakat, consolidating its maritime assets","v"],
+  ["mazad","mumtalakat","portfolio company; digital auction/marketplace platform founded 2017","v"],
+  ["masar","bh_maritime_hldg","wholly owned subsidiary (direct Mumtalakat subsidiary since 2013; now consolidated under Bahrain Maritime Holding Company)","v"],
+  ["al_dhaen_boats","bh_maritime_hldg","majority-owned portfolio company (Industrial Manufacturing); now consolidated under Bahrain Maritime Holding Company","v"],
 ];
 
 const FAMILY = [
@@ -4554,4 +4568,7 @@ const AKA = {
   rain:["Rain Management"],
   al_baraka_islamic:["AIB"],
   investcorp_fin_svcs:["IFS","c"],
+  bh_maritime_hldg:["Bahrain Maritime and Logistics Holding Company"],
+  masar:["Southern Tourism Company","STC"],
+  al_dhaen_boats:["Al Dhaen Marine"],
 };

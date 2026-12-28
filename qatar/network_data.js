@@ -319,6 +319,10 @@ const INSTITUTIONS = [
   {id:"nbk_service_ctrs", n:"Nasser Bin Khaled Service Centers", s:"industry", t:3, p:53, short:"NBK Service Ctrs"},
   {id:"qatar_auto", n:"Qatar Automobile Company", s:"consumer_disc", t:3, p:55, short:"Qatar Auto Co."},
   {id:"urbacon", n:"UrbaCon Trading & Contracting Company", s:"industry", t:3, p:56, short:"Urbacon"},
+  {id:"aswaq", n:"Aswaq for Food Facilities Management Company", s:"consumer_stap", t:3, p:52, short:"Aswaq"},
+  {id:"mahaseel", n:"Mahaseel", s:"consumer_stap", t:3, p:52, short:"Mahaseel"},
+  {id:"hassad_qatar", n:"Hassad Qatar", s:"consumer_stap", t:3, p:52, short:"Hassad Qatar"},
+  {id:"qetaifan_projects", n:"Qetaifan Projects", s:"realestate", t:2, p:58, short:"Qetaifan Projects"},
 ];
 
 const PEOPLE = [
@@ -941,6 +945,7 @@ const PEOPLE = [
   {id:"gokhan_ozkan", n:"Gokhan Ozkan", t:2, p:46, s:"conglomerate", roles:[
     ["aamal","General Manager of Aamal Medical","executive","v"]]},
   {id:"ramez_al_khayyat", n:"Ramez Al-Khayyat", t:2, p:52, s:"consumer_stap", roles:[
+    ["aura","Board Vice-Chairman and President","board","v"],
     ["ucc","President & Group CEO","executive","v"],
     ["assets","President","executive","v"],
     ["assets","Vice Chairman","board","v"],
@@ -1513,6 +1518,7 @@ const PEOPLE = [
   {id:"hamad_essa_abdulla", n:"Hamad Essa Abdulla", t:2, p:52, s:"industry", roles:[
     ["qatarrail","Board Member","board","ns"]]},
   {id:"ali_hussain_ibrahim", n:"Ali Hussain Ibrahim Al Fardan", t:2, p:62, s:"realestate", roles:[
+    ["alfardan_jewellery","President of Alfardan Jewellery","executive","ns"],
     ["alfardan","Vice Chairman","board","ns"],
     ["lst_qati","Board Member","board","v"],
     ["udc","Vice Chairman","board","v"]]},
@@ -1631,6 +1637,7 @@ const PEOPLE = [
   {id:"jassim_bin_faisal", n:"Jassim bin Faisal Al Thani", t:2, p:52, s:"conglomerate", roles:[
     ["alfaisal","Board Member","board","ns"]]},
   {id:"turki_bin_faisal", n:"Turki bin Faisal Al Thani", t:2, p:52, s:"conglomerate", roles:[
+    ["al_jazi_real","Managing Director","executive","ns"],
     ["alfaisal","Board Member","board","ns"]]},
   {id:"al_anood_bint", n:"Al Anood bint Faisal Al Thani", t:2, p:52, s:"conglomerate", roles:[
     ["alfaisal","Board Member","board","ns"]]},
@@ -2026,6 +2033,7 @@ const PEOPLE = [
   {id:"samer_ibrahim", n:"Samer Ibrahim", t:2, p:58, s:"conglomerate", roles:[
     ["pih","Group Chief Financial & Investment Officer","executive","v"]]},
   {id:"yasser_zein", n:"Yasser Zein", t:2, p:60, s:"conglomerate", roles:[
+    ["aura","Group Chief Executive Officer","executive","v"],
     ["pih","Group CEO Aura Hospitality","executive","v"]]},
   {id:"mehmet_arif_ozozan", n:"Mehmet Arif Ozozan", t:2, p:60, s:"conglomerate", roles:[
     ["pih","Group CEO Concession Power & Infrastructure","executive","v"]]},
@@ -2075,6 +2083,7 @@ const PEOPLE = [
   {id:"khalifa_a_r", n:"Khalifa A.R. Al Mannai", t:2, p:62, s:"conglomerate", roles:[
     ["teyseer","Chairman","board","v"]]},
   {id:"sheikh_nawaf_nasser", n:"Sheikh Nawaf Nasser Bin Khaled Al-Thani", t:2, p:62, s:"conglomerate", roles:[
+    ["nbk_service_ctrs","Chairman of NBK Group","board","ns"],
     ["lst_dohi","Chairman of the Board of Directors","board","v"],
     ["nbk","Chairman","board","v"]]},
   {id:"hani_abdo", n:"Hani Abdo", t:2, p:60, s:"conglomerate", roles:[
@@ -3028,6 +3037,12 @@ const PEOPLE = [
     ["nbk_service_ctrs","Chief Operations Officer – Auto","executive","ns"]]},
   {id:"frank_zauner", n:"Frank Zauner", t:2, p:46, s:"consumer_disc", roles:[
     ["qatar_auto","General Manager","executive","ns"]]},
+  {id:"fadi_lebbos", n:"Fadi Lebbos", t:2, p:46, s:"health", roles:[
+    ["aba_medical","General Manager - Medical Division","executive","ns"]]},
+  {id:"altug_okay", n:"Altug Okay", t:2, p:60, s:"industry", roles:[
+    ["jaidah_heavy_equip","Managing Director","executive","ns"]]},
+  {id:"erik_keskula", n:"Erik Keskula", t:2, p:60, s:"industry", roles:[
+    ["urbacon","Chief Executive Officer, Qatar and International","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -3218,6 +3233,10 @@ const OWNERSHIP = [
   ["nbk_service_ctrs","nbk","subsidiary","ns"],
   ["qatar_auto","nbk","subsidiary","ns"],
   ["urbacon","ucc","subsidiary","ns"],
+  ["aswaq","hassad","wholly owned subsidiary; established by Hassad to manage Qatar's central markets","v"],
+  ["mahaseel","hassad","subsidiary established end-2018 to market local farm produce on Hassad's behalf","v"],
+  ["hassad_qatar","hassad","wholly owned subsidiary; largest local fodder/feed supplier in Qatar","v"],
+  ["qetaifan_projects","katarahosp","subsidiary launched by Katara Hospitality to develop Qetaifan Island North","v"],
 ];
 
 const FAMILY = [
@@ -3366,4 +3385,6 @@ const AKA = {
   jaidah_heavy_equip:["Jaidah Equipment"],
   nbk_service_ctrs:["NBK Bosch"],
   qatar_auto:["QAC"],
+  aswaq:["Aswaq for Food Facilities Management"],
+  mahaseel:["Mahaseel for Marketing and Agricultural Services"],
 };
