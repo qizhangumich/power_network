@@ -354,6 +354,7 @@ const PEOPLE = [
     ["lst_ship","Vice Chairman of the Board (–2025)","board","ns","former:until 2025"],
     ["lst_ninv","Vice Chairman of the Board","board","v"],
     ["zain","Vice Chairman & Group CEO","executive","v"],
+    ["boursa","Chairman of the Board (2025-2027 term)","board","v"],
     ["kharafi","Family principal","board","ns"]],
     note:"Bridges the Kharafi family empire and Kuwait's most international listed company."},
   {id:"tarek_sultan", n:"Tarek Sultan", t:1, p:74, s:"industry", roles:[
