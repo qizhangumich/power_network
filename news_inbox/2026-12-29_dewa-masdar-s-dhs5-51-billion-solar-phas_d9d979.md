@@ -1,0 +1,5 @@
+# Dewa, Masdar’s Dhs5.51 billion solar phase nears completion
+source: Gulf Today
+url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYk9fMzY3dlJwQWE2Z1pWelRtaU9XMDRmRU1XUEVnN2xZTE56SGkyQ0g3a3FCWldMZWNGdDRzSzhFZ0hMaVBIYTZhY2lfLUdtOXVoVzhXWjFWTnR1dlRZbkFRbk5SSzZKT0F0Vm02MDlSOHU5N1NjbjA1VFAzVC05RHMycGgxaE5rWTY2QW5VS0p0cDFCUGxkb0J6OUdZdEZhajBWWkhaN1dPMm55OXAyMGpZZWVvV1VicDdQczFDZ1JYUzA?oc=5
+
+Dewa, Masdar’s Dhs5.51 billion solar phase nears completion    Gulf Today

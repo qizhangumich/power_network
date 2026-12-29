@@ -1,0 +1,5 @@
+# The Stories of 2026: Revisiting The National exclusive that revealed Apollo’s Mubadala stake
+source: thenationalnews.com
+url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRVVtYkFNcGh6SmxsbUlKRzIzNHVXNVdkQVYtU0dMQVV6T0kyWkI3UmVXRUlSNWRXRGVXMzhXTVpjc1pUZ1JONHpyOXJIUXY3RHFBeG00RHpoTG5MdUUzYURhdGNzaDdFQzFuODk4VHJTQm91M3pGOThoZ3hOX094SC1zb0tBdWZiVThQYUwyMF9YNHJhcUZXenF4MkZyNUJPOGtyREsyTFFvckFDbjZFLVpIN1V1Z0kxcThHWE1FdklEWHp5QWtHd2lJcXc2V1hWVUFrUA?oc=5
+
+The Stories of 2026: Revisiting The National exclusive that revealed Apollo’s Mubadala stake    thenationalnews.com

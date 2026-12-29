@@ -1,0 +1,5 @@
+# Masdar, SOCAR Green open 445 MW Bilasuvar solar plant
+source: Solarbytes
+url: https://news.google.com/rss/articles/CBMiswFBVV95cUxOR0RhUWtETUotSk1OYW9fQWNqZFFYUE9VbGVxZER4QkJadUFVdFAwV2MxSC0zYk95dGF0LWV2MVJ0dUpsREYyYm0ta19wSXJsVEQxcmgtRlJ2NmhVZFd0dUpGbTIwQnpPd2h5bktOamJMcGhwcWw0MmVQM0lGcWt6ZTdzWXRhY2M0VGdwM0tENEZHdWkxYWZHcGEwV0Q3eWw5UEZZMTFXbE13M0kxRHBZaVFUMA?oc=5
+
+Masdar, SOCAR Green open 445 MW Bilasuvar solar plant    Solarbytes

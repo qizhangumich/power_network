@@ -1,0 +1,5 @@
+# Bank of Palestine Global Secures ADGM Regulatory Authorisation Ahead of Planned Q1 2027 Digital Banking Launch
+source: ADGM
+url: https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWDVKNzk2ZncyQVZQRkRCOEJsN1hTekFuZFBZNUpTS01KTUxSYmhFSk9WTGV5YzZtbUFqYzZkeXlKTHF6QlVXRGZudTk4alBacWFZWVp6eE1TSkxRbmF2M24xcHdUQ21adi0ySE9jQTVfT21sTVpoOWZiWDdYald2MGNtcTV1cTBXd09qR045dWdveVVwQVNwa1FGbGVhRGJuV1hnQXdCXzVwQlRCN2M1eU9fSWtNQlN6WXd2SWRTTUJ2X21xUG43U29SNkhWZHN6YnlzOE5XcVo2NmRmN1FOSDRiSTlpd1U?oc=5
+
+Bank of Palestine Global Secures ADGM Regulatory Authorisation Ahead of Planned Q1 2027 Digital Banking Launch    ADGM

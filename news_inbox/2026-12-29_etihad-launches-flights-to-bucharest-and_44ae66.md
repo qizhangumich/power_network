@@ -1,0 +1,5 @@
+# Etihad launches flights to Bucharest and Gothenburg
+source: FTN news
+url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPZDdKZXdWT1VuQ1IzS2xMWF9PUV92bU4zRVVzcUZyaTBhTUl1cm9KZm5RbVhfLTVpUGlJYUVGTE1Ed1d6aG55b3lhVTIwRTgwNDVsTFRzLWdXb2tiekVFLW9JWDM0WlBac0Y1OEFvVXZHYWQyd3JBbF9lTFFjdjhSSkw5WlBDRW1nZUs4SHhPXzVyekJGaWZNbw?oc=5
+
+Etihad launches flights to Bucharest and Gothenburg    FTN news

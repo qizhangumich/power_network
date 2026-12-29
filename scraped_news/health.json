@@ -1,120 +1,120 @@
 {
  "bahrain/Al Ayam": {
-  "fails": 73,
+  "fails": 74,
   "freq_h": 12,
-  "last_attempt": "2026-12-28T15:48:48Z",
+  "last_attempt": "2026-12-29T14:41:43Z",
   "last_new": "2026-11-01T21:48:00Z",
   "last_success": "2026-11-01T21:48:00Z"
  },
  "bahrain/BNA": {
-  "fails": 168,
+  "fails": 169,
   "freq_h": 12,
-  "last_attempt": "2026-12-28T15:48:48Z",
+  "last_attempt": "2026-12-29T14:41:43Z",
   "last_new": "2026-09-03T17:12:26Z",
   "last_success": "2026-09-03T17:12:26Z"
  },
  "bahrain/GDN": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
-  "last_new": "2026-12-29T01:33:35Z",
-  "last_success": "2026-12-29T01:33:35Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  },
  "bahrain/TradeArabia": {
   "fails": 0,
   "freq_h": 12,
-  "last_attempt": "2026-12-28T15:48:48Z",
-  "last_new": "2026-12-28T15:48:48Z",
-  "last_success": "2026-12-28T15:48:48Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  },
  "kuwait/Al Rai": {
-  "fails": 47,
+  "fails": 48,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
+  "last_attempt": "2026-12-29T14:41:43Z",
   "last_new": "2026-12-08T01:29:42Z",
   "last_success": "2026-12-08T01:29:42Z"
  },
  "kuwait/KUNA": {
-  "fails": 168,
+  "fails": 169,
   "freq_h": 12,
-  "last_attempt": "2026-12-28T15:48:48Z",
+  "last_attempt": "2026-12-29T14:41:43Z",
   "last_new": "2026-09-03T17:12:26Z",
   "last_success": "2026-09-03T17:12:26Z"
  },
  "kuwait/Kuwait Times": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
-  "last_new": "2026-12-29T01:33:35Z",
-  "last_success": "2026-12-29T01:33:35Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  },
  "oman/Muscat Daily": {
-  "fails": 92,
+  "fails": 93,
   "freq_h": 12,
-  "last_attempt": "2026-12-28T15:48:48Z",
+  "last_attempt": "2026-12-29T14:41:43Z",
   "last_new": "2026-10-20T16:30:36Z",
   "last_success": "2026-10-20T16:30:36Z"
  },
  "oman/ONA": {
-  "fails": 169,
+  "fails": 170,
   "freq_h": 12,
-  "last_attempt": "2026-12-28T15:48:48Z"
+  "last_attempt": "2026-12-29T14:41:43Z"
  },
  "oman/Oman Observer": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
-  "last_new": "2026-12-29T01:33:35Z",
-  "last_success": "2026-12-29T01:33:35Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  },
  "oman/Times of Oman": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
-  "last_new": "2026-12-29T01:33:35Z",
-  "last_success": "2026-12-29T01:33:35Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  },
  "qatar/Gulf Times": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
-  "last_new": "2026-12-29T01:33:35Z",
-  "last_success": "2026-12-29T01:33:35Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  },
  "qatar/QNA": {
   "fails": 0,
   "freq_h": 12,
-  "last_attempt": "2026-12-28T15:48:48Z",
-  "last_new": "2026-12-28T15:48:48Z",
-  "last_success": "2026-12-28T15:48:48Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  },
  "qatar/The Peninsula": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
-  "last_new": "2026-12-29T01:33:35Z",
-  "last_success": "2026-12-29T01:33:35Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  },
  "regional/AGBI": {
-  "fails": 180,
+  "fails": 181,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
+  "last_attempt": "2026-12-29T14:41:43Z",
   "last_new": "2026-10-14T21:21:59Z",
   "last_success": "2026-10-14T21:21:59Z"
  },
  "regional/Arabian Business": {
-  "fails": 7,
+  "fails": 8,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
+  "last_attempt": "2026-12-29T14:41:43Z",
   "last_new": "2026-12-26T12:37:18Z",
   "last_success": "2026-12-26T12:37:18Z"
  },
  "regional/FT Middle East": {
   "fails": 0,
   "freq_h": 12,
-  "last_attempt": "2026-12-28T15:48:48Z",
-  "last_new": "2026-12-27T21:57:18Z",
-  "last_success": "2026-12-28T15:48:48Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  },
  "regional/MEED": {
   "fails": 0,
@@ -126,9 +126,9 @@
  "regional/Zawya": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
-  "last_new": "2026-12-29T01:33:35Z",
-  "last_success": "2026-12-29T01:33:35Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  },
  "saudi/Al Eqtisadiah": {
   "fails": 0,
@@ -145,31 +145,31 @@
   "last_success": "2026-12-25T13:15:36Z"
  },
  "saudi/Argaam": {
-  "fails": 7,
+  "fails": 8,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
+  "last_attempt": "2026-12-29T14:41:43Z",
   "last_new": "2026-12-26T12:37:18Z",
   "last_success": "2026-12-26T12:37:18Z"
  },
  "uae/Gulf News": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
-  "last_new": "2026-12-29T01:33:35Z",
-  "last_success": "2026-12-29T01:33:35Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  },
  "uae/Khaleej Times": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
-  "last_new": "2026-12-29T01:33:35Z",
-  "last_success": "2026-12-29T01:33:35Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  },
  "uae/The National": {
   "fails": 0,
   "freq_h": 6,
-  "last_attempt": "2026-12-29T01:33:35Z",
-  "last_new": "2026-12-29T01:33:35Z",
-  "last_success": "2026-12-29T01:33:35Z"
+  "last_attempt": "2026-12-29T14:41:43Z",
+  "last_new": "2026-12-29T14:41:43Z",
+  "last_success": "2026-12-29T14:41:43Z"
  }
 }
