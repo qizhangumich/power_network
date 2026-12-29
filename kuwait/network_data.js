@@ -245,7 +245,7 @@ const INSTITUTIONS = [
   {id:"mk", n:"AlMudhaf & AlKulaib Group (MK Group)", s:"conglomerate", t:3, p:55, short:"MK Group"},
   {id:"jaber_hospital", n:"Jaber Al-Ahmad Al-Sabah Hospital", s:"health", t:2, p:58, short:"Jaber Hospital"},
   {id:"insead", n:"INSEAD", s:"education", t:3, p:54, short:"INSEAD"},
-  {id:"dgca_kuwait", n:"Directorate General of Civil Aviation", s:"gov", t:2, p:64, short:"DGCA Kuwait"},
+  {id:"dgca_kuwait", n:"Public Authority for Civil Aviation", s:"gov", t:2, p:64, short:"PACA Kuwait"},
   {id:"aaw", n:"Ali Abdulwahab Al Mutawa Commercial Co.", s:"consumer_disc", t:3, p:55, short:"AAW"},
   {id:"ekuity", n:"Ekuity Holding", s:"finance", t:3, p:52, short:"Ekuity Holding"},
   {id:"qurain_petrochem", n:"Qurain Petrochemical Industries Company", s:"materials", t:2, p:58, short:"Qurain Petrochem"},
@@ -317,6 +317,7 @@ const INSTITUTIONS = [
   {id:"kuwait_cpa", n:"Kuwait Competition Protection Authority", s:"gov", t:2, p:58, short:"Kuwait CPA"},
   {id:"ikarus_petroleum", n:"Ikarus Petroleum Industries Company", s:"energy", t:3, p:53, short:"Ikarus Petroleum"},
   {id:"scientific_center", n:"The Scientific Center", s:"education", t:3, p:52, short:"Scientific Center"},
+  {id:"nazaha", n:"Kuwait Anti-Corruption Authority (Nazaha)", s:"gov", t:2, p:62, short:"Nazaha"},
 ];
 
 const PEOPLE = [
@@ -2859,6 +2860,8 @@ const PEOPLE = [
     ["scientific_center","Deputy General Manager","executive","v"]]},
   {id:"rakan_al_ajmi", n:"Rakan Al-Ajmi", t:2, p:58, s:"gov", roles:[
     ["kuwait_cpa","Acting Executive Director","executive","ns"]]},
+  {id:"abdulaziz_al_ibrahim", n:"Abdulaziz Al-Ibrahim", t:2, p:62, s:"gov", roles:[
+    ["nazaha","Chairman","board","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3085,6 +3088,7 @@ const FAMILY = [
 ];
 
 const AKA = {
+  dgca_kuwait:["Directorate General of Civil Aviation","DGCA"],
   moinfo_kw:["Information Ministry"],
   zain:["Mobile Telecommunications Company","MTC"],
   meshal:["Meshal Al-Ahmad","Emir Meshal"],

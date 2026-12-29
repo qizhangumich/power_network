@@ -264,6 +264,15 @@ const INSTITUTIONS = [
   {id:"mazad", n:"Mazad", s:"consumer_disc", t:3, p:54, short:"Mazad"},
   {id:"masar", n:"Masar Group", s:"consumer_disc", t:3, p:54, short:"Masar Group"},
   {id:"al_dhaen_boats", n:"H. Al Dhaen Boats", s:"industry", t:3, p:52, short:"Al Dhaen Boats"},
+  {id:"civil_aviation", n:"Civil Aviation Affairs", s:"gov", t:2, p:60, short:"Civil Aviation"},
+  {id:"tender_board", n:"Bahrain Tender Board", s:"gov", t:2, p:62, short:"Tender Board"},
+  {id:"youth_sports_cncl", n:"Supreme Council for Youth and Sports", s:"gov", t:1, p:68, short:"Youth & Sports Cncl"},
+  {id:"npra", n:"Nationality, Passports and Residence Affairs", s:"gov", t:2, p:62, short:"NPRA"},
+  {id:"capital_governorate", n:"Capital Governorate", s:"gov", t:2, p:58, short:"Capital Governorate"},
+  {id:"muharraq_governorate", n:"Muharraq Governorate", s:"gov", t:2, p:55, short:"Muharraq Governorate"},
+  {id:"islamic_affairs_cncl", n:"Supreme Council for Islamic Affairs", s:"gov", t:1, p:64, short:"Islamic Affairs Cncl"},
+  {id:"traffic_directorate", n:"General Directorate of Traffic", s:"gov", t:3, p:52, short:"Traffic Directorate"},
+  {id:"genl_sports_auth", n:"General Sports Authority", s:"gov", t:2, p:60, short:"Genl Sports Auth"},
 ];
 
 const PEOPLE = [
@@ -275,10 +284,12 @@ const PEOPLE = [
     ["cabinet_bh","Prime Minister","political","v"]],
     note:"Runs the government and the economic reform program; the operational center of the state."},
   {id:"nasser_bh", n:"Sheikh Nasser bin Hamad Al Khalifa", t:0, p:78, s:"energy", roles:[
+    ["youth_sports_cncl","Chairman","board","v"],
     ["bapco_gas","Chairman of the Board (Bapco Energies)","board","v"],
     ["bhgov","National Security Adviser (royal portfolios)","political","v"],
     ["bapco","Chairman","board","v"]]},
   {id:"khalid_bh", n:"Sheikh Khalid bin Hamad Al Khalifa", t:0, p:70, s:"consumer_disc", roles:[
+    ["genl_sports_auth","Chairman / President","board","v"],
     ["bhgov","First Deputy President, Supreme Council for Youth & Sports","government","ns"]]},
   {id:"salman_khalifa_fin", n:"Sheikh Salman bin Khalifa Al Khalifa", t:1, p:82, s:"finance", roles:[
     ["cabinet_bh","Minister of Finance and National Economy","executive","v"],
@@ -513,11 +524,14 @@ const PEOPLE = [
   {id:"suha_karzoon", n:"Suha Karzoon", t:2, p:60, s:"sovereign", roles:[
     ["mumtalakat","Managing Director - Finance & Technology","executive","v"]]},
   {id:"marwa_al_saad", n:"Marwa Al Saad", t:2, p:60, s:"sovereign", roles:[
+    ["mazad","Chairman of the Board of Directors","board","v"],
     ["mumtalakat","Managing Director - Human Capital","executive","v"],
     ["alba","Director","board","v"]]},
   {id:"husain_alqaseer", n:"Husain AlQaseer", t:2, p:58, s:"sovereign", roles:[
+    ["bh_maritime_hldg","Chairman of the Board of Directors (Masar Group subsidiary)","board","v"],
     ["mumtalakat","Executive Director - Local Investments","executive","v"]]},
   {id:"noor_sharafi", n:"Noor Sharafi", t:2, p:58, s:"sovereign", roles:[
+    ["mazad","Board Member","board","v"],
     ["mumtalakat","General Counsel","executive","v"]]},
   {id:"shaikh_fahad_bin", n:"Shaikh Fahad bin Abdulrahman Al Khalifa", t:2, p:52, s:"industry", roles:[
     ["bahrain_airport","Board Member","board","v"],
@@ -2819,6 +2833,7 @@ const PEOPLE = [
   {id:"sheikh_nasser_bin", n:"Sheikh Nasser bin Abdulrahman Al Khalifa", t:2, p:58, s:"gov", roles:[
     ["moi_bh","Interior Ministry Undersecretary","executive","v"]]},
   {id:"sheikh_hisham_bin", n:"Sheikh Hisham bin Abdulrahman Al Khalifa", t:2, p:58, s:"gov", roles:[
+    ["npra","Undersecretary for NPRA Affairs","executive","ns"],
     ["moi_bh","Undersecretary for Nationality Passports and Residence Affairs (NPRA)","executive","ns"]]},
   {id:"tariq_al_hassan", n:"Tariq Al Hassan", t:2, p:58, s:"gov", roles:[
     ["moi_bh","Chief of Public Security","executive","v"]]},
@@ -3138,6 +3153,7 @@ const PEOPLE = [
   {id:"khaled_ali_al", n:"Khaled Ali Al Amin", t:2, p:52, s:"consumer_stap", roles:[
     ["ghitha_bahrain","Board Member","board","v"]]},
   {id:"yousif_khalifa_al", n:"Yousif Khalifa Al Manea", t:2, p:52, s:"consumer_stap", roles:[
+    ["bh_maritime_hldg","Chief Executive Officer (Masar Group subsidiary)","executive","ns"],
     ["ghitha_bahrain","Board Member","board","v"]]},
   {id:"eyad_redha_faraj", n:"Eyad Redha Faraj", t:2, p:52, s:"consumer_stap", roles:[
     ["ghitha_bahrain","Board Member","board","v"]]},
@@ -4040,6 +4056,7 @@ const PEOPLE = [
   {id:"fernando_gomez", n:"Fernando Gomez", t:2, p:58, s:"industry", roles:[
     ["premo","Corporate HR Director","executive","ns"]]},
   {id:"zeyad_adel_darwish", n:"Zeyad Adel Darwish", t:2, p:58, s:"gov", roles:[
+    ["mazad","Board Member","board","v"],
     ["min_social_dev","Undersecretary","executive","v"]]},
   {id:"mahmood_abdulwahed_matrook", n:"Mahmood Abdulwahed Matrook", t:2, p:58, s:"gov", roles:[
     ["min_social_dev","Assistant Undersecretary for Welfare and Social Rehabilitation","executive","v"]]},
@@ -4300,6 +4317,34 @@ const PEOPLE = [
     ["dallah_albaraka_hldg","Chief Executive Officer","executive","v"]]},
   {id:"abdullah_alhumaidhi", n:"Abdullah Alhumaidhi", t:2, p:62, s:"finance", roles:[
     ["investcorp_fin_svcs","Chairman of the Board of Investcorp Financial Services B.S.C.(c)","board","v"]]},
+  {id:"hussain_ahmed_rashid", n:"Hussain Ahmed Rashid Al Shuail", t:2, p:58, s:"gov", roles:[
+    ["civil_aviation","Undersecretary for Civil Aviation Affairs","executive","ns"]]},
+  {id:"yaser_bin_ebrahim", n:"Yaser bin Ebrahim Humaidan", t:2, p:62, s:"gov", roles:[
+    ["tender_board","Chairman (also Minister of Electricity & Water Affairs)","board","v"]]},
+  {id:"jamal_bin_abdulaziz", n:"Jamal bin Abdulaziz Al Alawi", t:2, p:58, s:"gov", roles:[
+    ["tender_board","Secretary General","executive","v"]]},
+  {id:"sheikh_khalid_bin_b", n:"Sheikh Khalid bin Humood Al Khalifa", t:2, p:58, s:"gov", roles:[
+    ["capital_governorate","Governor of Capital Governorate","executive","ns"]]},
+  {id:"salman_bin_isa", n:"Salman bin Isa bin Hindi Al Mannai", t:2, p:58, s:"gov", roles:[
+    ["muharraq_governorate","Governor of Muharraq","executive","ns"]]},
+  {id:"abdulrahman_bin_mohammed", n:"Abdulrahman bin Mohammed bin Rashid Al Khalifa", t:2, p:62, s:"gov", roles:[
+    ["islamic_affairs_cncl","Chairman","board","v"]]},
+  {id:"abdulrahman_bin_abdulwahab", n:"Abdulrahman bin Abdulwahab Al Khalifa", t:2, p:58, s:"gov", roles:[
+    ["traffic_directorate","Major General, Director-General of Traffic","executive","ns"]]},
+  {id:"talal_al_araifi", n:"Talal Al Araifi", t:2, p:60, s:"tech", roles:[
+    ["safa","Chief Executive Officer of SAFA","executive","ns"]]},
+  {id:"nezar_hasan_habib", n:"Nezar Hasan Habib", t:2, p:60, s:"consumer_disc", roles:[
+    ["mazad","Chief Executive Officer","executive","v"]]},
+  {id:"tameem_salman_almosawi", n:"Tameem Salman Almosawi", t:2, p:52, s:"consumer_disc", roles:[
+    ["mazad","Board Member","board","v"]]},
+  {id:"husain_ahmad_marzooq", n:"Husain Ahmad Marzooq", t:2, p:52, s:"consumer_disc", roles:[
+    ["mazad","Board Member","board","v"]]},
+  {id:"ahmed_hisham_al", n:"Ahmed Hisham Al Rawi", t:2, p:52, s:"consumer_disc", roles:[
+    ["mazad","Board Member","board","v"]]},
+  {id:"hesham_ahmed_al", n:"Hesham Ahmed Al Saati", t:2, p:52, s:"consumer_disc", roles:[
+    ["mazad","Board Member","board","v"]]},
+  {id:"abdulla_bin_isa", n:"Abdulla bin Isa Al Khalifa", t:2, p:62, s:"industry", roles:[
+    ["bh_maritime_hldg","Chairman","board","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -4462,6 +4507,13 @@ const OWNERSHIP = [
   ["mazad","mumtalakat","portfolio company; digital auction/marketplace platform founded 2017","v"],
   ["masar","bh_maritime_hldg","wholly owned subsidiary (direct Mumtalakat subsidiary since 2013; now consolidated under Bahrain Maritime Holding Company)","v"],
   ["al_dhaen_boats","bh_maritime_hldg","majority-owned portfolio company (Industrial Manufacturing); now consolidated under Bahrain Maritime Holding Company","v"],
+  ["civil_aviation","mtt_bh","civil aviation regulator under","v"],
+  ["tender_board","cabinet_bh","independent procurement regulator reporting to","ns"],
+  ["npra","moi_bh","directorate under","ns"],
+  ["capital_governorate","moi_bh","governorate administered under","ns"],
+  ["muharraq_governorate","moi_bh","governorate administered under","ns"],
+  ["traffic_directorate","moi_bh","directorate under","ns"],
+  ["genl_sports_auth","youth_sports_cncl","affiliated authority under (Royal Decree 61/2021)","v"],
 ];
 
 const FAMILY = [
@@ -4571,4 +4623,8 @@ const AKA = {
   bh_maritime_hldg:["Bahrain Maritime and Logistics Holding Company"],
   masar:["Southern Tourism Company","STC"],
   al_dhaen_boats:["Al Dhaen Marine"],
+  civil_aviation:["CAA"],
+  youth_sports_cncl:["SCYS"],
+  islamic_affairs_cncl:["SCIA"],
+  genl_sports_auth:["GSA"],
 };

@@ -9,9 +9,10 @@ Airport and King Khalid International Airport,4,saudi,rejected,2026-10-08,2026-1
 Hamad University for Military and Technology,4,qatar,rejected,2026-09-29,2026-09-30,"HH the Amir Issues Amiri Decision Establishing, Organizing Tamim bin Hamad University for Military and Technology Sciences"
 HERE Technologies,3,abudhabi,rejected,2026-12-16,2026-12-18,Space42 signs MoU with HERE Technologies for mapping projects in UAE and Africa
 Primavera Capital,3,abudhabi,rejected,2026-12-22,2026-12-22,ADIA unit leads $1bln continuation vehicle managed by Primavera Capital
-Space42 Partners,3,abudhabi,rejected,2026-12-07,2026-12-07,Space42 Partners with Amazon Leo to Launch LEO Broadband Services in UAE by Q4 2027
 Meteorology Department,3,qatar,rejected,2026-12-08,2026-12-24,Meteorology Department warns of poor horizontal visibility
 Action Energy,3,kuwait,added,2026-12-20,2026-12-21,"Action Energy secures preliminary approval for UAE, China expansion"
+Envision Energy,3,bahrain,rejected,2026-12-10,2026-12-28,"Envision Energy, DHL join forces to boost wind farm operations in Türkiye"
+Space42 Partners,3,abudhabi,rejected,2026-12-07,2026-12-07,Space42 Partners with Amazon Leo to Launch LEO Broadband Services in UAE by Q4 2027
 AWR Logistics,3,dubai,added,2026-12-07,2026-12-07,AWR Logistics and AD Ports Group to Strengthen Automotive Logistics at Fujairah Terminals
 Civil Defence and Ambulance Authority,3,oman,added,2026-10-14,2026-10-14,HM inaugurates new identity of Civil Defence and Ambulance Authority
 Hanwha Systems,3,abudhabi,rejected,2026-09-17,2026-09-17,Hanwha Systems to work with UAE’s Edge Group on integrated air defense network
@@ -46,7 +47,6 @@ Hamad International Airport,2,qatar,rejected,2026-12-15,2026-12-26,‘Colour the
 Chamber of Commerce,2,qatar,rejected,2026-12-10,2026-12-16,"Qatari Businessmen Association meets with Spanish Chamber of Commerce, leading Spanish companies operating in Qatar"
 Moon World Resorts,2,bahrain,rejected,2026-12-13,2026-12-20,Moon World Resorts signs up Tricon as F&B consultant
 Combined Group,2,kuwait,rejected,2026-12-26,2026-12-27,"Combined Group Contracting lands key Kuwait road maintenance work Sat, 26 Dec 2026"
-Envision Energy,2,bahrain,rejected,2026-12-10,2026-12-10,Envision Energy nears 1GW of grid-connected wind capacity in Egypt
 Tripoli International Airport,2,bahrain,rejected,2026-12-25,2026-12-25,Libya reopens Tripoli International Airport after more than 12-year closure
 Oman Al-Thuraya City,2,oman,rejected,2026-12-08,2026-12-08,MEED EXCLUSIVE Lowest bidder emerges for Oman Al-Thuraya City works
 IRH Global Trading,2,abudhabi,added,2026-12-23,2026-12-23,added as subsidiary of International Resources Holding (irh) -- commodities trading arm
@@ -193,10 +193,8 @@ Energies Media,1,abudhabi,rejected,2026-12-20,2026-12-20,Masdar secures power de
 Al Seer Marine,1,abudhabi,added,2026-12-14,2026-12-14,Abu Dhabi's Al Seer Marine becomes majority investor in global yachting fund
 Singapore Airlines,1,,rejected,2026-12-16,2026-12-16,Middle East flights: Singapore Airlines and Cathay Pacific extend suspensions
 Coventry City,1,oman,rejected,2026-12-28,2026-12-28,Premier League: Joao Pedro's hat-trick powers Chelsea to 3-1 win over Coventry City
-York City,1,oman,rejected,2026-12-07,2026-12-07,Trump says US can help New York City tackle crime 'almost overnight' after subway killing of Jacky Liang
 Mexico City,1,oman,rejected,2026-12-18,2026-12-18,A person dressed as the Grinch holds a gingerbread man decoration amid Christmas lights at Zocalo Square in Mexico City. - AFP
 Labour Ministry,1,oman,added,2026-12-22,2026-12-22,"Labour Ministry warns of service suspension over unpaid dues, violations"
-Qatar-Uzbekistan Joint Business Council,1,qatar,rejected,2026-12-07,2026-12-07,Qatar-Uzbekistan Joint Business Council focuses on expanding trade opportunities
 Executive Council,1,qatar,rejected,2026-12-20,2026-12-20,Qatar Hosts 97th Meeting of Executive Council of Arab Bureau of Education for Gulf States
 Qatar Financial,1,qatar,rejected,2026-12-17,2026-12-17,"National Day/ CEO of Qatar Financial Centre to QNA: National Day is Exceptional, Cherished Occasion to Reflect Qatar's Journey, Achievements"
 Transitional Sovereignty Council,1,qatar,rejected,2026-12-23,2026-12-23,HH the Amir Sends Condolences to Chairman of Transitional Sovereignty Council in Sudan
@@ -210,6 +208,8 @@ Abha International Airport,1,saudi,rejected,2026-12-25,2026-12-25,Saudi Arabia a
 European Commission,1,,rejected,2026-12-23,2026-12-23,Brussels moves to ‘reset’ ties with Israel
 Oman Investment,1,oman,rejected,2026-12-17,2026-12-17,Oman Investment Authority launches third Spanish-Omani fund targeting $224mln
 Bank of England,1,kuwait,rejected,2026-12-15,2026-12-15,UK unemployment unexpectedly rises ahead of Bank of England rate decision
+York City,1,oman,rejected,2026-12-07,2026-12-07,Trump says US can help New York City tackle crime 'almost overnight' after subway killing of Jacky Liang
+Qatar-Uzbekistan Joint Business Council,1,qatar,rejected,2026-12-07,2026-12-07,Qatar-Uzbekistan Joint Business Council focuses on expanding trade opportunities
 Social Development,1,qatar,rejected,2026-12-05,2026-12-05,Doha Forum 2026: Minister of Social Development and Family Calls for Greater Inclusion of Women and Girls with Disabilities
 OPEC Fund,1,kuwait,rejected,2026-12-05,2026-12-05,"Kuwait's ambassador to Austria, OPEC Fund chief discuss cooperation"
 Ebara Elliott Energy,1,bahrain,rejected,2026-12-04,2026-12-04,Ebara Elliott Energy secures compressor order for Brazil renewable fuels project

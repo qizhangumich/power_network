@@ -396,6 +396,7 @@ const INSTITUTIONS = [
   {id:"petromal", n:"Petromal", s:"energy", t:3, p:56, short:"Petromal"},
   {id:"kelix_bio", n:"Kelix Bio", s:"health", t:2, p:58, short:"Kelix Bio"},
   {id:"wellpharma", n:"Wellpharma", s:"health", t:3, p:54, short:"Wellpharma"},
+  {id:"exg", n:"EXG Investments", s:"finance", t:2, p:66, short:"EXG"},
 ];
 
 const PEOPLE = [
@@ -412,6 +413,7 @@ const PEOPLE = [
     ["scfea","Board Member","board","v"],
     ["atrc","Chairman, ATRC Board of Directors (Crown Prince of Abu Dhabi)","board","v"],
     ["adia","Board Member","board","v"],
+    ["ad_power","Chairman, L'IMAD Holding Company (parent of Abu Dhabi Power Corporation)","board","v"],
     ], note:"Son of MBZ. Runs the day-to-day machinery of Abu Dhabi government via the Executive Council."},
   {id:"tahnoun", n:"H.H. Sheikh Tahnoon bin Zayed Al Nahyan", t:0, p:99, s:"sovereign", roles:[
     ["adgov","Deputy Ruler of Abu Dhabi","political","v"],
@@ -736,6 +738,7 @@ const PEOPLE = [
     ]},
   {id:"jasim_thabet", n:"Jasim Husain Thabet", t:2, p:84, s:"utilities", roles:[
     ["taqa","Group CEO & Managing Director","executive","v"],
+    ["ad_power","Chief Executive Officer and Managing Director","executive","ns"],
     ]},
   {id:"alshamsi_ewec", n:"Ahmed Ali Alshamsi", t:2, p:78, s:"utilities", roles:[
     ["ewec","Chief Executive Officer","executive","v"],
@@ -1093,6 +1096,7 @@ const PEOPLE = [
     ["adafsa","Member, Board of Directors","board","v"],
     ["modon_properties","Board Member","board","v"],
     ["twopointzero","Vice Chair and Managing Director","board","v"],
+    ["irh_global_trading","Vice Chair and Managing Director, 2PointZero Group (parent of IRH Global Trading)","board","v"],
     ]},
   {id:"sheikh_ahmed_mohammed", n:"Sheikh Ahmed Mohammed Sultan Aldhaheri", t:2, p:52, s:"finance", roles:[
     ["fab","Board Member","board","v"],
@@ -1655,6 +1659,7 @@ const PEOPLE = [
   {id:"jassem_saleh_busaibe", n:"Jassem Saleh Busaibe", t:2, p:60, s:"realestate", roles:[
     ["aldar","Chief Executive Officer, Aldar Investment","executive","v"],
     ["aldar_investment_propert","Chief Executive Officer, Aldar Investment","executive","v"],
+    ["provis","Chairman of Provis (and Chief Investment Officer, Aldar Properties)","board","ns"],
     ]},
   {id:"emma_o_brien", n:"Emma O'Brien", t:2, p:58, s:"realestate", roles:[
     ["aldar","Chief Legal Counsel, Aldar (Group General Counsel)","executive","v"],
@@ -1882,6 +1887,7 @@ const PEOPLE = [
     ["dolphin_energy","Board Member","board","v"],
     ["mubadala_energy","Chairman","board","ns"],
     ["gmsc","Chairman of the Board, Mubadala Bio (parent of GMSC)","board","v"],
+    ["wellpharma","Chairman of Mubadala Bio (and CEO of Mubadala's UAE Investments Platform)","board","v"],
     ]},
   {id:"hilal_bin_dhaher", n:"Hilal Bin Dhaher", t:2, p:52, s:"materials", roles:[
     ["ega","Board Member","board","v"],
@@ -2188,6 +2194,7 @@ const PEOPLE = [
     ["multiply","Chairman of the Board (Two Point Zero Group, formerly Multiply Group)","board","v"],
     ["aldahra","Vice Chairman of the Board of Directors","board","v"],
     ["twopointzero","Chairman","board","v"],
+    ["irh_global_trading","Chairman, 2PointZero Group (parent holding company of IRH Global Trading)","board","v"],
     ]},
   {id:"h_e_sheikh", n:"H.E. Sheikh Abdulla bin Mohamed Al Hamed", t:2, p:52, s:"sovereign", roles:[
     ["adq","Board Member","board","v"],
@@ -3534,6 +3541,7 @@ const PEOPLE = [
   {id:"ahmed_abdul_jalil", n:"Ahmed Abdul Jalil Al Fahim", t:2, p:62, s:"conglomerate", roles:[
     ["alfahim","Chairman, Al Fahim Management Board","executive","v"],
     ["adic","Director","executive","v"],
+    ["emirates_motor","Chairman, Al Fahim Group (parent of Emirates Motor Company)","board","ns"],
     ]},
   {id:"taha_abdul_jalil", n:"Taha Abdul Jalil Al Fahim", t:2, p:52, s:"conglomerate", roles:[
     ["alfahim","Supervisory Board Member","board","v"],
@@ -4305,10 +4313,12 @@ const PEOPLE = [
   {id:"essam_mohamed", n:"Essam Mohamed", t:2, p:60, s:"health", roles:[
     ["mubadala_bio","Chief Executive Officer (CEO)","executive","v"],
     ["gmsc","Group Chief Executive Officer, Mubadala Bio (parent of GMSC)","executive","v"],
+    ["wellpharma","Group Chief Executive Officer of Mubadala Bio","executive","v"],
     ]},
   {id:"hamad_husein_al", n:"Hamad Husein Al Marzooqi", t:2, p:60, s:"health", roles:[
     ["mubadala_bio","Deputy CEO","executive","v"],
     ["gmsc","Group Deputy Chief Executive Officer, Mubadala Bio (parent of GMSC)","executive","v"],
+    ["wellpharma","Group Deputy Chief Executive Officer of Mubadala Bio","executive","v"],
     ]},
   {id:"atif_azeem", n:"Atif Azeem", t:2, p:58, s:"health", roles:[
     ["mubadala_bio","Chief Financial Officer (CFO)","executive","v"],
@@ -5130,6 +5140,7 @@ const PEOPLE = [
     ]},
   {id:"mohamed_juma_alshamsi", n:"Mohamed Juma Alshamsi", t:2, p:62, s:"consumer_stap", roles:[
     ["lst_mair","Chairman","board","v"],
+    ["exg","Executive Chairman","board","ns"],
     ]},
   {id:"nehayan_hamad_alameri", n:"Nehayan Hamad Alameri", t:2, p:60, s:"consumer_stap", roles:[
     ["lst_mair","Managing Director & Group CEO","executive","v"],
@@ -5990,6 +6001,24 @@ const PEOPLE = [
     ]},
   {id:"magdi_taha", n:"Magdi Taha", t:2, p:60, s:"comm", roles:[
     ["lst_sudatel","President & CEO","executive","v"],
+    ]},
+  {id:"saif_mohammad_al", n:"Saif Mohammad Al Hajeri", t:2, p:62, s:"utilities", roles:[
+    ["ad_power","Chairman","board","ns"],
+    ]},
+  {id:"bilal_ezzedeen_al", n:"Bilal Ezzedeen Al Ribi", t:2, p:46, s:"consumer_disc", roles:[
+    ["emirates_motor","General Manager, Emirates Motor Company Commercial Vehicles","executive","ns"],
+    ]},
+  {id:"hocine_sidi_said", n:"Hocine Sidi-Said", t:2, p:60, s:"health", roles:[
+    ["kelix_bio","Chief Executive Officer","executive","v"],
+    ]},
+  {id:"alhadi_alwazir", n:"Alhadi Alwazir", t:2, p:58, s:"health", roles:[
+    ["kelix_bio","Chief Strategy Officer and Head of Corporate Development (co-founder)","executive","ns"],
+    ]},
+  {id:"mohamed_hafez", n:"Mohamed Hafez", t:2, p:60, s:"consumer_stap", roles:[
+    ["foodco","Managing Director","executive","v"],
+    ]},
+  {id:"hp_aengaar", n:"HP Aengaar", t:2, p:60, s:"realestate", roles:[
+    ["provis","Chief Executive Officer","executive","ns"],
     ]},
 ];
 

@@ -265,6 +265,8 @@ const INSTITUTIONS = [
   {id:"fujairah_terminals", n:"Fujairah Terminals", s:"industry", t:2, p:60, short:"Fujairah Terminals"},
   {id:"barjeel_geojit", n:"Barjeel Geojit Financial Services LLC", s:"finance", t:3, p:50, short:"Barjeel Geojit"},
   {id:"invest_in_sharjah", n:"Sharjah FDI Office (Invest in Sharjah)", s:"gov", t:2, p:58, short:"Invest in Sharjah"},
+  {id:"rak_civil_aviation", n:"Ras Al Khaimah Department of Civil Aviation", s:"gov", t:2, p:60, short:"RAK Civil Aviation"},
+  {id:"sharjah_media_cncl", n:"Sharjah Media Council", s:"comm", t:2, p:58, short:"Sharjah Media Cncl"},
 ];
 
 const PEOPLE = [
@@ -273,6 +275,7 @@ const PEOPLE = [
     ["aus","Founder & President","board","v"]],
     note:"Ruler since 1972 — the intellectual of the UAE ruling houses; culture and education define Sharjah's model."},
   {id:"sultan_ahmed_q", n:"H.H. Sheikh Sultan bin Ahmed Al Qasimi", t:0, p:84, s:"gov", roles:[
+    ["sharjah_media_cncl","Chairman, Sharjah Media Council","board","ns"],
     ["sgmb","Chairman","board","v"],
     ["invest_bank","Chairman","board","v"],
     ["sharjah_broadcasting","Chairman - Sharjah Media Council (SBA oversight body)","board","v"],
@@ -297,6 +300,7 @@ const PEOPLE = [
     ["rakgov","Ruler of Ras Al Khaimah","political","v"]],
     note:"Turned RAK into a tourism/industry story — capped by the Wynn casino-resort bet."},
   {id:"mohammed_saud_rak", n:"H.H. Sheikh Mohammed bin Saud Al Qasimi", t:0, p:78, s:"gov", roles:[
+    ["rak_courts","Chairman, RAK Judicial Council (Crown Prince of RAK)","board","v"],
     ["bank_of_sharjah","Chairman","board","v"],
     ["rak_epda","Crown Prince of Ras Al Khaimah and Chairman of the EPDA","board","v"],
     ["sharjah_finance","Chairman","board","v"],
@@ -336,6 +340,7 @@ const PEOPLE = [
   {id:"jallad", n:"Ramy Jallad", t:2, p:60, s:"gov", roles:[
     ["rakez","Group CEO","executive","v"]]},
   {id:"qaseer", n:"Ahmed Obaid Al Qaseer", t:2, p:60, s:"sovereign", roles:[
+    ["invest_in_sharjah","Chief Executive Officer, Shurooq (Sharjah Investment and Development Authority)","executive","ns"],
     ["eagle_hills_sharjah","CEO of Shurooq","executive","v"],
     ["shurooq","Chief Executive Officer","executive","v"]]},
   {id:"mousa_murad", n:"Capt. Mousa Murad", t:2, p:62, s:"industry", roles:[
@@ -1401,6 +1406,7 @@ const PEOPLE = [
   {id:"ali_saeed_al_b", n:"Ali Saeed Al Ketbi", t:2, p:58, s:"gov", roles:[
     ["sharjah_municipality","Secretary-General of Sharjah Municipal Council","executive","ns"]]},
   {id:"salem_bin_sultan", n:"Salem bin Sultan Al Qasimi", t:2, p:62, s:"industry", roles:[
+    ["rak_civil_aviation","Chairman","board","v"],
     ["rak_airport","Chairman","board","ns"]]},
   {id:"ciro_iorio", n:"Ciro Iorio", t:2, p:52, s:"industry", roles:[
     ["rak_airport","Board Member","board","ns"]]},
@@ -2137,6 +2143,12 @@ const PEOPLE = [
     ["fujairah_terminals","CEO - Fujairah Terminals","executive","v"]]},
   {id:"mohamed_juma_al", n:"Mohamed Juma Al Musharrkh", t:2, p:60, s:"gov", roles:[
     ["invest_in_sharjah","Chief Executive Officer","executive","ns"]]},
+  {id:"mohamed_al_yahyaei", n:"Mohamed Al Yahyaei", t:2, p:60, s:"industry", roles:[
+    ["fujairah_terminals","Chief Executive Officer","executive","v"]]},
+  {id:"mohamed_juma_al_b", n:"Mohamed Juma Al Musharrakh", t:2, p:60, s:"gov", roles:[
+    ["invest_in_sharjah","Chief Executive Officer, Invest in Sharjah (Sharjah FDI Office)","executive","ns"]]},
+  {id:"esmaeel_hassan_alblooshi", n:"Esmaeel Hassan Alblooshi", t:2, p:58, s:"gov", roles:[
+    ["rak_civil_aviation","Acting Director General (also DG of RAK Transport Authority)","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -2286,6 +2298,8 @@ const OWNERSHIP = [
   ["emirates_lebanon_bk","bank_of_sharjah","majority-owned subsidiary (~80%)","ns"],
   ["invest_in_sharjah","shurooq","unit/office","ns"],
   ["sharjah_health_auth","rak_hospitality","subsidiary (advisory arm)","ns"],
+  ["rak_civil_aviation","rakgov","civil aviation regulator under","v"],
+  ["sharjah_media_cncl","shjgov","media regulatory body established by Emiri Decree under","v"],
 ];
 
 const FAMILY = [
@@ -2449,4 +2463,6 @@ const AKA = {
   nbf_markets:["Cayman"],
   emirates_lebanon_bk:["ELBank","ELB"],
   barjeel_geojit:["Barjeel Geojit Securities"],
+  rak_civil_aviation:["RAK DCA"],
+  sharjah_media_cncl:["SMC"],
 };

@@ -283,7 +283,7 @@ const INSTITUTIONS = [
   {id:"oman_housing_bank", n:"Oman Housing Bank", s:"finance", t:2, p:56, short:"Oman Housing Bank"},
   {id:"royal_opera_house", n:"Royal Opera House Muscat", s:"consumer_disc", t:2, p:55, short:"Royal Opera House"},
   {id:"mod_oman", n:"Ministry of Defence", s:"gov", t:1, p:76, short:"MoD Oman"},
-  {id:"tender_board", n:"Tender Board", s:"gov", t:2, p:56, short:"Tender Board"},
+  {id:"tender_board", n:"Authority for Projects, Tenders and Local Content", s:"gov", t:2, p:60, short:"Tenders Authority"},
   {id:"dgsm", n:"Directorate General for Standards and Metrology", s:"gov", t:3, p:52, short:"DGSM"},
   {id:"hp_sohar", n:"Hutchison Ports Sohar", s:"industry", t:2, p:58, short:"HP Sohar"},
   {id:"ligentia", n:"Ligentia Group", s:"industry", t:3, p:55, short:"Ligentia"},
@@ -521,6 +521,7 @@ const PEOPLE = [
   {id:"srinivasaraghava_giridhar", n:"Srinivasaraghava Giridhar", t:2, p:58, s:"finance", roles:[
     ["lst_nbob","Chief Financial Officer","executive","v"]]},
   {id:"mulham_basheer_al", n:"Mulham Basheer Al Jarf", t:2, p:62, s:"energy", roles:[
+    ["oq_alt_energy","Chairman, OQ Group Board of Directors (parent of OQ Alternative Energy)","board","v"],
     ["marsa_lng","Chairman of OQ (the Oman National Oil Company)","board","v"],
     ["ifc_oman","Board Director","board","v"],
     ["future_fund_oman","Deputy President for Investment, Oman Investment Authority","executive","v"],
@@ -2715,6 +2716,8 @@ const PEOPLE = [
     ["ria_oman","President","executive","v"]]},
   {id:"salim_al_kamyani", n:"Salim Al Kamyani", t:2, p:60, s:"energy", roles:[
     ["oq_alt_energy","Chief Executive Officer","executive","ns"]]},
+  {id:"badr_bin_salim_b", n:"Badr bin Salim bin Marhoon Al-Mamari", t:2, p:62, s:"gov", roles:[
+    ["tender_board","Chairman / President","board","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -2931,6 +2934,7 @@ const FAMILY = [
 ];
 
 const AKA = {
+  tender_board:["Tender Board","Secretariat General of the Tender Board"],
   pacp:["Public Authority for Consumer Protection", "PACP"],
   nitaj:["Nitaj","Oman Food Investment Holding Company"],
   haitham:["Sultan Haitham"],

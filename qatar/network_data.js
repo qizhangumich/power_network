@@ -769,24 +769,33 @@ const PEOPLE = [
   {id:"dr_hafiz_ali", n:"Dr. Hafiz Ali Abdulla", t:2, p:58, s:"realestate", roles:[
     ["msheireb","Senior Director of Corporate Communication","executive","v"]]},
   {id:"ali_hilal_al", n:"Ali Hilal Al Kuwari", t:2, p:60, s:"consumer_stap", roles:[
+    ["hassad_qatar","Chief Executive Officer of Hassad Food Company","executive","v"],
+    ["mahaseel","Chief Executive Officer of Hassad Food Company","executive","v"],
     ["hassad","Chief Executive Officer","executive","v"]]},
   {id:"mohamed_al_mohannadi", n:"Mohamed Al-Mohannadi", t:2, p:58, s:"consumer_stap", roles:[
+    ["hassad_qatar","Chief Operating Officer","executive","v"],
     ["gulf_helicopters","Chief Executive Officer","executive","ns"],
     ["hassad","Chief Operating Officer","executive","v"]]},
   {id:"jose_angel_iralde", n:"Jose Angel Iralde", t:2, p:58, s:"consumer_stap", roles:[
+    ["hassad_qatar","Chief Strategy Officer","executive","v"],
     ["hassad","Chief Strategy Officer","executive","v"]]},
   {id:"fahad_ahmed_al", n:"Fahad Ahmed Al-khalaqi", t:2, p:58, s:"consumer_stap", roles:[
+    ["hassad_qatar","Chief Financial Officer","executive","v"],
     ["hassad","Chief Financial Officer","executive","v"]]},
   {id:"mubarak_rashid_al", n:"Mubarak Rashid Al-Sahuti", t:2, p:58, s:"consumer_stap", roles:[
+    ["hassad_qatar","Chief Communication & Commercial Affairs Officer","executive","v"],
     ["hassad","Chief Communication & Commercial Affairs Officer","executive","v"]]},
   {id:"khalifa_al_kuwari", n:"Khalifa Al-Kuwari", t:2, p:58, s:"consumer_stap", roles:[
     ["gen_tax_authority","President","executive","v"],
     ["hassad","Director - Shared Services Affairs","executive","v"]]},
   {id:"imran_sami", n:"Imran Sami", t:2, p:58, s:"consumer_stap", roles:[
+    ["hassad_qatar","General Counsel","executive","v"],
     ["hassad","General Counsel","executive","v"]]},
   {id:"amer_morgan", n:"Amer Morgan", t:2, p:58, s:"consumer_stap", roles:[
+    ["hassad_qatar","Chief Internal Auditor","executive","v"],
     ["hassad","Chief Internal Auditor","executive","v"]]},
   {id:"mohamed_al_kubaisi", n:"Mohamed Al-Kubaisi", t:2, p:46, s:"consumer_stap", roles:[
+    ["aswaq","General Manager of Aswaq","executive","v"],
     ["hassad","General Manager - Aswaq","executive","v"]]},
   {id:"naser_arikat", n:"Naser Arikat", t:2, p:58, s:"consumer_stap", roles:[
     ["hassad","Director of Agriculture","executive","v"]]},
@@ -3043,6 +3052,10 @@ const PEOPLE = [
     ["jaidah_heavy_equip","Managing Director","executive","ns"]]},
   {id:"erik_keskula", n:"Erik Keskula", t:2, p:60, s:"industry", roles:[
     ["urbacon","Chief Executive Officer, Qatar and International","executive","v"]]},
+  {id:"nasser_bin_abdulrahman", n:"Nasser Bin Abdulrahman Al-Thani", t:2, p:62, s:"realestate", roles:[
+    ["qetaifan_projects","Chairman & Managing Director of Qetaifan Projects LLC","executive","ns"]]},
+  {id:"nasser_abdul_rahman", n:"Nasser Abdul Rahman Kamal", t:2, p:60, s:"industry", roles:[
+    ["qpm","Chief Executive Officer of Qatar Project Management (QPM)","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

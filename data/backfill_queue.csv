@@ -1,23 +1,28 @@
 ﻿region,institution_id,name,sector,power,people_linked,status
 kuwait,national_assembly,National Assembly,gov,72,0,skip
+bahrain,youth_sports_cncl,Supreme Council for Youth and Sports,gov,68,1,pending
+abudhabi,exg,EXG Investments,finance,66,1,pending
 bahrain,defence_affairs,Ministry of Defence Affairs,gov,66,1,done
 qatar,sjc,Supreme Judiciary Council,gov,66,1,skip
-abudhabi,ad_power,Abu Dhabi Power Corporation,utilities,64,0,pending
+bahrain,islamic_affairs_cncl,Supreme Council for Islamic Affairs,gov,64,1,pending
 qatar,eni,Eni,energy,64,0,skip
 saudi,psmmc,Prince Sultan Military Medical City,health,64,0,skip
 abudhabi,omv,OMV,energy,62,0,skip
 abudhabi,moelis,Moelis & Company,finance,62,0,skip
+bahrain,npra,"Nationality, Passports and Residence Affairs",gov,62,1,pending
 kuwait,part_kuwait,Public Authority for Roads and Transportation (abolished Dec 2025 — departments transferred to Ministry of Public Works & Ministry of Interior per Amiri Decree),industry,62,0,skip
+kuwait,nazaha,Kuwait Anti-Corruption Authority (Nazaha),gov,62,1,pending
 qatar,psa_qatar,Planning and Statistics Authority,gov,62,0,skip
 qatar,qe_renewables,QatarEnergy Renewable Solutions,energy,62,0,skip
 abudhabi,cerebras,Cerebras Systems,tech,60,0,skip
 abudhabi,oxy,Occidental Petroleum,energy,60,0,skip
 abudhabi,lst_sudatel,Sudatel Telecom Group Limited,comm,60,1,pending
 abudhabi,etimad,Etimad Holding,tech,60,1,skip
-abudhabi,emirates_motor,Emirates Motor Company,consumer_disc,60,1,pending
+bahrain,civil_aviation,Civil Aviation Affairs,gov,60,1,pending
+bahrain,genl_sports_auth,General Sports Authority,gov,60,1,pending
 dubai,aither,Aither,tech,60,0,skip
+dubai,gulf_energy_maritime,Gulf Energy Maritime,industry,60,1,pending
 kuwait,capt,Central Agency for Public Tenders,gov,60,1,skip
-northern,fujairah_terminals,Fujairah Terminals,industry,60,1,pending
 qatar,sinopec,Sinopec,energy,60,0,skip
 qatar,ras_laffan_petrochem,Ras Laffan Petrochemicals Company,materials,60,1,skip
 qatar,qatarenergy_trading,QatarEnergy Trading LLC,energy,60,1,skip
@@ -26,20 +31,17 @@ qatar,qgosm,Qatar General Organization for Standards and Metrology,gov,60,1,skip
 saudi,fas,Saudi FAS Holding Company,consumer_disc,60,1,skip
 saudi,maaden_aluminium,Ma'aden Aluminium Company,materials,60,1,skip
 saudi,kkh_al_majmaah,King Khalid Hospital - Al Majma'ah,health,60,1,skip
-saudi,juffali_automotive,Juffali Automotive Company,consumer_disc,60,1,pending
 abudhabi,cnpc,CNPC,energy,58,0,skip
 abudhabi,kepco,KEPCO,utilities,58,0,skip
 abudhabi,gridora,Gridora,industry,58,1,skip
 abudhabi,wizz_air_ad,Wizz Air Abu Dhabi,industry,58,1,skip
 abudhabi,insead,INSEAD,education,58,0,skip
 abudhabi,orion_ad,Orion Abu Dhabi,materials,58,1,skip
-abudhabi,irh_global_trading,IRH Global Trading,energy,58,1,pending
-abudhabi,kelix_bio,Kelix Bio,health,58,0,pending
-bahrain,bh_maritime_hldg,Bahrain Maritime Holding Company,industry,58,0,pending
+bahrain,capital_governorate,Capital Governorate,gov,58,1,pending
 dubai,arabtec,Arabtec Holding,industry,58,0,skip
 dubai,arab_media,Arab Media Group,comm,58,1,skip
 dubai,ahs_properties,AHS Properties,realestate,58,1,pending
-dubai,arn,Arabian Radio Network,comm,58,0,pending
+dubai,arn,Arabian Radio Network,comm,58,1,pending
 kuwait,farwaniya_hosp,Farwaniya Hospital,health,58,1,skip
 kuwait,cait,Central Agency for Information Technology,tech,58,1,skip
 northern,rak_municipality,Ras Al Khaimah Municipality,gov,58,1,skip
@@ -48,19 +50,18 @@ northern,al_bahar,Mohamed Abdulrahman Al-Bahar Co.,industry,58,1,skip
 northern,sharjah_healthcare_city,Sharjah Healthcare City,health,58,1,skip
 northern,shj_family_council,Sharjah Family and Community Council,gov,58,1,skip
 northern,sharjah_taxi,Sharjah Taxi,industry,58,1,skip
-northern,invest_in_sharjah,Sharjah FDI Office (Invest in Sharjah),gov,58,1,pending
+northern,sharjah_media_cncl,Sharjah Media Council,comm,58,1,pending
 oman,lst_batp,Al Batinah Power Company SAOG,utilities,58,1,skip
 oman,oman_endowment_fdn,Oman Endowment Foundation,finance,58,1,skip
 oman,hp_sohar,Hutchison Ports Sohar,industry,58,1,skip
 oman,ncfi_oman,National Center for Financial Information,finance,58,0,skip
-oman,oq_alt_energy,OQ Alternative Energy,energy,58,1,pending
 qatar,cnpc,CNPC,energy,58,0,pending
 qatar,cra_qatar,Communications Regulatory Authority,comm,58,1,skip
 qatar,qna,Qatar News Agency,comm,58,1,skip
 qatar,qnbfs,QNB Financial Services,finance,58,1,skip
 qatar,competition_cmte,Competition Protection and Anti-Monopoly Committee,gov,58,1,skip
 qatar,food_safety_auth,General Authority for Food Safety,gov,58,0,skip
-qatar,qetaifan_projects,Qetaifan Projects,realestate,58,0,pending
+qatar,qetaifan_projects,Qetaifan Projects,realestate,58,1,pending
 saudi,taqnia,Saudi Technology Development and Investment Company,tech,58,1,skip
 saudi,tarshid,National Energy Services Company,energy,58,1,skip
 saudi,kemya,Al-Jubail Petrochemical Company,materials,58,0,skip
@@ -148,6 +149,7 @@ abudhabi,birgi_mefar,Birgi Mefar Group,health,55,1,pending
 abudhabi,adi_foundation,ADI Foundation,tech,55,1,pending
 abudhabi,eastern_motors,Eastern Motors,consumer_disc,55,0,pending
 abudhabi,marjan_industrial,MARJAN Industrial Development LLC,energy,55,0,pending
+bahrain,muharraq_governorate,Muharraq Governorate,gov,55,1,pending
 dubai,imtiaz_developments,Imtiaz Developments,realestate,55,1,pending
 oman,al_nahdha_hospital,Al Nahdha Hospital,health,55,1,skip
 oman,oman_rail,Oman Rail Company,industry,55,0,skip
@@ -180,11 +182,9 @@ abudhabi,sweihan_pv_power,Sweihan PV Power Company,utilities,54,0,pending
 abudhabi,al_fahim_re,Al Fahim Real Estate,realestate,54,0,pending
 abudhabi,bin_hamoodah_auto,Bin Hamoodah Auto,consumer_disc,54,1,pending
 abudhabi,hamoodah_sons_hldg,Hamoodah Sons Holding,conglomerate,54,0,pending
-abudhabi,wellpharma,Wellpharma,health,54,0,pending
 bahrain,gulf_handling,Gulf Handling Company,industry,54,0,skip
 bahrain,insead,INSEAD,education,54,1,pending
 bahrain,blboc,Bahrain Lube Base Oil Company,energy,54,0,skip
-bahrain,mazad,Mazad,consumer_disc,54,0,pending
 bahrain,masar,Masar Group,consumer_disc,54,0,pending
 dubai,dubai_asset_mgmt,Dubai Holding Asset Management,realestate,54,1,pending
 dubai,dh_entertainment,Dubai Holding Entertainment,consumer_disc,54,1,pending
@@ -217,7 +217,7 @@ oman,national_ferries,National Ferries Company,industry,54,1,pending
 qatar,insead,INSEAD,education,54,0,pending
 qatar,al_rayyan_tv,Al Rayyan TV,comm,54,0,pending
 qatar,alfardan_jewellery,Alfardan Jewellery,consumer_disc,54,1,pending
-qatar,qpm,Qatar Project Management,industry,54,0,pending
+qatar,qpm,Qatar Project Management,industry,54,1,pending
 saudi,adeptio,Adeptio AD Investments Ltd,conglomerate,54,0,pending
 saudi,safe,National Security Service Company,industry,54,0,pending
 saudi,al_qahtani,Al-Qahtani Holding,conglomerate,54,0,pending
@@ -266,7 +266,6 @@ saudi,advanced_metals,Advanced Metals Company,materials,53,0,pending
 saudi,juffali_rental,Juffali Rental Company,consumer_disc,53,0,pending
 abudhabi,cliffordchance,Clifford Chance,industry,52,0,pending
 abudhabi,al_foah,Al Foah Company,consumer_stap,52,0,pending
-abudhabi,provis,Provis Real Estate Management,realestate,52,0,pending
 abudhabi,emirates_policy_ctr,Emirates Policy Center,gov,52,0,pending
 abudhabi,q_mobility,Q Mobility LLC,industry,52,1,pending
 abudhabi,danat_al_emarat,Danat Al Emarat Hospital for Women & Children,health,52,1,pending
@@ -276,8 +275,9 @@ bahrain,al_jishi,Al-Jishi Corporation,health,52,1,skip
 bahrain,hala_bahrain,Hala Bahrain,consumer_disc,52,0,skip
 bahrain,invita,Invita W.L.L.,industry,52,1,skip
 bahrain,alosra,Alosra W.L.L.,consumer_stap,52,1,pending
-bahrain,safa,Safa,tech,52,0,pending
+bahrain,safa,Safa,tech,52,1,pending
 bahrain,al_dhaen_boats,H. Al Dhaen Boats,industry,52,0,pending
+bahrain,traffic_directorate,General Directorate of Traffic,gov,52,1,pending
 dubai,gdrfa_dubai,General Directorate of Residency and Foreigners Affairs Dubai,gov,52,1,pending
 dubai,diamondlease,Diamondlease LLC,consumer_disc,52,1,pending
 dubai,dubai_national_ins,Dubai National Insurance & Reinsurance Co. P.S.C.,finance,52,1,pending
@@ -316,9 +316,8 @@ qatar,al_attiya_motors,Al Attiya Motors & Trading Company,consumer_disc,52,1,ski
 qatar,dandy,Dandy Ltd Company Q.P.S.C.,consumer_stap,52,1,pending
 qatar,jaidah_energy,Jaidah Energy,energy,52,0,pending
 qatar,al_jazi_real,Al Jazi Real Estate Investment Company,realestate,52,1,pending
-qatar,aswaq,Aswaq for Food Facilities Management Company,consumer_stap,52,0,pending
-qatar,mahaseel,Mahaseel,consumer_stap,52,0,pending
-qatar,hassad_qatar,Hassad Qatar,consumer_stap,52,0,pending
+qatar,aswaq,Aswaq for Food Facilities Management Company,consumer_stap,52,1,pending
+qatar,mahaseel,Mahaseel,consumer_stap,52,1,pending
 saudi,axelerated_sol,Axelerated Solutions,tech,52,0,pending
 saudi,western_bakeries,Western Bakeries Company,consumer_stap,52,0,pending
 saudi,red_sea_hospital,The Red Sea Hospital,health,52,0,pending
@@ -335,7 +334,6 @@ saudi,ibn_zahr,Saudi European Petrochemical Company,materials,52,0,pending
 saudi,gfh_capital_ksa,GFH Capital Saudi Arabia,finance,52,0,pending
 saudi,alesayi_electronics,Alesayi Electronics,consumer_disc,52,0,pending
 saudi,erada_adv_projects,Erada Advanced Projects,tech,52,0,pending
-abudhabi,foodco,Foodco National Foodstuff PJSC,consumer_stap,51,1,pending
 bahrain,ibn_al_nafees,Ibn Al-Nafees Hospital,health,51,0,skip
 abudhabi,lst_saga,Sagasse Investment Company Plc,finance,50,0,pending
 abudhabi,lst_e7,E7 Group PJSC,industry,50,1,pending
@@ -541,10 +539,8 @@ saudi,lst_8280,LIVA Insurance (Saudi Enaya/AXA Cooperative),finance,50,0,pending
 saudi,lst_8300,Wataniya Insurance Co.,finance,50,0,pending
 saudi,lst_8310,Amana Cooperative Insurance Co.,finance,50,0,pending
 saudi,lst_2081,Alkhorayef Water and Power Technologies Co.,utilities,50,0,pending
-saudi,lst_4020,Saudi Real Estate Co. (Alakaria),realestate,50,0,pending
 saudi,lst_4090,Taiba Investments Co.,realestate,50,0,pending
 saudi,lst_4100,Makkah Construction and Development Co. (MCDC),realestate,50,0,pending
-saudi,lst_4150,Arriyadh Development Co. (ARDCO),realestate,50,0,pending
 saudi,lst_4230,Red Sea International Co.,realestate,50,0,pending
 saudi,lst_4310,Knowledge Economic City (KEC),realestate,50,0,pending
 saudi,lst_4320,Al Andalus Property Co.,realestate,50,0,pending

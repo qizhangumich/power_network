@@ -280,10 +280,10 @@ const INSTITUTIONS = [
   {id:"lst_2081", n:"Alkhorayef Water and Power Technologies Co.", s:"utilities", t:2, p:50, short:"2081"},
   {id:"lst_2083", n:"Marafiq (Power and Water Utility Company for Jubail and Yanbu)", s:"utilities", t:2, p:65, short:"Marafiq"},
   {id:"lst_2084", n:"Miahona Company Limited", s:"utilities", t:2, p:58, short:"Miahona"},
-  {id:"lst_4020", n:"Saudi Real Estate Co. (Alakaria)", s:"realestate", t:2, p:50, short:"4020"},
+  {id:"lst_4020", n:"Saudi Real Estate Co. (Alakaria)", s:"realestate", t:2, p:63, short:"Al Akaria"},
   {id:"lst_4090", n:"Taiba Investments Co.", s:"realestate", t:2, p:50, short:"4090"},
   {id:"lst_4100", n:"Makkah Construction and Development Co. (MCDC)", s:"realestate", t:2, p:50, short:"4100"},
-  {id:"lst_4150", n:"Arriyadh Development Co. (ARDCO)", s:"realestate", t:2, p:50, short:"4150"},
+  {id:"lst_4150", n:"Arriyadh Development Co. (ARDCO)", s:"realestate", t:2, p:60, short:"ARDCO"},
   {id:"lst_4230", n:"Red Sea International Co.", s:"realestate", t:2, p:50, short:"4230"},
   {id:"lst_4250", n:"Jabal Omar Development Co.", s:"realestate", t:2, p:58, short:"Jabal Omar"},
   {id:"lst_4300", n:"Dar Al Arkan Real Estate Development Co.", s:"realestate", t:2, p:60, short:"Dar Al Arkan"},
@@ -2007,6 +2007,7 @@ const PEOPLE = [
     ["qiddiya","Board Member","board","v"],
     ["riyadhair","Board Member","board","v"]]},
   {id:"prince_faisal_bin", n:"Prince Faisal bin Abdulaziz bin Ayyaf", t:2, p:52, s:"industry", roles:[
+    ["lst_4150","Chairman of the Board (Mayor of Riyadh Region)","board","v"],
     ["amanat_riyadh","Mayor of Riyadh Region","board","v"],
     ["rcrc","Board Member (Mayor of Riyadh Province)","board","v"],
     ["soudah_dev","Board Member","board","v"],
@@ -2733,6 +2734,7 @@ const PEOPLE = [
   {id:"osama_o_barayan", n:"Osama O. Barayan", t:2, p:52, s:"realestate", roles:[
     ["kaec","Board Member","board","v"]]},
   {id:"naif_s_al", n:"Naif S. Al-Hamdan", t:2, p:52, s:"realestate", roles:[
+    ["lst_4020","Chairman of the Board","board","ns"],
     ["rua_al_madinah","Chairman","board","ns"],
     ["jeddah_central","Board Member (PIF Representative)","board","v"],
     ["kaec","Board Member (Non-Executive)","board","v"]]},
@@ -3034,6 +3036,7 @@ const PEOPLE = [
   {id:"dana_juffali", n:"Dana Juffali", t:2, p:52, s:"conglomerate", roles:[
     ["juffali","Board Member","board","ns"]]},
   {id:"chenghez_khan", n:"Chenghez Khan", t:2, p:60, s:"conglomerate", roles:[
+    ["juffali_automotive","General Manager","executive","ns"],
     ["juffali","Chief Executive Officer (Juffali Automotive Company)","executive","ns"]]},
   {id:"basim_wali", n:"Basim Wali", t:2, p:58, s:"conglomerate", roles:[
     ["juffali","Director of Marketing and Development (Juffali Automotive Company)","executive","ns"]]},
@@ -4793,6 +4796,7 @@ const PEOPLE = [
   {id:"khalid_s_al_b", n:"Khalid S. Al-Ghamdi", t:2, p:60, s:"finance", roles:[
     ["anb_capital","Chief Executive Officer","executive","ns"]]},
   {id:"jehad_alkadi", n:"Jehad Alkadi", t:2, p:62, s:"finance", roles:[
+    ["lst_4150","Chief Executive Officer (since Dec 2021)","executive","v"],
     ["riyad_capital","Board Member and Chairman of the Risk Committee","board","v"]]},
   {id:"mohammed_bin_nasser", n:"Mohammed bin Nasser Al-Jasser", t:2, p:60, s:"industry", roles:[
     ["tasama","Chief Executive Officer","executive","ns"]]},
@@ -5079,6 +5083,8 @@ const PEOPLE = [
     ["motiva","President & Chief Executive Officer","executive","v"]]},
   {id:"niccolo_maisto", n:"Niccolo Maisto", t:2, p:60, s:"tech", roles:[
     ["esl_faceit","Chief Executive Officer","executive","ns"]]},
+  {id:"abdullah_bin_sulaiman_b", n:"Abdullah bin Sulaiman Abudawood", t:2, p:60, s:"realestate", roles:[
+    ["lst_4020","Chief Executive Officer (effective 5 Apr 2026)","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

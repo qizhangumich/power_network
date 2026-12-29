@@ -328,6 +328,7 @@ const INSTITUTIONS = [
   {id:"kch_dubai", n:"King's College Hospital London - Dubai", s:"health", t:3, p:56, short:"KCH Dubai"},
   {id:"saudi_german_hosp", n:"Saudi German Hospital Dubai", s:"health", t:3, p:56, short:"Saudi German Hosp"},
   {id:"mbrf", n:"Mohammed bin Rashid Al Maktoum Knowledge Foundation", s:"gov", t:2, p:58, short:"MBRF"},
+  {id:"gulf_energy_maritime", n:"Gulf Energy Maritime", s:"industry", t:2, p:60, short:"Gulf Energy Maritime"},
 ];
 
 const PEOPLE = [
@@ -2847,6 +2848,7 @@ const PEOPLE = [
   {id:"vidya_chhabria", n:"Vidya Chhabria", t:2, p:62, s:"consumer_disc", roles:[
     ["jumbo","Chairperson","board","ns"]]},
   {id:"mohamed_sharaf", n:"Mohamed Sharaf", t:2, p:60, s:"comm", roles:[
+    ["arn","Chief Executive Officer, Arab Media Group (parent of Arabian Radio Network)","executive","v"],
     ["arab_media","Chief Executive Officer","executive","ns"]]},
   {id:"saif_ghanem_al", n:"Saif Ghanem Al Suwaidi", t:2, p:58, s:"gov", roles:[
     ["dubai_courts","Director General of Dubai Courts","executive","v"]]},
@@ -3692,6 +3694,8 @@ const PEOPLE = [
     ["hbmsu","Chancellor","executive","v"]]},
   {id:"jamal_bin_huwaireb", n:"Jamal bin Huwaireb", t:2, p:60, s:"gov", roles:[
     ["mbrf","Chief Executive Officer / Managing Director","executive","v"]]},
+  {id:"dereck_wate", n:"Dereck Wate", t:2, p:60, s:"industry", roles:[
+    ["gulf_energy_maritime","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -4030,4 +4034,5 @@ const AKA = {
   jumeira_univ:["Jumeira - The Professions University"],
   saudi_german_hosp:["SGH Dubai"],
   mbrf:["Mohammed bin Rashid Al Maktoum Foundation"],
+  gulf_energy_maritime:["GEM"],
 };
