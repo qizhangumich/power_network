@@ -1,0 +1,5 @@
+# Etihad to codeshare on Comac C919 with China Eastern
+source: FlightGlobal
+url: https://news.google.com/rss/articles/CBMioAFBVV95cUxOUmtub3RkZXd0LU0tWTdsSWJobTRIb3p6azl6YTdMYmtTczR6VGpjdTNHbk9lVXFROVNpcHN2ZTAzeG5TbUlZQ3MyZGJocTMydVJCVm9DbUtzWTNTNmZsNHZiTGo4YS1SMGtRTENPRWZsOW9kT2I0dHdoN1FrMW5KUC1hMkVHUHppbmM1d1NQS0VZekE1elpfcE94WUFMYWN4?oc=5
+
+Etihad to codeshare on Comac C919 with China Eastern    FlightGlobal

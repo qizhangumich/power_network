@@ -1,0 +1,5 @@
+# Etihad Airways extends Riyadh and Dammam flight cancellations until 20 January
+source: Aviation Business Middle East
+url: https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ0xYanIxZUtnUjJGS2s5QkU3Q2ZmbnEzNHlLTTRDRjl5M09odVdMemNfT2Zyb1ZfR3c5c3ZiTk9qdWNFb2RmWHdyUnBsQ3haR3JyRjB2N0IwMkttbUJtTDllNnBmUEhWaG5mSl9xSTBSLVhjanFuR3hJVzk0OE1obGpGU0Z6OVJscUF5RVhNdk1PMW00MFdDTWhMWHFBSU96REpGYVN5dmxEVExFSjlkUlFkQmZTZ1lUVGVPV25yTQ?oc=5
+
+Etihad Airways extends Riyadh and Dammam flight cancellations until 20 January    Aviation Business Middle East

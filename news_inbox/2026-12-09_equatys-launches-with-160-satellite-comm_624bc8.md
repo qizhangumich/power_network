@@ -1,0 +1,5 @@
+# Equatys Launches With 160-Satellite Commitment
+source: Aviation Week
+url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTVNqYTRaM0xkSG9HcUFPQ1dPSWNWWHFQb3g5djFURDNTd0VwSzBpWlJCM0Fja1hsdS1SeGhWRW13TGNJYTlieFR0bHhtSmVmRnk0S1pRc2lIbEVkSk9iOW9wc08zYllqRk9LdXdZeW9WZ1NPNjdXc1VzZDVzT09lLWV5ZF9uakFfTzdr?oc=5
+
+Equatys Launches With 160-Satellite Commitment    Aviation Week
