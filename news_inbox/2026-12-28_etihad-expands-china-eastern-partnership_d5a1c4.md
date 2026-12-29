@@ -1,0 +1,5 @@
+# Etihad expands China Eastern partnership with four new Chinese routes and Africa expansion plans
+source: Arabian Business
+url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxOdUdSQzRHQzVPNlRsMnREQWpGVE5DU3UtaE53RE5qWkd4QkxWVmE2Q2hJbXkzM1lndjY2UFhQMlNhQlZpTkNCVlNMcHJBRXF1NjBjbUJubmZ6S1ZGQ2oyN2M4Szl5WHZRT1pDbHZyRndIUU0xa3hicDR4OUNPbExERFF5UFRUMnFETk1DdzVkYklaa0VNVUU5dnFUdUxWamJOb0s1Mk94WlpzcUx4ck90U3dfajB3T2htRVdvaHc0aDJfUHppSm41TmJGQVB2QzFLMTBlR1Vna3BvZ09mSkpOOA?oc=5
+
+Etihad expands China Eastern partnership with four new Chinese routes and Africa expansion plans    Arabian Business
