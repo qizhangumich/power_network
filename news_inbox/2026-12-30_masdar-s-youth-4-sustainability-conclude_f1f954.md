@@ -1,0 +1,5 @@
+# Masdar's Youth 4 Sustainability Concludes Second Edition Of Its Mentorship Program, Developing Future Sustainability Leaders
+source: MenaFN
+url: https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVnJkbmlmSEJlR3E3Y1RSTEJwV3lvWjMzdXBwN2IyY1AtelpoTk5oMmxTTFpacy13RnR0MWIybklwY0I5MHEtZlZ0RDRLc0hLRGFrbFkxY2d5OEJKZC1xRTJkUlFfUmttYmNxY3J3ZmMycm03Q2FIbHg1Nkh1U2RqRGJ2YjBtT19BUEgzb0dEV1VMMk9SX0tQS1ZOTUF1TE81dk5MQUhFb3hNcnM2X29mcDBsaVFvZWlfSlZoRi1PbG0wdU9hUzEtVXJYOWFFTGFjVlQ0dDdReUN3WEllNTFCMlJ5QkROVWs?oc=5
+
+Masdar's Youth 4 Sustainability Concludes Second Edition Of Its Mentorship Program, Developing Future Sustainability Leaders    MenaFN

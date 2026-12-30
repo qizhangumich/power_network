@@ -1,0 +1,5 @@
+# Etihad and China Eastern Airlines Expand Joint Venture
+source: Business Travel Executive
+url: https://news.google.com/rss/articles/CBMiogFBVV95cUxOWTBoX3U2UkI2TVU2YkhXUTNUemlVM0g1bzBkU0p5MGk0LXo0RGZXRkNhOGI2eUtBSFZxVS1rTG9mdFU0Y3FIaTBrajk4RjFwaGhqUmVjazlrMUt4d1FpamZzdzItZzlMZWlUVEJZLUpMcHNkbkxXbmh6SVY4V2otbndiQ0VrSS1weTV4ZlBXZ3NRU3BDTFlmZlhlT3Jac1o4dEE?oc=5
+
+Etihad and China Eastern Airlines Expand Joint Venture    Business Travel Executive

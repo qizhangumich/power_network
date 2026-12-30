@@ -1,0 +1,5 @@
+# Middle East Flight Suspensions: Etihad Extends Cancellations to January 20
+source: Travel Tourister
+url: https://news.google.com/rss/articles/CBMi6gFBVV95cUxQaDVYZWZ5VHhweDVCaEg5N3ZNZ1p5RlpaUWwyM1hMR3lNNHBhckUyQ0syamV0eWNwYTNMa2c0LTNOMHZZRF9vbW9zamdGTEhPSHY5M0x5WXd1bXhSczNqRXlZTXU1R3dDQ2RPZGVhdDBPRFR4a1cwam4tMGhhNW85QjNmQzE3LWlmVHVUaV9GU2lscEdYZkd2dVNCU0RsU0t3VEhORDRfc1p4NlhTQVd5d1lTakZ2YjJwMjVxb1BvT3FKYXFmS0lFRmg2ZV8zdzI0UnhGWXdXZGRYOThWTWgydlJXZUlsRmJ5N1E?oc=5
+
+Middle East Flight Suspensions: Etihad Extends Cancellations to January 20    Travel Tourister
