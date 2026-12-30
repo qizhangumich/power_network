@@ -329,6 +329,10 @@ const INSTITUTIONS = [
   {id:"saudi_german_hosp", n:"Saudi German Hospital Dubai", s:"health", t:3, p:56, short:"Saudi German Hosp"},
   {id:"mbrf", n:"Mohammed bin Rashid Al Maktoum Knowledge Foundation", s:"gov", t:2, p:58, short:"MBRF"},
   {id:"gulf_energy_maritime", n:"Gulf Energy Maritime", s:"industry", t:2, p:60, short:"Gulf Energy Maritime"},
+  {id:"exscape", n:"Exscape", s:"tech", t:3, p:55, short:"Exscape"},
+  {id:"ahmadyar_dev", n:"Ahmadyar Developments", s:"realestate", t:3, p:53, short:"Ahmadyar Dev."},
+  {id:"aix_investment", n:"AIX Investment Group", s:"finance", t:3, p:52, short:"AIX Investment"},
+  {id:"dia", n:"DIA Holding", s:"realestate", t:3, p:53, short:"DIA Holding"},
 ];
 
 const PEOPLE = [
@@ -4035,4 +4039,7 @@ const AKA = {
   saudi_german_hosp:["SGH Dubai"],
   mbrf:["Mohammed bin Rashid Al Maktoum Foundation"],
   gulf_energy_maritime:["GEM"],
+  ahmadyar_dev:["Ahmadyar Group"],
+  aix_investment:["AIX","AIX Financial Consultations"],
+  dia:["DIA Properties","DIA Development"],
 };

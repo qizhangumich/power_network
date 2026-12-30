@@ -397,6 +397,7 @@ const INSTITUTIONS = [
   {id:"kelix_bio", n:"Kelix Bio", s:"health", t:2, p:58, short:"Kelix Bio"},
   {id:"wellpharma", n:"Wellpharma", s:"health", t:3, p:54, short:"Wellpharma"},
   {id:"exg", n:"EXG Investments", s:"finance", t:2, p:66, short:"EXG"},
+  {id:"hoko_agency", n:"Hoko Agency", s:"comm", t:3, p:52, short:"Hoko Agency"},
 ];
 
 const PEOPLE = [
@@ -6054,6 +6055,7 @@ const OWNERSHIP = [
   ["limad","adgov","","v"],
   ["adnoc","scfea","state owner","v"],
   ["xrg","adnoc","","v"],
+  ["omv","xrg","24.90% shareholding transferred from ADNOC (Dec 2026); ÖBAG holds 56.40%","ns"],
   ["adnocgas","adnoc","","v"],
   ["adnocdrill","adnoc","","v"],
   ["adnocls","adnoc","","v"],
@@ -6487,4 +6489,5 @@ const AKA = {
   marjan_industrial:["MARJAN"],
   bin_hamoodah_auto:["Bin Hamoodah Automotive","BHA"],
   petromal:["Petromal Sole Proprietorship LLC"],
+  hoko_agency:["Hoko"],
 };

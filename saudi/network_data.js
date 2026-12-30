@@ -1825,6 +1825,7 @@ const PEOPLE = [
     ["yanpet","Vice Chairman of the Board","board","v"],
     ["lst_2350","President (leaving for a SABIC role, through 30 Nov 2026)","executive","v"]]},
   {id:"fahad_abdullah_al_sawat", n:"Fahad Abdullah Al Sawat", t:2, p:58, s:"materials", roles:[
+    ["kemya","President (until Dec 2026)","executive","ns","former:until Dec 2026"],
     ["lst_2350","President-designate (effective 1 Dec 2026, succeeding Al-Sahafi)","executive","v"]]},
   {id:"mr_abdullah_mohammed", n:"Mr. Abdullah Mohammed Al-Shehri", t:2, p:58, s:"materials", roles:[
     ["lst_2350","Chief Financial Officer – General Manager Finance & Planning","executive","v"]]},
@@ -4248,6 +4249,7 @@ const PEOPLE = [
   {id:"othman_aldahash", n:"Othman Aldahash", t:2, p:60, s:"tech", roles:[
     ["iot_squared","Chief Executive Officer","executive","ns"]]},
   {id:"faisal_al_salloum", n:"Faisal Al Salloum", t:2, p:52, s:"industry", roles:[
+    ["gdc_middle_east","Chairman of the Board","board","v"],
     ["dussur","Board Member","board","v"]]},
   {id:"dimitar_velikov", n:"Dimitar Velikov", t:2, p:52, s:"industry", roles:[
     ["dussur","Board Member","board","v"]]},
@@ -5085,6 +5087,22 @@ const PEOPLE = [
     ["esl_faceit","Chief Executive Officer","executive","ns"]]},
   {id:"abdullah_bin_sulaiman_b", n:"Abdullah bin Sulaiman Abudawood", t:2, p:60, s:"realestate", roles:[
     ["lst_4020","Chief Executive Officer (effective 5 Apr 2026)","executive","ns"]]},
+  {id:"ibrahim_m_bin", n:"Ibrahim M. bin Fahad", t:2, p:58, s:"consumer_stap", roles:[
+    ["hadco","President","executive","ns"]]},
+  {id:"nabil_bin_abdul", n:"Nabil bin Abdul Aziz Al-Fraih", t:2, p:62, s:"materials", roles:[
+    ["maaden_gold_base","Chairman","board","ns"]]},
+  {id:"tawfiq_al_zamil", n:"Tawfiq Al-Zamil", t:2, p:62, s:"energy", roles:[
+    ["zamil_offshore_svcs","Chairman","board","ns"]]},
+  {id:"nasser_f_al", n:"Nasser F. Al-Hazzani", t:2, p:58, s:"energy", roles:[
+    ["zamil_offshore_svcs","Chief Operating Officer","executive","ns"]]},
+  {id:"jack_macgowan", n:"Jack MacGowan", t:2, p:60, s:"consumer_disc", roles:[
+    ["al_waha","Chief Executive Officer","executive","ns"]]},
+  {id:"abdulrahman_bajunaid", n:"Abdulrahman Bajunaid", t:2, p:60, s:"energy", roles:[
+    ["aljomaih_energy_and","Chief Executive Officer","executive","ns"]]},
+  {id:"muneer_bin_abdulhamid", n:"Muneer bin Abdulhamid Bakhsh", t:2, p:60, s:"industry", roles:[
+    ["gdc_middle_east","Chief Executive Officer","executive","v"]]},
+  {id:"omar_al_amoudi", n:"Omar Al-Amoudi", t:2, p:52, s:"materials", roles:[
+    ["gulf_coast_gv","Board Member (SABIC-nominated)","board","ns"]]},
 ];
 
 const OWNERSHIP = [

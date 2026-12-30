@@ -328,6 +328,7 @@ const PEOPLE = [
     ["mofa_om","Foreign Minister","political","v"]],
     note:"The face of Oman's quiet-mediator diplomacy."},
   {id:"habsi", n:"Sultan bin Salim Al Habsi", t:1, p:80, s:"finance", roles:[
+    ["natl_fund_emerg","Administrator (Minister of Finance","board","ns"],
     ["ifc_oman","Deputy Chairman of the Board; Minister of Finance","board","v"],
     ["oq_rpi","Deputy Chairman","board","ns"],
     ["cdaa","Board Member, ex officio (Minister of Finance)","board","v"],
@@ -338,11 +339,13 @@ const PEOPLE = [
     ["moci_om","Minister of Trade, Industry & Investment Promotion","political","v"]],
     note:"Appointed under Royal Decree 17/2026 (13 Jan 2026), succeeding Qais bin Mohammed Al Yousef as minister."},
   {id:"qais_opaz", n:"Qais bin Mohammed Al Yousef", t:1, p:64, s:"gov", roles:[
+    ["ria_oman","Board Member","board","v"],
     ["al_mazunah_fz","Chairman, Public Authority for Special Economic Zones and Free Zones (OPAZ)","board","v"],
     ["duqm","Chairman - OPAZ Board of Directors","board","v"],
     ["opaz","Chairman","board","v"]],
     note:"Lost the Trade/Industry ministry portfolio in the January 2026 reshuffle but retained the OPAZ board chairmanship."},
   {id:"murshidi", n:"Abdulsalam Al Murshidi", t:1, p:82, s:"sovereign", roles:[
+    ["ria_oman","Board Member","board","v"],
     ["future_fund_oman","President, Oman Investment Authority","executive","v"],
     ["oia","President","executive","v"]],
     note:"Controls the consolidated sovereign portfolio — OQ, Asyad, Omantel and most state companies sit under OIA."},
@@ -393,9 +396,11 @@ const PEOPLE = [
     ["moin_om","Minister of Interior","political","v"]],
     note:"Appointed under Royal Decree 17/2026 (13 Jan 2026)."},
   {id:"almaawali_mtcit", n:"Eng. Said bin Hamoud bin Said Al Maawali", t:1, p:70, s:"tech", roles:[
+    ["ria_oman","Board Member","board","v"],
     ["tra_oman","Chairman of the Board (ex officio, as Minister of Transport, Communications & IT)","board","v"],
     ["mtcit_om","Minister of Transport, Communications & IT","political","v"]]},
   {id:"alsabti_health", n:"Dr. Hilal bin Ali bin Hilal Al Sabti", t:1, p:70, s:"health", roles:[
+    ["ria_oman","Board Member","board","v"],
     ["omsb","Chairman of the Board of Trustees (Minister of Health)","board","v"],
     ["univ_medical_city","Minister of Health and Chairman of the Board, University Medical City","board","v"],
     ["cdaa","Board Member, ex officio (Minister of Health)","board","ns"],
@@ -740,6 +745,7 @@ const PEOPLE = [
     ["future_fund_oman","Chairman, Oman Investment Authority Board of Directors","board","v"],
     ["oia","Chairman of the Board","board","v"]]},
   {id:"salim_al_aufi", n:"Salim Al Aufi", t:2, p:62, s:"sovereign", roles:[
+    ["ria_oman","Board Member","board","v"],
     ["oia","Vice Chairman of the Board","board","v"]]},
   {id:"saud_al_habsi", n:"Saud Al Habsi", t:2, p:52, s:"sovereign", roles:[
     ["oia","Board Member","board","v"]]},
@@ -1185,6 +1191,7 @@ const PEOPLE = [
   {id:"ali_bin_amer", n:"Ali bin Amer Al Shidhani", t:2, p:58, s:"tech", roles:[
     ["mtcit_om","Undersecretary for Communications and Information Technology","executive","v"]]},
   {id:"fahd_bin_al", n:"Fahd bin Al Julanda Al Said", t:2, p:58, s:"education", roles:[
+    ["ria_oman","Board Member","board","v"],
     ["squ","Vice Chancellor","executive","v"]]},
   {id:"amer_al_hinai", n:"Amer Al-Hinai", t:2, p:58, s:"education", roles:[
     ["squ","Deputy Vice Chancellor for Postgraduate Studies and Research","executive","v"]]},
@@ -1790,6 +1797,7 @@ const PEOPLE = [
   {id:"mohammed_bin_saeed", n:"Mohammed bin Saeed bin Khalfan Al Maamari", t:2, p:52, s:"gov", roles:[
     ["mara_oman","Minister of Endowments and Religious Affairs","board","v"]]},
   {id:"halima_bint_rashid", n:"Halima bint Rashid Al Zari", t:2, p:62, s:"finance", roles:[
+    ["ria_oman","Board Member","board","v"],
     ["riyada","Chairperson of the Small and Medium Enterprises Development Authority (Riyada)","board","v"]]},
   {id:"mazin_bin_saif", n:"Mazin bin Saif Al Busaidi", t:2, p:62, s:"finance", roles:[
     ["riyada","Vice Chairperson for SME Development, Riyada","board","v"]]},
@@ -1908,6 +1916,7 @@ const PEOPLE = [
   {id:"ghassan_al_kindi", n:"Ghassan Al Kindi", t:2, p:58, s:"education", roles:[
     ["sohar_university","Pro Vice Chancellor (Research and Innovation)","executive","v"]]},
   {id:"anwar_al_jabri", n:"Anwar Al Jabri", t:2, p:62, s:"finance", roles:[
+    ["ria_oman","Board Member","board","v"],
     ["ubhar_capital","Chairman","board","ns"]]},
   {id:"azzan_moghrob_rashid", n:"Azzan Moghrob Rashid Al Asmy", t:2, p:60, s:"energy", roles:[
     ["hema_energy","Group Managing Director","executive","ns"]]},
@@ -2718,6 +2727,22 @@ const PEOPLE = [
     ["oq_alt_energy","Chief Executive Officer","executive","ns"]]},
   {id:"badr_bin_salim_b", n:"Badr bin Salim bin Marhoon Al-Mamari", t:2, p:62, s:"gov", roles:[
     ["tender_board","Chairman / President","board","v"]]},
+  {id:"abdulrahman_bin_amer", n:"Abdulrahman bin Amer al Kiyoumi", t:2, p:60, s:"finance", roles:[
+    ["ncfi_oman","Chief Executive Officer","executive","ns"]]},
+  {id:"darren_tong", n:"Darren Tong", t:2, p:58, s:"industry", roles:[
+    ["hp_sohar","Chief Financial Officer","executive","ns"]]},
+  {id:"adnan_al_balushi", n:"Adnan Al Balushi", t:2, p:58, s:"industry", roles:[
+    ["hp_sohar","Chief HR and Administration Officer","executive","ns"]]},
+  {id:"gopal_hariharan", n:"Gopal Hariharan", t:2, p:62, s:"utilities", roles:[
+    ["lst_batp","Deputy Chairperson of the Board","board","v"]]},
+  {id:"faraz_kothari", n:"Faraz Kothari", t:2, p:58, s:"utilities", roles:[
+    ["lst_batp","Chief Financial Officer","executive","v"]]},
+  {id:"saud_hamed_ahmed", n:"Saud Hamed Ahmed Al Waili", t:2, p:60, s:"utilities", roles:[
+    ["lst_batp","Chief Executive Officer","executive","v"]]},
+  {id:"mazin_al_khabouri", n:"Mazin Al Khabouri", t:2, p:62, s:"health", roles:[
+    ["al_nahdha_hospital","Chairperson of the Hospital Board","board","ns"]]},
+  {id:"said_al_rubaii", n:"Said Al Rubaii", t:2, p:52, s:"gov", roles:[
+    ["ria_oman","Board Member","board","v"]]},
 ];
 
 const OWNERSHIP = [

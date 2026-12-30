@@ -3056,6 +3056,8 @@ const PEOPLE = [
     ["qetaifan_projects","Chairman & Managing Director of Qetaifan Projects LLC","executive","ns"]]},
   {id:"nasser_abdul_rahman", n:"Nasser Abdul Rahman Kamal", t:2, p:60, s:"industry", roles:[
     ["qpm","Chief Executive Officer of Qatar Project Management (QPM)","executive","ns"]]},
+  {id:"abdul_sattar_al", n:"Abdul Sattar Al-Taie", t:2, p:58, s:"education", roles:[
+    ["qnrf","Director","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
