@@ -1,0 +1,5 @@
+# Mubadala Energy takes FID on gas development
+source: Oilfield Technology
+url: https://news.google.com/rss/articles/CBMirgFBVV95cUxQN01nYzlKOG9NQVZMcmpOSUlDNHlFd0pfa09OQTFHNU5EQUhKNGJHd293S25tb01SdU1la1hOU3UzYm5jbllpUy16WDFQOFhhRGdWbkd1SV94LXR6bmtVTlNKUVI1SkJ1eVRHN2JwM0VYZmR3aFJUNDlrMHNra2lnRW93UXQ2cFN2dWVkcUlwajlyN01vVjJmTk9KeHBDNDlfYmI5ckJwb25tWHZqa0E?oc=5
+
+Mubadala Energy takes FID on gas development    Oilfield Technology

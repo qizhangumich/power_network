@@ -1,0 +1,5 @@
+# BRICS+ to eclipse G7, command 40% of global GDP by 2050
+source: The Express Tribune
+url: https://news.google.com/rss/articles/CBMikwFBVV95cUxNclJsLWxrSExON1BCakFjYko1ZWNIdEt2MHotRkZiTDM4YVhZT0xscl9udWxKMmVQanNrVVo4Q1EtZE9mT29PLXE0aW90MWdvcE9rNjcyaFdUejEwZ3AwTnNhb3A5dEZSQ1huNkd1YXdOSmdUaWRvRUtaMUhJWXRmc1hkazlWbThpQ0tRMGtNSVQwcUHSAZsBQVVfeXFMTVE0X3dfLUJfWDZ1c3oyRWI3MnV5Q3kyTXMyR0g1M0U2aV8tazJVcDJxMnFTeVhqZ2xYWEdRUmFSWE94Y0k1RWlKUklpMEk2VlJ0eWlDQmVGR2U3TjA1YWROcndVTWNHUF83UFlJdXFhMWgxdHh3MGhma0plZVJEQWVDZ3Y5MzZ5MGlkSndXTXdfcEU2LXVBQnhBZVU?oc=5
+
+BRICS+ to eclipse G7, command 40% of global GDP by 2050    The Express Tribune

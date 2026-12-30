@@ -1,0 +1,5 @@
+# Abu Dhabi Investment Authority to lead $1 billion Primavera fund targeting China assets
+source: TradingView
+url: https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUmlXemdUZG9iWUk5NFdqN3loTHJxQ09oM3FOUFRZLWJNc3ZQYjlMaWU2dUFFemNUQ3g0bWc4bm9GY1ZEMnZUcC1qS3NhQnh0d3FyM29TTE1WaFo1S1pRNmVxdmh0WlF5bGxRdW4xT1lMcmREN3lXVmI1WjlnZjdPWW5yYTdwb1A1NGNPRnlJTS0taHhtNWJrdldjWWUxS2tTV3BMcndwWHRnbWY0ZUd1ZW1aQUUwUXJrSUhBT2xXSXpOeGhtVHVwcTF6aXl1ZF8yWDJvT1pRNGpqRldLeHJmbXA3S3ZfeFljWFhaRA?oc=5
+
+Abu Dhabi Investment Authority to lead $1 billion Primavera fund targeting China assets    TradingView

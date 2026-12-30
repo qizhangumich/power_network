@@ -1,0 +1,5 @@
+# Masdar’s Youth 4 Sustainability initiative develops next generation of sustainability leaders through 2nd edition of Mentorship Program
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMiigJBVV95cUxNc0t1U3NUTVliSXhQZ3I4V1p6T0syQmFHTGF2c2VIUTVQUlIzcmNIVWNZai1TMFJyeWFSRl81RVk5TkVVWmNQaUNOUjE1Q0cyZ0gzZE1GRzc3akgyUDJldHBieXk0QnRzblFIa2pJSFRQUllfQktKNm42TTY3WmJBRVQ4QXo5TUNHYnQ2RzZPZVRJU2t1VWdVVmZ4Z3BHZ1ptWHhudkEtZFhNOEpubEhSalViVmRVZWJwVEZOeFY4YmthOG1DaE5lMlh3dUhRLVNRWG9RTEkzVVB0T2FaUkRnY0E5RE9jRXRtS2N1YkpOUkxTcHpLVEI1WGlfbXNtVExSbEF4dklOd0JOQQ?oc=5
+
+Masdar’s Youth 4 Sustainability initiative develops next generation of sustainability leaders through 2nd edition of Mentorship Program    مكتب أبوظبي الإعلامي
