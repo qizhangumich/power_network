@@ -842,6 +842,8 @@ const PEOPLE = [
     ["adports","Managing Director & Group CEO (2014-Nov 2026)","executive","v","former:until Nov 2026"],
     ["adairports","Board Member","board","v"],
     ["kezad","Managing Director & AD Ports Group CEO","board","v"],
+    ["lst_mair","Chairman","board","v"],
+    ["exg","Executive Chairman","board","ns"],
     ]},
   {id:"neves", n:"Antonoaldo Neves", t:2, p:74, s:"industry", roles:[
     ["etihad","CEO","executive","v"],
@@ -5139,10 +5141,6 @@ const PEOPLE = [
   {id:"mohamed_mahmoud_ahmd", n:"Mohamed Mahmoud Ahmd Ali Alqaisieh", t:2, p:52, s:"consumer_stap", roles:[
     ["lst_ghitha","Board Member","board","v"],
     ]},
-  {id:"mohamed_juma_alshamsi", n:"Mohamed Juma Alshamsi", t:2, p:62, s:"consumer_stap", roles:[
-    ["lst_mair","Chairman","board","v"],
-    ["exg","Executive Chairman","board","ns"],
-    ]},
   {id:"nehayan_hamad_alameri", n:"Nehayan Hamad Alameri", t:2, p:60, s:"consumer_stap", roles:[
     ["lst_mair","Managing Director & Group CEO","executive","v"],
     ]},
@@ -6384,6 +6382,7 @@ const FAMILY = [
 
 const AKA = {
   obaid_aljaber:["Obaid Khaleefa Jaber Al Murri"],
+  shamisi_ports:["Mohamed Juma Alshamsi"],
   mubadala_capital:["Mubadala-Linked Fund"],
   adairports:["Zayed International Airport"],
   tarek_sultan:["Tarek Abdulaziz Sultan Al Essa"],

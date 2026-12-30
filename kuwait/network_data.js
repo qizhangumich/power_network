@@ -139,8 +139,8 @@ const INSTITUTIONS = [
   {id:"lst_shuaiba", n:"Shuaiba Industrial Co. K.S.P.C", s:"materials", t:2, p:50, short:"SHUAIBA"},
   {id:"lst_mrc", n:"Metal and Recycling", s:"materials", t:2, p:50, short:"Metal and Recycling"},
   {id:"lst_kfouc", n:"Kuwait Foundry", s:"materials", t:2, p:50, short:"Kuwait Foundry"},
-  {id:"lst_acico", n:"Acico Industries", s:"materials", t:2, p:50, short:"Acico Industries"},
-  {id:"lst_alkout", n:"Al Kout Industrial Projects", s:"materials", t:2, p:50, short:"ALKOUT"},
+  {id:"lst_acico", n:"Acico Industries", s:"materials", t:2, p:58, short:"Acico Industries"},
+  {id:"lst_alkout", n:"Al Kout Industrial Projects", s:"materials", t:2, p:57, short:"ALKOUT"},
   {id:"lst_equipment", n:"Equipment Holding", s:"industry", t:2, p:50, short:"Equipment Holding"},
   {id:"lst_ncci", n:"National Consumer Holding Co", s:"finance", t:2, p:50, short:"NCCI"},
   {id:"lst_warbacap", n:"Warba Capital Holding Co", s:"finance", t:2, p:50, short:"WARBACAP"},
@@ -479,7 +479,7 @@ const PEOPLE = [
   {id:"henadi_al_saleh", n:"Henadi Al-Saleh", t:2, p:60, s:"industry", roles:[
     ["agility","CEO & Board Member","executive","v"]]},
   {id:"faisal_jamil_sultan", n:"Faisal Jamil Sultan Al-Essa", t:2, p:52, s:"industry", roles:[
-    ["lst_nre","Vice Chairman and Chief Executive Officer","executive","ns"],
+    ["lst_nre","Vice Chairman and Chief Executive Officer","executive","v"],
     ["agility","Board Member","board","v"]]},
   {id:"essa_al_saleh", n:"Essa Al-Saleh", t:2, p:52, s:"industry", roles:[
     ["lst_alsafat","Chief Operating Officer","executive","ns"],
@@ -2863,9 +2863,12 @@ const PEOPLE = [
     ["kuwait_cpa","Acting Executive Director","executive","ns"]]},
   {id:"abdulaziz_al_ibrahim", n:"Abdulaziz Al-Ibrahim", t:2, p:62, s:"gov", roles:[
     ["nazaha","Chairman","board","ns"]]},
+  {id:"faisal_youssef_malallah", n:"Faisal Youssef Malallah", t:2, p:60, s:"materials", roles:[
+    ["lst_alkout","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
+  ["lst_alkout","lst_bpcc","controlling shareholder (~54%, since 2018 mandatory offer)","ns"],
   ["lst_alenma","kfh","majority shareholder (~55.67%, per Al Enma'a's own financial statements)","v"],
   ["lst_oulafuel","knpc","2 of 9 board seats represent KNPC (per Oula annual report)","v"],
   ["lst_kcem","lst_nind","largest shareholder (~27.4%, per financial-data aggregator, not an official filing)","ns"],

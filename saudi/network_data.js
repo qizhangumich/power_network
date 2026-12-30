@@ -1079,7 +1079,7 @@ const PEOPLE = [
   {id:"abdulrahman_abdulmohsen_al", n:"Abdulrahman Abdulmohsen Al Fadley", t:2, p:52, s:"consumer_stap", roles:[
     ["adf","Chairman of the Board","board","v"],
     ["sago","Chairman of the Board","board","v"],
-    ["nwc","Chairman of the Board (Minister of Environment","board","ns"],
+    ["nwc","Chairman of the Board (Minister of Environment","board","v"],
     ["swa","Board Chairman (Minister of Environment, Water and Agriculture)","board","v"],
     ["salic","Chairman of the Board","board","v"],
     ["enowa","Chairman","board","ns"],

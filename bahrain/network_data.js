@@ -277,7 +277,7 @@ const INSTITUTIONS = [
 
 const PEOPLE = [
   {id:"kinghamad", n:"King Hamad bin Isa Al Khalifa", t:0, p:100, s:"gov", roles:[
-    ["judicial_council","Chairman (ex officio under the Judicial Authority Law)","board","ns"],
+    ["judicial_council","Chairman (ex officio under the Judicial Authority Law)","board","v"],
     ["bhgov","King of Bahrain","political","v"]]},
   {id:"salman_cp", n:"Crown Prince Salman bin Hamad Al Khalifa", t:0, p:96, s:"gov", roles:[
     ["bhgov","Crown Prince","political","v"],
@@ -545,7 +545,7 @@ const PEOPLE = [
     ["bahrain_airport","Board Member","board","v"],
     ["gulfair","Board Member","board","v"]]},
   {id:"alaa_abdulkhaleq_saeed", n:"Alaa Abdulkhaleq Saeed", t:2, p:52, s:"industry", roles:[
-    ["array_innovation","Founder and Chief Executive Officer","executive","ns"],
+    ["array_innovation","Founder and Chief Executive Officer","executive","v"],
     ["bibf","Board Member","board","v"],
     ["bahrain_airport","Board Member","board","v"],
     ["gulfair","Board Member","board","v"]]},
@@ -3963,8 +3963,6 @@ const PEOPLE = [
     ["gulf_university","Chairperson of the Board of Trustees and Board of Directors","board","ns"]]},
   {id:"mohanned_al_ani", n:"Mohanned Al-Ani", t:2, p:62, s:"education", roles:[
     ["gulf_university","Vice Chairman of the Board","board","ns"]]},
-  {id:"mohammed_bin_isa", n:"Mohammed bin Isa Al Khalifa", t:2, p:52, s:"gov", roles:[
-    ["national_guard","Commander of the National Guard","board","ns"]]},
   {id:"ali_bin_fadhul", n:"Ali bin Fadhul Al Buainain", t:2, p:52, s:"gov", roles:[
     ["public_prosecution","Attorney General","board","ns"]]},
   {id:"amr_elnokaly", n:"Amr ElNokaly", t:2, p:62, s:"finance", roles:[
