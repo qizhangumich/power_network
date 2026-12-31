@@ -4077,6 +4077,7 @@ const PEOPLE = [
   {id:"nawaf_mohammed_al", n:"Nawaf Mohammed Al Zamil", t:2, p:60, s:"materials", roles:[
     ["zamil_steel","Chief Executive Officer","executive","v"]]},
   {id:"abdulmohsen_al_othman", n:"Abdulmohsen Al-Othman", t:2, p:62, s:"materials", roles:[
+    ["al_othman","Chief Executive Officer","executive","ns"],
     ["lst_1201","Chairman","board","ns"]]},
   {id:"saleh_al_afaleq", n:"Saleh Al-Afaleq", t:2, p:62, s:"materials", roles:[
     ["lst_1201","Vice Chairman","board","ns"]]},
@@ -5103,6 +5104,16 @@ const PEOPLE = [
     ["gdc_middle_east","Chief Executive Officer","executive","v"]]},
   {id:"omar_al_amoudi", n:"Omar Al-Amoudi", t:2, p:52, s:"materials", roles:[
     ["gulf_coast_gv","Board Member (SABIC-nominated)","board","ns"]]},
+  {id:"yousef_bin_ali", n:"Yousef Bin Ali Almajdouie", t:2, p:58, s:"industry", roles:[
+    ["almajdouie","Group President","executive","v"]]},
+  {id:"mohammed_abdullah_al", n:"Mohammed Abdullah Al Othman", t:2, p:62, s:"conglomerate", roles:[
+    ["al_othman","Chairman","executive","ns"]]},
+  {id:"abdulaziz_al_qahtani", n:"Abdulaziz Al-Qahtani", t:2, p:62, s:"conglomerate", roles:[
+    ["al_qahtani","Chairman","executive","ns"]]},
+  {id:"naif_al_saud", n:"Naif Al Saud", t:2, p:62, s:"conglomerate", roles:[
+    ["sultan","Chairman","executive","ns"]]},
+  {id:"raied_ali_alseif", n:"Raied Ali Alseif", t:2, p:60, s:"conglomerate", roles:[
+    ["sultan","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

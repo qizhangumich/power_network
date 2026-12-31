@@ -37,7 +37,7 @@ abudhabi,gridora,Gridora,industry,58,1,skip
 abudhabi,wizz_air_ad,Wizz Air Abu Dhabi,industry,58,1,skip
 abudhabi,insead,INSEAD,education,58,0,skip
 abudhabi,orion_ad,Orion Abu Dhabi,materials,58,1,skip
-bahrain,capital_governorate,Capital Governorate,gov,58,1,pending
+bahrain,capital_governorate,Capital Governorate,gov,58,1,done
 dubai,arabtec,Arabtec Holding,industry,58,0,skip
 dubai,arab_media,Arab Media Group,comm,58,1,skip
 dubai,ahs_properties,AHS Properties,realestate,58,1,pending
@@ -116,8 +116,6 @@ saudi,tahakom,Tahakom Investments Company,tech,56,1,pending
 saudi,hpdc,Halal Products Development Company,consumer_stap,56,1,pending
 saudi,noon,Noon Investment,consumer_disc,56,1,pending
 saudi,hadeed,Saudi Iron and Steel Company,materials,56,1,pending
-saudi,almajdouie,Almajdouie Group,industry,56,1,pending
-saudi,sultan,Sultan Holding Company,conglomerate,56,0,pending
 saudi,al_rashed_rar,Rashed Abdul Rahman Al Rashed & Sons Group,conglomerate,56,1,pending
 saudi,jabal_sayid,Ma'aden Barrick Copper Company,materials,56,0,pending
 saudi,idj,International Dairy & Juice Limited,consumer_stap,56,0,pending
@@ -154,7 +152,6 @@ oman,numa_health,Numa Health,health,55,0,pending
 qatar,artic,Al Rayyan Tourism Investment Company,realestate,55,1,pending
 qatar,nbk_heavy_equip,Nasser Bin Khaled Heavy Equipment,industry,55,1,pending
 qatar,qatar_auto,Qatar Automobile Company,consumer_disc,55,1,pending
-saudi,al_othman,Al Othman Holding,conglomerate,55,0,pending
 saudi,bsf_capital,BSF Capital,finance,55,0,pending
 saudi,solutions_by_stc,Specialized Business Solutions Company,tech,55,1,pending
 saudi,arasco,Arabian Agricultural Services Company,consumer_stap,55,0,pending
@@ -216,7 +213,7 @@ qatar,alfardan_jewellery,Alfardan Jewellery,consumer_disc,54,1,pending
 qatar,qpm,Qatar Project Management,industry,54,1,pending
 saudi,adeptio,Adeptio AD Investments Ltd,conglomerate,54,0,pending
 saudi,safe,National Security Service Company,industry,54,0,pending
-saudi,al_qahtani,Al-Qahtani Holding,conglomerate,54,0,pending
+saudi,al_qahtani,Al-Qahtani Holding,conglomerate,54,1,pending
 saudi,al_rushaid,Al Rushaid Group,energy,54,1,pending
 saudi,specialized_by_stc,Public Telecommunications Company (Specialized),tech,54,0,pending
 saudi,intigral,Gulf Digital Media Model Company (Intigral),comm,54,0,pending

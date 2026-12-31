@@ -4321,7 +4321,7 @@ const PEOPLE = [
   {id:"jamal_bin_abdulaziz", n:"Jamal bin Abdulaziz Al Alawi", t:2, p:58, s:"gov", roles:[
     ["tender_board","Secretary General","executive","v"]]},
   {id:"sheikh_khalid_bin_b", n:"Sheikh Khalid bin Humood Al Khalifa", t:2, p:58, s:"gov", roles:[
-    ["capital_governorate","Governor of Capital Governorate","executive","ns"]]},
+    ["capital_governorate","Governor of Capital Governorate","executive","v"]]},
   {id:"salman_bin_isa", n:"Salman bin Isa bin Hindi Al Mannai", t:2, p:58, s:"gov", roles:[
     ["muharraq_governorate","Governor of Muharraq","executive","ns"]]},
   {id:"abdulrahman_bin_mohammed", n:"Abdulrahman bin Mohammed bin Rashid Al Khalifa", t:2, p:62, s:"gov", roles:[

@@ -2239,7 +2239,7 @@ const PEOPLE = [
     ]},
   {id:"mohamed_hadi_al", n:"Mohamed Hadi Al Hussaini", t:2, p:62, s:"sovereign", roles:[
     ["eia","Deputy Chairman","board","v"],
-    ["federal_tax_auth","Vice Chairman of the Board of Directors","board","ns"],
+    ["federal_tax_auth","Vice Chairman of the Board of Directors","board","v"],
     ]},
   {id:"abdulla_bin_touq", n:"Abdulla bin Touq Al Marri", t:2, p:52, s:"sovereign", roles:[
     ["eia","Board Member","board","v"],
@@ -4607,7 +4607,7 @@ const PEOPLE = [
     ["federal_tax_auth","Director General","executive","v"],
     ]},
   {id:"sheikh_maktoum_bin", n:"Sheikh Maktoum bin Mohammed bin Rashid Al Maktoum", t:2, p:62, s:"gov", roles:[
-    ["federal_tax_auth","Chairman of the Board of Directors","board","ns"],
+    ["federal_tax_auth","Chairman of the Board of Directors","board","v"],
     ]},
   {id:"shayma_yousef_al", n:"Shayma Yousef Al Awadhi", t:2, p:58, s:"gov", roles:[
     ["mohre","Undersecretary for Labour Market Regulation and Development","executive","ns"],

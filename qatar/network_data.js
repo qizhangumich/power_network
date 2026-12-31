@@ -130,7 +130,7 @@ const INSTITUTIONS = [
   {id:"lst_giss", n:"Gulf International Services Q.P.S.C.", s:"energy", t:2, p:64, short:"GISS"},
   {id:"lst_qfbq", n:"Lesha Bank LLC (formerly Qatar First Bank)", s:"finance", t:2, p:60, short:"Lesha Bank"},
   {id:"lst_mers", n:"Al Meera Consumer Goods Company Q.P.S.C.", s:"consumer_stap", t:2, p:57, short:"Al Meera"},
-  {id:"lst_qgri", n:"Qatar General Insurance & Reinsurance Company Q.P.S.C.", s:"finance", t:2, p:50, short:"QGRI"},
+  {id:"lst_qgri", n:"Qatar General Insurance & Reinsurance Company Q.P.S.C.", s:"finance", t:2, p:56, short:"QGRI"},
   {id:"lst_meza", n:"MEEZA QSTP-LLC", s:"tech", t:2, p:60, short:"MEEZA"},
   {id:"lst_qigd", n:"Qatari Investors Group Q.P.S.C.", s:"conglomerate", t:2, p:58, short:"QIGD"},
   {id:"lst_qncd", n:"Qatar National Cement Company Q.P.S.C.", s:"materials", t:2, p:60, short:"QNCD"},
@@ -142,7 +142,7 @@ const INSTITUTIONS = [
   {id:"lst_qimd", n:"Qatar Industrial Manufacturing Company Q.P.S.C.", s:"materials", t:2, p:50, short:"QIMD"},
   {id:"lst_siis", n:"Salam International Investment Limited Q.P.S.C.", s:"conglomerate", t:2, p:58, short:"SIIS"},
   {id:"lst_akhi", n:"Al Khaleej Takaful Insurance Company Q.P.S.C.", s:"finance", t:2, p:54, short:"AKHI"},
-  {id:"lst_qlmi", n:"QLM Life & Medical Insurance Company Q.P.S.C.", s:"finance", t:2, p:50, short:"QLMI"},
+  {id:"lst_qlmi", n:"QLM Life & Medical Insurance Company Q.P.S.C.", s:"finance", t:2, p:58, short:"QLMI"},
   {id:"lst_mfms", n:"Mosanada Facility Management Services Q.P.S.C.", s:"industry", t:2, p:50, short:"MFMS"},
   {id:"lst_mrds", n:"Mazaya Real Estate Development Q.P.S.C.", s:"realestate", t:2, p:50, short:"MRDS"},
   {id:"lst_mhar", n:"Al Mahhar Holding Company Q.P.S.C.", s:"conglomerate", t:2, p:50, short:"MHAR"},
@@ -1255,6 +1255,7 @@ const PEOPLE = [
     ["lst_qfls","Managing Director – Board Member","board","v"],
     ["lst_qfls","Managing Director and Chief Executive Officer","executive","v"]]},
   {id:"sheikh_saoud_khalid", n:"Sheikh Saoud Khalid Hamad Al-Thani", t:2, p:52, s:"energy", roles:[
+    ["lst_qlmi","Chairman of the Board","board","ns"],
     ["lst_qati","Board Member","board","v"],
     ["qewc","Board Member (representing Qatar Insurance Company)","board","v"],
     ["lst_qfls","Board Member","board","v"]]},
@@ -3068,6 +3069,8 @@ const PEOPLE = [
     ["doha_investment","Director of Investments and Portfolio Management","executive","ns"]]},
   {id:"tareq_al_ansari", n:"Tareq Al-Ansari", t:2, p:58, s:"energy", roles:[
     ["qeeri","Executive Director","executive","v"]]},
+  {id:"fahad_mohammed_al", n:"Fahad Mohammed Al Suwaidi", t:2, p:60, s:"finance", roles:[
+    ["lst_qlmi","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
