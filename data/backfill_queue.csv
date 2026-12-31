@@ -1,6 +1,6 @@
 ﻿region,institution_id,name,sector,power,people_linked,status
 kuwait,national_assembly,National Assembly,gov,72,0,skip
-bahrain,youth_sports_cncl,Supreme Council for Youth and Sports,gov,68,1,pending
+bahrain,youth_sports_cncl,Supreme Council for Youth and Sports,gov,68,1,done
 abudhabi,exg,EXG Investments,finance,66,1,pending
 bahrain,defence_affairs,Ministry of Defence Affairs,gov,66,1,done
 qatar,sjc,Supreme Judiciary Council,gov,66,1,skip

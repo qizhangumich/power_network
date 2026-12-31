@@ -1888,7 +1888,7 @@ const PEOPLE = [
     ["tabreed","Chairman","board","v"],
     ["space42","Vice Chairman of the Board","board","v"],
     ["dolphin_energy","Board Member","board","v"],
-    ["mubadala_energy","Chairman","board","ns"],
+    ["mubadala_energy","Chairman","board","v"],
     ["gmsc","Chairman of the Board, Mubadala Bio (parent of GMSC)","board","v"],
     ["wellpharma","Chairman of Mubadala Bio (and CEO of Mubadala's UAE Investments Platform)","board","v"],
     ]},

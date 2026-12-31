@@ -284,13 +284,13 @@ const PEOPLE = [
     ["cabinet_bh","Prime Minister","political","v"]],
     note:"Runs the government and the economic reform program; the operational center of the state."},
   {id:"nasser_bh", n:"Sheikh Nasser bin Hamad Al Khalifa", t:0, p:78, s:"energy", roles:[
-    ["youth_sports_cncl","Chairman","board","v"],
+    ["youth_sports_cncl","Chairman (until Dec 2026)","board","v","former:until Dec 2026"],
     ["bapco_gas","Chairman of the Board (Bapco Energies)","board","v"],
     ["bhgov","National Security Adviser (royal portfolios)","political","v"],
     ["bapco","Chairman","board","v"]]},
   {id:"khalid_bh", n:"Sheikh Khalid bin Hamad Al Khalifa", t:0, p:70, s:"consumer_disc", roles:[
     ["genl_sports_auth","Chairman / President","board","v"],
-    ["bhgov","First Deputy President, Supreme Council for Youth & Sports","government","ns"]]},
+    ["youth_sports_cncl","Chairman (Dec 2026–, Royal Order No. 48/2026; previously First Deputy President)","board","ns"]]},
   {id:"salman_khalifa_fin", n:"Sheikh Salman bin Khalifa Al Khalifa", t:1, p:82, s:"finance", roles:[
     ["cabinet_bh","Minister of Finance and National Economy","executive","v"],
     ["bapco_gas","Board Member (Bapco Energies)","board","v"],
