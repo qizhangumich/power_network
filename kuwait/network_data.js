@@ -413,6 +413,7 @@ const PEOPLE = [
   {id:"muthana_mohamed_al", n:"Muthana Mohamed Al-Hamad", t:2, p:52, s:"finance", roles:[
     ["nbk","Board Member","board","v"]]},
   {id:"haitham_sulaiman_al", n:"Haitham Sulaiman Al-Khaled", t:2, p:52, s:"finance", roles:[
+    ["lst_argan","Chairman","board","ns"],
     ["nbk","Board Member","board","v"]]},
   {id:"emad_mohamed_al", n:"Emad Mohamed Al-Bahar", t:2, p:52, s:"finance", roles:[
     ["lst_ains","Deputy Chairman","board","ns"],
@@ -435,6 +436,7 @@ const PEOPLE = [
   {id:"sujit_ronghe", n:"Sujit Ronghe", t:2, p:58, s:"finance", roles:[
     ["nbk","Group Chief Financial Officer","executive","v"]]},
   {id:"mohammed_al_othman", n:"Mohammed Al-Othman", t:2, p:60, s:"finance", roles:[
+    ["lst_mazaya","Independent Director","board","ns"],
     ["knet","Chairman of the Board","board","v"],
     ["nbk","CEO - Consumer & Digital Banking","executive","v"]]},
   {id:"mohammad_yousef_al", n:"Mohammad Yousef Al-Kharafi", t:2, p:58, s:"finance", roles:[
@@ -2865,6 +2867,24 @@ const PEOPLE = [
     ["nazaha","Chairman","board","ns"]]},
   {id:"faisal_youssef_malallah", n:"Faisal Youssef Malallah", t:2, p:60, s:"materials", roles:[
     ["lst_alkout","Chief Executive Officer","executive","ns"]]},
+  {id:"mohamed_abdullah_al", n:"Mohamed Abdullah Al Sayegh", t:2, p:62, s:"finance", roles:[
+    ["lst_unicap","Chairman","board","ns"]]},
+  {id:"saleh_abulmohsen_ahmed", n:"Saleh Abulmohsen Ahmed Al Saleh", t:2, p:62, s:"finance", roles:[
+    ["lst_unicap","Deputy Chairman","board","ns"]]},
+  {id:"ahmed_abdulrazzaq_ahmad", n:"Ahmed Abdulrazzaq Ahmad Al-Bahar", t:2, p:62, s:"finance", roles:[
+    ["lst_madar","Chairman","board","ns"]]},
+  {id:"fawaz_al_mazroei", n:"Fawaz Al Mazroei", t:2, p:60, s:"finance", roles:[
+    ["lst_madar","Chief Executive Officer","executive","ns"]]},
+  {id:"emad_neama", n:"Emad Neama", t:2, p:62, s:"finance", roles:[
+    ["lst_ekttitab","Chairman","board","ns"]]},
+  {id:"ibrahim_abdurrahman_al", n:"Ibrahim Abdurrahman Al-Soqabi", t:2, p:60, s:"realestate", roles:[
+    ["lst_mazaya","Chief Executive Officer","executive","ns"]]},
+  {id:"mohammad_mubarak_rashed", n:"Mohammad Mubarak Rashed Al-Hajri", t:2, p:62, s:"realestate", roles:[
+    ["lst_sokouk","Chairman","board","ns"]]},
+  {id:"abdullateef_mohammad_alothma", n:"Abdullateef Mohammad Alothman", t:2, p:62, s:"realestate", roles:[
+    ["lst_sokouk","Vice Chairman","board","ns"]]},
+  {id:"hussain_ali_mohammed", n:"Hussain Ali Mohammed Al-Attal", t:2, p:62, s:"finance", roles:[
+    ["lst_fti","Executive Vice Chairman and Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3084,6 +3104,7 @@ const OWNERSHIP = [
   ["kuwait_cpa","moci_kw","supervised by","ns"],
   ["ikarus_petroleum","lst_nind","72% owned subsidiary","ns"],
   ["scientific_center","kfas","subsidiary","ns"],
+  ["lst_jtc","kipco","portfolio company","v"],
 ];
 
 const FAMILY = [

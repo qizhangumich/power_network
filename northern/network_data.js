@@ -267,6 +267,7 @@ const INSTITUTIONS = [
   {id:"invest_in_sharjah", n:"Sharjah FDI Office (Invest in Sharjah)", s:"gov", t:2, p:58, short:"Invest in Sharjah"},
   {id:"rak_civil_aviation", n:"Ras Al Khaimah Department of Civil Aviation", s:"gov", t:2, p:60, short:"RAK Civil Aviation"},
   {id:"sharjah_media_cncl", n:"Sharjah Media Council", s:"comm", t:2, p:58, short:"Sharjah Media Cncl"},
+  {id:"evogreen", n:"Evogreen", s:"utilities", t:3, p:52, short:"Evogreen"},
 ];
 
 const PEOPLE = [
@@ -336,6 +337,7 @@ const PEOPLE = [
     ["evoteq","Chairman","board","v"],
     ["beeah","Group CEO","executive","v"]]},
   {id:"massaad", n:"Abdallah Massaad", t:2, p:66, s:"materials", roles:[
+    ["rak_porcelain","Group Chief Executive Officer","executive","v"],
     ["rakceramics","Group CEO","executive","v"]]},
   {id:"jallad", n:"Ramy Jallad", t:2, p:60, s:"gov", roles:[
     ["rakez","Group CEO","executive","v"]]},
@@ -552,6 +554,7 @@ const PEOPLE = [
   {id:"saqr_bin_saud", n:"Saqr Bin Saud Al Qasimi", t:2, p:62, s:"materials", roles:[
     ["rakceramics","Chairman of the Board","board","v"]]},
   {id:"fawaz_alrajhi", n:"Fawaz Alrajhi", t:2, p:62, s:"materials", roles:[
+    ["rak_porcelain","Chairman","executive","v"],
     ["rakceramics","Vice Chairman of the Board","board","v"]]},
   {id:"khalid_bin_saud", n:"Khalid Bin Saud Al Qasimi", t:2, p:52, s:"materials", roles:[
     ["rak_ido","Vice Chairman","board","v"],
@@ -559,6 +562,7 @@ const PEOPLE = [
   {id:"abdulla_al_abdouli", n:"Abdulla Al Abdouli", t:2, p:52, s:"materials", roles:[
     ["rakceramics","Board Member","board","v"]]},
   {id:"wassim_moukahhal", n:"Wassim Moukahhal", t:2, p:52, s:"materials", roles:[
+    ["rak_porcelain","Board Member","board","v"],
     ["rakceramics","Board Member","board","v"]]},
   {id:"saqr_bin_omer", n:"Saqr Bin Omer Al Qasimi", t:2, p:52, s:"materials", roles:[
     ["rakceramics","Board Member","board","v"]]},
@@ -2149,6 +2153,16 @@ const PEOPLE = [
     ["invest_in_sharjah","Chief Executive Officer, Invest in Sharjah (Sharjah FDI Office)","executive","ns"]]},
   {id:"esmaeel_hassan_alblooshi", n:"Esmaeel Hassan Alblooshi", t:2, p:58, s:"gov", roles:[
     ["rak_civil_aviation","Acting Director General (also DG of RAK Transport Authority)","executive","ns"]]},
+  {id:"yaqoub_al_mansoori", n:"Yaqoub Al Mansoori", t:2, p:58, s:"comm", roles:[
+    ["sharjah_media_cncl","Secretary General","executive","ns"]]},
+  {id:"ashendu_pandey", n:"Ashendu Pandey", t:2, p:60, s:"health", roles:[
+    ["rak_hospital","Chief Executive Officer","executive","v"]]},
+  {id:"naser_bustami", n:"Naser Bustami", t:2, p:60, s:"materials", roles:[
+    ["stevin_rock","Chief Executive Officer","executive","v"]]},
+  {id:"abraham_samuel_raju", n:"Abraham Samuel Raju", t:2, p:58, s:"health", roles:[
+    ["thumbay_univ_hosp","Chief Operating Officer","executive","ns"]]},
+  {id:"imran_gill", n:"Imran Gill", t:2, p:60, s:"utilities", roles:[
+    ["evogreen","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -2300,6 +2314,7 @@ const OWNERSHIP = [
   ["sharjah_health_auth","rak_hospitality","subsidiary (advisory arm)","ns"],
   ["rak_civil_aviation","rakgov","civil aviation regulator under","v"],
   ["sharjah_media_cncl","shjgov","media regulatory body established by Emiri Decree under","v"],
+  ["evogreen","beeah","joint venture (with Polygreen)","v"],
 ];
 
 const FAMILY = [

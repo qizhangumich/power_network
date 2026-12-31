@@ -4104,9 +4104,8 @@ const PEOPLE = [
   {id:"hind_jamal_alsabbagh", n:"Hind Jamal Alsabbagh", t:2, p:58, s:"materials", roles:[
     ["bahrain_steel","Group Brand and Content Manager (Foulath Holding)","executive","ns"]]},
   {id:"rashid_zayed_alzayani", n:"Rashid Zayed Alzayani", t:2, p:60, s:"consumer_disc", roles:[
+    ["zayani_motors","Managing Director","executive","v"],
     ["euro_motors","Managing Director","executive","ns"]]},
-  {id:"rashed_zayed_alzayani", n:"Rashed Zayed Alzayani", t:2, p:60, s:"consumer_disc", roles:[
-    ["zayani_motors","Managing Director","executive","ns"]]},
   {id:"rizwan_tariq", n:"Rizwan Tariq", t:2, p:46, s:"consumer_disc", roles:[
     ["zayani_motors","General Manager","executive","ns"]]},
   {id:"enrique_sela", n:"Enrique Sela", t:2, p:46, s:"materials", roles:[
@@ -4343,6 +4342,10 @@ const PEOPLE = [
     ["mazad","Board Member","board","v"]]},
   {id:"abdulla_bin_isa", n:"Abdulla bin Isa Al Khalifa", t:2, p:62, s:"industry", roles:[
     ["bh_maritime_hldg","Chairman","board","ns"]]},
+  {id:"ezequiel_navarro", n:"Ezequiel Navarro", t:2, p:60, s:"industry", roles:[
+    ["premo","Chief Executive Officer","executive","ns"]]},
+  {id:"mohanad_alfiras", n:"Mohanad Alfiras", t:2, p:58, s:"education", roles:[
+    ["gulf_university","President","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

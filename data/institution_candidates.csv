@@ -1,17 +1,15 @@
 name,mentions,region_guess,status,first_seen,last_seen,sample_headline
-Eurasian Development Bank,4,abudhabi,pending,2026-12-30,2026-12-30,Eurasian Development Bank lists Dh168 million bond on Abu Dhabi Securities Exchange 13m ago3 min read
-Sharqiyah University,3,oman,pending,2026-12-28,2026-12-30,"A'Sharqiyah University, Ministry of Labour sign MoC in field of training"
-Etihad and China Eastern Airlines,2,abudhabi,pending,2026-12-30,2026-12-30,Etihad and China Eastern Airlines expand their codeshares and Joint Venture
-MW M-VAULT Data Centre,2,qatar,pending,2026-12-29,2026-12-30,MEEZA completes 4MW M-VAULT 8 Data Centre in 8 months
 Man City,7,abudhabi,rejected,2026-08-25,2026-09-09,Stefan Borson furious as Man City's 115 charges to 'go on for years and years'
 Municipal Council,5,oman,rejected,2026-12-25,2026-12-27,"Broad community participation, an easy electronic voting experience in Municipal Council elections"
 Terrestar Solutions,5,abudhabi,rejected,2026-10-28,2026-10-28,"Terrestar Solutions joins with Equatys, expanding shared satellite infrastructure for global direct-to-device and advanced MSS connectivity "
+Eurasian Development Bank,4,abudhabi,rejected,2026-12-30,2026-12-30,Eurasian Development Bank lists Dh168 million bond on Abu Dhabi Securities Exchange 13m ago3 min read
 Abu Dhabi Investment,4,abudhabi,rejected,2026-09-28,2026-10-11,A subsidiary holds the shares behind Abu Dhabi Investment Authority’s Eikon Therapeutics (EIKN) stake.
 Than Financial,4,abudhabi,rejected,2026-09-26,2026-09-26,Man City chairman Khaldoon Al Mubarak responds to reports surrounding 115 charges in Premier League financial probe
 Airport and King Khalid International Airport,4,saudi,rejected,2026-10-08,2026-10-08,text-parsing fragment of two headline-adjacent airport names
 Hamad University for Military and Technology,4,qatar,rejected,2026-09-29,2026-09-30,"HH the Amir Issues Amiri Decision Establishing, Organizing Tamim bin Hamad University for Military and Technology Sciences"
 HERE Technologies,3,abudhabi,rejected,2026-12-16,2026-12-18,Space42 signs MoU with HERE Technologies for mapping projects in UAE and Africa
 Primavera Capital,3,abudhabi,rejected,2026-12-22,2026-12-22,ADIA unit leads $1bln continuation vehicle managed by Primavera Capital
+Sharqiyah University,3,oman,added,2026-12-28,2026-12-30,"A'Sharqiyah University, Ministry of Labour sign MoC in field of training"
 Meteorology Department,3,qatar,rejected,2026-12-17,2026-12-30,Meteorology Department warns of poor horizontal visibility
 Action Energy,3,kuwait,added,2026-12-20,2026-12-21,"Action Energy secures preliminary approval for UAE, China expansion"
 Envision Energy,3,bahrain,rejected,2026-12-10,2026-12-28,"Envision Energy, DHL join forces to boost wind farm operations in Türkiye"
@@ -35,6 +33,7 @@ Essar Group,2,abudhabi,rejected,2026-12-23,2026-12-23,Abu Dhabi’s IRH to inves
 Solar Park,2,abudhabi,rejected,2026-12-11,2026-12-14,DEWA Picks Masdar for $2.98 Billion Solar Park Phase Pairing 3.2 GW of PV With 9.6 GWh of Storage
 Tangkulo Deepwater Gas Development,2,abudhabi,rejected,2026-12-21,2026-12-21,Mubadala Energy takes Final Investment Decision as operator of Indonesia’s Tangkulo Deepwater Gas Development
 Adnoc Logistics,2,abudhabi,rejected,2026-12-25,2026-12-25,Adnoc Logistics & Services to Invest $525 Million in Four Vessels
+Etihad and China Eastern Airlines,2,abudhabi,rejected,2026-12-30,2026-12-30,Etihad and China Eastern Airlines expand their codeshares and Joint Venture
 Essar Energy,2,abudhabi,rejected,2026-12-24,2026-12-24,IRH Global Trading to invest $1.25 billion in Essar Energy Platform
 Space42 and HERE Technologies,2,abudhabi,rejected,2026-12-16,2026-12-19,Space42 and HERE Technologies Team Up on HD Maps for Self-Driving Cars
 CI Capital,2,abudhabi,rejected,2026-12-28,2026-12-29,CI Capital Advises NSPO on Definitive Agreements for Strategic Partnership with Taqa Arabia
@@ -50,6 +49,7 @@ Carlyle Group,2,qatar,rejected,2026-12-10,2026-12-16,"Doha Bank, Carlyle Group e
 Liberty Strategic Capital,2,qatar,rejected,2026-12-10,2026-12-11,QCB governor meets Liberty Strategic Capital founder
 Bank of Japan,2,qatar,rejected,2026-12-18,2026-12-22,Bank of Japan's rate-hike push faces political test in 2027
 Hamad International Airport,2,qatar,rejected,2026-12-15,2026-12-26,‘Colour the Orchard’ activity underway at Hamad International Airport
+MW M-VAULT Data Centre,2,qatar,rejected,2026-12-29,2026-12-30,MEEZA completes 4MW M-VAULT 8 Data Centre in 8 months
 Chamber of Commerce,2,qatar,rejected,2026-12-10,2026-12-16,"Qatari Businessmen Association meets with Spanish Chamber of Commerce, leading Spanish companies operating in Qatar"
 Salman Industrial City,2,bahrain,rejected,2026-12-25,2026-12-28,Salman Industrial City expansion on way
 Moon World Resorts,2,bahrain,rejected,2026-12-13,2026-12-20,Moon World Resorts signs up Tricon as F&B consultant

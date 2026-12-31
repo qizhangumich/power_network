@@ -323,6 +323,8 @@ const INSTITUTIONS = [
   {id:"mahaseel", n:"Mahaseel", s:"consumer_stap", t:3, p:52, short:"Mahaseel"},
   {id:"hassad_qatar", n:"Hassad Qatar", s:"consumer_stap", t:3, p:52, short:"Hassad Qatar"},
   {id:"qetaifan_projects", n:"Qetaifan Projects", s:"realestate", t:2, p:58, short:"Qetaifan Projects"},
+  {id:"qbri", n:"Qatar Biomedical Research Institute", s:"health", t:3, p:52, short:"QBRI"},
+  {id:"qeeri", n:"Qatar Environment and Energy Research Institute", s:"energy", t:3, p:52, short:"QEERI"},
 ];
 
 const PEOPLE = [
@@ -3058,6 +3060,14 @@ const PEOPLE = [
     ["qpm","Chief Executive Officer of Qatar Project Management (QPM)","executive","ns"]]},
   {id:"abdul_sattar_al", n:"Abdul Sattar Al-Taie", t:2, p:58, s:"education", roles:[
     ["qnrf","Director","executive","ns"]]},
+  {id:"abdulrehman_muftah_almuftah", n:"Abdulrehman Muftah Almuftah", t:2, p:62, s:"conglomerate", roles:[
+    ["al_muftah","Chairman","executive","ns"]]},
+  {id:"khalifa_abdulrahman_al", n:"Khalifa Abdulrahman Al Mannai", t:2, p:62, s:"conglomerate", roles:[
+    ["teyseer","Chairman","executive","ns"]]},
+  {id:"hussam_qasim", n:"Hussam Qasim", t:2, p:58, s:"sovereign", roles:[
+    ["doha_investment","Director of Investments and Portfolio Management","executive","ns"]]},
+  {id:"tareq_al_ansari", n:"Tareq Al-Ansari", t:2, p:58, s:"energy", roles:[
+    ["qeeri","Executive Director","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -3252,6 +3262,8 @@ const OWNERSHIP = [
   ["mahaseel","hassad","subsidiary established end-2018 to market local farm produce on Hassad's behalf","v"],
   ["hassad_qatar","hassad","wholly owned subsidiary; largest local fodder/feed supplier in Qatar","v"],
   ["qetaifan_projects","katarahosp","subsidiary launched by Katara Hospitality to develop Qetaifan Island North","v"],
+  ["qbri","hbku","specialized research institute","v"],
+  ["qeeri","hbku","specialized research institute","v"],
 ];
 
 const FAMILY = [
