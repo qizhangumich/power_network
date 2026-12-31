@@ -1,0 +1,5 @@
+# How the UAE escaped the development trap
+source: The National
+url: https://news.google.com/rss/articles/CBMiogFBVV95cUxQT0prU09rX3lDY1dTdGZCWUxqOWVRNkg1MnlxV1owMkQ0X2hQdmlaeWY5UFBmWjJudjBETmNiTW5JQVBTakl3R0JaSkNPLTJkbkFlNzNuODdkTnA2eDdoRzdwSDFZMFZSdTFMQ2NPSXBIRVI1UnhxVjBxd015blA1b1JZY3pNcGtpdWQ5cjJfaV8tYmc4MFFINU43Ymszcmw5UUE?oc=5
+
+How the UAE escaped the development trap    The National
