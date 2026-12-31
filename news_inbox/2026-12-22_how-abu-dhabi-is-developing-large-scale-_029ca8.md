@@ -1,0 +1,5 @@
+# How Abu Dhabi is developing large-scale AI data centre infrastructure
+source: مكتب أبوظبي الإعلامي
+url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdzQ1eVhqT1dFQnlfYXNsNHRwTDJHYnlPOExybVpkeHl1QjJBYmdTLWF2VHRhcEFVQnlJOFNVUzhUdC13SFVWWjJqSTVOWU0wRndySEJ4MlNTa0plZlBJX21qcUlhMy1ia0dtdktrOUx0MTVnRmRKcmRZb1JCZFE1WW5Yb0tPQ0lSMEhwUVl2TUMyNkhjM1hzYi1hOFdfQU1NaFlQM2dEOVctWVpfUFRyNjFhRlZBYmVqbkJwUXJQR3N2Vmc2OXZLWWFRVVZqb0lxRUQ4MUtn?oc=5
+
+How Abu Dhabi is developing large-scale AI data centre infrastructure    مكتب أبوظبي الإعلامي

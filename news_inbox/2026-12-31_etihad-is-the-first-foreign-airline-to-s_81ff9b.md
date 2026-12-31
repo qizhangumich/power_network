@@ -1,0 +1,5 @@
+# Etihad is the first foreign airline to sell flights on the C919 through its partnership with China Eastern
+source: Air Journal
+url: https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTzRPTmN3Nmx5RTBVTEhtTVo2WFJwVXJSbmU0VzloS0VhMHFTdEl5LUdPM2ZxOXUtYVZDd0FfYXRiOFNScVZfR0JJdURrZ2Y4NEF3VVVBM056NnFGY2xjOXlfMlpxUnlfUkZ5MC1zbXVKa1BDU0JfTDFoUkV2c1h0M1ExX25zSmxpNHV3Tl9vbjJ2Y2djR3JMZF90aVBVb0JFN2ZUa2V1U1ZXVVlJM29YQjNLTTZzbkpjOHcxWWpJUnIxM1N4QUZXU0otNm5DQVdTSHppVHVJajlqcWN0NjU4Smdkakl1eE5MTFdybkJSUTRDZw?oc=5
+
+Etihad is the first foreign airline to sell flights on the C919 through its partnership with China Eastern    Air Journal
