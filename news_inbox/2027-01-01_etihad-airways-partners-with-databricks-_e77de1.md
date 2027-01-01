@@ -1,0 +1,5 @@
+# Etihad Airways partners with Databricks to accelerate AI adoption across airline operations
+source: Apex Future Travel Experience
+url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZUpoVFZ4SGwzd0FKNTBKVmR0RFVvNXFsR19pY2tQR21KblBiSWo0bXRpbkFJUFVRWURLVEN6SFh2Q05VUlBJcElHTFppQWg0MXc2cXBfdWFvaDRTUWFsRGhFZWdNMDNTbVRNdVI4dUU0WV9QanhVRFZTTTlTOHRtS0VxTGpaam9nMDVZZGVNenlHaldqRm5YVnpVZnRnWDVfQXRRcWZiaEFPZ1ZHY1gyTjNTS0FSM1F4OUVqVjJHb0dqZ2JPazgwVU5tei1VeFA1WThLdTVB?oc=5
+
+Etihad Airways partners with Databricks to accelerate AI adoption across airline operations    Apex Future Travel Experience
