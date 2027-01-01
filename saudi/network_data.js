@@ -658,6 +658,7 @@ const INSTITUTIONS = [
   {id:"binzagr_logistics", n:"Binzagr Logistics Company", s:"industry", t:3, p:55, short:"Binzagr Logistics"},
   {id:"naghi_motors", n:"Mohamed Yousuf Naghi Motors", s:"consumer_disc", t:3, p:58, short:"Naghi Motors"},
   {id:"zodcon", n:"Advanced Construction Solutions Company for Projects (ZODCON)", s:"materials", t:3, p:55, short:"ZODCON"},
+  {id:"abdulla_fouad", n:"Abdulla Fouad Group", s:"conglomerate", t:3, p:60, short:"Abdulla Fouad Group"},
 ];
 
 const PEOPLE = [
@@ -2863,6 +2864,7 @@ const PEOPLE = [
   {id:"majed_a_alotaibi", n:"Majed A. Alotaibi", t:2, p:58, s:"comm", roles:[
     ["mobily","Chief Business Officer","executive","v"]]},
   {id:"mohamed_ali_rashed", n:"Mohamed Ali Rashed Alabbar", t:2, p:62, s:"consumer_disc", roles:[
+    ["noon","Founder & Chairman","board","ns"],
     ["lst_6015","Chairman of the Board","board","v"]]},
   {id:"kesri_singh", n:"Kesri Singh", t:2, p:52, s:"consumer_disc", roles:[
     ["lst_6015","Non-Executive Director","board","v"]]},
@@ -5114,6 +5116,10 @@ const PEOPLE = [
     ["sultan","Chairman","executive","ns"]]},
   {id:"raied_ali_alseif", n:"Raied Ali Alseif", t:2, p:60, s:"conglomerate", roles:[
     ["sultan","Chief Executive Officer","executive","ns"]]},
+  {id:"faisal_abdulla_fouad", n:"Faisal Abdulla Fouad", t:2, p:62, s:"conglomerate", roles:[
+    ["abdulla_fouad","Chairman","board","ns"]]},
+  {id:"fawaz_al_harbi", n:"Fawaz Al-Harbi", t:2, p:62, s:"consumer_stap", roles:[
+    ["hpdc","Chairman of the Board of Directors","board","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -5797,4 +5803,5 @@ const AKA = {
   uci_al_jomaih:["UCI"],
   al_jomaih_cans:["CMP"],
   binzagr_logistics:["BLC"],
+  abdulla_fouad:["Abdulla Fouad Holding Co.","Abdullah Fouad Group","Abdulla Fouad Holding Company"],
 };

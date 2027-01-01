@@ -356,6 +356,7 @@ const PEOPLE = [
     ["difc","President","political","v"]],
     note:"Dubai's financial-markets czar: DIFC, the IPO program and federal finance."},
   {id:"ahmed_saeed", n:"H.H. Sheikh Ahmed bin Saeed Al Maktoum", t:0, p:92, s:"industry", roles:[
+    ["buid","Chancellor / Chairman of the Board of Trustees","board","v"],
     ["natl_univ_dubai","Chairman of the Board of Trustees","board","v"],
     ["dwtca","Chairman","board","v"],
     ["dh_investments","Chairman","board","v"],
@@ -3700,6 +3701,24 @@ const PEOPLE = [
     ["mbrf","Chief Executive Officer / Managing Director","executive","v"]]},
   {id:"dereck_wate", n:"Dereck Wate", t:2, p:60, s:"industry", roles:[
     ["gulf_energy_maritime","Chief Executive Officer","executive","ns"]]},
+  {id:"abdullah_alshamsi", n:"Abdullah Alshamsi", t:2, p:58, s:"education", roles:[
+    ["buid","Vice Chancellor","executive","v"]]},
+  {id:"sheikha_hind_ali", n:"Sheikha Hind Ali Rashid Al Mualla", t:2, p:52, s:"education", roles:[
+    ["buid","Board of Trustees Member","board","v"]]},
+  {id:"muna_faisal_al", n:"Muna Faisal Al Gurg", t:2, p:52, s:"education", roles:[
+    ["buid","Board of Trustees Member","board","v"]]},
+  {id:"kimberley_pierce", n:"Kimberley Pierce", t:2, p:60, s:"health", roles:[
+    ["kch_dubai","Chief Executive Officer","executive","v"]]},
+  {id:"ahmed_humaid_al", n:"Ahmed Humaid Al Tayer", t:2, p:62, s:"health", roles:[
+    ["kch_dubai","Chairman","board","ns"]]},
+  {id:"mohammed_saeed_al", n:"Mohammed Saeed Al Raqbani", t:2, p:62, s:"health", roles:[
+    ["kch_dubai","Vice Chairman","board","ns"]]},
+  {id:"ahmed_eissa", n:"Ahmed Eissa", t:2, p:60, s:"health", roles:[
+    ["saudi_german_hosp","Group CEO Saudi German Health UAE (Dubai/Sharjah/Ajman)","executive","ns"]]},
+  {id:"faisal_zaidi", n:"Faisal Zaidi", t:2, p:58, s:"tech", roles:[
+    ["exscape","President","executive","v"]]},
+  {id:"mario_p_rez", n:"Mario Pérez Guerreira", t:2, p:58, s:"tech", roles:[
+    ["exscape","Chief Growth Officer","executive","v"]]},
 ];
 
 const OWNERSHIP = [

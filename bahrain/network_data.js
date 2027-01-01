@@ -528,6 +528,7 @@ const PEOPLE = [
     ["mumtalakat","Managing Director - Human Capital","executive","v"],
     ["alba","Director","board","v"]]},
   {id:"husain_alqaseer", n:"Husain AlQaseer", t:2, p:58, s:"sovereign", roles:[
+    ["masar","Chairman of the Board","board","v"],
     ["bh_maritime_hldg","Chairman of the Board of Directors (Masar Group subsidiary)","board","v"],
     ["mumtalakat","Executive Director - Local Investments","executive","v"]]},
   {id:"noor_sharafi", n:"Noor Sharafi", t:2, p:58, s:"sovereign", roles:[
@@ -3153,6 +3154,7 @@ const PEOPLE = [
   {id:"khaled_ali_al", n:"Khaled Ali Al Amin", t:2, p:52, s:"consumer_stap", roles:[
     ["ghitha_bahrain","Board Member","board","v"]]},
   {id:"yousif_khalifa_al", n:"Yousif Khalifa Al Manea", t:2, p:52, s:"consumer_stap", roles:[
+    ["masar","Chief Executive Officer","executive","v"],
     ["bh_maritime_hldg","Chief Executive Officer (Masar Group subsidiary)","executive","ns"],
     ["ghitha_bahrain","Board Member","board","v"]]},
   {id:"eyad_redha_faraj", n:"Eyad Redha Faraj", t:2, p:52, s:"consumer_stap", roles:[
@@ -4346,6 +4348,14 @@ const PEOPLE = [
     ["premo","Chief Executive Officer","executive","ns"]]},
   {id:"mohanad_alfiras", n:"Mohanad Alfiras", t:2, p:58, s:"education", roles:[
     ["gulf_university","President","executive","ns"]]},
+  {id:"abdulla_abdulrazzaq_al", n:"Abdulla Abdulrazzaq Al Murbati", t:2, p:60, s:"industry", roles:[
+    ["al_dhaen_boats","Chief Executive Officer","executive","ns"]]},
+  {id:"abdulhussain_khalaf_al", n:"Abdulhussain Khalaf Al Asfoor", t:2, p:52, s:"gov", roles:[
+    ["islamic_affairs_cncl","Vice President","board","ns"]]},
+  {id:"abdulrahman_sadiq_askar", n:"Abdulrahman Sadiq Askar", t:2, p:60, s:"gov", roles:[
+    ["genl_sports_auth","Chief Executive Officer","executive","ns"]]},
+  {id:"dana_mohammad_ahmad", n:"Dana Mohammad Ahmad Muzaffar", t:2, p:60, s:"gov", roles:[
+    ["genl_sports_auth","Deputy CEO for Facilities and Projects","executive","ns"]]},
 ];
 
 const OWNERSHIP = [

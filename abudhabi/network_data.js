@@ -398,6 +398,7 @@ const INSTITUTIONS = [
   {id:"wellpharma", n:"Wellpharma", s:"health", t:3, p:54, short:"Wellpharma"},
   {id:"exg", n:"EXG Investments", s:"finance", t:2, p:66, short:"EXG"},
   {id:"hoko_agency", n:"Hoko Agency", s:"comm", t:3, p:52, short:"Hoko Agency"},
+  {id:"sirius_intl", n:"Sirius International Holding", s:"conglomerate", t:2, p:58, short:"Sirius Intl Holding"},
 ];
 
 const PEOPLE = [
@@ -749,6 +750,7 @@ const PEOPLE = [
     ]},
   {id:"ramahi", n:"Mohamed Jameel Al Ramahi", t:2, p:80, s:"utilities", roles:[
     ["masdar","CEO","executive","v"],
+    ["masdar_americas","Chairman","board","ns"],
     ]},
   {id:"hammadi_enec", n:"Mohamed Ibrahim Al Hammadi", t:2, p:79, s:"utilities", roles:[
     ["enec","Managing Director & CEO","executive","v"],
@@ -6019,6 +6021,15 @@ const PEOPLE = [
   {id:"hp_aengaar", n:"HP Aengaar", t:2, p:60, s:"realestate", roles:[
     ["provis","Chief Executive Officer","executive","ns"],
     ]},
+  {id:"ibrahim_jabir_ibrahim", n:"Ibrahim Jabir Ibrahim", t:2, p:62, s:"comm", roles:[
+    ["lst_sudatel","Chairman of the Board","board","ns"],
+    ]},
+  {id:"mohammad_al_momani", n:"Mohammad Al Momani", t:2, p:46, s:"consumer_disc", roles:[
+    ["eastern_motors","General Manager","executive","v"],
+    ]},
+  {id:"ajay_hans_raj", n:"Ajay Hans Raj Bhatia", t:2, p:60, s:"conglomerate", roles:[
+    ["sirius_intl","Chief Executive Officer","executive","ns"],
+    ]},
 ];
 
 const OWNERSHIP = [
@@ -6360,6 +6371,7 @@ const OWNERSHIP = [
   ["petromal","thenational","subsidiary","ns"],
   ["kelix_bio","mubadala","wholly owned subsidiary; specialty pharma (generics/biosimilars) platform acquired 2024","v"],
   ["wellpharma","kelix_bio","subsidiary acquired from GlobalOne Healthcare Holding (Oct 2024); manufactures hemodialysis solutions in Abu Dhabi","v"],
+  ["sirius_intl","ihc","subsidiary","v"],
 ];
 
 const FAMILY = [
@@ -6489,4 +6501,5 @@ const AKA = {
   bin_hamoodah_auto:["Bin Hamoodah Automotive","BHA"],
   petromal:["Petromal Sole Proprietorship LLC"],
   hoko_agency:["Hoko"],
+  sirius_intl:["Sirius International Holding Ltd"],
 };

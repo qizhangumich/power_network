@@ -4,7 +4,6 @@ bahrain,youth_sports_cncl,Supreme Council for Youth and Sports,gov,68,1,done
 abudhabi,exg,EXG Investments,finance,66,1,pending
 bahrain,defence_affairs,Ministry of Defence Affairs,gov,66,1,done
 qatar,sjc,Supreme Judiciary Council,gov,66,1,skip
-bahrain,islamic_affairs_cncl,Supreme Council for Islamic Affairs,gov,64,1,pending
 qatar,eni,Eni,energy,64,0,skip
 saudi,psmmc,Prince Sultan Military Medical City,health,64,0,skip
 abudhabi,omv,OMV,energy,62,0,skip
@@ -16,10 +15,8 @@ qatar,psa_qatar,Planning and Statistics Authority,gov,62,0,skip
 qatar,qe_renewables,QatarEnergy Renewable Solutions,energy,62,0,skip
 abudhabi,cerebras,Cerebras Systems,tech,60,0,skip
 abudhabi,oxy,Occidental Petroleum,energy,60,0,skip
-abudhabi,lst_sudatel,Sudatel Telecom Group Limited,comm,60,1,pending
 abudhabi,etimad,Etimad Holding,tech,60,1,skip
 bahrain,civil_aviation,Civil Aviation Affairs,gov,60,1,pending
-bahrain,genl_sports_auth,General Sports Authority,gov,60,1,pending
 dubai,aither,Aither,tech,60,0,skip
 dubai,gulf_energy_maritime,Gulf Energy Maritime,industry,60,1,pending
 kuwait,capt,Central Agency for Public Tenders,gov,60,1,skip
@@ -32,12 +29,14 @@ qatar,qgosm,Qatar General Organization for Standards and Metrology,gov,60,1,skip
 saudi,fas,Saudi FAS Holding Company,consumer_disc,60,1,skip
 saudi,maaden_aluminium,Ma'aden Aluminium Company,materials,60,1,skip
 saudi,kkh_al_majmaah,King Khalid Hospital - Al Majma'ah,health,60,1,skip
+saudi,abdulla_fouad,Abdulla Fouad Group,conglomerate,60,1,pending
 abudhabi,cnpc,CNPC,energy,58,0,skip
 abudhabi,kepco,KEPCO,utilities,58,0,skip
 abudhabi,gridora,Gridora,industry,58,1,skip
 abudhabi,wizz_air_ad,Wizz Air Abu Dhabi,industry,58,1,skip
 abudhabi,insead,INSEAD,education,58,0,skip
 abudhabi,orion_ad,Orion Abu Dhabi,materials,58,1,skip
+abudhabi,sirius_intl,Sirius International Holding,conglomerate,58,1,pending
 bahrain,capital_governorate,Capital Governorate,gov,58,1,done
 dubai,arabtec,Arabtec Holding,industry,58,0,skip
 dubai,arab_media,Arab Media Group,comm,58,1,skip
@@ -83,16 +82,13 @@ saudi,maaden_bauxite,Ma'aden Bauxite and Alumina Company,materials,57,0,pending
 saudi,hdb,HDB Group,realestate,57,1,pending
 saudi,al_jomaih_beverages,Al Jomaih Beverages Company,consumer_stap,57,0,pending
 abudhabi,bin_butti_intl,Bin Butti International Holdings,conglomerate,56,0,skip
-abudhabi,masdar_americas,Masdar Americas,utilities,56,1,pending
 abudhabi,fatima_college,Fatima College of Health Sciences,education,56,0,skip
 abudhabi,ksh_investments,KSH Investments,finance,56,1,pending
 abudhabi,petromal,Petromal,energy,56,1,pending
 bahrain,synergy_shared_svcs,Synergy Shared Services Company W.L.L.,industry,56,1,skip
 bahrain,gbcorp,GBCORP B.S.C.(c),finance,56,1,skip
 dubai,dh_community_mgmt,Dubai Holding Community Management,realestate,56,1,pending
-dubai,buid,British University in Dubai,education,56,0,pending
-dubai,kch_dubai,King's College Hospital London - Dubai,health,56,0,pending
-dubai,saudi_german_hosp,Saudi German Hospital Dubai,health,56,0,pending
+dubai,saudi_german_hosp,Saudi German Hospital Dubai,health,56,1,pending
 kuwait,tamdeen,Tamdeen Group,realestate,56,1,pending
 kuwait,kuwait_insurance_fed,Kuwait Insurance Federation,finance,56,1,pending
 northern,sharjah_sust_city,Sharjah Sustainable City,realestate,56,0,skip
@@ -114,8 +110,6 @@ qatar,jaidah_motors,Jaidah Motors and Trading Company,consumer_disc,56,0,pending
 qatar,jaidah_heavy_equip,Jaidah Heavy Equipment,industry,56,1,pending
 saudi,lst_7040,GO Telecom (Etihad Atheeb Telecommunication Co.),comm,56,0,pending
 saudi,tahakom,Tahakom Investments Company,tech,56,1,pending
-saudi,hpdc,Halal Products Development Company,consumer_stap,56,1,pending
-saudi,noon,Noon Investment,consumer_disc,56,1,pending
 saudi,hadeed,Saudi Iron and Steel Company,materials,56,1,pending
 saudi,al_rashed_rar,Rashed Abdul Rahman Al Rashed & Sons Group,conglomerate,56,1,pending
 saudi,jabal_sayid,Ma'aden Barrick Copper Company,materials,56,0,pending
@@ -142,11 +136,10 @@ saudi,zamil_plastic,Zamil Plastic Industries,materials,56,0,pending
 saudi,uci_al_jomaih,United Company for Industry,materials,56,0,pending
 abudhabi,birgi_mefar,Birgi Mefar Group,health,55,1,pending
 abudhabi,adi_foundation,ADI Foundation,tech,55,1,pending
-abudhabi,eastern_motors,Eastern Motors,consumer_disc,55,0,pending
+abudhabi,eastern_motors,Eastern Motors,consumer_disc,55,1,pending
 abudhabi,marjan_industrial,MARJAN Industrial Development LLC,energy,55,0,pending
 bahrain,muharraq_governorate,Muharraq Governorate,gov,55,1,pending
 dubai,imtiaz_developments,Imtiaz Developments,realestate,55,1,pending
-dubai,exscape,Exscape,tech,55,0,pending
 oman,oman_rail,Oman Rail Company,industry,55,0,skip
 oman,numa_health,Numa Health,health,55,0,pending
 qatar,nbk_heavy_equip,Nasser Bin Khaled Heavy Equipment,industry,55,1,pending
@@ -177,7 +170,6 @@ abudhabi,hamoodah_sons_hldg,Hamoodah Sons Holding,conglomerate,54,0,pending
 bahrain,gulf_handling,Gulf Handling Company,industry,54,0,skip
 bahrain,insead,INSEAD,education,54,1,pending
 bahrain,blboc,Bahrain Lube Base Oil Company,energy,54,0,skip
-bahrain,masar,Masar Group,consumer_disc,54,0,pending
 dubai,dubai_asset_mgmt,Dubai Holding Asset Management,realestate,54,1,pending
 dubai,dh_entertainment,Dubai Holding Entertainment,consumer_disc,54,1,pending
 dubai,key_mavens,Key Mavens Group,realestate,54,1,pending
@@ -274,7 +266,7 @@ bahrain,hala_bahrain,Hala Bahrain,consumer_disc,52,0,skip
 bahrain,invita,Invita W.L.L.,industry,52,1,skip
 bahrain,alosra,Alosra W.L.L.,consumer_stap,52,1,pending
 bahrain,safa,Safa,tech,52,1,pending
-bahrain,al_dhaen_boats,H. Al Dhaen Boats,industry,52,0,pending
+bahrain,al_dhaen_boats,H. Al Dhaen Boats,industry,52,1,pending
 bahrain,traffic_directorate,General Directorate of Traffic,gov,52,1,pending
 dubai,gdrfa_dubai,General Directorate of Residency and Foreigners Affairs Dubai,gov,52,1,pending
 dubai,diamondlease,Diamondlease LLC,consumer_disc,52,1,pending
