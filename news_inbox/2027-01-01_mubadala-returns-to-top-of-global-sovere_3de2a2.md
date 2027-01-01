@@ -1,0 +1,5 @@
+# Mubadala returns to top of global sovereign investment rankings after spending boost in 2026
+source: The National
+url: https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeVRmLV90bUd3OEZMQzFGZEd2RUZpTEZObDlEYWd0SkdXdHNsNGJDd2pYUUxsTWY1VGRMejdwem9sU2JwdTJJWERHTWloaFhfa0ZkbThidGpLUmJ6TWhhbl9aSUwxMWVpWDNRZXBTOFB0NFgzaE5aWGgtN2pyTXRYWnV3QWdpQU41WGwyQUxDTWplYUpBQkI0ekFHUDV0ck1zREJhOFlXX1prdktYTVVFODhvczhGUnEtRnllWWJ6dmJja0dYSXZ5cDBPekpucmtwMHBzQkdoWFJBTzNMRHk4SXNXOHI?oc=5
+
+Mubadala returns to top of global sovereign investment rankings after spending boost in 2026    The National
