@@ -6210,7 +6210,7 @@ const OWNERSHIP = [
   ["lst_rapco","adx","listed on ADX","ns"],
   ["lst_aram","adx","listed on ADX","ns"],
   ["lst_fci","adx","listed on ADX","ns"],
-  ["lst_oeihc","adx","listed on ADX","ns"],
+  ["lst_oeihc","adx","delisted from ADX effective 31 Dec 2026 per ADX CEO Resolution No. (23) of 2026 - remains listed on MSX","v"],
   ["lst_ih","adx","listed on ADX","ns"],
   ["lst_methaq","adx","listed on ADX","ns"],
   ["masdar","xrg","co-investor - German offshore wind & battery storage (2026)","v"],

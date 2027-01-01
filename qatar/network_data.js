@@ -407,6 +407,7 @@ const PEOPLE = [
     ["qgov","Chief of the Amiri Diwan","political","v"]],
     note:"Appointed by Amiri Order No. 3 of 2024 (12 Nov 2024), succeeding Sheikh Saoud bin Abdulrahman Al Thani; previously head of State Security. Source: The Peninsula/Gulf Times coverage of the Amiri Order; not yet independently confirmed on diwan.gov.qa."},
   {id:"faisal_bq", n:"H.E. Sheikh Faisal bin Qassim Al Thani", t:1, p:80, s:"conglomerate", roles:[
+    ["artic","Chairman","board","ns"],
     ["alfaisal","Chairman","board","v"],
     ["aamal","Chairman","board","v"]],
     note:"Qatar's leading private-sector billionaire; hotels, industry, healthcare and services."},
@@ -917,6 +918,7 @@ const PEOPLE = [
     ["qfma","Vice-Chairman","board","v"],
     ["qcb","Deputy Governor","executive","v"]]},
   {id:"sheikh_mohammed_bin", n:"Sheikh Mohammed Bin Faisal Al Thani", t:2, p:62, s:"conglomerate", roles:[
+    ["artic","Vice Chairman","board","ns"],
     ["alfaisal","Vice Chairman of the Board","board","ns"],
     ["aamal","Vice Chairman and Managing Director","board","v"]]},
   {id:"sheikh_jabor_bin_b", n:"Sheikh Jabor Bin Abdulrahman Bin Mohammed Al Thani", t:2, p:52, s:"conglomerate", roles:[
@@ -2250,8 +2252,6 @@ const PEOPLE = [
     ["aspetar","DG Office Advisor","executive","v"]]},
   {id:"sheikh_khalid_bin_b_b_b", n:"Sheikh Khalid bin Abdulaziz bin Jassim Al Thani", t:2, p:60, s:"comm", roles:[
     ["qatar_media","Chief Executive Officer","executive","ns"]]},
-  {id:"jassim_bin_saif", n:"Jassim bin Saif Al Sulaiti", t:2, p:62, s:"industry", roles:[
-    ["mwani","Chairman","board","ns"]]},
   {id:"mohammed_al_marzooqi", n:"Mohammed Al-Marzooqi", t:2, p:58, s:"industry", roles:[
     ["qcaa","Director of the President's Office","executive","ns"]]},
   {id:"darren_woods", n:"Darren Woods", t:2, p:62, s:"energy", roles:[
@@ -3287,6 +3287,7 @@ const FAMILY = [
 ];
 
 const AKA = {
+  jassim_bin_seif:["Jassim bin Saif Al Sulaiti"],
   qatar_holding:["Qatar Holding","QH"],
   al_muftah:["Almuftah Group"],
   abdulrahman_bin_muftah:["Abdulrehman Muftah Almuftah"],

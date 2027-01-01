@@ -777,7 +777,7 @@ const PEOPLE = [
   {id:"fouad_salameh", n:"Fouad Salameh", t:2, p:46, s:"finance", roles:[
     ["abc","Group Head of Financial Institutions","executive","v"]]},
   {id:"hammad_hasan", n:"Hammad Hasan", t:2, p:58, s:"finance", roles:[
-    ["abc","Acting Group Chief Wholesale Banking Officer & Group Head of Islamic Banking","executive","v"]]},
+    ["abc","Group Chief Wholesale Banking Officer & Group Head of Islamic Banking (pending successor)","executive","ns"]]},
   {id:"jeremy_dixon", n:"Jeremy Dixon", t:2, p:46, s:"finance", roles:[
     ["abc","Group Head of Specialized Finance","executive","v"]]},
   {id:"khalid_durra", n:"Khalid Durra", t:2, p:58, s:"finance", roles:[

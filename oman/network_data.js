@@ -71,8 +71,8 @@ const INSTITUTIONS = [
   {id:"lst_gfic", n:"Global Financial Investments Holding SAOG", s:"finance", t:2, p:50, short:"GFIC"},
   {id:"lst_ufci", n:"United Finance Company SAOG", s:"finance", t:2, p:50, short:"UFCI"},
   {id:"lst_voes", n:"Voltamp Energy SAOG", s:"industry", t:2, p:58, short:"Voltamp Energy"},
-  {id:"lst_suwp", n:"Al Suwadi Power Company SAOG", s:"utilities", t:2, p:50, short:"SUWP"},
-  {id:"lst_sspw", n:"Sembcorp Salalah Power & Water Company SAOG", s:"utilities", t:2, p:50, short:"SSPW"},
+  {id:"lst_suwp", n:"Al Suwadi Power Company SAOG", s:"utilities", t:2, p:62, short:"SUWP"},
+  {id:"lst_sspw", n:"Sembcorp Salalah Power & Water Company SAOG", s:"utilities", t:2, p:64, short:"SSPW"},
   {id:"lst_spfi", n:"A'Saffa Foods SAOG", s:"consumer_stap", t:2, p:58, short:"A'Saffa Foods"},
   {id:"lst_smnp", n:"SMN Power Holding SAOG", s:"utilities", t:2, p:58, short:"SMNP"},
   {id:"lst_rnss", n:"Renaissance Services SAOG", s:"industry", t:2, p:62, short:"RNSS"},
@@ -307,6 +307,16 @@ const INSTITUTIONS = [
   {id:"ria_oman", n:"Research and Innovation Authority", s:"gov", t:1, p:66, short:"RIA Oman"},
   {id:"numa_health", n:"Numa Health", s:"health", t:3, p:55, short:"Numa Health"},
   {id:"omsb", n:"Oman Medical Specialty Board", s:"education", t:2, p:58, short:"OMSB"},
+  {id:"assarain", n:"Assarain Group", s:"conglomerate", t:3, p:56, short:"Assarain Group"},
+  {id:"al_tasnim", n:"Al Tasnim Group", s:"industry", t:3, p:54, short:"Al Tasnim Group"},
+  {id:"al_hashar", n:"Al Hashar Group", s:"consumer_disc", t:3, p:56, short:"Al Hashar Group"},
+  {id:"al_naba", n:"Al Naba Holding LLC", s:"industry", t:3, p:52, short:"Al Naba Holding"},
+  {id:"shanfari", n:"Shanfari Group of Companies", s:"conglomerate", t:3, p:54, short:"Shanfari Group"},
+  {id:"al_khonji", n:"Al Khonji Group LLC", s:"conglomerate", t:3, p:52, short:"Al Khonji Group"},
+  {id:"national_trading", n:"National Trading Company", s:"industry", t:3, p:52, short:"National Trading Co"},
+  {id:"al_madina_real", n:"Al Madina Real Estate Co. SAOC", s:"realestate", t:3, p:50, short:"Al Madina Real Est."},
+  {id:"al_bahja", n:"Al Bahja Group", s:"conglomerate", t:3, p:52, short:"Al Bahja Group"},
+  {id:"kunooz_oman", n:"Kunooz Oman Holding SAOC", s:"materials", t:3, p:54, short:"Kunooz Oman Holding"},
 ];
 
 const PEOPLE = [
@@ -618,6 +628,7 @@ const PEOPLE = [
     ["moem_om","Undersecretary of the Ministry of Energy and Minerals","executive","v"],
     ["pdo","Chairman (Undersecretary Ministry of Energy and Minerals)","board","v"]]},
   {id:"isam_al_zadjali", n:"Isam Al Zadjali", t:2, p:52, s:"energy", roles:[
+    ["takamul_invest","Chairman","board","ns"],
     ["pdo","Board Representative - Energy Development Oman","board","v"]]},
   {id:"mazin_al_lamki", n:"Mazin Al Lamki", t:2, p:52, s:"energy", roles:[
     ["edo","Chief Executive Officer","executive","v"],
@@ -2743,6 +2754,16 @@ const PEOPLE = [
     ["al_nahdha_hospital","Chairperson of the Hospital Board","board","ns"]]},
   {id:"said_al_rubaii", n:"Said Al Rubaii", t:2, p:52, s:"gov", roles:[
     ["ria_oman","Board Member","board","v"]]},
+  {id:"julien_diaz", n:"Julien Diaz", t:2, p:62, s:"utilities", roles:[
+    ["lst_suwp","Chairman","board","ns"]]},
+  {id:"said_salem_al", n:"Said Salem Al Wahaibi", t:2, p:62, s:"conglomerate", roles:[
+    ["assarain","Board Chairman","board","ns"]]},
+  {id:"khalid_bin_said_b", n:"Khalid bin Said Al Wahaibi", t:2, p:60, s:"conglomerate", roles:[
+    ["assarain","Managing Director","executive","ns"]]},
+  {id:"sheikh_al_muhannad", n:"Sheikh Al Muhannad Al Hashar", t:2, p:62, s:"consumer_disc", roles:[
+    ["al_hashar","Chairman","board","ns"]]},
+  {id:"sultan_al_kharusi", n:"Sultan Al Kharusi", t:2, p:60, s:"consumer_disc", roles:[
+    ["al_hashar","Managing Director","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3069,4 +3090,14 @@ const AKA = {
   oq_alt_energy:["OQAE"],
   ria_oman:["RIA"],
   numa_health:["NMC Oman"],
+  assarain:["Assarain Group of Cos."],
+  al_tasnim:["Al Tasnim Enterprises LLC"],
+  al_hashar:["Al Hashar Automotive","Al Hashar Automotive Group"],
+  al_naba:["Al Naba Services","Al Naba Group"],
+  shanfari:["Shanfari & Partners","Shanfari Group of Cos."],
+  al_khonji:["Al-Khonji Group of Companies"],
+  national_trading:["NTC","National Trading & Projects Co"],
+  al_madina_real:["Al Madina Real Estate Company"],
+  al_bahja:["Albahja Group"],
+  kunooz_oman:["Kunooz Oman Holdings"],
 };

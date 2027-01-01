@@ -84,7 +84,7 @@ const INSTITUTIONS = [
   {id:"lst_integrated", n:"Integrated Holding Co KSC", s:"industry", t:2, p:50, short:"INTEGRATED"},
   {id:"lst_beyout", n:"Beyout Holding Company K.P.S.C", s:"finance", t:2, p:56, short:"Beyout Holding"},
   {id:"lst_alftaqa", n:"Action Energy Company K.S.C.P", s:"energy", t:2, p:58, short:"ALFTAQA"},
-  {id:"lst_trolley", n:"Trolley General Trading Company K.S.C.P", s:"consumer_disc", t:2, p:50, short:"TROLLEY"},
+  {id:"lst_trolley", n:"Trolley General Trading Company K.S.C.P", s:"consumer_disc", t:2, p:58, short:"TROLLEY"},
   {id:"lst_cbk", n:"Commercial Bank of Kuwait (Al-Tijari)", s:"finance", t:2, p:62, short:"Al-Tijari"},
   {id:"lst_facil", n:"Commercial Facilities Co S.A.K", s:"finance", t:2, p:58, short:"FACIL"},
   {id:"lst_coast", n:"Coast Investment and Development", s:"finance", t:2, p:50, short:"COAST"},
@@ -318,6 +318,12 @@ const INSTITUTIONS = [
   {id:"ikarus_petroleum", n:"Ikarus Petroleum Industries Company", s:"energy", t:3, p:53, short:"Ikarus Petroleum"},
   {id:"scientific_center", n:"The Scientific Center", s:"education", t:3, p:52, short:"Scientific Center"},
   {id:"nazaha", n:"Kuwait Anti-Corruption Authority (Nazaha)", s:"gov", t:2, p:62, short:"Nazaha"},
+  {id:"fouad_alghanim_sons", n:"Fouad Alghanim & Sons Group of Companies", s:"conglomerate", t:3, p:60, short:"Fouad Alghanim Sons"},
+  {id:"tamdeen", n:"Tamdeen Group", s:"realestate", t:3, p:56, short:"Tamdeen Group"},
+  {id:"al_wazzan", n:"Al-Wazzan Holding Group Co.", s:"conglomerate", t:3, p:53, short:"Al-Wazzan Holding"},
+  {id:"kuwait_soc_engineers", n:"Kuwait Society of Engineers", s:"gov", t:3, p:52, short:"Kuwait Soc Engineers"},
+  {id:"kuwait_banking_assn", n:"Kuwait Banking Association", s:"finance", t:2, p:58, short:"Kuwait Banking Assn"},
+  {id:"kuwait_insurance_fed", n:"Kuwait Insurance Federation", s:"finance", t:3, p:56, short:"Kuwait Insurance Fed"},
 ];
 
 const PEOPLE = [
@@ -407,6 +413,7 @@ const PEOPLE = [
   {id:"hamad_mohamed_al", n:"Hamad Mohamed Al-Bahar", t:2, p:62, s:"finance", roles:[
     ["nbk","Chairman","board","v"]]},
   {id:"isam_jasem_al", n:"Isam Jasem Al-Sager", t:2, p:62, s:"finance", roles:[
+    ["kuwait_banking_assn","Vice Chairman","board","v"],
     ["nbk","Vice-Chairman & Group CEO","board","v"]]},
   {id:"yacoub_yousef_al", n:"Yacoub Yousef Al-Fulaij", t:2, p:52, s:"finance", roles:[
     ["nbk","Board Member","board","v"]]},
@@ -442,6 +449,7 @@ const PEOPLE = [
   {id:"mohammad_yousef_al", n:"Mohammad Yousef Al-Kharafi", t:2, p:58, s:"finance", roles:[
     ["nbk","Group Chief Operating Officer","executive","v"]]},
   {id:"hamad_abdulmohsen_al", n:"Hamad Abdulmohsen Al-Marzouq", t:2, p:62, s:"finance", roles:[
+    ["kuwait_banking_assn","Chairman","board","v"],
     ["kfh","Chairman","board","v"]]},
   {id:"abdulaziz_yacoub_al", n:"Abdulaziz Yacoub Al-Nafisi", t:2, p:62, s:"finance", roles:[
     ["kfh","Vice Chairman","board","v"]]},
@@ -1447,6 +1455,7 @@ const PEOPLE = [
   {id:"farqad_abdullah_al", n:"Farqad Abdullah Al Sane", t:2, p:62, s:"finance", roles:[
     ["lst_gins","Group Chairman","board","v"]]},
   {id:"khaled_saoud_al", n:"Khaled Saoud Al Hasan", t:2, p:60, s:"finance", roles:[
+    ["kuwait_insurance_fed","Chairman","board","ns"],
     ["lst_bkikwt","Vice-Chairman","board","v"],
     ["lst_gins","Group Chief Executive Officer","executive","v"]]},
   {id:"abdullah_ali_abdullah", n:"Abdullah Ali Abdullah Al-Salem Al-Sabah", t:2, p:58, s:"gov", roles:[
@@ -2617,6 +2626,7 @@ const PEOPLE = [
   {id:"magdy_al_jubaili", n:"Magdy Al-Jubaili", t:2, p:60, s:"materials", roles:[
     ["lst_shuaiba","Chief Executive Officer","executive","ns"]]},
   {id:"mohammed_jassim_al", n:"Mohammed Jassim Al Marzouq", t:2, p:62, s:"realestate", roles:[
+    ["tamdeen","Chairman","board","v"],
     ["lst_tam","Chairman","board","v"]]},
   {id:"abdulwahab_marzouq_al", n:"Abdulwahab Marzouq Al Marzouq", t:2, p:62, s:"realestate", roles:[
     ["lst_tam","Vice Chairman","board","v"]]},
@@ -2885,6 +2895,14 @@ const PEOPLE = [
     ["lst_sokouk","Vice Chairman","board","ns"]]},
   {id:"hussain_ali_mohammed", n:"Hussain Ali Mohammed Al-Attal", t:2, p:62, s:"finance", roles:[
     ["lst_fti","Executive Vice Chairman and Chief Executive Officer","executive","ns"]]},
+  {id:"fouad_m_t", n:"Fouad M.T. Alghanim", t:2, p:62, s:"conglomerate", roles:[
+    ["fouad_alghanim_sons","Chairman","board","ns"]]},
+  {id:"mohammed_fahid_al", n:"Mohammed Fahid Al-Subaie", t:2, p:62, s:"gov", roles:[
+    ["kuwait_soc_engineers","Chairman","board","ns"]]},
+  {id:"rashid_al_atal", n:"Rashid Al-Atal", t:2, p:62, s:"gov", roles:[
+    ["kuwait_soc_engineers","Vice Chairman","board","ns"]]},
+  {id:"bibi_hamad_al", n:"Bibi Hamad Al-Omairi", t:2, p:58, s:"gov", roles:[
+    ["pada","Director General","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -3202,4 +3220,9 @@ const AKA = {
   kuwait_cpa:["CPA"],
   ikarus_petroleum:["Ikarus"],
   scientific_center:["TSCK"],
+  fouad_alghanim_sons:["FAS Group"],
+  al_wazzan:["Al Wazzan Group"],
+  kuwait_soc_engineers:["KSE"],
+  kuwait_banking_assn:["KBA"],
+  kuwait_insurance_fed:["KIF"],
 };

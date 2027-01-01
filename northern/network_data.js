@@ -310,6 +310,7 @@ const PEOPLE = [
   {id:"hamad_sharqi", n:"H.H. Sheikh Hamad bin Mohammed Al Sharqi", t:0, p:84, s:"gov", roles:[
     ["fujgov","Ruler of Fujairah","political","v"]]},
   {id:"mohammed_sharqi", n:"H.H. Sheikh Mohammed bin Hamad Al Sharqi", t:0, p:74, s:"gov", roles:[
+    ["univ_of_fujairah","Chairman of the Board of Trustees","board","v"],
     ["fujairah_environment","Crown Prince of Fujairah; Chairman of the Board of Directors","board","v"],
     ["fujairah_cement","Chairman","board","v"],
     ["fujgov","Crown Prince of Fujairah","political","v"]]},
@@ -534,6 +535,7 @@ const PEOPLE = [
   {id:"feras_al_naimi", n:"Feras Al Naimi", t:2, p:60, s:"realestate", roles:[
     ["arada","Chief Executive Officer - Nexus","executive","v"]]},
   {id:"h_h_sheikh", n:"H.H. Sheikh Rashid bin Humaid bin Rashid Al Nuaimi", t:2, p:62, s:"finance", roles:[
+    ["au_medical_center","Chairman of the Board of Trustees","board","v"],
     ["city_univ_ajman","Chairman of the Board of Trustees","board","v"],
     ["ajman_municipality","Chairman","board","v"],
     ["ajmgov","Executive Council Member; Chairman of Municipality and Planning Department","board","v"],
@@ -1253,6 +1255,7 @@ const PEOPLE = [
   {id:"marwa_al_aqroubi", n:"Marwa Al Aqroubi", t:2, p:52, s:"comm", roles:[
     ["sba","Board Member","board","v"]]},
   {id:"abdulaziz_al_musallam", n:"Abdulaziz Al Musallam", t:2, p:52, s:"comm", roles:[
+    ["sih","Chairman","board","v"],
     ["sba","Board Member","board","v"]]},
   {id:"john_ingram", n:"John Ingram", t:2, p:52, s:"comm", roles:[
     ["sba","Board Member","board","v"]]},
@@ -2163,6 +2166,12 @@ const PEOPLE = [
     ["thumbay_univ_hosp","Chief Operating Officer","executive","ns"]]},
   {id:"imran_gill", n:"Imran Gill", t:2, p:60, s:"utilities", roles:[
     ["evogreen","Chief Executive Officer","executive","ns"]]},
+  {id:"abu_bakr_mohammed", n:"Abu Bakr Mohammed Saleh Ahmed Al Kindi", t:2, p:58, s:"gov", roles:[
+    ["sih","Director","executive","v"]]},
+  {id:"karim_seghir", n:"Karim Seghir", t:2, p:58, s:"health", roles:[
+    ["au_medical_center","Chancellor","executive","v"]]},
+  {id:"fatima_ibrahim", n:"Fatima Ibrahim", t:2, p:58, s:"comm", roles:[
+    ["sharjah_24","Editor-in-Chief","executive","v"]]},
 ];
 
 const OWNERSHIP = [
