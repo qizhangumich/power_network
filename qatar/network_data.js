@@ -325,6 +325,8 @@ const INSTITUTIONS = [
   {id:"qetaifan_projects", n:"Qetaifan Projects", s:"realestate", t:2, p:58, short:"Qetaifan Projects"},
   {id:"qbri", n:"Qatar Biomedical Research Institute", s:"health", t:3, p:52, short:"QBRI"},
   {id:"qeeri", n:"Qatar Environment and Energy Research Institute", s:"energy", t:3, p:52, short:"QEERI"},
+  {id:"tamu_qatar", n:"Texas A&M University at Qatar", s:"education", t:3, p:56, short:"TAMU Qatar"},
+  {id:"sesri", n:"Social and Economic Survey Research Institute", s:"education", t:3, p:52, short:"SESRI"},
 ];
 
 const PEOPLE = [
@@ -3071,6 +3073,10 @@ const PEOPLE = [
     ["qeeri","Executive Director","executive","v"]]},
   {id:"fahad_mohammed_al", n:"Fahad Mohammed Al Suwaidi", t:2, p:60, s:"finance", roles:[
     ["lst_qlmi","Chief Executive Officer","executive","ns"]]},
+  {id:"c_sar_malav", n:"César Malavé", t:2, p:58, s:"education", roles:[
+    ["tamu_qatar","Dean","executive","v"]]},
+  {id:"noora_essa_al", n:"Noora Essa Al-Mannai", t:2, p:58, s:"education", roles:[
+    ["sesri","Acting Director","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -3267,6 +3273,7 @@ const OWNERSHIP = [
   ["qetaifan_projects","katarahosp","subsidiary launched by Katara Hospitality to develop Qetaifan Island North","v"],
   ["qbri","hbku","specialized research institute","v"],
   ["qeeri","hbku","specialized research institute","v"],
+  ["sesri","qu","institute under","v"],
 ];
 
 const FAMILY = [
@@ -3418,4 +3425,5 @@ const AKA = {
   qatar_auto:["QAC"],
   aswaq:["Aswaq for Food Facilities Management"],
   mahaseel:["Mahaseel for Marketing and Agricultural Services"],
+  tamu_qatar:["TAMUQ"],
 };

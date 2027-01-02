@@ -317,6 +317,9 @@ const INSTITUTIONS = [
   {id:"al_madina_real", n:"Al Madina Real Estate Co. SAOC", s:"realestate", t:3, p:50, short:"Al Madina Real Est."},
   {id:"al_bahja", n:"Al Bahja Group", s:"conglomerate", t:3, p:52, short:"Al Bahja Group"},
   {id:"kunooz_oman", n:"Kunooz Oman Holding SAOC", s:"materials", t:3, p:54, short:"Kunooz Oman Holding"},
+  {id:"oman_cancer_assoc", n:"Oman Cancer Association", s:"health", t:3, p:52, short:"Oman Cancer Assoc"},
+  {id:"sohar_hospital", n:"Sohar Hospital", s:"health", t:2, p:56, short:"Sohar Hospital"},
+  {id:"govt_comm_centre", n:"Government Communication Centre", s:"gov", t:2, p:58, short:"Govt Comm Centre"},
 ];
 
 const PEOPLE = [
@@ -2764,6 +2767,12 @@ const PEOPLE = [
     ["al_hashar","Chairman","board","ns"]]},
   {id:"sultan_al_kharusi", n:"Sultan Al Kharusi", t:2, p:60, s:"consumer_disc", roles:[
     ["al_hashar","Managing Director","executive","ns"]]},
+  {id:"wahid_ali_said", n:"Wahid Ali Said Al Kharusi", t:2, p:62, s:"health", roles:[
+    ["oman_cancer_assoc","Chairman","board","ns"]]},
+  {id:"talib_bin_khamis", n:"Talib bin Khamis Al Muqbali", t:2, p:58, s:"health", roles:[
+    ["sohar_hospital","Director","executive","ns"]]},
+  {id:"khalid_bin_saif", n:"Khalid bin Saif Al Busaidi", t:2, p:58, s:"gov", roles:[
+    ["govt_comm_centre","Director General","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -2971,6 +2980,7 @@ const OWNERSHIP = [
   ["ocs_infotech","zubair","digitization/IT arm of The Zubair Corporation","ns"],
   ["abq_education","zubair","education arm of The Zubair Corporation (operates three international schools in Oman)","ns"],
   ["ria_oman","com_om","regulated_by","v"],
+  ["govt_comm_centre","com_om","communications body under","ns"],
 ];
 
 const FAMILY = [
@@ -3100,4 +3110,5 @@ const AKA = {
   al_madina_real:["Al Madina Real Estate Company"],
   al_bahja:["Albahja Group"],
   kunooz_oman:["Kunooz Oman Holdings"],
+  oman_cancer_assoc:["OCA"],
 };

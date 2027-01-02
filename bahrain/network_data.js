@@ -273,6 +273,8 @@ const INSTITUTIONS = [
   {id:"islamic_affairs_cncl", n:"Supreme Council for Islamic Affairs", s:"gov", t:1, p:64, short:"Islamic Affairs Cncl"},
   {id:"traffic_directorate", n:"General Directorate of Traffic", s:"gov", t:3, p:52, short:"Traffic Directorate"},
   {id:"genl_sports_auth", n:"General Sports Authority", s:"gov", t:2, p:60, short:"Genl Sports Auth"},
+  {id:"al_kindi_hospital", n:"Al Kindi Specialised Hospital", s:"health", t:3, p:52, short:"Al Kindi Hospital"},
+  {id:"kimshealth_hosp", n:"KIMSHEALTH Hospital", s:"health", t:3, p:52, short:"KIMSHEALTH Hosp"},
 ];
 
 const PEOPLE = [
@@ -3952,6 +3954,7 @@ const PEOPLE = [
   {id:"mal_allah_al", n:"Mal Allah Al-Hammadi", t:2, p:62, s:"gov", roles:[
     ["nihr","Vice-Chairperson, Council of Commissioners","board","v"]]},
   {id:"ahmed_jawahery", n:"Ahmed Jawahery", t:2, p:58, s:"health", roles:[
+    ["kimshealth_hosp","President","executive","ns"],
     ["royal_bahrain_hosp","President","executive","v"]]},
   {id:"m_i_sahadulla", n:"M.I. Sahadulla", t:2, p:62, s:"health", roles:[
     ["royal_bahrain_hosp","Group Chairman and Managing Director","board","v"]]},
@@ -4356,6 +4359,18 @@ const PEOPLE = [
     ["genl_sports_auth","Chief Executive Officer","executive","ns"]]},
   {id:"dana_mohammad_ahmad", n:"Dana Mohammad Ahmad Muzaffar", t:2, p:60, s:"gov", roles:[
     ["genl_sports_auth","Deputy CEO for Facilities and Projects","executive","ns"]]},
+  {id:"abdullah_nabeel_mohammed", n:"Abdullah Nabeel Mohammed Al Mutawa'a", t:2, p:58, s:"gov", roles:[
+    ["npra","Director of the Visa and Residence Directorate","executive","ns"]]},
+  {id:"abdulla_hasan_alqadhi", n:"Abdulla Hasan AlQadhi", t:2, p:58, s:"gov", roles:[
+    ["civil_aviation","Director of Aviation Safety and Security","executive","v"]]},
+  {id:"raoof_abdulaziz_alalawi", n:"Raoof Abdulaziz AlAlawi", t:2, p:58, s:"gov", roles:[
+    ["civil_aviation","Director of Aeronautical Licensing","executive","v"]]},
+  {id:"maisa_mohamed_hazeem", n:"Maisa Mohamed Hazeem", t:2, p:58, s:"gov", roles:[
+    ["civil_aviation","Director of Air Traffic Management","executive","v"]]},
+  {id:"khalid_hussain_yaseen", n:"Khalid Hussain Yaseen", t:2, p:58, s:"gov", roles:[
+    ["civil_aviation","Director of Meteorology","executive","v"]]},
+  {id:"ebtisam_al_dallal", n:"Ebtisam Al Dallal", t:2, p:60, s:"health", roles:[
+    ["al_kindi_hospital","Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -4638,4 +4653,5 @@ const AKA = {
   youth_sports_cncl:["SCYS"],
   islamic_affairs_cncl:["SCIA"],
   genl_sports_auth:["GSA"],
+  kimshealth_hosp:["KIMSHEALTH"],
 };

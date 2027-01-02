@@ -399,6 +399,7 @@ const INSTITUTIONS = [
   {id:"exg", n:"EXG Investments", s:"finance", t:2, p:66, short:"EXG"},
   {id:"hoko_agency", n:"Hoko Agency", s:"comm", t:3, p:52, short:"Hoko Agency"},
   {id:"sirius_intl", n:"Sirius International Holding", s:"conglomerate", t:2, p:58, short:"Sirius Intl Holding"},
+  {id:"delma_institute", n:"Delma Institute", s:"gov", t:3, p:52, short:"Delma Institute"},
 ];
 
 const PEOPLE = [
@@ -6029,6 +6030,9 @@ const PEOPLE = [
     ]},
   {id:"ajay_hans_raj", n:"Ajay Hans Raj Bhatia", t:2, p:60, s:"conglomerate", roles:[
     ["sirius_intl","Chief Executive Officer","executive","ns"],
+    ]},
+  {id:"mishaal_al_gergawi", n:"Mishaal Al Gergawi", t:2, p:60, s:"gov", roles:[
+    ["delma_institute","Founder and Managing Director","executive","ns"],
     ]},
 ];
 

@@ -333,6 +333,13 @@ const INSTITUTIONS = [
   {id:"ahmadyar_dev", n:"Ahmadyar Developments", s:"realestate", t:3, p:53, short:"Ahmadyar Dev."},
   {id:"aix_investment", n:"AIX Investment Group", s:"finance", t:3, p:52, short:"AIX Investment"},
   {id:"dia", n:"DIA Holding", s:"realestate", t:3, p:53, short:"DIA Holding"},
+  {id:"al_ghurair_univ", n:"Al Ghurair University", s:"education", t:3, p:54, short:"Al Ghurair Univ"},
+  {id:"emirates_aviation_u", n:"Emirates Aviation University", s:"education", t:2, p:58, short:"Emirates Aviation U"},
+  {id:"fakeeh_univ_hosp", n:"Fakeeh University Hospital Dubai", s:"health", t:2, p:58, short:"Fakeeh Univ Hosp"},
+  {id:"emirates_hosp_grp", n:"Emirates Hospital Group", s:"health", t:3, p:56, short:"Emirates Hosp Grp"},
+  {id:"curtin_dubai", n:"Curtin University Dubai", s:"education", t:3, p:54, short:"Curtin Dubai"},
+  {id:"sp_jain_dubai", n:"S P Jain School of Global Management Dubai", s:"education", t:3, p:54, short:"SP Jain Dubai"},
+  {id:"al_aan_tv", n:"Al Aan TV", s:"comm", t:3, p:52, short:"Al Aan TV"},
 ];
 
 const PEOPLE = [
@@ -3719,6 +3726,16 @@ const PEOPLE = [
     ["exscape","President","executive","v"]]},
   {id:"mario_p_rez", n:"Mario Pérez Guerreira", t:2, p:58, s:"tech", roles:[
     ["exscape","Chief Growth Officer","executive","v"]]},
+  {id:"ahmad_al_ali", n:"Ahmad Al Ali", t:2, p:58, s:"education", roles:[
+    ["emirates_aviation_u","Vice-Chancellor","executive","v"]]},
+  {id:"mohaymen_abdelghany", n:"Mohaymen Abdelghany", t:2, p:60, s:"health", roles:[
+    ["fakeeh_univ_hosp","Chief Executive Officer","executive","v"]]},
+  {id:"christian_schuhmacher", n:"Christian Schuhmacher", t:2, p:62, s:"health", roles:[
+    ["emirates_hosp_grp","Executive Chairman","board","v"]]},
+  {id:"prosenjit_bhattacharya", n:"Prosenjit Bhattacharya", t:2, p:58, s:"health", roles:[
+    ["emirates_hosp_grp","Chief Restructuring Officer & Chief Financial Officer","executive","v"]]},
+  {id:"ammar_kaka", n:"Ammar Kaka", t:2, p:58, s:"education", roles:[
+    ["curtin_dubai","Pro Vice-Chancellor and President","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -3909,6 +3926,7 @@ const OWNERSHIP = [
   ["arn","arab_media","subsidiary","v"],
   ["kch_dubai","al_tayer","subsidiary","v"],
   ["mbrf","dxbgov","founded_by","v"],
+  ["emirates_aviation_u","emirates","education arm / subsidiary","v"],
 ];
 
 const FAMILY = [
@@ -4061,4 +4079,10 @@ const AKA = {
   ahmadyar_dev:["Ahmadyar Group"],
   aix_investment:["AIX","AIX Financial Consultations"],
   dia:["DIA Properties","DIA Development"],
+  al_ghurair_univ:["AGU"],
+  emirates_aviation_u:["EAU","Dubai Aviation College"],
+  fakeeh_univ_hosp:["FUH"],
+  emirates_hosp_grp:["EHG"],
+  sp_jain_dubai:["SP Jain","S P Jain"],
+  al_aan_tv:["Al Aan"],
 };

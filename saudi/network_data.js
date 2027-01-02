@@ -659,6 +659,15 @@ const INSTITUTIONS = [
   {id:"naghi_motors", n:"Mohamed Yousuf Naghi Motors", s:"consumer_disc", t:3, p:58, short:"Naghi Motors"},
   {id:"zodcon", n:"Advanced Construction Solutions Company for Projects (ZODCON)", s:"materials", t:3, p:55, short:"ZODCON"},
   {id:"abdulla_fouad", n:"Abdulla Fouad Group", s:"conglomerate", t:3, p:60, short:"Abdulla Fouad Group"},
+  {id:"iau", n:"Imam Abdulrahman Bin Faisal University", s:"education", t:2, p:60, short:"IAU"},
+  {id:"jazan_university", n:"Jazan University", s:"education", t:3, p:56, short:"Jazan University"},
+  {id:"university_of_tabuk", n:"University of Tabuk", s:"education", t:3, p:54, short:"University of Tabuk"},
+  {id:"university_of_hail", n:"University of Hail", s:"education", t:3, p:54, short:"University of Hail"},
+  {id:"jouf_university", n:"Jouf University", s:"education", t:3, p:54, short:"Jouf University"},
+  {id:"nbu", n:"Northern Border University", s:"education", t:3, p:52, short:"NBU"},
+  {id:"shaqra_university", n:"Shaqra University", s:"education", t:3, p:52, short:"Shaqra University"},
+  {id:"rasanah", n:"Rasanah - International Institute for Iranian Studies", s:"education", t:3, p:52, short:"Rasanah"},
+  {id:"asharq_news", n:"Asharq News", s:"comm", t:2, p:58, short:"Asharq News"},
 ];
 
 const PEOPLE = [
@@ -5120,6 +5129,28 @@ const PEOPLE = [
     ["abdulla_fouad","Chairman","board","ns"]]},
   {id:"fawaz_al_harbi", n:"Fawaz Al-Harbi", t:2, p:62, s:"consumer_stap", roles:[
     ["hpdc","Chairman of the Board of Directors","board","ns"]]},
+  {id:"jos_semedo", n:"José Semedo", t:2, p:60, s:"consumer_disc", roles:[
+    ["al_nassr_fc","Chief Executive Officer","executive","ns"]]},
+  {id:"ahmed_zaatari", n:"Ahmed Zaatari", t:2, p:58, s:"industry", roles:[
+    ["zamil_air_cond","President, HVAC Sector","executive","ns"]]},
+  {id:"fahd_bin_ahmed", n:"Fahd bin Ahmed Al-Harbi", t:2, p:58, s:"education", roles:[
+    ["iau","President","executive","v"]]},
+  {id:"mohammed_bin_hassan", n:"Mohammed bin Hassan Abu Rasin", t:2, p:58, s:"education", roles:[
+    ["jazan_university","President","executive","v"]]},
+  {id:"abdulaziz_bin_salem", n:"Abdulaziz bin Salem Al-Ghamdi", t:2, p:58, s:"education", roles:[
+    ["university_of_tabuk","President","executive","ns"]]},
+  {id:"badr_bin_shujaa", n:"Badr bin Shujaa Al-Harbi", t:2, p:58, s:"education", roles:[
+    ["university_of_hail","President","executive","ns"]]},
+  {id:"mohammed_bin_abdullah_b_b_b_b_b", n:"Mohammed bin Abdullah Al-Shaya", t:2, p:58, s:"education", roles:[
+    ["jouf_university","President","executive","v"]]},
+  {id:"ahmed_bin_ali", n:"Ahmed bin Ali Al-Rumaih", t:2, p:58, s:"education", roles:[
+    ["nbu","President","executive","v"]]},
+  {id:"ali_bin_mohammed", n:"Ali bin Mohammed Al-Saif", t:2, p:58, s:"education", roles:[
+    ["shaqra_university","President","executive","v"]]},
+  {id:"mohammed_al_sulami", n:"Mohammed Al Sulami", t:2, p:58, s:"education", roles:[
+    ["rasanah","Founder & President","executive","v"]]},
+  {id:"nabeel_alkhatib", n:"Nabeel Alkhatib", t:2, p:58, s:"comm", roles:[
+    ["asharq_news","Editor in Chief","executive","v"]]},
 ];
 
 const OWNERSHIP = [
@@ -5598,6 +5629,7 @@ const OWNERSHIP = [
   ["binzagr_logistics","binzagr","subsidiary","v"],
   ["naghi_motors","naghi","subsidiary","v"],
   ["zodcon","lst_2240","subsidiary (2025 merger of Zamil Steel Construction and Zamil Projects; MEP/construction arm of SENAAT)","ns"],
+  ["asharq_news","srmg","SRMG-Bloomberg joint-venture news network launched by SRMG","v"],
 ];
 
 const FAMILY = [
@@ -5804,4 +5836,11 @@ const AKA = {
   al_jomaih_cans:["CMP"],
   binzagr_logistics:["BLC"],
   abdulla_fouad:["Abdulla Fouad Holding Co.","Abdullah Fouad Group","Abdulla Fouad Holding Company"],
+  iau:["University of Dammam"],
+  university_of_tabuk:["UT"],
+  university_of_hail:["Hail University","UOH"],
+  jouf_university:["Al-Jouf University"],
+  nbu:["Northern Borders University"],
+  rasanah:["IIIS"],
+  asharq_news:["Asharq"],
 };

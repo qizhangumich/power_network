@@ -268,6 +268,7 @@ const INSTITUTIONS = [
   {id:"rak_civil_aviation", n:"Ras Al Khaimah Department of Civil Aviation", s:"gov", t:2, p:60, short:"RAK Civil Aviation"},
   {id:"sharjah_media_cncl", n:"Sharjah Media Council", s:"comm", t:2, p:58, short:"Sharjah Media Cncl"},
   {id:"evogreen", n:"Evogreen", s:"utilities", t:3, p:52, short:"Evogreen"},
+  {id:"westford_univ", n:"Westford University College", s:"education", t:3, p:52, short:"Westford Univ"},
 ];
 
 const PEOPLE = [
@@ -2172,6 +2173,8 @@ const PEOPLE = [
     ["au_medical_center","Chancellor","executive","v"]]},
   {id:"fatima_ibrahim", n:"Fatima Ibrahim", t:2, p:58, s:"comm", roles:[
     ["sharjah_24","Editor-in-Chief","executive","v"]]},
+  {id:"hanil_das", n:"Hanil Das", t:2, p:60, s:"education", roles:[
+    ["westford_univ","Co-Founder and Chief Executive Officer","executive","ns"]]},
 ];
 
 const OWNERSHIP = [
@@ -2489,4 +2492,5 @@ const AKA = {
   barjeel_geojit:["Barjeel Geojit Securities"],
   rak_civil_aviation:["RAK DCA"],
   sharjah_media_cncl:["SMC"],
+  westford_univ:["Westford Education Group"],
 };

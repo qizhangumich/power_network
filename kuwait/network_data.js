@@ -324,6 +324,7 @@ const INSTITUTIONS = [
   {id:"kuwait_soc_engineers", n:"Kuwait Society of Engineers", s:"gov", t:3, p:52, short:"Kuwait Soc Engineers"},
   {id:"kuwait_banking_assn", n:"Kuwait Banking Association", s:"finance", t:2, p:58, short:"Kuwait Banking Assn"},
   {id:"kuwait_insurance_fed", n:"Kuwait Insurance Federation", s:"finance", t:3, p:56, short:"Kuwait Insurance Fed"},
+  {id:"kims", n:"Kuwait Institute for Medical Specializations", s:"education", t:2, p:56, short:"KIMS"},
 ];
 
 const PEOPLE = [
