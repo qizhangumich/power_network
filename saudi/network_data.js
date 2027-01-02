@@ -2745,7 +2745,7 @@ const PEOPLE = [
   {id:"osama_o_barayan", n:"Osama O. Barayan", t:2, p:52, s:"realestate", roles:[
     ["kaec","Board Member","board","v"]]},
   {id:"naif_s_al", n:"Naif S. Al-Hamdan", t:2, p:52, s:"realestate", roles:[
-    ["lst_4020","Chairman of the Board","board","ns"],
+    ["lst_4020","Chairman of the Board","board","v"],
     ["rua_al_madinah","Chairman","board","ns"],
     ["jeddah_central","Board Member (PIF Representative)","board","v"],
     ["kaec","Board Member (Non-Executive)","board","v"]]},
@@ -5556,7 +5556,7 @@ const OWNERSHIP = [
   ["stv","pif","portfolio company","ns"],
   ["panda_retail","lst_2050","subsidiary","ns"],
   ["al_bayroni","sabic_agri_nutr","JV","v"],
-  ["ibn_al_baytar","sabic_agri_nutr","JV","v"],
+  ["ibn_al_baytar","sabic_agri_nutr","merged into/dissolved as separate entity (completed Jan 2027)","v"],
   ["saudi_broadcasting","momedia_sa","government body","v"],
   ["al_hilal_fc","pif","75%-owned subsidiary of","ns"],
   ["al_nassr_fc","pif","75%-owned subsidiary of","ns"],

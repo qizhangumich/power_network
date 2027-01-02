@@ -2758,7 +2758,7 @@ const PEOPLE = [
   {id:"said_al_rubaii", n:"Said Al Rubaii", t:2, p:52, s:"gov", roles:[
     ["ria_oman","Board Member","board","v"]]},
   {id:"julien_diaz", n:"Julien Diaz", t:2, p:62, s:"utilities", roles:[
-    ["lst_suwp","Chairman","board","ns"]]},
+    ["lst_suwp","Chairman","board","v"]]},
   {id:"said_salem_al", n:"Said Salem Al Wahaibi", t:2, p:62, s:"conglomerate", roles:[
     ["assarain","Board Chairman","board","ns"]]},
   {id:"khalid_bin_said_b", n:"Khalid bin Said Al Wahaibi", t:2, p:60, s:"conglomerate", roles:[
