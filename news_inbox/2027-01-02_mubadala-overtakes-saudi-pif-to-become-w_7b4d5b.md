@@ -1,0 +1,5 @@
+# Mubadala overtakes Saudi PIF to become world’s biggest-spending sovereign wealth fund
+source: Arabian Business
+url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkxEQ3N4UFEzYzVMeTJtU2NtWVhmZWxtWTN3MExhc1QwYmNXM3dGZFc4cFBkUW5TTXFLQVdydzVBY3EzRjUwU3NkTXBEUWw0VzNaLXNrUXJZYmM3UGZoTEJId0doekduOEJqR0VVV0R6SnBiUlhsWUFSVkU2ODhoYnpuUS1yYmJmVnhFMEE4eVl5dUNnMWU3UjB1cUZnWmRtM1VWd3czWk1BQWFobWt0eWdzQlpnaEZyMWpVX284RDM?oc=5
+
+Mubadala overtakes Saudi PIF to become world’s biggest-spending sovereign wealth fund    Arabian Business

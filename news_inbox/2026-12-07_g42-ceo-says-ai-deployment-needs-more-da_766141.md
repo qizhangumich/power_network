@@ -1,0 +1,5 @@
+# G42 CEO says AI deployment needs more data centers even without new models
+source: Chosunbiz
+url: https://news.google.com/rss/articles/CBMiekFVX3lxTE1qQ014MWVCZFQzMU9YeDNjU2U3UHJ4SkhKQk9seDZENHJLVnE0MWhHUnF4bmZxMXlBQWR1eUhhZm5icmp0LTctcnM5Ni1DVFdXTnFxaGxTbDYzNXVPY0hnYk13RW1oVEwwOG41aHBsYkN5OUdPS0h6LVd30gGOAUFVX3lxTE9ydDNzWWxtU3ZBcWtXSUNTYmtBNUQ1SktjUUtSa1JydXB1RkFmX2xVb0hwLU5TY1ZUSTg3Z05lS2I0ejhoRnkxT2ZhcEFXR0w0RGlCVDJIZm9qeVJ3SnB1U1ZFOF9Xc2pONGZxUXZlWTlHRDlNU2FHdXVBWUdDWHRWcGRhWUR0WnNyeVZNMlE?oc=5
+
+G42 CEO says AI deployment needs more data centers even without new models    Chosunbiz

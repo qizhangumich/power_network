@@ -179,8 +179,5 @@ window.NEWS_ITEMS = [
   {id:"2026-11-18_tadawul-major-ownership-changes-on-nov-1_905f4c", date:"2026-11-18", title:"Tadawul: Major ownership changes on Nov. 16", source:"Argaam", url:"https://www.argaam.com/en/reports/major-shareholders/63529?preview=true", ids:["tadawul"]},
   {id:"2026-11-18_tasi-falls-0-5-to-10-200-pts-turnover-at_a64b84", date:"2026-11-18", title:"TASI falls 0.5% to 10,200 pts, turnover at SAR 3.2B", source:"Argaam", url:"https://www.argaam.com/en/market-daily-report/3/63522?preview=true", ids:["sar"]},
   {id:"2026-11-18_tasi-sees-3-negotiated-deals-worth-sar-2_46518d", date:"2026-11-18", title:"TASI sees 3 negotiated deals worth SAR 28.9M", source:"Argaam", url:"https://www.argaam.com/en/article/articledetail/id/1954848", ids:["sar"]},
-  {id:"2026-11-17_adnoc-onshore-allows-extra-time-for-fiel_0b111b", date:"2026-11-17", title:"Adnoc Onshore allows extra time for field facilities prices", source:"MEED", url:"https://www.meed.com/adnoc-onshore-allows-extra-time-for-field-facilities-prices", ids:["lst_4003"]},
-  {id:"2026-11-17_meed-exclusive-contractor-wins-saudi-ene_cba8b0", date:"2026-11-17", title:"MEED EXCLUSIVE Contractor wins Saudi Energy substation deal", source:"MEED", url:"https://www.meed.com/contractor-wins-saudi-energy-substation-deal", ids:["moenergy"]},
-  {id:"2026-11-17_meed-exclusive-qiddiya-extends-deadline-_1c840e", date:"2026-11-17", title:"MEED EXCLUSIVE Qiddiya extends deadline for interest in wastewater plants", source:"MEED", url:"https://www.meed.com/qiddiya-extends-eoi-deadline-for-wastewater-packages", ids:["qiddiya"]},
 ];
 window.SUGGESTED_EDGES = [];
